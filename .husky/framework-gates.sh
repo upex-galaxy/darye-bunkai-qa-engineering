@@ -43,6 +43,7 @@ _fg_scope_value() {
       inhooks = 0
       if ($0 ~ /^[[:space:]]*hooks:[[:space:]]*\{/) {
         v = $0
+        if (v ~ /["\047][^"\047]*scope:/) { exit }
         if (match(v, /scope:[[:space:]]*[^,}#[:space:]]+/)) { v = substr(v, RSTART, RLENGTH); sub(/scope:[[:space:]]*/, "", v); gsub(/["\047]/, "", v); print v; exit }
         next
       }
@@ -335,6 +336,16 @@ framework_gates_pre_commit() {
 #                                and exits 0 (absence of data is not drift), and divergences
 #                                listed in git_strategy.policy.accepted_divergences report
 #                                as ACCEPTED, not drift. Only UNACCEPTED drift blocks a push.
+#   - edd gate                   the evidence gate (EDD), FIRST in the chain so a failing check
+#                                still leaves its record under .session/evidence/. Always one bun
+#                                process: it reads the policy of each pushed branch and exits at
+#                                once unless one is `evidence`; called by path, guarded by `-f`
+#                                (framework_gate_evidence).
+#                                It runs the contract's pre-push checks side by side and lists each
+#                                one that passed on HEAD; format:check and lint:check below then skip
+#                                when the list holds the same command (_fg_once), so a check runs once.
+#   - shared:check               the files shared with the dev boilerplate still match their
+#                                hashes, where scripts/shared-files.json and the key exist.
 #   - varlock load               the developer's own .env against the committed env schema
 #                                (.env.schema + .env.core.schema). WARN-ONLY in this phase: it
 #                                describes the developer's machine, like vars:env:check's drift
@@ -352,10 +363,13 @@ framework_gates_pre_commit() {
 # CI / manual runs.
 framework_gates_pre_push() {
   _fg_resolve_scope
+  _fg_edd_passed=
+  _fg_deduped=
   if [ "$_fg_mode" = staged ]; then _fg_push_range; fi
   # `git:policy verify` reads the host, not the range: it always runs.
-  _fg_gate format:check "$_FG_FORMAT" bun run format:check \
-    && _fg_gate lint:check "$_FG_LINT" bun run lint:check \
+  framework_gate_evidence \
+    && _fg_gate format:check "$_FG_FORMAT" _fg_once bun run format:check \
+    && _fg_gate lint:check "$_FG_LINT" _fg_once bun run lint:check \
     && _fg_gate vars:env:check "$_FG_ENV" _fg_vars_env_check \
     && _fg_gate skills:registry:check '^\.agents/skills/' bun run skills:registry:check \
     && _fg_gate kata:manifest:check "$_FG_KATA" bun run kata:manifest:check \
@@ -363,8 +377,10 @@ framework_gates_pre_push() {
     && _fg_gate docs:check "$(_fg_deleted_or "$_FG_DOCS")" framework_gate_docs_check \
     && framework_gate_doc_contracts --push \
     && bun run git:policy verify \
+    && framework_gate_shared_check \
     && _fg_gate varlock "$_FG_ENV" framework_gate_varlock_warn \
-    && _fg_report_skipped "file in the push range"
+    && _fg_report_skipped "file in the push range" \
+    && _fg_report_deduped
 }
 
 # Gate that runs on the COMMIT MESSAGE (`.husky/commit-msg`, which passes the
@@ -396,6 +412,71 @@ framework_gate_docs_check() {
 framework_gate_doc_contracts() {
   if [ -f scripts/lint-doc-contracts.ts ]; then
     bun scripts/lint-doc-contracts.ts "$1" || return 1
+  fi
+  return 0
+}
+
+# The evidence gate (spec WP-D): `scripts/edd.ts gate` reads the policy of each
+# pushed branch from the contract, and where it is `evidence` re-runs the
+# contract's pre-push checks, verifies the evidence commit a protected ref needs
+# and writes the record; under any other policy it exits at once, so the push
+# goes on exactly as before. The hook never reads the policy itself: a second
+# reader of the yaml can disagree with the gate and skip it. The refs on stdin
+# are read here and handed back as stdin, so the gates after this one still see them.
+framework_gate_evidence() {
+  _fg_edd_passed=$(git rev-parse --git-path edd-passed 2>/dev/null) || _fg_edd_passed=
+  if [ -n "$_fg_edd_passed" ]; then rm -f "$_fg_edd_passed"; fi
+  if [ -n "$_fg_edd_passed" ] && [ -e "$_fg_edd_passed" ]; then _fg_edd_passed=; fi
+  if [ ! -f scripts/edd.ts ]; then
+    for _fg_ref in $(git for-each-ref --format='%(refname)' refs/remotes 2>/dev/null); do
+      if git cat-file -e "$_fg_ref:scripts/edd.ts" 2>/dev/null; then
+        echo "❌ scripts/edd.ts is missing here but present on $_fg_ref: restore it. It alone reads the push policy, so the gate cannot be skipped by deleting it."
+        return 1
+      fi
+    done
+    return 0
+  fi
+  if [ -t 0 ]; then
+    EDD_PASSED="$_fg_edd_passed" bun scripts/edd.ts gate
+    return
+  fi
+  _fg_edd_refs=
+  while IFS= read -r _fg_line || [ -n "$_fg_line" ]; do
+    [ -n "$_fg_line" ] && _fg_edd_refs="${_fg_edd_refs:+$_fg_edd_refs
+}$_fg_line"
+  done
+  exec 0<<_FG_EDD_EOF
+$_fg_edd_refs
+_FG_EDD_EOF
+  printf '%s\n' "$_fg_edd_refs" | EDD_PASSED="$_fg_edd_passed" bun scripts/edd.ts gate
+}
+
+# _fg_once <command...>: skip a command the evidence gate of this push already
+# ran and passed on HEAD (it wrote "<HEAD sha> <command>" to the file above),
+# so the same check on the same tree does not run twice; anything else runs it.
+_fg_once() {
+  if [ -n "$_fg_edd_passed" ] && [ -f "$_fg_edd_passed" ]; then
+    _fg_head=$(git rev-parse HEAD 2>/dev/null) || _fg_head=
+    if [ -n "$_fg_head" ] && grep -qxF -- "$_fg_head $*" "$_fg_edd_passed"; then
+      _fg_deduped="${_fg_deduped:+$_fg_deduped, }$*"
+      return 0
+    fi
+  fi
+  "$@"
+}
+
+_fg_report_deduped() {
+  if [ -n "$_fg_deduped" ]; then
+    echo "ℹ️  Passed in the evidence gate of this push, not run again: $_fg_deduped."
+  fi
+  return 0
+}
+
+# `shared:check` on every push where the manifest and the key exist (inert
+# outside the boilerplate's own checkout, see scripts/shared-check.ts).
+framework_gate_shared_check() {
+  if [ -f scripts/shared-files.json ] && grep -q '"shared:check"' package.json 2>/dev/null; then
+    bun run shared:check || return 1
   fi
   return 0
 }

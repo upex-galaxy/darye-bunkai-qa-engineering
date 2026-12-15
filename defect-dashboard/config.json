@@ -1,0 +1,23 @@
+{
+  "projectKey": "BK",
+  "issueTypes": ["Bug", "Defect", "Improvement"],
+  "pilotSprintIds": [376],
+  "qaBucketEpic": "BK-183",
+  "staleDays": 14,
+  "fields": {
+    "rootCause": "customfield_10141",
+    "sprint": "customfield_10020",
+    "qaAssignee": "customfield_10117",
+    "severity": "customfield_10166"
+  },
+  "statusClasses": {
+    "open": ["Open", "Ready For QA"],
+    "closed": ["Closed"],
+    "discarded": ["Duplicated", "REJECTED"]
+  },
+  "retestStatuses": ["Ready For QA"],
+  "storyLinkTypes": ["Defect", "Problem/Incident", "Blocks", "Blocking", "Dependencies", "Relates"],
+  "storyIssueTypes": ["Story", "Tech Story", "Tech Debt"],
+  "highPriorities": ["High", "Highest"],
+  "sprintLabels": {}
+}

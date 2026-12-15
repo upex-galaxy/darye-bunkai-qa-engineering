@@ -1,0 +1,1582 @@
+{
+  "date": "2026-11-27",
+  "fetchedAt": "2026-11-27T12:33:12.441Z",
+  "total": 168,
+  "sprints": [
+    {
+      "id": 2,
+      "name": "Bunkai (69) Sprint 2",
+      "total": 38,
+      "open": 4,
+      "closed": 27,
+      "discarded": 7,
+      "retestQueue": 4,
+      "withRootCause": 37,
+      "withComponent": 36
+    },
+    {
+      "id": 3,
+      "name": "Bunkai (71) Sprint 3",
+      "total": 41,
+      "open": 15,
+      "closed": 23,
+      "discarded": 3,
+      "retestQueue": 12,
+      "withRootCause": 26,
+      "withComponent": 24
+    },
+    {
+      "id": 4,
+      "name": "Bunkai (67) Sprint 1",
+      "total": 15,
+      "open": 0,
+      "closed": 12,
+      "discarded": 3,
+      "retestQueue": 0,
+      "withRootCause": 15,
+      "withComponent": 15
+    },
+    {
+      "id": 5,
+      "name": "Bunkai (72) Sprint 4",
+      "total": 58,
+      "open": 38,
+      "closed": 20,
+      "discarded": 0,
+      "retestQueue": 17,
+      "withRootCause": 34,
+      "withComponent": 45
+    },
+    {
+      "id": 376,
+      "name": "Bunkai Sprint 74",
+      "total": 110,
+      "open": 80,
+      "closed": 29,
+      "discarded": 1,
+      "retestQueue": 18,
+      "withRootCause": 61,
+      "withComponent": 89
+    }
+  ],
+  "defects": [
+    {
+      "k": "BK-51",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-52",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-53",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-54",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-55",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-56",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-57",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2, 3, 4]
+    },
+    {
+      "k": "BK-58",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Lowest",
+      "rc": "Configuration Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2, 3, 4]
+    },
+    {
+      "k": "BK-59",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2, 3, 4]
+    },
+    {
+      "k": "BK-60",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Highest",
+      "rc": "Code Error",
+      "cm": ["Bunkai Invites"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-61",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Invites"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-62",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Highest",
+      "rc": "Code Error",
+      "cm": ["Bunkai Invites"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-67",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-68",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-69",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-83",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Workspaces"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-84",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Highest",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-92",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-93",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens", "Bunkai Projects"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-96",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [2, 4]
+    },
+    {
+      "k": "BK-97",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens"],
+      "sp": [2, 3, 4]
+    },
+    {
+      "k": "BK-99",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai User Stories"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-100",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai User Stories"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-118",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Account", "Bunkai Projects"],
+      "sp": [2, 3]
+    },
+    {
+      "k": "BK-135",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Highest",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-142",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Highest",
+      "rc": "Configuration Error",
+      "cm": ["Bunkai User Stories"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-143",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai User Stories"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-144",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [2, 376, 3, 5]
+    },
+    {
+      "k": "BK-145",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [2, 376, 3, 5]
+    },
+    {
+      "k": "BK-146",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-175",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Highest",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [2, 3]
+    },
+    {
+      "k": "BK-176",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Account"],
+      "sp": [2, 376, 3, 5]
+    },
+    {
+      "k": "BK-177",
+      "st": "REJECTED",
+      "sc": "discarded",
+      "p": "Highest",
+      "rc": "Working As Designed (WAD)",
+      "cm": ["Bunkai Auth"],
+      "sp": [2]
+    },
+    {
+      "k": "BK-181",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [2, 3]
+    },
+    {
+      "k": "BK-182",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Integration Error",
+      "cm": ["Bunkai Runs"],
+      "sp": [2, 376, 3, 5]
+    },
+    {
+      "k": "BK-184",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Requirement Error",
+      "cm": [],
+      "sp": [2, 3]
+    },
+    {
+      "k": "BK-185",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [2, 3]
+    },
+    {
+      "k": "BK-187",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai ATCs"],
+      "sp": [2, 3]
+    },
+    {
+      "k": "BK-200",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-248",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [3]
+    },
+    {
+      "k": "BK-265",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "High",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-316",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-317",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Traceability"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-329",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Traceability"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-330",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Lowest",
+      "rc": null,
+      "cm": ["Bunkai Traceability"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-400",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "High",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-401",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-466",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "High",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-500",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [3]
+    },
+    {
+      "k": "BK-501",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [3]
+    },
+    {
+      "k": "BK-502",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-542",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-591",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [3]
+    },
+    {
+      "k": "BK-592",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [3]
+    },
+    {
+      "k": "BK-603",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Working As Designed (WAD)",
+      "cm": ["Bunkai Traceability"],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-620",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Runs"],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-621",
+      "st": "Duplicated",
+      "sc": "discarded",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [3]
+    },
+    {
+      "k": "BK-622",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-623",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai API Tokens"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-635",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-637",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-638",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-717",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Traceability"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-740",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Billing"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-741",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Billing"],
+      "sp": [3]
+    },
+    {
+      "k": "BK-789",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Runs"],
+      "sp": [376, 3, 5]
+    },
+    {
+      "k": "BK-827",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Configuration Error",
+      "cm": ["Bunkai Billing"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-828",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Billing"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-829",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Billing"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-830",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Billing"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-857",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Notifications"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-881",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Coverage"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-882",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Notifications"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-883",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-886",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-988",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Invites"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-989",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-990",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Traceability"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-991",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": [
+        "Bunkai ATCs",
+        "Bunkai Environments",
+        "Bunkai Runs",
+        "Bunkai Tests",
+        "Bunkai Workspaces"
+      ],
+      "sp": [5]
+    },
+    {
+      "k": "BK-992",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects", "Bunkai Workspaces"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-1025",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Runs", "Bunkai Workspaces"],
+      "sp": [5]
+    },
+    {
+      "k": "BK-1061",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1062",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1063",
+      "st": "Open",
+      "sc": "open",
+      "p": "Lowest",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1079",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai API Tokens"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1080",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai API Tokens"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1081",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Coverage", "Bunkai Metrics"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1082",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Coverage", "Bunkai Metrics"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1083",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Coverage", "Bunkai Metrics"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1122",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1129",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Runs", "Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1130",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Configuration Error",
+      "cm": ["Bunkai Auth", "Bunkai Billing", "Bunkai Notifications"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1131",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Public API & Docs"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1132",
+      "st": "Open",
+      "sc": "open",
+      "p": "Lowest",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Public API & Docs"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1168",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Modules"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1169",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai Coverage"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1170",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1171",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1172",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Lowest",
+      "rc": "Code Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1173",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1174",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1175",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1176",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1177",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Working As Designed (WAD)",
+      "cm": ["Bunkai Projects"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1178",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1179",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Runs"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1180",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Traceability"],
+      "sp": [376, 5]
+    },
+    {
+      "k": "BK-1217",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Notifications"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1218",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Notifications"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1220",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Coverage", "Bunkai Metrics"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1233",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1279",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1280",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Notifications"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1281",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1282",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1283",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1367",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Working As Designed (WAD)",
+      "cm": ["Bunkai Runs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1450",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1548",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1555",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1590",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Modules"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1617",
+      "st": "Open",
+      "sc": "open",
+      "p": "Lowest",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Projects"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1618",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1619",
+      "st": "Ready For QA",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1684",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1685",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1686",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1687",
+      "st": "Open",
+      "sc": "open",
+      "p": "Lowest",
+      "rc": null,
+      "cm": ["Bunkai Activity"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1688",
+      "st": "REJECTED",
+      "sc": "discarded",
+      "p": "Medium",
+      "rc": "Working As Designed (WAD)",
+      "cm": ["Bunkai Search"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1724",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai ATCs", "Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1735",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1827",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1828",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": null,
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1829",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1830",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Integration Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1831",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Integration Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1832",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1833",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1834",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Configuration Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1877",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1901",
+      "st": "Open",
+      "sc": "open",
+      "p": "High",
+      "rc": "Code Error",
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1902",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1903",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1904",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai ATCs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1905",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai ATCs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1906",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai ATCs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1907",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai ATCs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1918",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Workspaces"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1990",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Runs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-1991",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Runs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2007",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2055",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": "Code Error",
+      "cm": ["Bunkai Auth"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2091",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2092",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2093",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": [],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2240",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2241",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2242",
+      "st": "Open",
+      "sc": "open",
+      "p": "Lowest",
+      "rc": "Requirement Error",
+      "cm": ["Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2243",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Tests"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2244",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Account"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2326",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": "Code Error",
+      "cm": ["Bunkai Public API & Docs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2327",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Public API & Docs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2443",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Bugs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2444",
+      "st": "Closed",
+      "sc": "closed",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Bugs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2446",
+      "st": "Open",
+      "sc": "open",
+      "p": "Medium",
+      "rc": null,
+      "cm": ["Bunkai Runs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2449",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Bugs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2450",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Public API & Docs"],
+      "sp": [376]
+    },
+    {
+      "k": "BK-2484",
+      "st": "Open",
+      "sc": "open",
+      "p": "Low",
+      "rc": null,
+      "cm": ["Bunkai Bugs"],
+      "sp": [376]
+    }
+  ]
+}

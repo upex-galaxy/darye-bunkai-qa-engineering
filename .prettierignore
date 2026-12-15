@@ -134,3 +134,6 @@ docs/mcp/
 # would otherwise recurse into it and flag formatting on files we don't own here.
 .claude/worktrees/
 
+
+# Defect dashboard: a standalone tool, not KATA code; its raw Jira data is git-ignored
+defect-dashboard/

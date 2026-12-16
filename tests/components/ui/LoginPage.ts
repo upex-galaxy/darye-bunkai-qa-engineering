@@ -15,9 +15,10 @@ export class LoginPage extends UiBase {
   }
 
   private async fillAndSubmitLoginForm(credentials: LoginCredentials): Promise<void> {
-    await this.page.locator('[data-testid="login-email-input"]').fill(credentials.email);
-    await this.page.locator('[data-testid="login-password-input"]').fill(credentials.password);
-    await this.page.locator('[data-testid="login-submit-button"]').click();
+    await this.page.getByTestId('login-email').fill(credentials.email);
+    await this.page.getByTestId('login-continue').click();
+    await this.page.getByTestId('login-password').fill(credentials.password);
+    await this.page.getByTestId('login-signin').click();
   }
 
   @step
@@ -25,21 +26,19 @@ export class LoginPage extends UiBase {
     await this.page.goto(this.buildUrl('/login'));
   }
 
-  // ATCs do not navigate: call goto() first.
-  @atc('PROJ-111')
+  @atc('BK-TBD-SIGNIN-UI-SUCCESS')
   async loginSuccessfully(credentials: LoginCredentials): Promise<void> {
     await this.fillAndSubmitLoginForm(credentials);
 
-    await this.page.waitForURL(url => !url.pathname.includes('/login'), { timeout: 15000 });
-    await expect(this.page).not.toHaveURL(/.*\/login.*/);
+    await this.page.waitForURL(url => !url.pathname.startsWith('/login'), { timeout: 15000 });
+    await expect(this.page.getByTestId('account-menu-trigger')).toBeVisible();
   }
 
-  @atc('PROJ-112')
+  @atc('BK-TBD-SIGNIN-UI-INVALID')
   async loginWithInvalidCredentials(credentials: LoginCredentials): Promise<void> {
     await this.fillAndSubmitLoginForm(credentials);
 
-    const errorIndicator = this.page.locator('[data-testid="login-error"]');
-    await expect(errorIndicator).toBeVisible({ timeout: 5000 });
-    await expect(this.page).toHaveURL(/.*\/login.*/);
+    await expect(this.page.getByTestId('login-error')).toBeVisible();
+    await expect(this.page).toHaveURL(/\/login/);
   }
 }

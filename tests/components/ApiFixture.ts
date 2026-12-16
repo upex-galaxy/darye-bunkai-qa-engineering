@@ -1,30 +1,64 @@
 import type { TestContextOptions } from '@TestContext';
 
+import { ActivityApi } from '@api/ActivityApi';
 import { ApiBase } from '@api/ApiBase';
+import { AssetsApi } from '@api/AssetsApi';
 import { AuthApi } from '@api/AuthApi';
-import { ExampleApi } from '@api/ExampleApi';
+import { MembersApi } from '@api/MembersApi';
+import { ProjectsApi } from '@api/ProjectsApi';
+import { RunsApi } from '@api/RunsApi';
+import { TestsApi } from '@api/TestsApi';
+import { TokensApi } from '@api/TokensApi';
+import { WorkspacesApi } from '@api/WorkspacesApi';
 
 export class ApiFixture extends ApiBase {
   readonly auth: AuthApi;
 
-  readonly example: ExampleApi;
+  readonly tokens: TokensApi;
+
+  readonly workspaces: WorkspacesApi;
+
+  readonly members: MembersApi;
+
+  readonly projects: ProjectsApi;
+
+  readonly assets: AssetsApi;
+
+  readonly tests: TestsApi;
+
+  readonly runs: RunsApi;
+
+  readonly activity: ActivityApi;
 
   constructor(options: TestContextOptions) {
     super(options);
 
     this.auth = new AuthApi(options);
-    this.example = new ExampleApi(options);
+    this.tokens = new TokensApi(options);
+    this.workspaces = new WorkspacesApi(options);
+    this.members = new MembersApi(options);
+    this.projects = new ProjectsApi(options);
+    this.assets = new AssetsApi(options);
+    this.tests = new TestsApi(options);
+    this.runs = new RunsApi(options);
+    this.activity = new ActivityApi(options);
+  }
+
+  private get components(): ApiBase[] {
+    return [this.auth, this.tokens, this.workspaces, this.members, this.projects, this.assets, this.tests, this.runs, this.activity];
   }
 
   override setAuthToken(token: string) {
     super.setAuthToken(token);
-    this.auth.setAuthToken(token);
-    this.example.setAuthToken(token);
+    for (const component of this.components) {
+      component.setAuthToken(token);
+    }
   }
 
   override clearAuthToken() {
     super.clearAuthToken();
-    this.auth.clearAuthToken();
-    this.example.clearAuthToken();
+    for (const component of this.components) {
+      component.clearAuthToken();
+    }
   }
 }

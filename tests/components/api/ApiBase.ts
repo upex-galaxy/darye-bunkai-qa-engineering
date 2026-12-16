@@ -1,6 +1,7 @@
 import type { APIRequestContext, APIResponse } from '@playwright/test';
 import type { TestContextOptions } from '@TestContext';
 
+import { randomUUID } from 'node:crypto';
 import { TestContext } from '@TestContext';
 import { attachRequestResponseToAllure } from '@utils/allure';
 
@@ -8,6 +9,7 @@ export interface RequestOptions {
   headers?: Record<string, string>
   params?: Record<string, string>
   timeout?: number
+  idempotencyKey?: string
 }
 
 export class ApiBase extends TestContext {
@@ -90,7 +92,7 @@ export class ApiBase extends TestContext {
     options: RequestOptions = {},
   ): Promise<[APIResponse, TBody, TPayload]> {
     const url = this.apiEndpoint(endpoint);
-    const headers = this.buildHeaders(options.headers);
+    const headers = this.buildWriteHeaders(options);
 
     const response = await this.request.post(url, {
       headers,
@@ -117,7 +119,7 @@ export class ApiBase extends TestContext {
     options: RequestOptions = {},
   ): Promise<[APIResponse, TBody, TPayload]> {
     const url = this.apiEndpoint(endpoint);
-    const headers = this.buildHeaders(options.headers);
+    const headers = this.buildWriteHeaders(options);
 
     const response = await this.request.put(url, {
       headers,
@@ -144,7 +146,7 @@ export class ApiBase extends TestContext {
     options: RequestOptions = {},
   ): Promise<[APIResponse, TBody, TPayload]> {
     const url = this.apiEndpoint(endpoint);
-    const headers = this.buildHeaders(options.headers);
+    const headers = this.buildWriteHeaders(options);
 
     const response = await this.request.patch(url, {
       headers,
@@ -172,7 +174,7 @@ export class ApiBase extends TestContext {
   ): Promise<[APIResponse, TBody, Record<string, string>]> {
     const url = endpoint.startsWith('http') ? endpoint : this.apiEndpoint(endpoint);
     const headers = {
-      ...this.buildHeaders(options.headers),
+      ...this.buildWriteHeaders(options),
       'Content-Type': 'application/x-www-form-urlencoded',
     };
 
@@ -204,7 +206,7 @@ export class ApiBase extends TestContext {
     options: RequestOptions = {},
   ): Promise<[APIResponse, TBody]> {
     const url = this.apiEndpoint(endpoint);
-    const headers = this.buildHeaders(options.headers);
+    const headers = this.buildWriteHeaders(options);
 
     const response = await this.request.delete(url, {
       headers,
@@ -223,6 +225,13 @@ export class ApiBase extends TestContext {
     const base = this.apiBaseUrl.replace(/\/$/, '');
     const cleanEndpoint = endpoint.startsWith('/') ? endpoint : `/${endpoint}`;
     return `${base}${cleanEndpoint}`;
+  }
+
+  buildWriteHeaders(options: RequestOptions = {}): Record<string, string> {
+    return this.buildHeaders({
+      'Idempotency-Key': options.idempotencyKey ?? randomUUID(),
+      ...options.headers,
+    });
   }
 
   buildHeaders(customHeaders?: Record<string, string>) {

@@ -63,33 +63,34 @@ import type { ApiLoginContext, ExtractedToken } from './lib/api-login-core';
  */
 export const environments = ['local', 'staging'] as const;
 
-/**
- * Build the request body for the auth endpoint.
- * Override for different auth formats (e.g. `{ username, password }`, OAuth2).
- */
+const PAT_EXPIRES_IN_DAYS = 7;
+
 export function buildAuthPayload(
   email: string,
   password: string,
-  _context: ApiLoginContext,
+  context: ApiLoginContext,
 ): Record<string, unknown> {
-  return { email, password };
+  return {
+    email,
+    password,
+    pat_name: `qa-${context.role.replace(/_/g, '-')}`,
+    pat_expires_in_days: PAT_EXPIRES_IN_DAYS,
+  };
 }
 
-/**
- * Extract the token fields from the auth response.
- * Override if your API returns tokens in a different shape.
- *
- * Expected response format (default):
- *   { access_token: string, token_type: string, expires_in: number, refresh_token?: string }
- */
 export function extractTokenFromResponse(
   body: Record<string, unknown>,
   _context: ApiLoginContext,
 ): ExtractedToken {
+  const pat = (body.pat ?? {}) as { token?: unknown, expires_at?: unknown };
+  const expiresAt = typeof pat.expires_at === 'string' ? Date.parse(pat.expires_at) : Number.NaN;
+  const expiresIn = Number.isNaN(expiresAt)
+    ? PAT_EXPIRES_IN_DAYS * 86400
+    : Math.max(0, Math.floor((expiresAt - Date.now()) / 1000));
   return {
-    accessToken: String(body.access_token ?? ''),
-    tokenType: String(body.token_type ?? 'Bearer'),
-    expiresIn: Number(body.expires_in ?? 86400),
-    refreshToken: body.refresh_token ? String(body.refresh_token) : null,
+    accessToken: typeof pat.token === 'string' ? pat.token : '',
+    tokenType: 'Bearer',
+    expiresIn,
+    refreshToken: null,
   };
 }

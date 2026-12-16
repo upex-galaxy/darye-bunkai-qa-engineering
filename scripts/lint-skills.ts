@@ -896,6 +896,9 @@ const EXAMPLE_ARTIFACTS = [
   'tests/data/fixtures/example.json',
   'tests/e2e/module-example',
   'tests/integration/module-example',
+  'tests/integration/auth/user-session.test.ts',
+  'tests/setup/api-auth.setup.ts',
+  'tests/setup/ui-auth.setup.ts',
 ];
 
 function isExampleArtifact(path: string): boolean {

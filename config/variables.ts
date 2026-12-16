@@ -64,8 +64,8 @@ const userCredentialsMap: Record<Environment, { email: string, password: string 
     password: LOCAL_USER_PASSWORD ?? '',
   },
   staging: {
-    email: STAGING_USER_EMAIL ?? '',
-    password: STAGING_USER_PASSWORD ?? '',
+    email: STAGING_USER_EMAIL || process.env.STAGING_W1_OWNER_EMAIL || '',
+    password: STAGING_USER_PASSWORD || process.env.STAGING_W1_OWNER_PASSWORD || process.env.STAGING_QA_PASSWORD || '',
   },
 };
 
@@ -99,12 +99,12 @@ const envDataMap: Record<
 > = {
   local: {
     base: 'http://localhost:3000',
-    api: 'http://localhost:3000/api',
+    api: 'http://localhost:3000/api/v1',
     user: userCredentialsMap.local,
   },
   staging: {
-    base: 'https://dojo.upexgalaxy.com',
-    api: 'https://dojo.upexgalaxy.com/api',
+    base: 'https://staging-upexbunkai.vercel.app',
+    api: 'https://staging-upexbunkai.vercel.app/api/v1',
     user: userCredentialsMap.staging,
   },
 };
@@ -147,6 +147,46 @@ function readTestUser(): { email: string, password: string } {
   );
 }
 
+export const ROLES = ['owner', 'admin', 'member', 'viewer', 'outsider', 'target'] as const;
+export type Role = (typeof ROLES)[number];
+export type WorkerSlot = 'W1' | 'W2' | 'W3' | 'W4';
+export type SignOutSlot = 1 | 2 | 3;
+
+const WORKER_SLOTS: readonly WorkerSlot[] = ['W1', 'W2', 'W3', 'W4'];
+
+function resolveWorker(): WorkerSlot {
+  const raw = (process.env.QA_WORKER ?? 'W1').toUpperCase();
+  const slot = WORKER_SLOTS.find(s => s === raw);
+  if (slot === undefined) {
+    throw new Error(`QA_WORKER=${raw} is not a worker slot. Valid values: ${WORKER_SLOTS.join(', ')}.`);
+  }
+  return slot;
+}
+const worker = resolveWorker();
+
+function readNamedUser(prefix: string): { email: string, password: string } {
+  const emailVar = `${prefix}_EMAIL`;
+  const passwordVar = `${prefix}_PASSWORD`;
+  const sharedVar = `${env.current.toUpperCase()}_QA_PASSWORD`;
+  const email = process.env[emailVar] ?? '';
+  const password = process.env[passwordVar] || process.env[sharedVar] || '';
+  if (email !== '' && password !== '') { return { email, password }; }
+  const missing = [email === '' ? emailVar : null, password === '' ? `${passwordVar} (or ${sharedVar})` : null]
+    .filter((n): n is string => n !== null);
+  throw new Error(
+    `Test user ${prefix} for TEST_ENV=${env.current} is not set: ${missing.join(', ')} `
+    + '(declared in .env.schema, values in .env).',
+  );
+}
+
+function userFor(role: Role): { email: string, password: string } {
+  return readNamedUser(`${env.current}_${worker}_${role}`.toUpperCase());
+}
+
+function signOutUser(slot: SignOutSlot): { email: string, password: string } {
+  return readNamedUser(`${env.current}_SO${slot}`.toUpperCase());
+}
+
 // ============================================
 // Main Configuration Object
 // ============================================
@@ -156,16 +196,28 @@ export const config = {
   baseUrl: envData.base,
   apiUrl: envData.api,
 
-  // Authentication config (UPEX Dojo endpoints - relative to apiUrl)
+  // Authentication config (Bunkai endpoints - relative to apiUrl)
   auth: {
-    loginEndpoint: '/auth/login',
-    tokenEndpoint: '/auth/login', // Endpoint to intercept for token (used by page.waitForResponse)
-    meEndpoint: '/auth/me',
-    tokenLifetimeSeconds: 86400, // 24 hours (1 day)
+    loginEndpoint: '/auth/signin',
+    tokenEndpoint: '/api/v1/auth/signin', // Endpoint to intercept for token (used by page.waitForResponse)
+    meEndpoint: '/me',
+    tokenLifetimeSeconds: 604800, // PAT minted with pat_expires_in_days: 7
+    patExpiresInDays: 7,
     // Storage paths for authenticated sessions
     storageStatePath: '.auth/user.json',
     apiStatePath: '.auth/api-state.json',
+    roleStateDir: `.auth/${env.current}/${worker}`,
+    roleStatePath: (role: Role): string => `.auth/${env.current}/${worker}/${role}.json`,
+    roleTokenPath: (role: Role): string => `.auth/${env.current}/${worker}/${role}.token.json`,
+    profileTokensEnvPath: `.auth/profiles/${worker}/tokens.env`,
+    patName: (role: Role): string => `qa-${worker.toLowerCase()}-${role}`,
   },
+
+  worker,
+
+  userFor,
+
+  signOutUser,
 
   // Test User (configure in .env). A getter: validated on first read, by name.
   get testUser(): { email: string, password: string } {

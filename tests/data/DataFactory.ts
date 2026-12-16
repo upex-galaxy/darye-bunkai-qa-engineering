@@ -1,6 +1,12 @@
-import type { TestBooking, TestCredentials, TestHotel, TestUser } from '@data/types';
+import type { TestCredentials, TestUser } from '@data/types';
+import type { CreateAtcPayload, CreateUserStoryPayload } from '@schemas/assets.types';
+import type { CreateModulePayload } from '@schemas/projects.types';
+import type { CreateProjectPayload, CreateWorkspacePayload } from '@schemas/workspaces.types';
 
 import { faker } from '@faker-js/faker';
+import { config } from '@variables';
+
+const RUN_ID = `${Date.now().toString(36)}${faker.string.alphanumeric(4).toLowerCase()}`;
 
 export class DataFactory {
   private static uniqueId(): string {
@@ -15,6 +21,14 @@ export class DataFactory {
 
   private static securePassword(): string {
     return `Test${faker.string.alphanumeric(8)}!`;
+  }
+
+  static get runPrefix(): string {
+    return `qa-${config.worker.toLowerCase()}-${RUN_ID}`;
+  }
+
+  private static runName(kind: string): string {
+    return `${this.runPrefix}-${kind}-${faker.string.alphanumeric(4).toLowerCase()}`;
   }
 
   static createUser(overrides?: Partial<TestUser>): TestUser {
@@ -43,24 +57,46 @@ export class DataFactory {
     return `${prefix}-${this.uniqueId()}`;
   }
 
-  static createHotel(overrides?: Partial<TestHotel>): TestHotel {
+  static createWorkspace(overrides?: Partial<CreateWorkspacePayload>): CreateWorkspacePayload {
+    const slug = this.runName('ws').slice(0, 40);
+    return { name: slug, slug, ...overrides };
+  }
+
+  static createProject(overrides?: Partial<CreateProjectPayload>): CreateProjectPayload {
+    return { name: this.runName('project'), ...overrides };
+  }
+
+  static createModule(overrides?: Partial<CreateModulePayload>): CreateModulePayload {
+    return { name: this.runName('module'), ...overrides };
+  }
+
+  static createUserStory(overrides?: Partial<CreateUserStoryPayload>): CreateUserStoryPayload {
+    return { title: `${this.runPrefix} ${faker.hacker.phrase()}`.slice(0, 200), ...overrides };
+  }
+
+  static createAcceptanceCriterionTitle(): string {
+    return `${this.runPrefix} ${faker.hacker.phrase()}`.slice(0, 200);
+  }
+
+  static createAtc(
+    refs: Pick<CreateAtcPayload, 'module_id' | 'user_story_id' | 'acceptance_criterion_ids'>,
+    overrides?: Partial<CreateAtcPayload>,
+  ): CreateAtcPayload {
     return {
-      name: `Test Hotel ${faker.location.city()}`,
-      organizationId: faker.number.int({ min: 1, max: 100 }),
-      invoiceCap: faker.number.int({ min: 1000, max: 50000 }),
+      title: `${this.runPrefix} ${faker.hacker.phrase()}`.slice(0, 200),
+      layer: 'API',
+      steps: [{ position: 1, content: faker.hacker.phrase(), expected: faker.hacker.phrase() }],
+      ...refs,
       ...overrides,
     };
   }
 
-  static createBooking(overrides?: Partial<TestBooking>): TestBooking {
-    return {
-      confirmationNumber: `CONF-${faker.string.alphanumeric(8).toUpperCase()}`,
-      hotelId: faker.number.int({ min: 1, max: 1000 }),
-      stayValue: faker.number.float({ min: 100, max: 5000, fractionDigits: 2 }),
-      checkInDate: faker.date.future().toISOString().split('T')[0],
-      emailHash: faker.string.alphanumeric(32),
-      ...overrides,
-    };
+  static createTestTitle(): string {
+    return `${this.runPrefix} ${faker.hacker.phrase()}`.slice(0, 200);
+  }
+
+  static createEnvironmentName(): string {
+    return this.runName('env').slice(0, 50);
   }
 }
 

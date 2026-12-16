@@ -1,68 +1,65 @@
 import type { APIResponse } from '@playwright/test';
-import type { AuthErrorResponse, LoginPayload, TokenResponse, UserInfoResponse } from '@schemas/auth.types';
+import type { ApiErrorResponse, LoginPayload, MeResponse, SigninPayload, SigninResponse } from '@schemas/auth.types';
 import type { TestContextOptions } from '@TestContext';
 
 import { ApiBase } from '@api/ApiBase';
 import { expect } from '@playwright/test';
 import { atc, step } from '@utils/decorators';
 
-export type { AuthErrorResponse, LoginPayload, TokenResponse, UserInfoResponse } from '@schemas/auth.types';
+export type { ApiErrorResponse, LoginPayload, MeResponse, SigninPayload, SigninResponse } from '@schemas/auth.types';
 
 export class AuthApi extends ApiBase {
+  private readonly endpoints = {
+    signin: this.config.auth.loginEndpoint,
+    me: this.config.auth.meEndpoint,
+  };
+
   constructor(options: TestContextOptions) {
     super(options);
   }
 
   @step
-  async getCurrentUser(): Promise<[APIResponse, UserInfoResponse]> {
-    const [response, body] = await this.apiGET<UserInfoResponse>(this.config.auth.meEndpoint);
-    return [response, body];
+  async getMe(): Promise<[APIResponse, MeResponse]> {
+    return this.apiGET<MeResponse>(this.endpoints.me);
   }
 
-  @atc('PROJ-101')
-  async authenticateSuccessfully(
+  @atc('BK-TBD-SIGNIN-API-SUCCESS')
+  async signInSuccessfully(
     credentials: LoginPayload,
-  ): Promise<[APIResponse, TokenResponse, LoginPayload]> {
-    const [response, body, sentPayload] = await this.apiPOST<TokenResponse, LoginPayload>(
-      this.config.auth.loginEndpoint,
-      credentials,
+  ): Promise<[APIResponse, SigninResponse, SigninPayload]> {
+    const payload: SigninPayload = { ...credentials, pat_expires_in_days: this.config.auth.patExpiresInDays };
+    const [response, body, sentPayload] = await this.apiPOST<SigninResponse, SigninPayload>(
+      this.endpoints.signin,
+      payload,
     );
 
     expect(response.status()).toBe(200);
-    expect(body.access_token).toBeDefined();
-    expect(body.token_type).toBe('Bearer');
-    expect(body.expires_in).toBeGreaterThan(0);
+    expect(body.user.email).toBe(credentials.email);
+    expect(body.pat.token).toMatch(/^bk_pat_/);
+    expect(body.session.access_token).toBeTruthy();
 
-    this.setAuthToken(body.access_token);
+    this.setAuthToken(body.pat.token);
 
-    const [meResponse, meBody] = await this.getCurrentUser();
+    const [meResponse, meBody] = await this.getMe();
     expect(meResponse.status()).toBe(200);
-    expect(meBody.user).toBeDefined();
-    expect(meBody.user.email).toBe(credentials.email);
+    expect(meBody.user.id).toBe(body.user.id);
+    expect(meBody.auth.source).toBe('bearer');
 
     return [response, body, sentPayload];
   }
 
-  @atc('PROJ-102')
-  async loginWithInvalidCredentials(
+  @atc('BK-TBD-SIGNIN-API-INVALID')
+  async signInWithInvalidCredentials(
     credentials: LoginPayload,
-  ): Promise<[APIResponse, AuthErrorResponse, LoginPayload]> {
-    const [response, body, sentPayload] = await this.apiPOST<AuthErrorResponse, LoginPayload>(
-      this.config.auth.loginEndpoint,
+  ): Promise<[APIResponse, ApiErrorResponse, LoginPayload]> {
+    const [response, body, sentPayload] = await this.apiPOST<ApiErrorResponse, LoginPayload>(
+      this.endpoints.signin,
       credentials,
     );
 
     expect(response.status()).toBe(401);
-    expect(response.ok()).toBe(false);
-    expect(body.error).toBeDefined();
-
-    const savedToken = this.authToken;
-    this.clearAuthToken();
-    const [meResponse] = await this.getCurrentUser();
-    expect(meResponse.status()).toBe(401);
-    if (savedToken) {
-      this.setAuthToken(savedToken);
-    }
+    expect(body.error.code).toBe('unauthorized');
+    expect(JSON.stringify(body)).not.toContain('bk_pat_');
 
     return [response, body, sentPayload];
   }

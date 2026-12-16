@@ -19,6 +19,26 @@ export interface AttachRequestResponseArgs {
   requestBody?: unknown
 }
 
+const SECRET_KEY = /password|secret|token|authorization|cookie|api[-_]?key/i;
+
+export const MASK = '***';
+
+export function maskSecrets<T>(data: T): T {
+  if (Array.isArray(data)) {
+    return data.map(item => maskSecrets(item)) as T;
+  }
+  if (data !== null && typeof data === 'object') {
+    const masked: Record<string, unknown> = {};
+    for (const [key, value] of Object.entries(data)) {
+      masked[key] = SECRET_KEY.test(key) && value !== null && value !== undefined && typeof value !== 'object'
+        ? MASK
+        : maskSecrets(value);
+    }
+    return masked as T;
+  }
+  return data;
+}
+
 export function generateAllureFilename(args: AllureFilenameArgs): string {
   const { url, suffix } = args;
 
@@ -62,7 +82,7 @@ export async function attachRequestResponseToAllure(
       const isNonEmpty = typeof responseBody !== 'object' || Object.keys(responseBody).length > 0;
       if (isNonEmpty) {
         const filename = generateAllureFilename({ url, suffix: `${method}_response` });
-        await attachJsonToAllure({ name: filename, data: responseBody });
+        await attachJsonToAllure({ name: filename, data: maskSecrets(responseBody) });
       }
     }
 
@@ -70,7 +90,7 @@ export async function attachRequestResponseToAllure(
       const isNonEmpty = typeof requestBody !== 'object' || Object.keys(requestBody).length > 0;
       if (isNonEmpty) {
         const filename = generateAllureFilename({ url, suffix: `${method}_request` });
-        await attachJsonToAllure({ name: filename, data: requestBody });
+        await attachJsonToAllure({ name: filename, data: maskSecrets(requestBody) });
       }
     }
   }

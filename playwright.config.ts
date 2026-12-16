@@ -20,8 +20,6 @@ const baseURL = config.baseUrl;
 export default defineConfig({
   testDir: './tests',
   testMatch: /.*\.test\.ts/,
-  // Exclude example files - they are reference templates, not functional tests
-  testIgnore: ['**/module-example/**'],
 
   fullyParallel: false,
   forbidOnly: !!process.env.CI,
@@ -114,14 +112,8 @@ export default defineConfig({
     // Auth Setup Projects - Run after global-setup
     // ============================================
     {
-      name: 'ui-setup',
-      testMatch: /ui-auth\.setup\.ts/,
-      testDir: './tests/setup',
-      dependencies: ['global-setup'],
-    },
-    {
-      name: 'api-setup',
-      testMatch: /api-auth\.setup\.ts/,
+      name: 'roles-setup',
+      testMatch: /roles\.setup\.ts/,
       testDir: './tests/setup',
       dependencies: ['global-setup'],
     },
@@ -133,10 +125,9 @@ export default defineConfig({
       name: 'e2e',
       use: {
         ...devices['Desktop Chrome'],
-        storageState: config.auth.storageStatePath,
       },
       testMatch: '**/e2e/**/*.test.ts',
-      dependencies: ['ui-setup'],
+      dependencies: ['roles-setup'],
     },
 
     // ============================================
@@ -145,7 +136,7 @@ export default defineConfig({
     {
       name: 'integration',
       testMatch: '**/integration/**/*.test.ts',
-      dependencies: ['api-setup'],
+      dependencies: ['roles-setup'],
       use: {},
     },
 
@@ -169,17 +160,16 @@ export default defineConfig({
       name: 'smoke-ui',
       grep: /@critical/,
       testMatch: '**/e2e/**/*.test.ts',
-      dependencies: ['ui-setup'],
+      dependencies: ['roles-setup'],
       use: {
         ...devices['Desktop Chrome'],
-        storageState: config.auth.storageStatePath,
       },
     },
     {
       name: 'smoke-api',
       grep: /@critical/,
       testMatch: '**/integration/**/*.test.ts',
-      dependencies: ['api-setup'],
+      dependencies: ['roles-setup'],
       use: {},
     },
 

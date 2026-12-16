@@ -1,60 +1,86 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-29T01:44:10.310Z",
+  "generatedAt": "2026-12-16T15:43:18.659Z",
   "components": {
     "api": [
+      {
+        "name": "ActivityApi",
+        "file": "ActivityApi.ts",
+        "relativePath": "tests/components/api/ActivityApi.ts",
+        "atcs": []
+      },
+      {
+        "name": "AssetsApi",
+        "file": "AssetsApi.ts",
+        "relativePath": "tests/components/api/AssetsApi.ts",
+        "atcs": []
+      },
       {
         "name": "AuthApi",
         "file": "AuthApi.ts",
         "relativePath": "tests/components/api/AuthApi.ts",
         "atcs": [
           {
-            "id": "PROJ-101",
-            "method": "authenticateSuccessfully",
-            "line": 22
+            "id": "BK-TBD-SIGNIN-API-INVALID",
+            "method": "signInWithInvalidCredentials",
+            "line": 51
           },
           {
-            "id": "PROJ-102",
-            "method": "loginWithInvalidCredentials",
-            "line": 46
+            "id": "BK-TBD-SIGNIN-API-SUCCESS",
+            "method": "signInSuccessfully",
+            "line": 26
           }
         ]
       },
       {
-        "name": "ExampleApi",
-        "file": "ExampleApi.ts",
-        "relativePath": "tests/components/api/ExampleApi.ts",
-        "atcs": [
-          {
-            "id": "PROJ-121",
-            "method": "createResourceSuccessfully",
-            "line": 18
-          },
-          {
-            "id": "PROJ-122",
-            "method": "createResourceWithInvalidData",
-            "line": 38
-          }
-        ]
+        "name": "MembersApi",
+        "file": "MembersApi.ts",
+        "relativePath": "tests/components/api/MembersApi.ts",
+        "atcs": []
+      },
+      {
+        "name": "ProjectsApi",
+        "file": "ProjectsApi.ts",
+        "relativePath": "tests/components/api/ProjectsApi.ts",
+        "atcs": []
+      },
+      {
+        "name": "RunsApi",
+        "file": "RunsApi.ts",
+        "relativePath": "tests/components/api/RunsApi.ts",
+        "atcs": []
+      },
+      {
+        "name": "TestsApi",
+        "file": "TestsApi.ts",
+        "relativePath": "tests/components/api/TestsApi.ts",
+        "atcs": []
+      },
+      {
+        "name": "TokensApi",
+        "file": "TokensApi.ts",
+        "relativePath": "tests/components/api/TokensApi.ts",
+        "atcs": []
+      },
+      {
+        "name": "WorkspacesApi",
+        "file": "WorkspacesApi.ts",
+        "relativePath": "tests/components/api/WorkspacesApi.ts",
+        "atcs": []
       }
     ],
     "ui": [
       {
-        "name": "ExamplePage",
-        "file": "ExamplePage.ts",
-        "relativePath": "tests/components/ui/ExamplePage.ts",
-        "atcs": [
-          {
-            "id": "PROJ-131",
-            "method": "submitFormWithValidData",
-            "line": 42
-          },
-          {
-            "id": "PROJ-132",
-            "method": "submitFormWithInvalidEmail",
-            "line": 54
-          }
-        ]
+        "name": "AccountMenu",
+        "file": "AccountMenu.ts",
+        "relativePath": "tests/components/ui/AccountMenu.ts",
+        "atcs": []
+      },
+      {
+        "name": "AtcLibraryPage",
+        "file": "AtcLibraryPage.ts",
+        "relativePath": "tests/components/ui/AtcLibraryPage.ts",
+        "atcs": []
       },
       {
         "name": "LoginPage",
@@ -62,36 +88,54 @@
         "relativePath": "tests/components/ui/LoginPage.ts",
         "atcs": [
           {
-            "id": "PROJ-111",
-            "method": "loginSuccessfully",
-            "line": 29
-          },
-          {
-            "id": "PROJ-112",
+            "id": "BK-TBD-SIGNIN-UI-INVALID",
             "method": "loginWithInvalidCredentials",
             "line": 37
+          },
+          {
+            "id": "BK-TBD-SIGNIN-UI-SUCCESS",
+            "method": "loginSuccessfully",
+            "line": 29
           }
         ]
+      },
+      {
+        "name": "ProjectTestsPage",
+        "file": "ProjectTestsPage.ts",
+        "relativePath": "tests/components/ui/ProjectTestsPage.ts",
+        "atcs": []
+      },
+      {
+        "name": "TraceabilityPage",
+        "file": "TraceabilityPage.ts",
+        "relativePath": "tests/components/ui/TraceabilityPage.ts",
+        "atcs": []
+      },
+      {
+        "name": "WorkspaceMembersPage",
+        "file": "WorkspaceMembersPage.ts",
+        "relativePath": "tests/components/ui/WorkspaceMembersPage.ts",
+        "atcs": []
       }
     ]
   },
   "steps": [
     {
-      "name": "ExampleSteps",
-      "file": "ExampleSteps.ts",
-      "relativePath": "tests/components/steps/ExampleSteps.ts",
+      "name": "SeedSteps",
+      "file": "SeedSteps.ts",
+      "relativePath": "tests/components/steps/SeedSteps.ts",
       "methods": [
-        "authenticateUser",
-        "createTestResource",
-        "navigateAsAuthenticatedUser"
+        "removeSandbox",
+        "sandboxWorkspace",
+        "seededProject"
       ]
     }
   ],
   "summary": {
-    "totalComponents": 4,
-    "totalATCs": 8,
-    "apiComponents": 2,
-    "uiComponents": 2,
+    "totalComponents": 15,
+    "totalATCs": 4,
+    "apiComponents": 9,
+    "uiComponents": 6,
     "stepsModules": 1
   }
 }

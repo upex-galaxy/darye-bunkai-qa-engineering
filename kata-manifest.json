@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T18:35:30.670Z",
+  "generatedAt": "2026-12-16T18:35:59.130Z",
   "components": {
     "api": [
       {
@@ -13,7 +13,18 @@
         "name": "AssetsApi",
         "file": "AssetsApi.ts",
         "relativePath": "tests/components/api/AssetsApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-3002",
+            "method": "searchCarriesDerivedStatus",
+            "line": 146
+          },
+          {
+            "id": "BK-3019",
+            "method": "readsDerivedStatusFromAtcAndTest",
+            "line": 164
+          }
+        ]
       },
       {
         "name": "AuthApi",
@@ -245,7 +256,78 @@
         "name": "AtcLibraryPage",
         "file": "AtcLibraryPage.ts",
         "relativePath": "tests/components/ui/AtcLibraryPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2980",
+            "method": "readsPassWhenNewestRunPassedAfterOlderFail",
+            "line": 181
+          },
+          {
+            "id": "BK-2981",
+            "method": "readsFailWhenLatestRunMarkedFailed",
+            "line": 186
+          },
+          {
+            "id": "BK-2983",
+            "method": "readsSkippedWhenNewestRunLeftAtcUnmarked",
+            "line": 191
+          },
+          {
+            "id": "BK-2984",
+            "method": "readsUnrunWhenNoRunContainsAtc",
+            "line": 197
+          },
+          {
+            "id": "BK-2985",
+            "method": "readsRunningWhenNewestRunIsOpen",
+            "line": 204
+          },
+          {
+            "id": "BK-2986",
+            "method": "lettersNewestRunDecideAcrossTwoTests",
+            "line": 212
+          },
+          {
+            "id": "BK-2997",
+            "method": "listsExactlyTheAtcsAChipCounts",
+            "line": 245
+          },
+          {
+            "id": "BK-2999",
+            "method": "showsMostSevereResultUnderStoryAndModule",
+            "line": 266
+          },
+          {
+            "id": "BK-3000",
+            "method": "rollsNestedModulesUpAndIgnoresArchivedAtcs",
+            "line": 277
+          },
+          {
+            "id": "BK-3004",
+            "method": "picksRunThatStartedLast",
+            "line": 217
+          },
+          {
+            "id": "BK-3012",
+            "method": "exposesNothingToNonMember",
+            "line": 295
+          },
+          {
+            "id": "BK-3015",
+            "method": "readsFailForAtcRepeated501Times",
+            "line": 222
+          },
+          {
+            "id": "BK-3017",
+            "method": "ignoresStoredStatusColumn",
+            "line": 235
+          },
+          {
+            "id": "BK-3018",
+            "method": "matchesIndependentSqlOracle",
+            "line": 240
+          }
+        ]
       },
       {
         "name": "LoginPage",
@@ -291,6 +373,28 @@
     ]
   },
   "steps": [
+    {
+      "name": "LatestResultSteps",
+      "file": "LatestResultSteps.ts",
+      "relativePath": "tests/components/steps/LatestResultSteps.ts",
+      "methods": [
+        "ageRun",
+        "archiveAtc",
+        "atc",
+        "atcIn",
+        "chain",
+        "finishedRun",
+        "markPositions",
+        "module",
+        "openRun",
+        "settle",
+        "startRun",
+        "submittedRun",
+        "userStory",
+        "withSandbox",
+        "workbench"
+      ]
+    },
     {
       "name": "RoleChangeSteps",
       "file": "RoleChangeSteps.ts",
@@ -340,9 +444,9 @@
   ],
   "summary": {
     "totalComponents": 17,
-    "totalATCs": 35,
+    "totalATCs": 51,
     "apiComponents": 11,
     "uiComponents": 6,
-    "stepsModules": 3
+    "stepsModules": 4
   }
 }

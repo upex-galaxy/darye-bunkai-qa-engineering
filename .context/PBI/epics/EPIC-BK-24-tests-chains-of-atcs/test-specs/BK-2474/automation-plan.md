@@ -8,9 +8,10 @@ Companion of `spec.md` (same folder). Registry of components, ATCs and files; up
 |---|---|---|
 | `tests/components/ui/ProjectTestsPage.ts` | extend (story-owned) | 14 ATCs, private inline-locator helpers (`rowCheckbox`, `selectAll`, `bulkBar`, `tagField`, `reviewButton`, `dialog`) |
 | `tests/components/api/TestsApi.ts` | extend (story-owned) | helpers `bulkEditTags` and `getTestState` (`@step`, no ATC: no Candidate is API-level) |
-| `tests/data/BK-2474.ts` | new | titles, tag builders, `seedBulkTagsTests`, `seedVolumeTests`, Examples tables |
+| `tests/data/BK-2474.ts` | new | titles, tag builders, Examples tables |
+| `tests/components/steps/BulkTagsSteps.ts` | new | `buildWorld`, `seedTests`, `seedVolumeTests`, `snapshot` |
 | Fixtures | none | `uiAs`, `asRole`, `ui.projectTests`, `api.tests` already registered |
-| Steps | none new | reuse `SeedSteps.sandboxWorkspace`, `seededProject`, `removeSandbox` |
+| Steps | new `BulkTagsSteps` | reuses `SeedSteps.sandboxWorkspace`, `seededProject`, `removeSandbox` |
 
 ## ATC registry
 
@@ -40,5 +41,5 @@ Companion of `spec.md` (same folder). Registry of components, ATCs and files; up
 ## Decisions
 
 - DECIDED: no `tests/integration/bk-2474/` spec. Beat: one integration spec per Candidate. Reason: no Candidate asserts an API contract; the API is seed and verification only.
-- DECIDED: seeding and Examples live in `tests/data/BK-2474.ts`, not in a new Steps module. Beat: `BulkTagsSteps`. Reason: the brief allows a new component file only for an uncovered surface, and seeding is not one.
+- DECIDED (changed after the separate review): seeding lives in the Steps module `tests/components/steps/BulkTagsSteps.ts` (not registered in a fixture, instantiated in the specs); `tests/data/BK-2474.ts` keeps only titles, builders and Examples. Beat: seeding in the data file. Reason: the review standard puts API orchestration in Steps.
 - DECIDED: one `test()` per Jira Test, Examples looped inside, each ATC call is already a named step through the decorator. Beat: one `test()` per row. Reason: one TMS result per Test and one sandbox per Test.

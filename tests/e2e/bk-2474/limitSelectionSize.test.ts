@@ -1,4 +1,5 @@
-import { buildBulkWorld, CEILING_EXAMPLES, seedVolumeTests } from '@data/BK-2474';
+import { CEILING_EXAMPLES } from '@data/BK-2474';
+import { BulkTagsSteps } from '@steps/BulkTagsSteps';
 import { SeedSteps } from '@steps/SeedSteps';
 import { test } from '@TestFixture';
 
@@ -17,10 +18,9 @@ test.describe('BK-2474: selection ceiling of the bulk bar', () => {
 
   test('BK-3049: should refuse 201 selected Tests before any confirmation and allow 1, 199 and 200, given the tag filter "vol" shows 201 Tests', async ({ asRole, uiAs }) => {
     test.setTimeout(420_000);
-    const world = await buildBulkWorld(asRole, [], []);
+    const world = await new BulkTagsSteps(asRole).buildWorld([], []);
     sandboxId = world.sandbox.workspaceId;
-    const apiOwner = await asRole('owner');
-    await seedVolumeTests(apiOwner, world.seeded, { count: VOLUME, tag: FILTER_TAG });
+    await new BulkTagsSteps(asRole).seedVolumeTests(world.seeded, { count: VOLUME, tag: FILTER_TAG });
 
     const owner = await uiAs('owner');
     await owner.projectTests.activateWorkspace(world.sandbox.workspaceId);

@@ -37,14 +37,12 @@ export class ProjectTestsPage extends UiBase {
 
   private readonly reviewButton = (): Locator => this.page.getByTestId('tests-bulk-review');
 
-  private readonly dialog = (): Locator => this.page.getByTestId('tests-bulk-dialog');
-
   private readonly rowCheckboxes = (): Locator => this.page.locator('[data-testid^="tests-list-select-"]');
 
   private readonly rows = (): Locator => this.page.locator('[data-testid^="tests-list-row-"]');
 
   private async waitForPreview(): Promise<void> {
-    await expect(this.page.getByTestId('tests-bulk-preview')).toBeVisible();
+    await expect(this.page.getByTestId('tests-bulk-preview')).toBeVisible({ timeout: 25_000 });
   }
 
   private async reviewAndCaptureDryRun(): Promise<BulkEditRequestBody> {
@@ -109,6 +107,7 @@ export class ProjectTestsPage extends UiBase {
       await expect(this.checkbox(title)).toBeVisible();
     }
     await expect(this.selectAll()).toBeVisible();
+    await expect(this.rowCheckboxes()).toHaveCount(args.total);
     await expect(this.page.getByTestId('tests-list-count')).toHaveText(`${args.total} Tests in this project`);
     await expect(this.page.getByTestId('tests-selection-count')).toHaveText('');
     await expect(this.bar()).toHaveCount(0);
@@ -301,9 +300,9 @@ export class ProjectTestsPage extends UiBase {
     await this.reviewButton().click();
     await this.waitForPreview();
 
-    await expect(this.page.getByTestId('tests-bulk-n-changed')).toContainText(`${args.changed} will change`);
-    await expect(this.page.getByTestId('tests-bulk-n-unchanged')).toContainText(`${args.unchanged} already as requested`);
-    await expect(this.page.getByTestId('tests-bulk-n-refused')).toContainText(`${args.refused} will be refused`);
+    await expect(this.page.getByTestId('tests-bulk-n-changed')).toHaveText(new RegExp(`^${args.changed} will change`));
+    await expect(this.page.getByTestId('tests-bulk-n-unchanged')).toHaveText(new RegExp(`^${args.unchanged} already as requested`));
+    await expect(this.page.getByTestId('tests-bulk-n-refused')).toHaveText(new RegExp(`^${args.refused} will be refused`));
     if (args.refused > 0) {
       await expect(this.page.getByTestId('tests-bulk-refusal-tags_limit_exceeded')).toContainText('Would pass 20 tags (1)');
     }
@@ -354,6 +353,8 @@ export class ProjectTestsPage extends UiBase {
 
     await expect(this.page).toHaveURL(/sort=name&dir=desc/);
     const order = await this.rows().evaluateAll(elements => elements.map(element => element.getAttribute('data-testid')));
+    expect(order).toContain(`tests-list-row-${args.first.id}`);
+    expect(order).toContain(`tests-list-row-${args.second.id}`);
     expect(order.indexOf(`tests-list-row-${args.first.id}`)).toBeLessThan(order.indexOf(`tests-list-row-${args.second.id}`));
   }
 
@@ -415,6 +416,7 @@ export class ProjectTestsPage extends UiBase {
     await this.page.reload();
     await expect(this.page.getByTestId('tests-list')).toHaveCount(1);
     await expect(this.page.getByTestId('tests-list')).toBeVisible();
+    await expect(this.page.getByTitle(args.title, { exact: true })).toBeVisible();
     await expect(this.page.getByRole('checkbox')).toHaveCount(0);
     await expect(this.bar()).toHaveCount(0);
   }

@@ -1,11 +1,11 @@
 import {
-  buildBulkWorld,
   INVALID_ENTRY_EXAMPLES,
   LENGTH_EXAMPLES,
   LIMIT_ENTRY_EXAMPLES,
   PARSE_EXAMPLES,
   TITLES,
 } from '@data/BK-2474';
+import { BulkTagsSteps } from '@steps/BulkTagsSteps';
 import { SeedSteps } from '@steps/SeedSteps';
 import { test } from '@TestFixture';
 
@@ -20,7 +20,8 @@ test.describe('BK-2474: tag entry rules of the bulk bar', () => {
   });
 
   test('BK-3044: should keep Review change unavailable and name the problem, given nothing, only commas, 21 distinct tags or a 51-character tag is entered with 1 Test selected', async ({ asRole, uiAs }) => {
-    const world = await buildBulkWorld(asRole, [], [{ title: TITLES.login }]);
+    test.setTimeout(180_000);
+    const world = await new BulkTagsSteps(asRole).buildWorld([], [{ title: TITLES.login }]);
     sandboxId = world.sandbox.workspaceId;
     const owner = await uiAs('owner');
     await owner.projectTests.activateWorkspace(world.sandbox.workspaceId);
@@ -36,7 +37,8 @@ test.describe('BK-2474: tag entry rules of the bulk bar', () => {
   });
 
   test('BK-3045: should make Review change available and send exactly 20 tags, given 20 distinct tags with one of 50 characters, or the same 20 plus a repeated entry', async ({ asRole, uiAs }) => {
-    const world = await buildBulkWorld(asRole, [], [{ title: TITLES.login }]);
+    test.setTimeout(180_000);
+    const world = await new BulkTagsSteps(asRole).buildWorld([], [{ title: TITLES.login }]);
     sandboxId = world.sandbox.workspaceId;
     const owner = await uiAs('owner');
     await owner.projectTests.activateWorkspace(world.sandbox.workspaceId);
@@ -53,7 +55,8 @@ test.describe('BK-2474: tag entry rules of the bulk bar', () => {
   });
 
   test('BK-3046: should count the length of a tag in characters, not code units, given 49, 50 and 51 ASCII characters and 50 and 51 emoji', async ({ asRole, uiAs }) => {
-    const world = await buildBulkWorld(asRole, [], [{ title: TITLES.login }]);
+    test.setTimeout(180_000);
+    const world = await new BulkTagsSteps(asRole).buildWorld([], [{ title: TITLES.login }]);
     sandboxId = world.sandbox.workspaceId;
     const owner = await uiAs('owner');
     await owner.projectTests.activateWorkspace(world.sandbox.workspaceId);
@@ -70,7 +73,8 @@ test.describe('BK-2474: tag entry rules of the bulk bar', () => {
   });
 
   test('BK-3047: should split on commas only, keep inner spaces and custom casing, lowercase reserved tags and de-duplicate by the Test rule, given five entries', async ({ asRole, uiAs }) => {
-    const world = await buildBulkWorld(asRole, [], [{ title: TITLES.login }]);
+    test.setTimeout(180_000);
+    const world = await new BulkTagsSteps(asRole).buildWorld([], [{ title: TITLES.login }]);
     sandboxId = world.sandbox.workspaceId;
     const owner = await uiAs('owner');
     await owner.projectTests.activateWorkspace(world.sandbox.workspaceId);

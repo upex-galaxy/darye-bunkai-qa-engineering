@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T16:49:29.808Z",
+  "generatedAt": "2026-12-16T17:35:42.104Z",
   "components": {
     "api": [
       {
@@ -107,72 +107,72 @@
           {
             "id": "BK-3035",
             "method": "showSelectionControlsToWriter",
-            "line": 105
+            "line": 103
           },
           {
             "id": "BK-3036",
             "method": "showNoSelectionControlsToViewer",
-            "line": 117
+            "line": 116
           },
           {
             "id": "BK-3037",
             "method": "showBulkBarWithLiveCount",
-            "line": 131
+            "line": 130
           },
           {
             "id": "BK-3044",
             "method": "refuseInvalidTagEntry",
-            "line": 155
+            "line": 154
           },
           {
             "id": "BK-3045",
             "method": "acceptTagEntryAtLimits",
-            "line": 164
+            "line": 163
           },
           {
             "id": "BK-3046",
             "method": "measureTagLengthInCharacters",
-            "line": 181
+            "line": 180
           },
           {
             "id": "BK-3047",
             "method": "parseTagEntry",
-            "line": 195
+            "line": 194
           },
           {
             "id": "BK-3049",
             "method": "limitSelectionSize",
-            "line": 210
+            "line": 209
           },
           {
             "id": "BK-3051",
             "method": "previewMixedChange",
-            "line": 260
+            "line": 259
           },
           {
             "id": "BK-3059",
             "method": "applyAddTagsAndSeeRows",
-            "line": 320
+            "line": 319
           },
           {
             "id": "BK-3060",
             "method": "applyRemoveTagsFromHolders",
-            "line": 360
+            "line": 361
           },
           {
             "id": "BK-3073",
             "method": "refuseChangeAfterRoleLoss",
-            "line": 384
+            "line": 385
           },
           {
             "id": "BK-3074",
             "method": "refuseChangeAfterRemoval",
-            "line": 422
+            "line": 424
           },
           {
             "id": "BK-3089",
             "method": "previewPairwiseRow",
-            "line": 280
+            "line": 279
           }
         ]
       },
@@ -192,6 +192,17 @@
   },
   "steps": [
     {
+      "name": "BulkTagsSteps",
+      "file": "BulkTagsSteps.ts",
+      "relativePath": "tests/components/steps/BulkTagsSteps.ts",
+      "methods": [
+        "buildWorld",
+        "seedTests",
+        "seedVolumeTests",
+        "snapshot"
+      ]
+    },
+    {
       "name": "SeedSteps",
       "file": "SeedSteps.ts",
       "relativePath": "tests/components/steps/SeedSteps.ts",
@@ -207,6 +218,6 @@
     "totalATCs": 18,
     "apiComponents": 9,
     "uiComponents": 6,
-    "stepsModules": 1
+    "stepsModules": 2
   }
 }

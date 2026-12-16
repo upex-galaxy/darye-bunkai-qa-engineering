@@ -1,4 +1,5 @@
-import { buildBulkWorld, TITLES } from '@data/BK-2474';
+import { TITLES } from '@data/BK-2474';
+import { BulkTagsSteps } from '@steps/BulkTagsSteps';
 import { SeedSteps } from '@steps/SeedSteps';
 import { expect, test } from '@TestFixture';
 
@@ -15,7 +16,7 @@ test.describe('BK-2474: bulk edit after write access is lost', () => {
   });
 
   test('BK-3073: should state that nothing changed and that the user lacks permission and keep Apply unavailable, given the role changes to Viewer after the list loaded, before Review and between Review and Apply', async ({ asRole, uiAs }) => {
-    const world = await buildBulkWorld(asRole, ['target'], [{ title: TITLES.login }]);
+    const world = await new BulkTagsSteps(asRole).buildWorld(['target'], [{ title: TITLES.login }]);
     sandboxId = world.sandbox.workspaceId;
     const apiOwner = await asRole('owner');
     const ownerCookie = await asRole('owner', { via: 'cookie' });
@@ -47,7 +48,7 @@ test.describe('BK-2474: bulk edit after write access is lost', () => {
   });
 
   test('BK-3074: should state that nothing changed and that the user lacks permission and keep Apply unavailable, given the user is removed from the workspace after the list loaded', async ({ asRole, uiAs }) => {
-    const world = await buildBulkWorld(asRole, ['target'], [{ title: TITLES.login }]);
+    const world = await new BulkTagsSteps(asRole).buildWorld(['target'], [{ title: TITLES.login }]);
     sandboxId = world.sandbox.workspaceId;
     const apiOwner = await asRole('owner');
     const ownerCookie = await asRole('owner', { via: 'cookie' });

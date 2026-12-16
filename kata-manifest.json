@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T15:43:18.659Z",
+  "generatedAt": "2026-12-16T18:36:11.334Z",
   "components": {
     "api": [
       {
@@ -13,7 +13,18 @@
         "name": "AssetsApi",
         "file": "AssetsApi.ts",
         "relativePath": "tests/components/api/AssetsApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-3002",
+            "method": "searchCarriesDerivedStatus",
+            "line": 146
+          },
+          {
+            "id": "BK-3019",
+            "method": "readsDerivedStatusFromAtcAndTest",
+            "line": 164
+          }
+        ]
       },
       {
         "name": "AuthApi",
@@ -21,34 +32,204 @@
         "relativePath": "tests/components/api/AuthApi.ts",
         "atcs": [
           {
+            "id": "BK-2595",
+            "method": "signOutKeepingPats",
+            "line": 109
+          },
+          {
+            "id": "BK-2600",
+            "method": "refuseEndedSessionOnLaterCalls",
+            "line": 117
+          },
+          {
+            "id": "BK-2602",
+            "method": "signOutRevokingEveryActivePat",
+            "line": 129
+          },
+          {
+            "id": "BK-2604",
+            "method": "signOutRevokingSkipsInactivePats",
+            "line": 166
+          },
+          {
+            "id": "BK-2605",
+            "method": "signOutRevokingWithNoActivePat",
+            "line": 151
+          },
+          {
+            "id": "BK-2608",
+            "method": "signOutRevokingEndsEverySession",
+            "line": 161
+          },
+          {
+            "id": "BK-2609",
+            "method": "refuseRevokedPatsOnPatRoutes",
+            "line": 134
+          },
+          {
+            "id": "BK-2610",
+            "method": "signOutRevokingExactCount",
+            "line": 156
+          },
+          {
+            "id": "BK-2613",
+            "method": "refuseSignOutWithBearerPat",
+            "line": 171
+          },
+          {
+            "id": "BK-2615",
+            "method": "refuseSignOutWithCookieAndValidPat",
+            "line": 176
+          },
+          {
+            "id": "BK-2616",
+            "method": "refuseSignOutWithInvalidBearer",
+            "line": 181
+          },
+          {
+            "id": "BK-2617",
+            "method": "refuseSignOutWithExpiredPat",
+            "line": 190
+          },
+          {
+            "id": "BK-2618",
+            "method": "refuseSignOutWithSupabaseJwt",
+            "line": 195
+          },
+          {
+            "id": "BK-2619",
+            "method": "refuseSignOutWithoutCredentials",
+            "line": 200
+          },
+          {
             "id": "BK-TBD-SIGNIN-API-INVALID",
             "method": "signInWithInvalidCredentials",
-            "line": 51
+            "line": 93
           },
           {
             "id": "BK-TBD-SIGNIN-API-SUCCESS",
             "method": "signInSuccessfully",
-            "line": 26
+            "line": 68
           }
         ]
+      },
+      {
+        "name": "BugsApi",
+        "file": "BugsApi.ts",
+        "relativePath": "tests/components/api/BugsApi.ts",
+        "atcs": []
       },
       {
         "name": "MembersApi",
         "file": "MembersApi.ts",
         "relativePath": "tests/components/api/MembersApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2645",
+            "method": "lowerAdminToMember",
+            "line": 124
+          },
+          {
+            "id": "BK-2647",
+            "method": "raiseViewerToMember",
+            "line": 136
+          },
+          {
+            "id": "BK-2649",
+            "method": "lowerAdminToViewerUnassigningBugs",
+            "line": 146
+          },
+          {
+            "id": "BK-2658",
+            "method": "refuseChangingTheOwner",
+            "line": 171
+          },
+          {
+            "id": "BK-2659",
+            "method": "refuseChangingOwnRole",
+            "line": 182
+          },
+          {
+            "id": "BK-2660",
+            "method": "refuseOwnerRoleRequest",
+            "line": 193
+          },
+          {
+            "id": "BK-2662",
+            "method": "refuseMemberSendingTheRequest",
+            "line": 204
+          },
+          {
+            "id": "BK-2669",
+            "method": "refuseInviteFromLoweredAdminToken",
+            "line": 216
+          },
+          {
+            "id": "BK-2670",
+            "method": "refuseTokenWithoutAdminScope",
+            "line": 227
+          },
+          {
+            "id": "BK-2674",
+            "method": "refuseWithoutCredential",
+            "line": 233
+          },
+          {
+            "id": "BK-2675",
+            "method": "refuseInDocumentedOrder",
+            "line": 239
+          },
+          {
+            "id": "BK-2678",
+            "method": "lowerMemberToViewerUnassigningManyBugs",
+            "line": 159
+          },
+          {
+            "id": "BK-2691",
+            "method": "changeRoleWithBoundAdminToken",
+            "line": 252
+          }
+        ]
       },
       {
         "name": "ProjectsApi",
         "file": "ProjectsApi.ts",
         "relativePath": "tests/components/api/ProjectsApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2763",
+            "method": "answersSameForForeignAndMissingStory",
+            "line": 117
+          },
+          {
+            "id": "BK-2764",
+            "method": "readsTraceabilityOrRefusesBadStoryValue",
+            "line": 100
+          }
+        ]
       },
       {
         "name": "RunsApi",
         "file": "RunsApi.ts",
         "relativePath": "tests/components/api/RunsApi.ts",
         "atcs": []
+      },
+      {
+        "name": "SupabaseApi",
+        "file": "SupabaseApi.ts",
+        "relativePath": "tests/components/api/SupabaseApi.ts",
+        "atcs": [
+          {
+            "id": "BK-2601",
+            "method": "refuseRefreshAfterDefaultSignOut",
+            "line": 129
+          },
+          {
+            "id": "BK-2639",
+            "method": "refuseOwnerTokenTampering",
+            "line": 139
+          }
+        ]
       },
       {
         "name": "TestsApi",
@@ -60,7 +241,13 @@
         "name": "TokensApi",
         "file": "TokensApi.ts",
         "relativePath": "tests/components/api/TokensApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2607",
+            "method": "authenticateWithOtherUserPats",
+            "line": 70
+          }
+        ]
       },
       {
         "name": "WorkspacesApi",
@@ -80,7 +267,78 @@
         "name": "AtcLibraryPage",
         "file": "AtcLibraryPage.ts",
         "relativePath": "tests/components/ui/AtcLibraryPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2980",
+            "method": "readsPassWhenNewestRunPassedAfterOlderFail",
+            "line": 181
+          },
+          {
+            "id": "BK-2981",
+            "method": "readsFailWhenLatestRunMarkedFailed",
+            "line": 186
+          },
+          {
+            "id": "BK-2983",
+            "method": "readsSkippedWhenNewestRunLeftAtcUnmarked",
+            "line": 191
+          },
+          {
+            "id": "BK-2984",
+            "method": "readsUnrunWhenNoRunContainsAtc",
+            "line": 197
+          },
+          {
+            "id": "BK-2985",
+            "method": "readsRunningWhenNewestRunIsOpen",
+            "line": 204
+          },
+          {
+            "id": "BK-2986",
+            "method": "lettersNewestRunDecideAcrossTwoTests",
+            "line": 212
+          },
+          {
+            "id": "BK-2997",
+            "method": "listsExactlyTheAtcsAChipCounts",
+            "line": 245
+          },
+          {
+            "id": "BK-2999",
+            "method": "showsMostSevereResultUnderStoryAndModule",
+            "line": 266
+          },
+          {
+            "id": "BK-3000",
+            "method": "rollsNestedModulesUpAndIgnoresArchivedAtcs",
+            "line": 277
+          },
+          {
+            "id": "BK-3004",
+            "method": "picksRunThatStartedLast",
+            "line": 217
+          },
+          {
+            "id": "BK-3012",
+            "method": "exposesNothingToNonMember",
+            "line": 295
+          },
+          {
+            "id": "BK-3015",
+            "method": "readsFailForAtcRepeated501Times",
+            "line": 222
+          },
+          {
+            "id": "BK-3017",
+            "method": "ignoresStoredStatusColumn",
+            "line": 235
+          },
+          {
+            "id": "BK-3018",
+            "method": "matchesIndependentSqlOracle",
+            "line": 240
+          }
+        ]
       },
       {
         "name": "LoginPage",
@@ -103,23 +361,202 @@
         "name": "ProjectTestsPage",
         "file": "ProjectTestsPage.ts",
         "relativePath": "tests/components/ui/ProjectTestsPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-3035",
+            "method": "showSelectionControlsToWriter",
+            "line": 103
+          },
+          {
+            "id": "BK-3036",
+            "method": "showNoSelectionControlsToViewer",
+            "line": 116
+          },
+          {
+            "id": "BK-3037",
+            "method": "showBulkBarWithLiveCount",
+            "line": 130
+          },
+          {
+            "id": "BK-3044",
+            "method": "refuseInvalidTagEntry",
+            "line": 154
+          },
+          {
+            "id": "BK-3045",
+            "method": "acceptTagEntryAtLimits",
+            "line": 163
+          },
+          {
+            "id": "BK-3046",
+            "method": "measureTagLengthInCharacters",
+            "line": 180
+          },
+          {
+            "id": "BK-3047",
+            "method": "parseTagEntry",
+            "line": 194
+          },
+          {
+            "id": "BK-3049",
+            "method": "limitSelectionSize",
+            "line": 209
+          },
+          {
+            "id": "BK-3051",
+            "method": "previewMixedChange",
+            "line": 259
+          },
+          {
+            "id": "BK-3059",
+            "method": "applyAddTagsAndSeeRows",
+            "line": 319
+          },
+          {
+            "id": "BK-3060",
+            "method": "applyRemoveTagsFromHolders",
+            "line": 361
+          },
+          {
+            "id": "BK-3073",
+            "method": "refuseChangeAfterRoleLoss",
+            "line": 385
+          },
+          {
+            "id": "BK-3074",
+            "method": "refuseChangeAfterRemoval",
+            "line": 424
+          },
+          {
+            "id": "BK-3089",
+            "method": "previewPairwiseRow",
+            "line": 279
+          }
+        ]
       },
       {
         "name": "TraceabilityPage",
         "file": "TraceabilityPage.ts",
         "relativePath": "tests/components/ui/TraceabilityPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2720",
+            "method": "listsLiveStoriesGroupedByModuleWithNoChain",
+            "line": 94
+          },
+          {
+            "id": "BK-2727",
+            "method": "picksStoryAndShowsItsChain",
+            "line": 118
+          },
+          {
+            "id": "BK-2728",
+            "method": "keepsPickedStoryAcrossReloadSecondTabAndDeepLink",
+            "line": 135
+          },
+          {
+            "id": "BK-2729",
+            "method": "leavesNoTraceOfPreviousChainAfterSwitch",
+            "line": 159
+          },
+          {
+            "id": "BK-2732",
+            "method": "landsOnLastPickedStoryAfterTwoQuickPicks",
+            "line": 193
+          },
+          {
+            "id": "BK-2737",
+            "method": "opensChainFromRecoveryCycleRowLink",
+            "line": 265
+          },
+          {
+            "id": "BK-2740",
+            "method": "narrowsPickerFromTraceLinkAndResetsFromProjectNavigation",
+            "line": 283
+          },
+          {
+            "id": "BK-2750",
+            "method": "opensChainFromExplorerContextMenu",
+            "line": 313
+          },
+          {
+            "id": "BK-2761",
+            "method": "showsNotFoundForStoryOfAnotherProject",
+            "line": 335
+          },
+          {
+            "id": "BK-2762",
+            "method": "showsSameNotFoundForBadStoryValues",
+            "line": 348
+          }
+        ]
       },
       {
         "name": "WorkspaceMembersPage",
         "file": "WorkspaceMembersPage.ts",
         "relativePath": "tests/components/ui/WorkspaceMembersPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2644",
+            "method": "raiseMemberToAdminFromRoleControl",
+            "line": 23
+          }
+        ]
       }
     ]
   },
   "steps": [
+    {
+      "name": "BulkTagsSteps",
+      "file": "BulkTagsSteps.ts",
+      "relativePath": "tests/components/steps/BulkTagsSteps.ts",
+      "methods": [
+        "buildWorld",
+        "seedTests",
+        "seedVolumeTests",
+        "snapshot"
+      ]
+    },
+    {
+      "name": "LatestResultSteps",
+      "file": "LatestResultSteps.ts",
+      "relativePath": "tests/components/steps/LatestResultSteps.ts",
+      "methods": [
+        "ageRun",
+        "archiveAtc",
+        "atc",
+        "atcIn",
+        "chain",
+        "finishedRun",
+        "markPositions",
+        "module",
+        "openRun",
+        "settle",
+        "startRun",
+        "submittedRun",
+        "userStory",
+        "withSandbox",
+        "workbench"
+      ]
+    },
+    {
+      "name": "RoleChangeSteps",
+      "file": "RoleChangeSteps.ts",
+      "relativePath": "tests/components/steps/RoleChangeSteps.ts",
+      "methods": [
+        "assignBugs",
+        "bugs",
+        "build",
+        "clientForActor",
+        "cookieOf",
+        "countUnassignedBugEntries",
+        "emailOf",
+        "mintBoundAdminToken",
+        "outsiderUserId",
+        "setRole",
+        "teardown"
+      ]
+    },
     {
       "name": "SeedSteps",
       "file": "SeedSteps.ts",
@@ -129,13 +566,44 @@
         "sandboxWorkspace",
         "seededProject"
       ]
+    },
+    {
+      "name": "SignOutSteps",
+      "file": "SignOutSteps.ts",
+      "relativePath": "tests/components/steps/SignOutSteps.ts",
+      "methods": [
+        "agedPat",
+        "bare",
+        "dispose",
+        "freshSession",
+        "keepOnlyActive",
+        "mintPats",
+        "replay",
+        "revokedPat",
+        "sandboxWorkspaces",
+        "saveSession",
+        "savedSession"
+      ]
+    },
+    {
+      "name": "TraceabilitySteps",
+      "file": "TraceabilitySteps.ts",
+      "relativePath": "tests/components/steps/TraceabilitySteps.ts",
+      "methods": [
+        "arrangeStorefront",
+        "dispose",
+        "removeWorkspaceAs",
+        "seedOtherProject",
+        "seedOtherWorkspace",
+        "seedStorefront"
+      ]
     }
   ],
   "summary": {
-    "totalComponents": 15,
-    "totalATCs": 4,
-    "apiComponents": 9,
+    "totalComponents": 17,
+    "totalATCs": 77,
+    "apiComponents": 11,
     "uiComponents": 6,
-    "stepsModules": 1
+    "stepsModules": 6
   }
 }

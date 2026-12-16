@@ -1,5 +1,7 @@
 import type { APIResponse } from '@playwright/test';
 import type {
+  BulkEditTestsPayload,
+  BulkEditTestsResponse,
   CreateTestPayload,
   CreateTestResponse,
   SearchTestsQuery,
@@ -22,6 +24,7 @@ export class TestsApi extends ApiBase {
     test: (id: string) => `/tests/${id}`,
     tags: (id: string) => `/tests/${id}/tags`,
     search: '/tests/search',
+    bulkEdit: '/tests/bulk-edit',
   };
 
   constructor(options: TestContextOptions) {
@@ -47,6 +50,19 @@ export class TestsApi extends ApiBase {
     const [response, body] = await this.apiPUT<SetTestTagsResponse, SetTestTagsPayload>(this.endpoints.tags(testId), payload);
     expect(response.status()).toBe(200);
     return [response, body];
+  }
+
+  @step
+  async bulkEditTags(payload: BulkEditTestsPayload): Promise<[APIResponse, BulkEditTestsResponse]> {
+    const [response, body] = await this.apiPOST<BulkEditTestsResponse, BulkEditTestsPayload>(this.endpoints.bulkEdit, payload);
+    expect(response.status()).toBe(200);
+    return [response, body];
+  }
+
+  @step
+  async getTestState(testId: string): Promise<{ tags: string[], version: number }> {
+    const [, { test }] = await this.getTest(testId);
+    return { tags: test.tags, version: test.version };
   }
 
   @step

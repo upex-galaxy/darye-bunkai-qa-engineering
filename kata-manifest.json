@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T18:36:05.016Z",
+  "generatedAt": "2026-12-16T18:36:11.334Z",
   "components": {
     "api": [
       {
@@ -195,7 +195,18 @@
         "name": "ProjectsApi",
         "file": "ProjectsApi.ts",
         "relativePath": "tests/components/api/ProjectsApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2763",
+            "method": "answersSameForForeignAndMissingStory",
+            "line": 117
+          },
+          {
+            "id": "BK-2764",
+            "method": "readsTraceabilityOrRefusesBadStoryValue",
+            "line": 100
+          }
+        ]
       },
       {
         "name": "RunsApi",
@@ -427,7 +438,58 @@
         "name": "TraceabilityPage",
         "file": "TraceabilityPage.ts",
         "relativePath": "tests/components/ui/TraceabilityPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2720",
+            "method": "listsLiveStoriesGroupedByModuleWithNoChain",
+            "line": 94
+          },
+          {
+            "id": "BK-2727",
+            "method": "picksStoryAndShowsItsChain",
+            "line": 118
+          },
+          {
+            "id": "BK-2728",
+            "method": "keepsPickedStoryAcrossReloadSecondTabAndDeepLink",
+            "line": 135
+          },
+          {
+            "id": "BK-2729",
+            "method": "leavesNoTraceOfPreviousChainAfterSwitch",
+            "line": 159
+          },
+          {
+            "id": "BK-2732",
+            "method": "landsOnLastPickedStoryAfterTwoQuickPicks",
+            "line": 193
+          },
+          {
+            "id": "BK-2737",
+            "method": "opensChainFromRecoveryCycleRowLink",
+            "line": 265
+          },
+          {
+            "id": "BK-2740",
+            "method": "narrowsPickerFromTraceLinkAndResetsFromProjectNavigation",
+            "line": 283
+          },
+          {
+            "id": "BK-2750",
+            "method": "opensChainFromExplorerContextMenu",
+            "line": 313
+          },
+          {
+            "id": "BK-2761",
+            "method": "showsNotFoundForStoryOfAnotherProject",
+            "line": 335
+          },
+          {
+            "id": "BK-2762",
+            "method": "showsSameNotFoundForBadStoryValues",
+            "line": 348
+          }
+        ]
       },
       {
         "name": "WorkspaceMembersPage",
@@ -522,13 +584,26 @@
         "saveSession",
         "savedSession"
       ]
+    },
+    {
+      "name": "TraceabilitySteps",
+      "file": "TraceabilitySteps.ts",
+      "relativePath": "tests/components/steps/TraceabilitySteps.ts",
+      "methods": [
+        "arrangeStorefront",
+        "dispose",
+        "removeWorkspaceAs",
+        "seedOtherProject",
+        "seedOtherWorkspace",
+        "seedStorefront"
+      ]
     }
   ],
   "summary": {
     "totalComponents": 17,
-    "totalATCs": 65,
+    "totalATCs": 77,
     "apiComponents": 11,
     "uiComponents": 6,
-    "stepsModules": 5
+    "stepsModules": 6
   }
 }

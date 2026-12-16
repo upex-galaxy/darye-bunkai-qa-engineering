@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T15:43:18.659Z",
+  "generatedAt": "2026-12-16T16:36:51.869Z",
   "components": {
     "api": [
       {
@@ -33,10 +33,82 @@
         ]
       },
       {
+        "name": "BugsApi",
+        "file": "BugsApi.ts",
+        "relativePath": "tests/components/api/BugsApi.ts",
+        "atcs": []
+      },
+      {
         "name": "MembersApi",
         "file": "MembersApi.ts",
         "relativePath": "tests/components/api/MembersApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2645",
+            "method": "lowerAdminToMember",
+            "line": 124
+          },
+          {
+            "id": "BK-2647",
+            "method": "raiseViewerToMember",
+            "line": 136
+          },
+          {
+            "id": "BK-2649",
+            "method": "lowerAdminToViewerUnassigningBugs",
+            "line": 146
+          },
+          {
+            "id": "BK-2658",
+            "method": "refuseChangingTheOwner",
+            "line": 171
+          },
+          {
+            "id": "BK-2659",
+            "method": "refuseChangingOwnRole",
+            "line": 182
+          },
+          {
+            "id": "BK-2660",
+            "method": "refuseOwnerRoleRequest",
+            "line": 193
+          },
+          {
+            "id": "BK-2662",
+            "method": "refuseMemberSendingTheRequest",
+            "line": 204
+          },
+          {
+            "id": "BK-2669",
+            "method": "refuseInviteFromLoweredAdminToken",
+            "line": 216
+          },
+          {
+            "id": "BK-2670",
+            "method": "refuseTokenWithoutAdminScope",
+            "line": 227
+          },
+          {
+            "id": "BK-2674",
+            "method": "refuseWithoutCredential",
+            "line": 233
+          },
+          {
+            "id": "BK-2675",
+            "method": "refuseInDocumentedOrder",
+            "line": 239
+          },
+          {
+            "id": "BK-2678",
+            "method": "lowerMemberToViewerUnassigningManyBugs",
+            "line": 159
+          },
+          {
+            "id": "BK-2691",
+            "method": "changeRoleWithBoundAdminToken",
+            "line": 251
+          }
+        ]
       },
       {
         "name": "ProjectsApi",
@@ -115,11 +187,33 @@
         "name": "WorkspaceMembersPage",
         "file": "WorkspaceMembersPage.ts",
         "relativePath": "tests/components/ui/WorkspaceMembersPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2644",
+            "method": "raiseMemberToAdminFromRoleControl",
+            "line": 23
+          }
+        ]
       }
     ]
   },
   "steps": [
+    {
+      "name": "RoleChangeSteps",
+      "file": "RoleChangeSteps.ts",
+      "relativePath": "tests/components/steps/RoleChangeSteps.ts",
+      "methods": [
+        "assignBugs",
+        "bugs",
+        "build",
+        "cookieOf",
+        "emailOf",
+        "mintBoundAdminToken",
+        "outsiderUserId",
+        "setRole",
+        "teardown"
+      ]
+    },
     {
       "name": "SeedSteps",
       "file": "SeedSteps.ts",
@@ -132,10 +226,10 @@
     }
   ],
   "summary": {
-    "totalComponents": 15,
-    "totalATCs": 4,
-    "apiComponents": 9,
+    "totalComponents": 16,
+    "totalATCs": 18,
+    "apiComponents": 10,
     "uiComponents": 6,
-    "stepsModules": 1
+    "stepsModules": 2
   }
 }

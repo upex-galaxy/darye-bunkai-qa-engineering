@@ -1,0 +1,154 @@
+import type { SigninResponse } from '@api/AuthApi';
+import type { CreateTokenPayload, MintedPat } from '@api/TokensApi';
+import type { APIRequestContext, PlaywrightWorkerArgs } from '@playwright/test';
+import type { TestContextOptions } from '@TestContext';
+import type { SignOutSlot } from '@variables';
+
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { TokensApi } from '@api/TokensApi';
+import { ApiFixture } from '@ApiFixture';
+import { patName, patPayload, SIGN_IN_PACING_MS } from '@data/BK-2447';
+import { TestContext } from '@TestContext';
+
+export type StorageState = Awaited<ReturnType<APIRequestContext['storageState']>>;
+
+export interface SignOutSession {
+  api: ApiFixture
+  request: APIRequestContext
+  userId: string
+  signin: SigninResponse | null
+}
+
+export interface AgedPat extends MintedPat {
+  expiresAt: string
+  matured: boolean
+}
+
+export class SignOutSteps extends TestContext {
+  private readonly playwright: PlaywrightWorkerArgs['playwright'];
+
+  private readonly contexts: APIRequestContext[] = [];
+
+  constructor(playwright: PlaywrightWorkerArgs['playwright'], options: TestContextOptions = {}) {
+    super(options);
+    this.playwright = playwright;
+  }
+
+  private statePath(name: string): string {
+    return `${this.config.auth.roleStateDir}/bk2447-${name}.json`;
+  }
+
+  async freshSession(slot: SignOutSlot, label: string): Promise<SignOutSession> {
+    const request = await this.newContext();
+    const api = new ApiFixture({ request });
+    await this.waitForSignInBudget();
+    try {
+      const [, signin] = await api.auth.openSession(this.config.signOutUser(slot), patName(`so${slot}-${label}`));
+      return { api, request, userId: signin.user.id, signin };
+    }
+    finally {
+      this.recordSignIn();
+    }
+  }
+
+  async savedSession(slot: SignOutSlot): Promise<SignOutSession> {
+    const path = this.statePath(`so${slot}-session`);
+    if (existsSync(path)) {
+      const request = await this.newContext(path);
+      const api = new ApiFixture({ request });
+      const [response, me] = await api.auth.getMe();
+      if (response.status() === 200) {
+        return { api, request, userId: me.user.id, signin: null };
+      }
+    }
+    const session = await this.freshSession(slot, 'saved');
+    await this.saveSession(session, slot);
+    return session;
+  }
+
+  async saveSession(session: SignOutSession, slot: SignOutSlot): Promise<void> {
+    await session.request.storageState({ path: this.statePath(`so${slot}-session`) });
+  }
+
+  async replay(state: StorageState): Promise<ApiFixture> {
+    return new ApiFixture({ request: await this.newContext(state) });
+  }
+
+  async bare(): Promise<ApiFixture> {
+    return new ApiFixture({ request: await this.newContext() });
+  }
+
+  async mintPats(api: ApiFixture, payloads: CreateTokenPayload[]): Promise<MintedPat[]> {
+    const pats: MintedPat[] = [];
+    for (const payload of payloads) {
+      const [, minted] = await api.tokens.mintToken(payload);
+      pats.push({ id: minted.id, token: minted.token });
+    }
+    return pats;
+  }
+
+  async keepOnlyActive(api: ApiFixture, keepIds: string[]): Promise<void> {
+    for (const token of await api.tokens.activeTokens()) {
+      if (!keepIds.includes(token.id)) {
+        await api.tokens.revokeToken(token.id);
+      }
+    }
+  }
+
+  async revokedPat(api: ApiFixture, label: string): Promise<MintedPat & { revokedAt: string }> {
+    const [pat] = await this.mintPats(api, [patPayload(label)]);
+    await api.tokens.revokeToken(pat.id);
+    const row = await api.tokens.tokenById(pat.id);
+    return { ...pat, revokedAt: row?.revoked_at ?? '' };
+  }
+
+  async agedPat(api: ApiFixture): Promise<AgedPat> {
+    const path = this.statePath('aged-pat');
+    if (existsSync(path)) {
+      const saved = JSON.parse(readFileSync(path, 'utf-8')) as Omit<AgedPat, 'matured'>;
+      const row = await api.tokens.tokenById(saved.id);
+      if (row !== undefined && row.revoked_at === null) {
+        return { ...saved, matured: !TokensApi.isActive(row) };
+      }
+    }
+    const [, minted] = await api.tokens.mintToken(patPayload('aged', { expires_in_days: 1 }));
+    const aged = { id: minted.id, token: minted.token, expiresAt: minted.expires_at ?? '' };
+    writeFileSync(path, JSON.stringify(aged, null, 2));
+    return { ...aged, matured: false };
+  }
+
+  async sandboxWorkspaces(api: ApiFixture, count: number): Promise<string[]> {
+    const ids: string[] = [];
+    for (let index = 0; index < count; index++) {
+      const [, created] = await api.workspaces.createWorkspace(this.data.createWorkspace());
+      ids.push(created.workspace.id);
+    }
+    return ids;
+  }
+
+  async dispose(): Promise<void> {
+    for (const context of this.contexts) {
+      await context.dispose();
+    }
+    this.contexts.length = 0;
+  }
+
+  private async newContext(storageState?: string | StorageState): Promise<APIRequestContext> {
+    const context = await this.playwright.request.newContext(storageState === undefined ? {} : { storageState });
+    this.contexts.push(context);
+    return context;
+  }
+
+  private async waitForSignInBudget(): Promise<void> {
+    const ledger = this.statePath('signin-ledger');
+    const last = existsSync(ledger) ? Date.parse((JSON.parse(readFileSync(ledger, 'utf-8')) as { last: string }).last) : 0;
+    const remaining = last + SIGN_IN_PACING_MS - Date.now();
+    if (remaining > 0) {
+      await new Promise(resolve => setTimeout(resolve, remaining));
+    }
+  }
+
+  private recordSignIn(): void {
+    writeFileSync(this.statePath('signin-ledger'), JSON.stringify({ last: new Date().toISOString() }));
+  }
+}

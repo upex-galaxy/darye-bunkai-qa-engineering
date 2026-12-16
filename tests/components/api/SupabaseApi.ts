@@ -1,0 +1,178 @@
+import type { DataApiAttempt } from '@data/BK-2447';
+import type { APIResponse } from '@playwright/test';
+import type { TestContextOptions } from '@TestContext';
+
+import { ApiBase } from '@api/ApiBase';
+import { expect } from '@playwright/test';
+import { atc, step } from '@utils/decorators';
+
+export interface SupabaseTokenResponse {
+  access_token?: string
+  refresh_token?: string
+  error?: string
+  error_code?: string
+  msg?: string
+}
+
+export interface AccessTokenRow {
+  id: string
+  revoked_at: string | null
+  expires_at: string | null
+  scopes: string[]
+  workspace_id: string | null
+}
+
+export interface DataApiOutcome {
+  label: string
+  status: number
+  rowsReturned: number
+}
+
+interface StorageStateLike {
+  cookies: { name: string, value: string }[]
+}
+
+interface PublicSupabaseConfig {
+  origin: string
+  anonKey: string
+}
+
+const AUTH_COOKIE = /^sb-[a-z0-9]+-auth-token(?:\.(\d+))?$/;
+const SUPABASE_ORIGIN = /https:\/\/[a-z0-9]{20}\.supabase\.co/g;
+const JWT = /eyJ[\w-]+\.eyJ[\w-]+\.[\w-]+/g;
+const PUBLISHABLE_KEY = /sb_publishable_[\w-]{20,}/g;
+
+function decodeJwtPayload(jwt: string): Record<string, unknown> | null {
+  try {
+    return JSON.parse(Buffer.from(jwt.split('.')[1] ?? '', 'base64url').toString('utf-8')) as Record<string, unknown>;
+  }
+  catch {
+    return null;
+  }
+}
+
+export class SupabaseApi extends ApiBase {
+  private static publicConfig: PublicSupabaseConfig | null = null;
+
+  constructor(options: TestContextOptions) {
+    super(options);
+  }
+
+  static accessTokenFromStorageState(state: StorageStateLike): string | null {
+    const chunks = state.cookies
+      .map(cookie => ({ cookie, match: AUTH_COOKIE.exec(cookie.name) }))
+      .filter(entry => entry.match !== null)
+      .sort((a, b) => Number(a.match?.[1] ?? 0) - Number(b.match?.[1] ?? 0));
+    if (chunks.length === 0) { return null; }
+    const raw = decodeURIComponent(chunks.map(entry => entry.cookie.value).join(''));
+    try {
+      const json = raw.startsWith('base64-') ? Buffer.from(raw.slice('base64-'.length), 'base64').toString('utf-8') : raw;
+      const session = JSON.parse(json) as { access_token?: string };
+      return session.access_token ?? null;
+    }
+    catch {
+      return null;
+    }
+  }
+
+  static jwtExpiresAt(jwt: string): number | null {
+    const exp = decodeJwtPayload(jwt)?.exp;
+    return typeof exp === 'number' ? exp * 1000 : null;
+  }
+
+  override apiEndpoint(endpoint: string): string {
+    if (SupabaseApi.publicConfig === null) {
+      throw new Error('SupabaseApi.connect() must run before any Supabase call.');
+    }
+    return `${SupabaseApi.publicConfig.origin}${endpoint.startsWith('/') ? endpoint : `/${endpoint}`}`;
+  }
+
+  @step
+  async connect(): Promise<void> {
+    SupabaseApi.publicConfig ??= await this.discoverPublicConfig();
+    this.requestHeaders = { ...this.requestHeaders, apikey: SupabaseApi.publicConfig.anonKey };
+  }
+
+  @step
+  async refreshSession(refreshToken: string): Promise<[APIResponse, SupabaseTokenResponse]> {
+    const [response, body] = await this.apiPOST<SupabaseTokenResponse, { refresh_token: string }>(
+      '/auth/v1/token',
+      { refresh_token: refreshToken },
+      { params: { grant_type: 'refresh_token' } },
+    );
+    return [response, body];
+  }
+
+  @atc('BK-2601')
+  async refuseRefreshAfterDefaultSignOut(refreshToken: string): Promise<[APIResponse, SupabaseTokenResponse]> {
+    const [response, body] = await this.refreshSession(refreshToken);
+    expect(response.status()).toBeGreaterThanOrEqual(400);
+    expect(response.status()).toBeLessThan(500);
+    expect(body.access_token).toBeUndefined();
+    return [response, body];
+  }
+
+  @atc('BK-2639')
+  async refuseOwnerTokenTampering(attempts: DataApiAttempt[]): Promise<DataApiOutcome[]> {
+    const outcomes: DataApiOutcome[] = [];
+    for (const attempt of attempts) {
+      const [response, body] = await this.sendDataApiWrite(attempt);
+      const rowsReturned = Array.isArray(body) ? body.length : -1;
+      outcomes.push({ label: attempt.label, status: response.status(), rowsReturned });
+      const refused = response.status() >= 400 || rowsReturned === 0;
+      expect(refused, `${attempt.label}: status ${response.status()}, rows ${rowsReturned}`).toBe(true);
+    }
+    return outcomes;
+  }
+
+  @step
+  async revokeOwnTokenThroughDataApi(tokenId: string, requestedRevokedAt: string): Promise<[APIResponse, AccessTokenRow[]]> {
+    const [response, body] = await this.sendDataApiWrite({
+      label: 'revoke own PAT',
+      method: 'PATCH',
+      params: { id: `eq.${tokenId}` },
+      body: { revoked_at: requestedRevokedAt },
+    });
+    return [response, Array.isArray(body) ? body as AccessTokenRow[] : []];
+  }
+
+  private async sendDataApiWrite(attempt: DataApiAttempt): Promise<[APIResponse, unknown]> {
+    const endpoint = '/rest/v1/access_tokens';
+    const options = { params: attempt.params, headers: { Prefer: 'return=representation' } };
+    if (attempt.method === 'POST') {
+      const [response, body] = await this.apiPOST<unknown>(endpoint, attempt.body ?? {}, options);
+      return [response, body];
+    }
+    if (attempt.method === 'PATCH') {
+      const [response, body] = await this.apiPATCH<unknown>(endpoint, attempt.body ?? {}, options);
+      return [response, body];
+    }
+    const [response, body] = await this.apiDELETE<unknown>(endpoint, options);
+    return [response, body];
+  }
+
+  private async discoverPublicConfig(): Promise<PublicSupabaseConfig> {
+    const html = await (await this.request.get(`${this.config.baseUrl}/`)).text();
+    const chunkPaths = [...new Set(html.match(/\/_next\/static\/chunks\/[^"'\s\\]+?\.js/g) ?? [])]
+      .sort((a, b) => Number(b.includes('/app/')) - Number(a.includes('/app/')));
+    let origin: string | null = null;
+    let anonJwt: string | null = null;
+    let publishable: string | null = null;
+    for (const path of chunkPaths) {
+      const source = await (await this.request.get(`${this.config.baseUrl}${path}`)).text();
+      origin ??= source.match(SUPABASE_ORIGIN)?.[0] ?? null;
+      anonJwt ??= (source.match(JWT) ?? []).find(jwt => decodeJwtPayload(jwt)?.role === 'anon') ?? null;
+      publishable ??= source.match(PUBLISHABLE_KEY)?.[0] ?? null;
+      if (origin !== null && anonJwt !== null) { break; }
+    }
+    const ref = origin?.replace('https://', '').split('.')[0];
+    const anonKey = anonJwt !== null && decodeJwtPayload(anonJwt)?.ref === ref ? anonJwt : publishable;
+    if (origin !== null && anonKey !== null) {
+      return { origin, anonKey };
+    }
+    throw new Error(
+      `INFRA: the public Supabase URL and anon key were not found in the ${chunkPaths.length} JS chunks of ${this.config.baseUrl}/ `
+      + '(connect() needs a live cookie session: the client config ships only in the signed-in app layout).',
+    );
+  }
+}

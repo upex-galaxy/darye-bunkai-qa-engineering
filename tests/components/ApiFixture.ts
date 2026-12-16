@@ -7,6 +7,7 @@ import { AuthApi } from '@api/AuthApi';
 import { MembersApi } from '@api/MembersApi';
 import { ProjectsApi } from '@api/ProjectsApi';
 import { RunsApi } from '@api/RunsApi';
+import { SupabaseApi } from '@api/SupabaseApi';
 import { TestsApi } from '@api/TestsApi';
 import { TokensApi } from '@api/TokensApi';
 import { WorkspacesApi } from '@api/WorkspacesApi';
@@ -30,6 +31,8 @@ export class ApiFixture extends ApiBase {
 
   readonly activity: ActivityApi;
 
+  readonly supabase: SupabaseApi;
+
   constructor(options: TestContextOptions) {
     super(options);
 
@@ -42,10 +45,11 @@ export class ApiFixture extends ApiBase {
     this.tests = new TestsApi(options);
     this.runs = new RunsApi(options);
     this.activity = new ActivityApi(options);
+    this.supabase = new SupabaseApi(options);
   }
 
   private get components(): ApiBase[] {
-    return [this.auth, this.tokens, this.workspaces, this.members, this.projects, this.assets, this.tests, this.runs, this.activity];
+    return [this.auth, this.tokens, this.workspaces, this.members, this.projects, this.assets, this.tests, this.runs, this.activity, this.supabase];
   }
 
   override setAuthToken(token: string) {

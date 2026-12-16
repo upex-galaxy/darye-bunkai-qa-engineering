@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T15:43:18.659Z",
+  "generatedAt": "2026-12-16T16:53:54.221Z",
   "components": {
     "api": [
       {
@@ -21,14 +21,84 @@
         "relativePath": "tests/components/api/AuthApi.ts",
         "atcs": [
           {
+            "id": "BK-2595",
+            "method": "signOutKeepingPats",
+            "line": 98
+          },
+          {
+            "id": "BK-2600",
+            "method": "refuseEndedSessionOnLaterCalls",
+            "line": 106
+          },
+          {
+            "id": "BK-2602",
+            "method": "signOutRevokingEveryActivePat",
+            "line": 115
+          },
+          {
+            "id": "BK-2604",
+            "method": "signOutRevokingSkipsInactivePats",
+            "line": 149
+          },
+          {
+            "id": "BK-2605",
+            "method": "signOutRevokingWithNoActivePat",
+            "line": 134
+          },
+          {
+            "id": "BK-2608",
+            "method": "signOutRevokingEndsEverySession",
+            "line": 144
+          },
+          {
+            "id": "BK-2609",
+            "method": "refuseRevokedPatsOnPatRoutes",
+            "line": 120
+          },
+          {
+            "id": "BK-2610",
+            "method": "signOutRevokingExactCount",
+            "line": 139
+          },
+          {
+            "id": "BK-2613",
+            "method": "refuseSignOutWithBearerPat",
+            "line": 154
+          },
+          {
+            "id": "BK-2615",
+            "method": "refuseSignOutWithCookieAndValidPat",
+            "line": 159
+          },
+          {
+            "id": "BK-2616",
+            "method": "refuseSignOutWithInvalidBearer",
+            "line": 164
+          },
+          {
+            "id": "BK-2617",
+            "method": "refuseSignOutWithExpiredPat",
+            "line": 172
+          },
+          {
+            "id": "BK-2618",
+            "method": "refuseSignOutWithSupabaseJwt",
+            "line": 181
+          },
+          {
+            "id": "BK-2619",
+            "method": "refuseSignOutWithoutCredentials",
+            "line": 190
+          },
+          {
             "id": "BK-TBD-SIGNIN-API-INVALID",
             "method": "signInWithInvalidCredentials",
-            "line": 51
+            "line": 65
           },
           {
             "id": "BK-TBD-SIGNIN-API-SUCCESS",
             "method": "signInSuccessfully",
-            "line": 26
+            "line": 40
           }
         ]
       },
@@ -51,6 +121,23 @@
         "atcs": []
       },
       {
+        "name": "SupabaseApi",
+        "file": "SupabaseApi.ts",
+        "relativePath": "tests/components/api/SupabaseApi.ts",
+        "atcs": [
+          {
+            "id": "BK-2601",
+            "method": "refuseRefreshAfterDefaultSignOut",
+            "line": 106
+          },
+          {
+            "id": "BK-2639",
+            "method": "refuseOwnerTokenTampering",
+            "line": 115
+          }
+        ]
+      },
+      {
         "name": "TestsApi",
         "file": "TestsApi.ts",
         "relativePath": "tests/components/api/TestsApi.ts",
@@ -60,7 +147,13 @@
         "name": "TokensApi",
         "file": "TokensApi.ts",
         "relativePath": "tests/components/api/TokensApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2607",
+            "method": "confirmOtherUserPatsUntouched",
+            "line": 70
+          }
+        ]
       },
       {
         "name": "WorkspacesApi",
@@ -129,13 +222,31 @@
         "sandboxWorkspace",
         "seededProject"
       ]
+    },
+    {
+      "name": "SignOutSteps",
+      "file": "SignOutSteps.ts",
+      "relativePath": "tests/components/steps/SignOutSteps.ts",
+      "methods": [
+        "agedPat",
+        "bare",
+        "dispose",
+        "freshSession",
+        "keepOnlyActive",
+        "mintPats",
+        "replay",
+        "revokedPat",
+        "sandboxWorkspaces",
+        "saveSession",
+        "savedSession"
+      ]
     }
   ],
   "summary": {
-    "totalComponents": 15,
-    "totalATCs": 4,
-    "apiComponents": 9,
+    "totalComponents": 16,
+    "totalATCs": 21,
+    "apiComponents": 10,
     "uiComponents": 6,
-    "stepsModules": 1
+    "stepsModules": 2
   }
 }

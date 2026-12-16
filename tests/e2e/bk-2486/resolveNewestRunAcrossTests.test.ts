@@ -40,7 +40,7 @@ test.describe('BK-2486: the Run that started last decides', () => {
         const chained = await steps.chain(bench, [atc.id]);
         const humanRunId = await steps.finishedRun(chained, ['failed']);
         if (row.shown === 'Pass') {
-          await steps.ageRun(humanRunId, row.duration + 1);
+          await steps.ageRun(humanRunId, row.duration + 5);
         }
         await steps.submittedRun(chained, { verdict: 'passed', durationSeconds: row.duration });
 

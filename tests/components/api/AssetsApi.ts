@@ -155,6 +155,7 @@ export class AssetsApi extends ApiBase {
     const unknownProjectId = '00000000-0000-4000-8000-000000000000';
     const [foreign, foreignBody] = await this.searchAtcsUnchecked({ query: args.query, project_id: args.foreignProjectId });
     const [unknown, unknownBody] = await this.searchAtcsUnchecked({ query: args.query, project_id: unknownProjectId });
+    expect([200, 404]).toContain(unknown.status());
     expect(foreign.status()).toBe(unknown.status());
     expect(foreignBody.items ?? []).toEqual([]);
     expect(foreignBody).toEqual(unknownBody);

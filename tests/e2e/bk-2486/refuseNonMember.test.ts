@@ -24,6 +24,7 @@ test.describe('BK-2486: a user outside the workspace reads nothing', () => {
       const unknownProjectId = '00000000-0000-4000-8000-000000000000';
       const [foreign, foreignBody] = await raviApi.assets.searchAtcsUnchecked({ query: 'promo', project_id: bench.projectId });
       const [unknown, unknownBody] = await raviApi.assets.searchAtcsUnchecked({ query: 'promo', project_id: unknownProjectId });
+      expect([200, 404]).toContain(unknown.status());
       expect(foreign.status()).toBe(unknown.status());
       expect(foreignBody).toEqual(unknownBody);
     });

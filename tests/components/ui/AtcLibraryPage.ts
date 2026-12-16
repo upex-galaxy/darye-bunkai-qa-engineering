@@ -175,7 +175,7 @@ export class AtcLibraryPage extends UiBase {
 
   @step
   async expectChipCount(args: { chip: 'all' | 'fail' | 'blocked' | 'unrun', count: number }): Promise<void> {
-    await expect(this.page.getByTestId(`explorer-filter-${args.chip}`)).toHaveText(new RegExp(`${args.count}\\s*$`));
+    await expect(this.page.getByTestId(`explorer-filter-${args.chip}`)).toHaveText(new RegExp(`(^|\\D)${args.count}\\s*$`));
   }
 
   @atc('BK-2980')
@@ -249,6 +249,7 @@ export class AtcLibraryPage extends UiBase {
     await this.openWorkbench(args.target);
     await this.expectChipCount({ chip: 'all', count: args.total });
     await this.page.getByTestId(`explorer-filter-${args.chip}`).click();
+    await this.expectChipCount({ chip: args.chip, count: args.titles.length });
     await this.expandExplorer();
     const listed = this.page.getByTestId('explorer-panel').locator('a[href*="/atcs/"]').filter({ has: this.page.getByRole('img', { name: /Latest Run result/ }) });
     await expect(listed).toHaveCount(args.titles.length);
@@ -284,6 +285,7 @@ export class AtcLibraryPage extends UiBase {
   }): Promise<void> {
     await this.openWorkbench(args.target);
     await this.expectRollup({ rowTestId: `module-row-${args.parentModuleId}`, word: args.beforeWord });
+    await expect(this.page.getByTestId(`module-row-${args.emptyModuleId}`)).toBeVisible();
     await expect(this.page.getByTestId(`module-row-${args.emptyModuleId}`).getByRole('img', { name: /Most severe result/ })).toHaveCount(0);
     await args.recordNewerRun();
     await this.page.reload();

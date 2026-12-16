@@ -48,7 +48,8 @@ test.describe('BK-2486: the result comes from the Run history, checked against S
       ]);
 
       const stored = await readStoredStatuses(bench.projectId);
-      expect([...stored.values()]).toEqual(['unrun', 'unrun', 'unrun']);
+      expect(stored.size).toBe(3);
+      expect([...stored.values()].every(value => value === 'unrun')).toBe(true);
       const derived = await readLatestResults(bench.projectId);
       expect(derived.get(stackable.id)).toBe('fail');
       expect(derived.get(expired.id)).toBe('pass');

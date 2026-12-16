@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T17:25:24.041Z",
+  "generatedAt": "2026-12-16T18:17:51.021Z",
   "components": {
     "api": [
       {
@@ -22,7 +22,7 @@
           {
             "id": "BK-3019",
             "method": "readsDerivedStatusFromAtcAndTest",
-            "line": 163
+            "line": 164
           }
         ]
       },
@@ -130,12 +130,12 @@
           {
             "id": "BK-2999",
             "method": "showsMostSevereResultUnderStoryAndModule",
-            "line": 265
+            "line": 266
           },
           {
             "id": "BK-3000",
             "method": "rollsNestedModulesUpAndIgnoresArchivedAtcs",
-            "line": 276
+            "line": 277
           },
           {
             "id": "BK-3004",
@@ -145,7 +145,7 @@
           {
             "id": "BK-3012",
             "method": "exposesNothingToNonMember",
-            "line": 293
+            "line": 295
           },
           {
             "id": "BK-3015",

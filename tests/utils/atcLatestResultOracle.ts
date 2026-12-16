@@ -18,13 +18,18 @@ export function oracleConfigured(): boolean {
 }
 
 function query<T>(command: string, projectId = ''): T[] {
-  const output = execFileSync('bun', [QUERY_SCRIPT, command, projectId], {
-    encoding: 'utf-8',
-    env: process.env,
-    stdio: ['ignore', 'pipe', 'pipe'],
-    timeout: 60_000,
-  });
-  return JSON.parse(output) as T[];
+  try {
+    const output = execFileSync('bun', [QUERY_SCRIPT, command, projectId], {
+      encoding: 'utf-8',
+      env: process.env,
+      stdio: ['ignore', 'pipe', 'pipe'],
+      timeout: 60_000,
+    });
+    return JSON.parse(output) as T[];
+  }
+  catch {
+    throw new Error(`SQL oracle query failed: ${command}`);
+  }
 }
 
 export async function readLatestResults(projectId: string): Promise<Map<string, OracleResult>> {

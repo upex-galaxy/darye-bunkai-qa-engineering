@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T16:53:54.221Z",
+  "generatedAt": "2026-12-16T17:12:18.612Z",
   "components": {
     "api": [
       {
@@ -23,82 +23,82 @@
           {
             "id": "BK-2595",
             "method": "signOutKeepingPats",
-            "line": 98
+            "line": 109
           },
           {
             "id": "BK-2600",
             "method": "refuseEndedSessionOnLaterCalls",
-            "line": 106
+            "line": 117
           },
           {
             "id": "BK-2602",
             "method": "signOutRevokingEveryActivePat",
-            "line": 115
+            "line": 129
           },
           {
             "id": "BK-2604",
             "method": "signOutRevokingSkipsInactivePats",
-            "line": 149
+            "line": 166
           },
           {
             "id": "BK-2605",
             "method": "signOutRevokingWithNoActivePat",
-            "line": 134
+            "line": 151
           },
           {
             "id": "BK-2608",
             "method": "signOutRevokingEndsEverySession",
-            "line": 144
+            "line": 161
           },
           {
             "id": "BK-2609",
             "method": "refuseRevokedPatsOnPatRoutes",
-            "line": 120
+            "line": 134
           },
           {
             "id": "BK-2610",
             "method": "signOutRevokingExactCount",
-            "line": 139
+            "line": 156
           },
           {
             "id": "BK-2613",
             "method": "refuseSignOutWithBearerPat",
-            "line": 154
+            "line": 171
           },
           {
             "id": "BK-2615",
             "method": "refuseSignOutWithCookieAndValidPat",
-            "line": 159
+            "line": 176
           },
           {
             "id": "BK-2616",
             "method": "refuseSignOutWithInvalidBearer",
-            "line": 164
+            "line": 181
           },
           {
             "id": "BK-2617",
             "method": "refuseSignOutWithExpiredPat",
-            "line": 172
+            "line": 190
           },
           {
             "id": "BK-2618",
             "method": "refuseSignOutWithSupabaseJwt",
-            "line": 181
+            "line": 195
           },
           {
             "id": "BK-2619",
             "method": "refuseSignOutWithoutCredentials",
-            "line": 190
+            "line": 200
           },
           {
             "id": "BK-TBD-SIGNIN-API-INVALID",
             "method": "signInWithInvalidCredentials",
-            "line": 65
+            "line": 93
           },
           {
             "id": "BK-TBD-SIGNIN-API-SUCCESS",
             "method": "signInSuccessfully",
-            "line": 40
+            "line": 68
           }
         ]
       },
@@ -128,12 +128,12 @@
           {
             "id": "BK-2601",
             "method": "refuseRefreshAfterDefaultSignOut",
-            "line": 106
+            "line": 129
           },
           {
             "id": "BK-2639",
             "method": "refuseOwnerTokenTampering",
-            "line": 115
+            "line": 139
           }
         ]
       },
@@ -150,7 +150,7 @@
         "atcs": [
           {
             "id": "BK-2607",
-            "method": "confirmOtherUserPatsUntouched",
+            "method": "authenticateWithOtherUserPats",
             "line": 70
           }
         ]

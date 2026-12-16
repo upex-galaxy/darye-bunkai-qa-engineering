@@ -1,5 +1,5 @@
 import type { APIResponse } from '@playwright/test';
-import type { CreateTokenPayload, CreateTokenResponse, ListTokensResponse, TokenSummary } from '@schemas/auth.types';
+import type { ApiErrorResponse, CreateTokenPayload, CreateTokenResponse, ListTokensResponse, TokenSummary } from '@schemas/auth.types';
 import type { TestContextOptions } from '@TestContext';
 
 import { ApiBase } from '@api/ApiBase';
@@ -49,7 +49,7 @@ export class TokensApi extends ApiBase {
   @step
   async listStatus(bearer?: string): Promise<number> {
     const headers: Record<string, string> = bearer === undefined ? {} : { Authorization: `Bearer ${bearer}` };
-    const [response] = await this.apiGET(this.endpoints.tokens, { headers });
+    const [response] = await this.apiGET<ListTokensResponse | ApiErrorResponse>(this.endpoints.tokens, { headers });
     return response.status();
   }
 
@@ -68,7 +68,8 @@ export class TokensApi extends ApiBase {
   }
 
   @atc('BK-2607')
-  async confirmOtherUserPatsUntouched(pats: MintedPat[]): Promise<void> {
+  async authenticateWithOtherUserPats(pats: MintedPat[]): Promise<[APIResponse, ListTokensResponse][]> {
+    const results: [APIResponse, ListTokensResponse][] = [];
     for (const pat of pats) {
       const [response, body] = await this.apiGET<ListTokensResponse>(this.endpoints.tokens, {
         headers: { Authorization: `Bearer ${pat.token}` },
@@ -77,6 +78,8 @@ export class TokensApi extends ApiBase {
       const row = body.tokens.find(token => token.id === pat.id);
       expect(row, 'the other user PAT is still listed').toBeDefined();
       expect(row?.revoked_at).toBeNull();
+      results.push([response, body]);
     }
+    return results;
   }
 }

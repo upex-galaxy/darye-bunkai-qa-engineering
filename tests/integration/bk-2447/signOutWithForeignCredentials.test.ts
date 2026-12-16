@@ -45,6 +45,7 @@ test.describe.serial('BK-2447: sign-out refuses every credential that is not a l
   test('BK-2613: should answer 403 and change nothing when a Bearer PAT calls the route given an active PAT and no cookie', async () => {
     const before = await activeIds();
     const bearerOnly = await steps.bare();
+    expect(await bearerOnly.tokens.listStatus(patA.token), 'the PAT authenticates before the call').toBe(200);
 
     await bearerOnly.auth.refuseSignOutWithBearerPat(patA.token);
 
@@ -67,7 +68,7 @@ test.describe.serial('BK-2447: sign-out refuses every credential that is not a l
 
     for (const variant of invalidBearerVariants(revoked.token)) {
       await test.step(variant.label, async () => {
-        await so3.api.auth.refuseSignOutWithInvalidBearer(variant.authorization);
+        await so3.api.auth.refuseSignOutWithInvalidBearer(variant);
 
         await expectSessionAlive();
         expect(await activeIds()).toEqual(before);

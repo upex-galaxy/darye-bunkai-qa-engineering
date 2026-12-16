@@ -1,14 +1,10 @@
+import type { DataApiAttempt } from '@api/SupabaseApi';
 import type { CreateTokenPayload } from '@api/TokensApi';
 import type { PatScope } from '@schemas/auth.types';
 
 import { randomUUID } from 'node:crypto';
+import { SIGN_OUT_MESSAGES } from '@api/AuthApi';
 import { DataFactory } from '@DataFactory';
-
-export const SIGN_OUT_MESSAGES = {
-  patCannotSignOut: 'Sign-out ends a browser session. A personal access token cannot sign itself out.',
-  invalidToken: 'Invalid token.',
-  authenticationRequired: 'Authentication required.',
-} as const;
 
 export const TRIO_SCOPES: readonly PatScope[][] = [['atc:read'], ['atc:write'], ['run:execute']];
 
@@ -19,27 +15,20 @@ export function patName(label: string): string {
 }
 
 export function patPayload(label: string, overrides: Partial<CreateTokenPayload> = {}): CreateTokenPayload {
-  return { name: patName(label), scopes: ['atc:read'], ...overrides };
+  return { name: patName(label), scopes: ['atc:read'], expires_in_days: 1, ...overrides };
 }
 
 export function trioPayloads(label: string): CreateTokenPayload[] {
   return TRIO_SCOPES.map((scopes, index) => patPayload(`${label}-${index + 1}`, { scopes: [...scopes] }));
 }
 
-export function invalidBearerVariants(revokedToken: string): { label: string, authorization: string }[] {
+export function invalidBearerVariants(revokedToken: string): { label: string, authorization: string, message: string }[] {
   return [
-    { label: 'revoked PAT', authorization: `Bearer ${revokedToken}` },
-    { label: 'garbage bk_pat_ value', authorization: 'Bearer bk_pat_garbage' },
-    { label: 'short opaque value', authorization: 'Bearer abc' },
-    { label: 'empty Bearer', authorization: 'Bearer ' },
+    { label: 'revoked PAT', authorization: `Bearer ${revokedToken}`, message: SIGN_OUT_MESSAGES.invalidToken },
+    { label: 'garbage bk_pat_ value', authorization: 'Bearer bk_pat_garbage', message: SIGN_OUT_MESSAGES.invalidToken },
+    { label: 'short opaque value', authorization: 'Bearer abc', message: SIGN_OUT_MESSAGES.invalidToken },
+    { label: 'empty Bearer', authorization: 'Bearer ', message: SIGN_OUT_MESSAGES.invalidAuthorizationHeader },
   ];
-}
-
-export interface DataApiAttempt {
-  label: string
-  method: 'PATCH' | 'POST' | 'DELETE'
-  params?: Record<string, string>
-  body?: Record<string, unknown>
 }
 
 export function dataApiTamperAttempts(target: { userId: string, revokedId: string, activeId: string }): DataApiAttempt[] {

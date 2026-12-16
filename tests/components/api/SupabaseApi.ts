@@ -1,4 +1,3 @@
-import type { DataApiAttempt } from '@data/BK-2447';
 import type { APIResponse } from '@playwright/test';
 import type { TestContextOptions } from '@TestContext';
 
@@ -22,11 +21,18 @@ export interface AccessTokenRow {
   workspace_id: string | null
 }
 
-export interface DataApiOutcome {
+export interface DataApiAttempt {
   label: string
-  status: number
-  rowsReturned: number
+  method: 'PATCH' | 'POST' | 'DELETE'
+  params?: Record<string, string>
+  body?: Record<string, unknown>
 }
+
+export type DataApiResult = [APIResponse, unknown, DataApiAttempt];
+
+export const REFUSED_REFRESH_CODES = ['refresh_token_not_found', 'refresh_token_already_used', 'session_not_found'];
+
+const STAMP_TOLERANCE_MS = 5 * 60_000;
 
 interface StorageStateLike {
   cookies: { name: string, value: string }[]
@@ -95,34 +101,13 @@ export class SupabaseApi extends ApiBase {
 
   @step
   async refreshSession(refreshToken: string): Promise<[APIResponse, SupabaseTokenResponse]> {
+    expect(refreshToken, 'a refresh token to replay').not.toBe('');
     const [response, body] = await this.apiPOST<SupabaseTokenResponse, { refresh_token: string }>(
       '/auth/v1/token',
       { refresh_token: refreshToken },
       { params: { grant_type: 'refresh_token' } },
     );
     return [response, body];
-  }
-
-  @atc('BK-2601')
-  async refuseRefreshAfterDefaultSignOut(refreshToken: string): Promise<[APIResponse, SupabaseTokenResponse]> {
-    const [response, body] = await this.refreshSession(refreshToken);
-    expect(response.status()).toBeGreaterThanOrEqual(400);
-    expect(response.status()).toBeLessThan(500);
-    expect(body.access_token).toBeUndefined();
-    return [response, body];
-  }
-
-  @atc('BK-2639')
-  async refuseOwnerTokenTampering(attempts: DataApiAttempt[]): Promise<DataApiOutcome[]> {
-    const outcomes: DataApiOutcome[] = [];
-    for (const attempt of attempts) {
-      const [response, body] = await this.sendDataApiWrite(attempt);
-      const rowsReturned = Array.isArray(body) ? body.length : -1;
-      outcomes.push({ label: attempt.label, status: response.status(), rowsReturned });
-      const refused = response.status() >= 400 || rowsReturned === 0;
-      expect(refused, `${attempt.label}: status ${response.status()}, rows ${rowsReturned}`).toBe(true);
-    }
-    return outcomes;
   }
 
   @step
@@ -133,7 +118,35 @@ export class SupabaseApi extends ApiBase {
       params: { id: `eq.${tokenId}` },
       body: { revoked_at: requestedRevokedAt },
     });
-    return [response, Array.isArray(body) ? body as AccessTokenRow[] : []];
+    const rows = Array.isArray(body) ? body as AccessTokenRow[] : [];
+    expect(response.status(), 'revoking an own PAT is the one write the policy allows').toBe(200);
+    expect(rows).toHaveLength(1);
+    const stampedAt = Date.parse(rows[0]?.revoked_at ?? requestedRevokedAt);
+    expect(Math.abs(stampedAt - Date.now()), 'revoked_at is stamped with the database time').toBeLessThan(STAMP_TOLERANCE_MS);
+    return [response, rows];
+  }
+
+  @atc('BK-2601')
+  async refuseRefreshAfterDefaultSignOut(refreshToken: string): Promise<[APIResponse, SupabaseTokenResponse]> {
+    const [response, body] = await this.refreshSession(refreshToken);
+    expect(response.status()).toBeGreaterThanOrEqual(400);
+    expect(response.status()).toBeLessThan(500);
+    expect(body.access_token).toBeUndefined();
+    expect(REFUSED_REFRESH_CODES, `refusal reason ${body.error_code}`).toContain(body.error_code);
+    return [response, body];
+  }
+
+  @atc('BK-2639')
+  async refuseOwnerTokenTampering(attempts: DataApiAttempt[]): Promise<DataApiResult[]> {
+    const results: DataApiResult[] = [];
+    for (const attempt of attempts) {
+      const [response, body] = await this.sendDataApiWrite(attempt);
+      const rowsReturned = Array.isArray(body) ? body.length : -1;
+      const refused = response.status() >= 400 || rowsReturned === 0;
+      expect(refused, `${attempt.label}: status ${response.status()}, rows ${rowsReturned}`).toBe(true);
+      results.push([response, body, attempt]);
+    }
+    return results;
   }
 
   private async sendDataApiWrite(attempt: DataApiAttempt): Promise<[APIResponse, unknown]> {

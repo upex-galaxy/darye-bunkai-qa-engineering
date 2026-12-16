@@ -8,6 +8,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { TokensApi } from '@api/TokensApi';
 import { ApiFixture } from '@ApiFixture';
 import { patName, patPayload, SIGN_IN_PACING_MS } from '@data/BK-2447';
+import { test } from '@playwright/test';
 import { TestContext } from '@TestContext';
 
 export type StorageState = Awaited<ReturnType<APIRequestContext['storageState']>>;
@@ -17,6 +18,10 @@ export interface SignOutSession {
   request: APIRequestContext
   userId: string
   signin: SigninResponse | null
+}
+
+export interface FreshSession extends SignOutSession {
+  signin: SigninResponse
 }
 
 export interface AgedPat extends MintedPat {
@@ -31,6 +36,9 @@ export class SignOutSteps extends TestContext {
 
   constructor(playwright: PlaywrightWorkerArgs['playwright'], options: TestContextOptions = {}) {
     super(options);
+    if (test.info().config.workers !== 1) {
+      throw new Error('SignOutSteps needs workers: 1: a revoking sign-out ends every session of an account another file may be using.');
+    }
     this.playwright = playwright;
   }
 
@@ -38,7 +46,7 @@ export class SignOutSteps extends TestContext {
     return `${this.config.auth.roleStateDir}/bk2447-${name}.json`;
   }
 
-  async freshSession(slot: SignOutSlot, label: string): Promise<SignOutSession> {
+  async freshSession(slot: SignOutSlot, label: string): Promise<FreshSession> {
     const request = await this.newContext();
     const api = new ApiFixture({ request });
     await this.waitForSignInBudget();
@@ -58,6 +66,7 @@ export class SignOutSteps extends TestContext {
       const api = new ApiFixture({ request });
       const [response, me] = await api.auth.getMe();
       if (response.status() === 200) {
+        await request.storageState({ path });
         return { api, request, userId: me.user.id, signin: null };
       }
     }

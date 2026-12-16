@@ -21,13 +21,41 @@ concurrency:
 env:
   CI: true
   TEST_ENV: 'staging'
-  # Test-user pair for the selected TEST_ENV. OPTIONAL here: nothing in this
-  # job logs in, the env schema no longer requires a project credential, and
-  # test:env:check validates the shape only. Kept so `bunx --bun playwright test
-  # --list` and config resolution see the same environment a real run would.
-  # A fork PR has no secrets and still passes.
+  # Test users for the selected TEST_ENV. Nothing in this job logs in, but
+  # .env.schema requires STAGING_QA_PASSWORD and the 27 account emails when
+  # TEST_ENV=staging, so the varlock and test:env:check steps fail until those
+  # repo secrets exist. A fork PR has no secrets and fails here.
   STAGING_USER_EMAIL: ${{ secrets.STAGING_USER_EMAIL }}
   STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+  QA_WORKER: ${{ vars.QA_WORKER || 'W4' }}
+  STAGING_QA_PASSWORD: ${{ secrets.STAGING_QA_PASSWORD }}
+  STAGING_W1_OWNER_EMAIL: ${{ secrets.STAGING_W1_OWNER_EMAIL }}
+  STAGING_W1_ADMIN_EMAIL: ${{ secrets.STAGING_W1_ADMIN_EMAIL }}
+  STAGING_W1_MEMBER_EMAIL: ${{ secrets.STAGING_W1_MEMBER_EMAIL }}
+  STAGING_W1_VIEWER_EMAIL: ${{ secrets.STAGING_W1_VIEWER_EMAIL }}
+  STAGING_W1_OUTSIDER_EMAIL: ${{ secrets.STAGING_W1_OUTSIDER_EMAIL }}
+  STAGING_W1_TARGET_EMAIL: ${{ secrets.STAGING_W1_TARGET_EMAIL }}
+  STAGING_W2_OWNER_EMAIL: ${{ secrets.STAGING_W2_OWNER_EMAIL }}
+  STAGING_W2_ADMIN_EMAIL: ${{ secrets.STAGING_W2_ADMIN_EMAIL }}
+  STAGING_W2_MEMBER_EMAIL: ${{ secrets.STAGING_W2_MEMBER_EMAIL }}
+  STAGING_W2_VIEWER_EMAIL: ${{ secrets.STAGING_W2_VIEWER_EMAIL }}
+  STAGING_W2_OUTSIDER_EMAIL: ${{ secrets.STAGING_W2_OUTSIDER_EMAIL }}
+  STAGING_W2_TARGET_EMAIL: ${{ secrets.STAGING_W2_TARGET_EMAIL }}
+  STAGING_W3_OWNER_EMAIL: ${{ secrets.STAGING_W3_OWNER_EMAIL }}
+  STAGING_W3_ADMIN_EMAIL: ${{ secrets.STAGING_W3_ADMIN_EMAIL }}
+  STAGING_W3_MEMBER_EMAIL: ${{ secrets.STAGING_W3_MEMBER_EMAIL }}
+  STAGING_W3_VIEWER_EMAIL: ${{ secrets.STAGING_W3_VIEWER_EMAIL }}
+  STAGING_W3_OUTSIDER_EMAIL: ${{ secrets.STAGING_W3_OUTSIDER_EMAIL }}
+  STAGING_W3_TARGET_EMAIL: ${{ secrets.STAGING_W3_TARGET_EMAIL }}
+  STAGING_W4_OWNER_EMAIL: ${{ secrets.STAGING_W4_OWNER_EMAIL }}
+  STAGING_W4_ADMIN_EMAIL: ${{ secrets.STAGING_W4_ADMIN_EMAIL }}
+  STAGING_W4_MEMBER_EMAIL: ${{ secrets.STAGING_W4_MEMBER_EMAIL }}
+  STAGING_W4_VIEWER_EMAIL: ${{ secrets.STAGING_W4_VIEWER_EMAIL }}
+  STAGING_W4_OUTSIDER_EMAIL: ${{ secrets.STAGING_W4_OUTSIDER_EMAIL }}
+  STAGING_W4_TARGET_EMAIL: ${{ secrets.STAGING_W4_TARGET_EMAIL }}
+  STAGING_SO1_EMAIL: ${{ secrets.STAGING_SO1_EMAIL }}
+  STAGING_SO2_EMAIL: ${{ secrets.STAGING_SO2_EMAIL }}
+  STAGING_SO3_EMAIL: ${{ secrets.STAGING_SO3_EMAIL }}
 
 jobs:
   TestBuild:
@@ -50,9 +78,8 @@ jobs:
           show-summary: true
         # First gate, before any dependency is installed: loads .env.schema +
         # .env.core.schema against the job's env block above and writes a
-        # REDACTED summary to the job page. The only required item is TEST_ENV
-        # (it has a default); project credentials are optional typed examples,
-        # so a PR from a fork, which has no secrets, passes here and at
+        # REDACTED summary to the job page. With TEST_ENV=staging the project
+        # test-user secrets in the env block above are required here and at
         # test:env:check below. The action bundles its own varlock (node24);
         # the devDependency pin in package.json is what the local gates use.
 

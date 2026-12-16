@@ -194,12 +194,41 @@ jobs:
           TEST_ENV: staging
           STAGING_USER_EMAIL: ${{ secrets.STAGING_USER_EMAIL }}
           STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
-          STAGING_BASE_URL: ${{ vars.STAGING_BASE_URL }}
-          STAGING_API_URL: ${{ vars.STAGING_API_URL }}
+          QA_WORKER: ${{ vars.QA_WORKER || 'W4' }}
+          STAGING_QA_PASSWORD: ${{ secrets.STAGING_QA_PASSWORD }}
+          STAGING_W1_OWNER_EMAIL: ${{ secrets.STAGING_W1_OWNER_EMAIL }}
+          STAGING_W1_ADMIN_EMAIL: ${{ secrets.STAGING_W1_ADMIN_EMAIL }}
+          STAGING_W1_MEMBER_EMAIL: ${{ secrets.STAGING_W1_MEMBER_EMAIL }}
+          STAGING_W1_VIEWER_EMAIL: ${{ secrets.STAGING_W1_VIEWER_EMAIL }}
+          STAGING_W1_OUTSIDER_EMAIL: ${{ secrets.STAGING_W1_OUTSIDER_EMAIL }}
+          STAGING_W1_TARGET_EMAIL: ${{ secrets.STAGING_W1_TARGET_EMAIL }}
+          STAGING_W2_OWNER_EMAIL: ${{ secrets.STAGING_W2_OWNER_EMAIL }}
+          STAGING_W2_ADMIN_EMAIL: ${{ secrets.STAGING_W2_ADMIN_EMAIL }}
+          STAGING_W2_MEMBER_EMAIL: ${{ secrets.STAGING_W2_MEMBER_EMAIL }}
+          STAGING_W2_VIEWER_EMAIL: ${{ secrets.STAGING_W2_VIEWER_EMAIL }}
+          STAGING_W2_OUTSIDER_EMAIL: ${{ secrets.STAGING_W2_OUTSIDER_EMAIL }}
+          STAGING_W2_TARGET_EMAIL: ${{ secrets.STAGING_W2_TARGET_EMAIL }}
+          STAGING_W3_OWNER_EMAIL: ${{ secrets.STAGING_W3_OWNER_EMAIL }}
+          STAGING_W3_ADMIN_EMAIL: ${{ secrets.STAGING_W3_ADMIN_EMAIL }}
+          STAGING_W3_MEMBER_EMAIL: ${{ secrets.STAGING_W3_MEMBER_EMAIL }}
+          STAGING_W3_VIEWER_EMAIL: ${{ secrets.STAGING_W3_VIEWER_EMAIL }}
+          STAGING_W3_OUTSIDER_EMAIL: ${{ secrets.STAGING_W3_OUTSIDER_EMAIL }}
+          STAGING_W3_TARGET_EMAIL: ${{ secrets.STAGING_W3_TARGET_EMAIL }}
+          STAGING_W4_OWNER_EMAIL: ${{ secrets.STAGING_W4_OWNER_EMAIL }}
+          STAGING_W4_ADMIN_EMAIL: ${{ secrets.STAGING_W4_ADMIN_EMAIL }}
+          STAGING_W4_MEMBER_EMAIL: ${{ secrets.STAGING_W4_MEMBER_EMAIL }}
+          STAGING_W4_VIEWER_EMAIL: ${{ secrets.STAGING_W4_VIEWER_EMAIL }}
+          STAGING_W4_OUTSIDER_EMAIL: ${{ secrets.STAGING_W4_OUTSIDER_EMAIL }}
+          STAGING_W4_TARGET_EMAIL: ${{ secrets.STAGING_W4_TARGET_EMAIL }}
+          STAGING_SO1_EMAIL: ${{ secrets.STAGING_SO1_EMAIL }}
+          STAGING_SO2_EMAIL: ${{ secrets.STAGING_SO2_EMAIL }}
+          STAGING_SO3_EMAIL: ${{ secrets.STAGING_SO3_EMAIL }}
+          STAGING_BASE_URL: ${{ vars.STAGING_BASE_URL || 'https://staging-upexbunkai.vercel.app' }}
+          STAGING_API_URL: ${{ vars.STAGING_API_URL || 'https://staging-upexbunkai.vercel.app/api/v1' }}
         run: |
           root="$RUNNER_TEMP/edd-run"
-          if [ -z "$STAGING_USER_EMAIL" ] || [ -z "$STAGING_USER_PASSWORD" ]; then
-            echo "::error::STAGING_USER_EMAIL or STAGING_USER_PASSWORD is empty in the edd-staging environment (a pull request from a fork never gets them): the staging checks did not run, so they fail"
+          if [ -z "$STAGING_QA_PASSWORD" ]; then
+            echo "::error::STAGING_QA_PASSWORD is empty in the edd-staging environment (a pull request from a fork never gets it): the staging checks did not run, so they fail"
             exit 1
           fi
           if [ -z "$STAGING_BASE_URL" ]; then
@@ -237,16 +266,19 @@ jobs:
         if: always()
         env:
           STAGING_USER_PASSWORD: ${{ secrets.STAGING_USER_PASSWORD }}
+          STAGING_QA_PASSWORD: ${{ secrets.STAGING_QA_PASSWORD }}
         run: |
           root="$RUNNER_TEMP/edd-run"
           [ -d "$root" ] || exit 0
-          [ -n "$STAGING_USER_PASSWORD" ] || exit 0
-          code=0
-          grep -rqF -e "$STAGING_USER_PASSWORD" "$root" || code=$?
-          if [ "$code" -ne 1 ]; then
-            echo "::error::a file the staging checks wrote holds the staging password, or the run dir could not be read (grep exit $code): this part is not uploaded, so the staging checks fail"
-            exit 1
-          fi
+          for secret in "$STAGING_USER_PASSWORD" "$STAGING_QA_PASSWORD"; do
+            [ -n "$secret" ] || continue
+            code=0
+            grep -rqF -e "$secret" "$root" || code=$?
+            if [ "$code" -ne 1 ]; then
+              echo "::error::a file the staging checks wrote holds a staging password, or the run dir could not be read (grep exit $code): this part is not uploaded, so the staging checks fail"
+              exit 1
+            fi
+          done
 
       - name: Upload this job's part
         if: always() && steps.leak.outcome == 'success'

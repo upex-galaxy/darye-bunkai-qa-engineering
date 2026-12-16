@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T18:35:59.130Z",
+  "generatedAt": "2026-12-16T18:36:05.016Z",
   "components": {
     "api": [
       {
@@ -350,7 +350,78 @@
         "name": "ProjectTestsPage",
         "file": "ProjectTestsPage.ts",
         "relativePath": "tests/components/ui/ProjectTestsPage.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-3035",
+            "method": "showSelectionControlsToWriter",
+            "line": 103
+          },
+          {
+            "id": "BK-3036",
+            "method": "showNoSelectionControlsToViewer",
+            "line": 116
+          },
+          {
+            "id": "BK-3037",
+            "method": "showBulkBarWithLiveCount",
+            "line": 130
+          },
+          {
+            "id": "BK-3044",
+            "method": "refuseInvalidTagEntry",
+            "line": 154
+          },
+          {
+            "id": "BK-3045",
+            "method": "acceptTagEntryAtLimits",
+            "line": 163
+          },
+          {
+            "id": "BK-3046",
+            "method": "measureTagLengthInCharacters",
+            "line": 180
+          },
+          {
+            "id": "BK-3047",
+            "method": "parseTagEntry",
+            "line": 194
+          },
+          {
+            "id": "BK-3049",
+            "method": "limitSelectionSize",
+            "line": 209
+          },
+          {
+            "id": "BK-3051",
+            "method": "previewMixedChange",
+            "line": 259
+          },
+          {
+            "id": "BK-3059",
+            "method": "applyAddTagsAndSeeRows",
+            "line": 319
+          },
+          {
+            "id": "BK-3060",
+            "method": "applyRemoveTagsFromHolders",
+            "line": 361
+          },
+          {
+            "id": "BK-3073",
+            "method": "refuseChangeAfterRoleLoss",
+            "line": 385
+          },
+          {
+            "id": "BK-3074",
+            "method": "refuseChangeAfterRemoval",
+            "line": 424
+          },
+          {
+            "id": "BK-3089",
+            "method": "previewPairwiseRow",
+            "line": 279
+          }
+        ]
       },
       {
         "name": "TraceabilityPage",
@@ -373,6 +444,17 @@
     ]
   },
   "steps": [
+    {
+      "name": "BulkTagsSteps",
+      "file": "BulkTagsSteps.ts",
+      "relativePath": "tests/components/steps/BulkTagsSteps.ts",
+      "methods": [
+        "buildWorld",
+        "seedTests",
+        "seedVolumeTests",
+        "snapshot"
+      ]
+    },
     {
       "name": "LatestResultSteps",
       "file": "LatestResultSteps.ts",
@@ -444,9 +526,9 @@
   ],
   "summary": {
     "totalComponents": 17,
-    "totalATCs": 51,
+    "totalATCs": 65,
     "apiComponents": 11,
     "uiComponents": 6,
-    "stepsModules": 4
+    "stepsModules": 5
   }
 }

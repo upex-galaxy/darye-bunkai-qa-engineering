@@ -30,9 +30,7 @@ export class WorkspaceMembersPage extends UiBase {
 
     const dialog = this.page.getByTestId('change-member-role-modal');
     await expect(dialog).toBeVisible();
-    await expect(dialog).toContainText(args.email);
-    await expect(dialog).toContainText('Member');
-    await expect(dialog).toContainText('Admin');
+    await expect(dialog).toContainText(`${args.email} from Member to Admin in ${args.workspaceName}`);
 
     const confirm = this.page.getByTestId('change-member-role-confirm');
     await expect(confirm).toHaveText('Change to Admin');

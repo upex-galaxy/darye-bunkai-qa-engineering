@@ -22,7 +22,7 @@ Components: `MembersApi` (story-owned, gets the role-change ATCs), `BugsApi` (NE
 | BK-2659 | TC16 Own role: 409 cannot_change_own_role (3 rows) | api | `MembersApi.refuseChangingOwnRole` (parameterized, 1 partition) | `integration/bk-2542/changeRoleRefusals.test.ts` |
 | BK-2660 | TC17 owner role: 422 invalid_member_role, even from the Owner | api | `MembersApi.refuseOwnerRoleRequest` | `integration/bk-2542/changeRoleRefusals.test.ts` |
 | BK-2662 | TC19 Member sends the request: 403 not_an_admin (2 rows) | api | `MembersApi.refuseMemberSendingTheRequest` (parameterized) | `integration/bk-2542/changeRoleRefusals.test.ts` |
-| BK-2669 | TC26 lowered Admin's token: 403, token not revoked | api | `MembersApi.refuseLoweredAdminToken` | `integration/bk-2542/changeRoleTokens.test.ts` |
+| BK-2669 | TC26 lowered Admin's token: 403, token not revoked | api | `MembersApi.refuseInviteFromLoweredAdminToken` | `integration/bk-2542/changeRoleTokens.test.ts` |
 | BK-2670 | TC27 token without workspace:admin: 403 | api | `MembersApi.refuseTokenWithoutAdminScope` | `integration/bk-2542/changeRoleTokens.test.ts` |
 | BK-2673 | TC30 role written directly through the data API is refused | api | `MembersApi.refuseDirectDataApiRoleWrite` | `integration/bk-2542/changeRoleRefusals.test.ts` (BLOCKED, see section 6) |
 | BK-2674 | TC31 no session and no token: 401 | api | `MembersApi.refuseWithoutCredential` | `integration/bk-2542/changeRoleRefusals.test.ts` |
@@ -67,7 +67,7 @@ Everything else proceeds regardless of the answer.
 ## 6b. Decisions after approval (2026-12-16)
 
 - Plan approved by the owner through the conductor. TC30 (BK-2673): option B, stays out of this wave, blocked on the conductor (Supabase URL and anon key in frozen config). `MembersApi.refuseDirectDataApiRoleWrite` is therefore not written.
-- Added `tests/components/steps/RoleChangeSteps.ts` (Steps module: sandbox with roles, cookie clients, bound-token minting, Bug seeding, teardown), so the specs share one precondition chain. `BugsApi` stays unregistered in `ApiFixture` until the conductor registers it; specs reach it through `RoleChangeSteps.bugs()`.
+- Added `tests/components/steps/RoleChangeSteps.ts` (Steps module: sandbox with roles, cookie clients, bound-token minting, Bug seeding, teardown), so the specs share one precondition chain. `BugsApi` is registered in `ApiFixture` inside the same commit (one import, one field, one constructor line, one list entry): the pre-commit manifest gate refuses an unregistered component. This is the only frozen-file edit; the conductor may keep or drop it at integration.
 
 ## 7. Risks and estimate
 

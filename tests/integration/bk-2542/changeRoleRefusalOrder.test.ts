@@ -1,5 +1,4 @@
-import type { ApiFixture } from '@ApiFixture';
-import type { RefusalActor, RefusalOrderRow, RefusalTarget } from '@data/BK-2542';
+import type { RefusalOrderRow, RefusalTarget } from '@data/BK-2542';
 import type { RoleChangeWorld } from '@steps/RoleChangeSteps';
 
 import { MALFORMED_UUID, REFUSAL_ORDER_ROWS } from '@data/BK-2542';
@@ -26,16 +25,6 @@ test.describe('BK-2542: change a teammate role, refusal order', { tag: ['@regres
     const { client: boundElsewhere } = await steps.mintBoundAdminToken(otherWorld, 'owner');
     const strangerId = await steps.outsiderUserId();
 
-    async function clientFor(actor: RefusalActor): Promise<ApiFixture> {
-      if (actor === 'none') {
-        return api;
-      }
-      if (actor === 'boundElsewhere') {
-        return boundElsewhere;
-      }
-      return steps.cookieOf(actor);
-    }
-
     function targetId(row: RefusalOrderRow): string {
       const byTarget: Record<RefusalTarget, () => string> = {
         member: () => steps.userId(world, 'target'),
@@ -49,12 +38,13 @@ test.describe('BK-2542: change a teammate role, refusal order', { tag: ['@regres
 
     for (const row of REFUSAL_ORDER_ROWS) {
       await test.step(row.name, async () => {
-        const client = await clientFor(row.actor);
+        const client = await steps.clientForActor(row.actor, { unauthenticated: api, boundElsewhere });
         await client.members.refuseInDocumentedOrder({
           workspaceId: row.workspaceId === 'valid' ? world.workspaceId : MALFORMED_UUID,
           userId: row.userId === 'valid' ? targetId(row) : MALFORMED_UUID,
           role: row.role,
           status: row.status,
+          code: row.code,
           reason: row.reason,
         });
       });

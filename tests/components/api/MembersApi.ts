@@ -238,10 +238,11 @@ export class MembersApi extends ApiBase {
 
   @atc('BK-2675')
   async refuseInDocumentedOrder(
-    args: RoleChangeToArgs & { status: number, reason?: string },
+    args: RoleChangeToArgs & { status: number, code: string, reason?: string },
   ): Promise<[APIResponse, RefusalBody]> {
     const [response, body] = await this.sendRoleChange(args);
     expect(response.status()).toBe(args.status);
+    expect(body.error.code).toBe(args.code);
     if (args.reason !== undefined) {
       expect(body.error.details?.reason).toBe(args.reason);
     }

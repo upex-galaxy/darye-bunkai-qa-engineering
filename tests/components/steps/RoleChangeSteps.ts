@@ -1,5 +1,6 @@
 import type { BugsApi } from '@api/BugsApi';
 import type { ApiFixture } from '@ApiFixture';
+import type { RefusalActor } from '@data/BK-2542';
 import type { AsRole, InvitableRole } from '@steps/SeedSteps';
 import type { TestContextOptions } from '@TestContext';
 
@@ -53,7 +54,10 @@ export class RoleChangeSteps extends TestContext {
   async emailOf(role: Role): Promise<string> {
     const client = await this.asRole(role);
     const [, me] = await client.auth.getMe();
-    return me.user.email ?? '';
+    if (!me.user.email) {
+      throw new Error(`Role "${role}" has no email on /me.`);
+    }
+    return me.user.email;
   }
 
   async outsiderUserId(): Promise<string> {
@@ -110,22 +114,44 @@ export class RoleChangeSteps extends TestContext {
     return owner.bugs;
   }
 
+  async clientForActor(actor: RefusalActor, args: { unauthenticated: ApiFixture, boundElsewhere: ApiFixture }): Promise<ApiFixture> {
+    if (actor === 'none') {
+      return args.unauthenticated;
+    }
+    if (actor === 'boundElsewhere') {
+      return args.boundElsewhere;
+    }
+    return this.cookieOf(actor);
+  }
+
+  async countUnassignedBugEntries(workspaceId: string): Promise<number> {
+    const owner = await this.cookieOf('owner');
+    let count = 0;
+    let cursor: string | undefined;
+    do {
+      const [, page] = await owner.activity.listActivity({ workspace_id: workspaceId, kind: 'bugs', limit: 50, cursor });
+      count += page.items.filter(item => item.action === 'bug.unassigned').length;
+      cursor = page.next_cursor ?? undefined;
+    } while (cursor);
+    return count;
+  }
+
   async teardown(): Promise<void> {
     for (const minted of this.mintedTokens) {
       try {
         const cookie = await this.cookieOf(minted.role);
         await cookie.tokens.revokeToken(minted.tokenId);
       }
-      catch {
-        continue;
+      catch (error) {
+        console.warn(`Teardown: token ${minted.tokenId} was not revoked: ${String(error)}`);
       }
     }
     for (const workspaceId of this.workspaceIds) {
       try {
         await this.seed.removeSandbox(workspaceId);
       }
-      catch {
-        continue;
+      catch (error) {
+        console.warn(`Teardown: workspace ${workspaceId} was not removed: ${String(error)}`);
       }
     }
   }

@@ -20,6 +20,7 @@ test.describe('BK-2542: change a teammate role, tokens', { tag: ['@regression'] 
   test('BK-2669: should refuse a lowered Admin\'s token on an admin route with 403 and keep the token unrevoked, given Priya was lowered to Member', async () => {
     await steps.setRole(world, { target: 'target', role: 'admin' });
     const { client, tokenId } = await steps.mintBoundAdminToken(world, 'target');
+    await client.members.listInvites(world.workspaceId);
     await steps.setRole(world, { target: 'target', role: 'member' });
 
     await client.members.refuseInviteFromLoweredAdminToken({

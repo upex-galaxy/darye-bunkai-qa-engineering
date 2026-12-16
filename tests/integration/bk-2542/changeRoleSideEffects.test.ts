@@ -1,6 +1,6 @@
 import type { RoleChangeWorld } from '@steps/RoleChangeSteps';
 
-import { BUGS_BEYOND_ONE_PAGE } from '@data/BK-2542';
+import { BUGS_BEYOND_ONE_PAGE, MANY_BUGS_TIMEOUT_MS } from '@data/BK-2542';
 import { DataFactory } from '@DataFactory';
 import { RoleChangeSteps } from '@steps/RoleChangeSteps';
 import { SeedSteps } from '@steps/SeedSteps';
@@ -56,7 +56,7 @@ test.describe('BK-2542: change a teammate role, side effects', { tag: ['@regress
   });
 
   test('BK-2678: should unassign and count all 51 Bugs, given Lucia holds more Bugs than one list page', async () => {
-    test.setTimeout(420_000);
+    test.setTimeout(MANY_BUGS_TIMEOUT_MS);
     const targetId = steps.userId(world, 'target');
     const bugIds = await steps.assignBugs(world, { count: BUGS_BEYOND_ONE_PAGE, assignee: 'target' });
 
@@ -72,18 +72,6 @@ test.describe('BK-2542: change a teammate role, side effects', { tag: ['@regress
     expect(touched).toHaveLength(BUGS_BEYOND_ONE_PAGE);
     expect(touched.filter(bug => bug.assignee_user_id === targetId)).toHaveLength(0);
 
-    const owner = await steps.cookieOf('owner');
-    const unassignedEntries: string[] = [];
-    let cursor: string | undefined;
-    do {
-      const [, page] = await owner.activity.listActivity({ workspace_id: world.workspaceId, kind: 'bugs', limit: 50, cursor });
-      for (const item of page.items) {
-        if (item.action === 'bug.unassigned') {
-          unassignedEntries.push(item.id);
-        }
-      }
-      cursor = page.next_cursor ?? undefined;
-    } while (cursor);
-    expect(unassignedEntries).toHaveLength(BUGS_BEYOND_ONE_PAGE);
+    expect(await steps.countUnassignedBugEntries(world.workspaceId)).toBe(BUGS_BEYOND_ONE_PAGE);
   });
 });

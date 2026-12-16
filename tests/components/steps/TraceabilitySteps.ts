@@ -129,15 +129,21 @@ export class TraceabilitySteps extends TestContext {
     const outsider = await this.asRole('outsider');
     const [, created] = await outsider.workspaces.createWorkspace(this.data.createWorkspace());
     const workspaceId = created.workspace.id;
-    const [, { project }] = await outsider.projects.createProject(workspaceId, {
-      name: `${this.data.runPrefix} ${OTHER_WORKSPACE.projectName}`,
-    });
-    const [, { module }] = await outsider.projects.createModule(project.id, { name: OTHER_WORKSPACE.moduleName });
-    const [, { user_story: story }] = await outsider.assets.createUserStory(module.id, {
-      title: OTHER_WORKSPACE.story.title,
-      external_id: OTHER_WORKSPACE.story.externalId,
-    });
-    return { workspaceId, projectId: project.id, storyId: story.id };
+    try {
+      const [, { project }] = await outsider.projects.createProject(workspaceId, {
+        name: `${this.data.runPrefix} ${OTHER_WORKSPACE.projectName}`,
+      });
+      const [, { module }] = await outsider.projects.createModule(project.id, { name: OTHER_WORKSPACE.moduleName });
+      const [, { user_story: story }] = await outsider.assets.createUserStory(module.id, {
+        title: OTHER_WORKSPACE.story.title,
+        external_id: OTHER_WORKSPACE.story.externalId,
+      });
+      return { workspaceId, projectId: project.id, storyId: story.id };
+    }
+    catch (error) {
+      await this.removeWorkspaceAs('outsider', workspaceId);
+      throw error;
+    }
   }
 
   async removeWorkspaceAs(role: 'owner' | 'outsider', workspaceId: string): Promise<void> {

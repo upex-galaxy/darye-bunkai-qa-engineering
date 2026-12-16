@@ -6,24 +6,28 @@ test.describe('BK-2487: traceability API', () => {
   test('BK-2763: should answer the same 404 for a Story of a workspace the user cannot read as for one that does not exist', async ({ asRole }) => {
     const steps = new TraceabilitySteps(asRole);
     const storefront = await steps.arrangeStorefront([]);
-    const foreign = await steps.seedOtherWorkspace();
     try {
-      const owner = await asRole('owner', { via: 'cookie' });
+      const foreign = await steps.seedOtherWorkspace();
+      try {
+        const owner = await asRole('owner', { via: 'cookie' });
 
-      await owner.projects.answersSameForForeignAndMissingStory({
-        projectId: storefront.projectId,
-        foreignStoryId: foreign.storyId,
-        missingStoryId: MISSING_STORY_ID,
-        forbiddenTerms: [
-          OTHER_WORKSPACE.projectName,
-          OTHER_WORKSPACE.story.externalId,
-          OTHER_WORKSPACE.story.title,
-          foreign.workspaceId,
-        ],
-      });
+        await owner.projects.answersSameForForeignAndMissingStory({
+          projectId: storefront.projectId,
+          foreignStoryId: foreign.storyId,
+          missingStoryId: MISSING_STORY_ID,
+          forbiddenTerms: [
+            OTHER_WORKSPACE.projectName,
+            OTHER_WORKSPACE.story.externalId,
+            OTHER_WORKSPACE.story.title,
+            foreign.workspaceId,
+          ],
+        });
+      }
+      finally {
+        await steps.removeWorkspaceAs('outsider', foreign.workspaceId);
+      }
     }
     finally {
-      await steps.removeWorkspaceAs('outsider', foreign.workspaceId);
       await steps.dispose(storefront.workspaceId);
     }
   });

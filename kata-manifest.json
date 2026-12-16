@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T18:12:34.202Z",
+  "generatedAt": "2026-12-16T18:33:47.127Z",
   "components": {
     "api": [
       {
@@ -149,27 +149,27 @@
           {
             "id": "BK-2737",
             "method": "opensChainFromRecoveryCycleRowLink",
-            "line": 238
+            "line": 265
           },
           {
             "id": "BK-2740",
             "method": "narrowsPickerFromTraceLinkAndResetsFromProjectNavigation",
-            "line": 256
+            "line": 283
           },
           {
             "id": "BK-2750",
             "method": "opensChainFromExplorerContextMenu",
-            "line": 286
+            "line": 313
           },
           {
             "id": "BK-2761",
             "method": "showsNotFoundForStoryOfAnotherProject",
-            "line": 305
+            "line": 335
           },
           {
             "id": "BK-2762",
             "method": "showsSameNotFoundForBadStoryValues",
-            "line": 318
+            "line": 348
           }
         ]
       },

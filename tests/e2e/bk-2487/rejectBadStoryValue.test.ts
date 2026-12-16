@@ -1,6 +1,6 @@
 import { FOREIGN_STORY, MISSING_STORY_ID, OTHER_WORKSPACE } from '@data/BK-2487';
 import { TraceabilitySteps } from '@steps/TraceabilitySteps';
-import { expect, test } from '@TestFixture';
+import { test } from '@TestFixture';
 
 test.describe('BK-2487: bad story values end in not found', () => {
   test('BK-2761: should show not found for a Story of another Project', async ({ asRole, uiAs }) => {
@@ -49,28 +49,24 @@ test.describe('BK-2487: bad story values end in not found', () => {
   test('BK-2763: should show the same not found page for a Story of a workspace the user cannot read as for one that does not exist', async ({ asRole, uiAs }) => {
     const steps = new TraceabilitySteps(asRole);
     const storefront = await steps.arrangeStorefront([]);
-    const foreign = await steps.seedOtherWorkspace();
     try {
-      const owner = await uiAs('owner');
-      await owner.traceability.activateWorkspace(storefront.workspaceId);
+      const foreign = await steps.seedOtherWorkspace();
+      try {
+        const owner = await uiAs('owner');
+        await owner.traceability.activateWorkspace(storefront.workspaceId);
 
-      const foreignText = await owner.traceability.readNotFoundText({
-        projectSlug: storefront.projectSlug,
-        storyValue: foreign.storyId,
-      });
-      const missingText = await owner.traceability.readNotFoundText({
-        projectSlug: storefront.projectSlug,
-        storyValue: MISSING_STORY_ID,
-      });
-
-      expect(foreignText).toBe(missingText);
-      for (const term of [OTHER_WORKSPACE.projectName, OTHER_WORKSPACE.story.externalId, OTHER_WORKSPACE.story.title]) {
-        expect(foreignText).not.toContain(term);
+        await owner.traceability.expectSameNotFoundForForeignAndMissingStory({
+          projectSlug: storefront.projectSlug,
+          foreignStoryId: foreign.storyId,
+          missingStoryId: MISSING_STORY_ID,
+          forbiddenTerms: [OTHER_WORKSPACE.projectName, OTHER_WORKSPACE.story.externalId, OTHER_WORKSPACE.story.title],
+        });
       }
-      await expect(owner.page.getByText(OTHER_WORKSPACE.story.title)).toHaveCount(0);
+      finally {
+        await steps.removeWorkspaceAs('outsider', foreign.workspaceId);
+      }
     }
     finally {
-      await steps.removeWorkspaceAs('outsider', foreign.workspaceId);
       await steps.dispose(storefront.workspaceId);
     }
   });

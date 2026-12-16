@@ -221,18 +221,45 @@ export class TraceabilityPage extends UiBase {
       });
     }, { lastId: args.last.id, lastTitle: STORIES[args.last.key].title });
 
-    await this.picker.selectOption({ label: args.first.label });
-    await this.picker.selectOption({ label: args.last.label });
+    try {
+      await this.picker.selectOption({ label: args.first.label });
+      await this.picker.selectOption({ label: args.last.label });
 
-    await expect(this.page.getByTestId('traceability-loading')).toBeVisible();
-    await expect(this.picker).toBeVisible();
-    await this.expectChainOf(args.last, args.last.key);
-    await expect(this.page).toHaveURL(url => url.searchParams.get('story') === args.last.id);
-    const mismatches = await this.page.evaluate(
-      () => (window as unknown as { __mismatches: string[] }).__mismatches,
-    );
-    expect(mismatches).toEqual([]);
-    await this.page.unroute(/\/traceability\?.*story=/);
+      await expect(this.page.getByTestId('traceability-loading')).toBeVisible();
+      await expect(this.picker).toBeVisible();
+      await expect(this.picker).toHaveValue(args.last.id);
+      await expect(this.storyHead).toHaveCount(0);
+      await this.expectChainOf(args.last, args.last.key);
+      await expect(this.page).toHaveURL(url => url.searchParams.get('story') === args.last.id);
+      const mismatches = await this.page.evaluate(
+        () => (window as unknown as { __mismatches: string[] }).__mismatches,
+      );
+      expect(mismatches).toEqual([]);
+    }
+    finally {
+      await this.page.unroute(/\/traceability\?.*story=/);
+    }
+  }
+
+  @step
+  async expectSameNotFoundForForeignAndMissingStory(
+    args: { projectSlug: string, foreignStoryId: string, missingStoryId: string, forbiddenTerms: string[] },
+  ): Promise<void> {
+    const foreign = await this.page.goto(this.traceabilityUrl(args.projectSlug, `story=${args.foreignStoryId}`));
+    await expect(this.notFound).toBeVisible();
+    const foreignText = await this.notFound.innerText();
+    const missing = await this.page.goto(this.traceabilityUrl(args.projectSlug, `story=${args.missingStoryId}`));
+    await expect(this.notFound).toBeVisible();
+    const missingText = await this.notFound.innerText();
+
+    expect(foreign).not.toBeNull();
+    expect(foreign?.status()).toBe(missing?.status());
+    expect(foreignText).toBe(missingText);
+    for (const term of args.forbiddenTerms) {
+      expect(foreignText).not.toContain(term);
+      await expect(this.page.locator('body')).not.toContainText(term);
+    }
+    await expect(this.chainView).toHaveCount(0);
   }
 
   @atc('BK-2737')
@@ -289,10 +316,13 @@ export class TraceabilityPage extends UiBase {
   ): Promise<void> {
     await this.page.goto(this.buildUrl(`/projects/${args.projectSlug}`));
     const row = this.page.getByTestId(`story-row-${args.story.id}`);
-    if (!(await row.isVisible())) {
-      await this.page.getByTestId(`module-toggle-${args.moduleId}`).click();
-    }
-    await expect(row).toBeVisible();
+    const toggle = this.page.getByTestId(`module-toggle-${args.moduleId}`);
+    await expect(async () => {
+      if ((await toggle.getAttribute('aria-expanded')) === 'false') {
+        await toggle.click();
+      }
+      await expect(row).toBeVisible({ timeout: 1000 });
+    }).toPass();
 
     await row.click({ button: 'right' });
     await this.page.getByTestId('ctx-view-evidence-chain').click();
@@ -311,7 +341,7 @@ export class TraceabilityPage extends UiBase {
     await expect(this.notFound).toBeVisible();
     await expect(this.chainView).toHaveCount(0);
     for (const text of args.hiddenTexts) {
-      await expect(this.page.getByText(text, { exact: true })).toHaveCount(0);
+      await expect(this.page.locator('body')).not.toContainText(text);
     }
   }
 
@@ -328,9 +358,9 @@ export class TraceabilityPage extends UiBase {
         await expect(this.chainView).toHaveCount(0);
       }
       else {
-        await expect(this.notFound).toHaveCount(0);
         await expect(this.noStorySelected).toContainText(NO_STORY_SELECTED.heading);
         await expect(this.picker).toBeVisible();
+        await expect(this.notFound).toHaveCount(0);
       }
       await expect(this.page.locator('body')).not.toContainText(/stack trace|TypeError|at \S+ \(/);
     }

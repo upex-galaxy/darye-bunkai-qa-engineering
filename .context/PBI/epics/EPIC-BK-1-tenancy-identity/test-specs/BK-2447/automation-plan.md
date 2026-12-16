@@ -196,3 +196,5 @@ Single tests:
 | C8 | TC16 row 25 runs its 50 Bearer probes concurrently and is marked `test.slow` | Run 4 hit the 60 s timeout after the revoke had passed |
 | C9 | Declined: the exact-body check `toEqual({ revoked_pats: n })` stays | AC-01/AC-02 and PO-4 pin the body to exactly `{"revoked_pats": n}`; an extra field is a contract change worth a red test |
 | C10 | Declined: BK-2619 title keeps the Jira Test summary verbatim (no "when" clause) | The test title mirrors the signed Test issue summary |
+| C12 | Review round 2: TC45 asserts the minted PAT is listed before using it, and its cleanup checks the session before reading and always disposes the contexts | A dead session in cleanup would otherwise mask the original failure |
+| C11 | Declined: no post-state list read in BK-2605 and BK-2610 to prove already-revoked rows keep `revoked_at` | Every session of the user is dead after the call, so the read needs one more sign-in per test: SO1 would reach 7 per run and two consecutive runs would exceed 10 per 15 min on that account. The same revoke path is proven to leave other rows untouched by BK-2602 (post-state read) and by BK-2604 once the aged PAT matures |

@@ -19,6 +19,7 @@ test.describe('BK-2447: the data API keeps a PAT owner from undoing or widening 
       const revoked = await steps.revokedPat(so3.api, 'tamper-r');
       const [, before] = await so3.api.tokens.listTokens();
       const activeBefore = before.tokens.find(token => token.id === activeId);
+      expect(activeBefore, 'the minted PAT is listed').toBeDefined();
       expect(activeBefore?.expires_at, 'the target PAT has an expiry to clear').not.toBeNull();
 
       await so3.api.auth.getMe();
@@ -58,11 +59,16 @@ test.describe('BK-2447: the data API keeps a PAT owner from undoing or widening 
       expect((await so3.api.tokens.tokenById(activeId))?.revoked_at).not.toBeNull();
     }
     finally {
-      const row = so3 !== undefined && active !== undefined ? await so3.api.tokens.tokenById(active.id) : undefined;
-      if (so3 !== undefined && row !== undefined && TokensApi.isActive(row)) {
-        await so3.api.tokens.revokeToken(row.id);
+      try {
+        const [me] = so3 === undefined ? [undefined] : await so3.api.auth.getMe();
+        const row = so3 !== undefined && active !== undefined && me?.status() === 200 ? await so3.api.tokens.tokenById(active.id) : undefined;
+        if (so3 !== undefined && row !== undefined && TokensApi.isActive(row)) {
+          await so3.api.tokens.revokeToken(row.id);
+        }
       }
-      await steps.dispose();
+      finally {
+        await steps.dispose();
+      }
     }
   });
 });

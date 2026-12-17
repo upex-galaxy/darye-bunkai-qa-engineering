@@ -201,25 +201,28 @@ board:
 # updater (bootstrapOnly), so each project keeps its own. Filled by git-flow-master, NOT by
 # `agents:setup`. These leaves are read directly (not {{VAR}} template vars) → skipped by vars:check.
 git_strategy:
-  strategy: solo-main # DEFAULT, not a decision — see meta.strategy_source. One of: solo-main | main-integration | enterprise | trunk-based | gitflow | github-flow | gitlab-flow | sdet
+  strategy: sdet
   description: >
-    TODO: describe this project's branching strategy in prose — which branches are
-    long-lived, how work reaches the release branch, and any operational note the AI
-    needs before it runs a git command. Filled by the git-flow-master Strategy Setup
-    questionnaire, or by hand.
+    This project uses the `sdet` (SDET Gitflow) flow. `main` holds confirmed, regression-ready
+    tests. Each suite runs on an ephemeral integration trunk `test/<module>-suite` cut from `main`;
+    tickets chain through the trunk with `--no-ff` merges and one final reviewed PR promotes the
+    suite to `main`. The remote `origin` is a public repository that was empty when this was chosen,
+    so the first push of `main` is a seeding push under `confirm`. Runbook:
+    .agents/skills/git-flow-master/references/sdet-integration-trunk.md
   branches:
     production: main # release / default branch
     integration: null # long-lived integration branch name (e.g. staging), or null
-    ephemeral_pattern: null # on-demand trunk pattern (e.g. "test/<module>-suite" for sdet), or null
+    ephemeral_pattern: 'test/<module>-suite'
   protected: [main] # branches that are never force-pushed and never rewritten (AGENTS.md Critical Rule #6). Add the integration branch here too when the strategy has one.
   decisions: # captured by the Strategy Setup questionnaire (Q1/Q2/Q3)
     promote_method: n/a # ff-only | merge-commit | squash | n/a
-    feature_merge: n/a # merge-commit | squash | rebase-merge | n/a
+    feature_merge: merge-commit
     hotfix_policy: n/a # branch-off-prod-backmerge | via-integration | none | n/a
   policy: # how strictly protected branches are guarded (set by Strategy Setup Q4; defaults are safe)
-    direct_push_to_protected: confirm # forbidden | confirm | allowed. Ships `confirm` because meta.strategy_source is `inherited`: until Strategy Setup runs, nobody has authorized a direct push here.
+    direct_push_to_protected: confirm
+    merge_mode: manual
     admin_bypass: false # true only when the push credential is on the host ruleset's bypass list. While false, a "Bypassed rule violations" line from the remote is a real finding, not noise.
-    require_pr_reviews: 1 # required approving reviews on a protected branch. Reconcile against the host with `bun run git:policy verify`.
+    require_pr_reviews: 0
     # Host divergences that are ACCEPTED, not drift. Each `field` names a `git:policy verify`
     # finding verbatim (`<branch>.<policy_field>`); verify moves matching findings from DRIFT
     # to ACCEPTED (exit 0) and warns when an entry no longer matches anything (stale entry).
@@ -231,13 +234,13 @@ git_strategy:
     naming_without_key: '{prefix}/{kebab-slug}'
   meta:
     setup_version: 1
-    created: null # YYYY-MM-DD stamped by Strategy Setup
+    created: '2026-12-16'
     policy_verified: null # YYYY-MM-DD of the last `bun run git:policy verify`. null = never reconciled against the host
     policy_source: declared # verified | accepted | declared. `verified` = host matches the yaml exactly; `accepted` = every divergence is formally listed in policy.accepted_divergences (stamped by `git:policy verify --stamp`); `declared` = never reconciled, or an unaccepted drift is open.
     # Did anyone actually CHOOSE this strategy, or is it just the shipped default?
     # `strategy:` above is never null, so its value alone cannot answer that. Strategy
     # Setup flips this to `chosen` when the questionnaire actually runs.
-    strategy_source: inherited # inherited | chosen
+    strategy_source: chosen
 
 # Defaults for multi-session orchestration (supervised worker fleets via Orca —
 # see the user-level agent-orchestration skill). Read by that skill; read directly, NOT
@@ -301,7 +304,7 @@ orchestration:
 # ignored. Empty by default. Read directly by the updater (not a {{VAR}} source): the
 # nested list is skipped by vars:check like git_strategy and qa.qa_epics.
 updater:
-  protected_paths: [scripts/lint-skills.ts] # e.g. [scripts/lint-vars.ts, .agents/skills/acli/SKILL.md]
+  protected_paths: [scripts/lint-skills.ts, .env.example, scripts/api-login.test.ts] # e.g. [scripts/lint-vars.ts, .agents/skills/acli/SKILL.md]
   # Upstream deny rules this project does NOT want appended to `.claude/settings.json`.
   # `bun sync` appends every upstream `permissions.deny` entry the project lacks (after a
   # backup; nothing removed or reordered); an entry listed here, by its exact text, is left

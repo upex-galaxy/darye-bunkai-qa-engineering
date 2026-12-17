@@ -1,4 +1,4 @@
-import { MASK, maskSecrets } from '@utils/allure';
+import { MASK, maskSecrets, maskSecretText } from '@utils/allure';
 
 import { describe, expect, it } from 'bun:test';
 
@@ -25,6 +25,27 @@ describe('maskSecrets', () => {
     const masked = maskSecrets({ items: [{ Client_Secret: 's', API_KEY: 'k', name: 'n' }] });
 
     expect(masked.items).toEqual([{ Client_Secret: MASK, API_KEY: MASK, name: 'n' }]);
+  });
+
+  it('masks token-shaped values under any key and inside plain strings', () => {
+    const jwt = 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.c2lnbmF0dXJl';
+    const masked = maskSecrets({
+      note: 'sent bk_pat_AbCdEfGhIjKl.MnOpQrStUv123 as the credential',
+      header: 'Bearer abc.def-ghi',
+      session: jwt,
+      list: ['sb_secret_abc123', 'plain'],
+    });
+
+    expect(masked.note).toBe(`sent ${MASK} as the credential`);
+    expect(masked.header).toBe(MASK);
+    expect(masked.session).toBe(MASK);
+    expect(masked.list).toEqual([MASK, 'plain']);
+  });
+
+  it('masks a bare token string the way the ATC step title and the failure text use it', () => {
+    expect(maskSecretText('bk_pat_0abc.DEF456')).toBe(MASK);
+    expect(maskSecretText('expected 401 but got bk_pat_0abc.DEF456 in the body')).toBe(`expected 401 but got ${MASK} in the body`);
+    expect(maskSecretText('no secret here')).toBe('no secret here');
   });
 
   it('leaves the input untouched and passes primitives through', () => {

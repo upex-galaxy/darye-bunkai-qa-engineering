@@ -69,6 +69,13 @@ Everything else proceeds regardless of the answer.
 - Plan approved by the owner through the conductor. TC30 (BK-2673): option B, stays out of this wave, blocked on the conductor (Supabase URL and anon key in frozen config). `MembersApi.refuseDirectDataApiRoleWrite` is therefore not written.
 - Added `tests/components/steps/RoleChangeSteps.ts` (Steps module: sandbox with roles, cookie clients, bound-token minting, Bug seeding, teardown), so the specs share one precondition chain. `BugsApi` is registered in `ApiFixture` inside the same commit (one import, one field, one constructor line, one list entry): the pre-commit manifest gate refuses an unregistered component. This is the only frozen-file edit; the conductor may keep or drop it at integration.
 
+## 6c. TC30 unblocked (2026-12-16, branch `test/BK-2542-tc30`)
+
+- The blocker of section 6 is gone without a frozen-file edit: `SupabaseApi` (written for BK-2447) discovers the public Supabase URL and anon key at runtime from the staging JS bundle. TC30 is automated on that basis.
+- Component: the ATC lives in `SupabaseApi.refuseDirectDataApiRoleWrite`, not in `MembersApi` as section 2 named it. A component does not depend on another component (`kata-architecture.md`), and `SupabaseApi` owns every data-API call. Its private writer now takes the table name (default `access_tokens`, so BK-2639 is unchanged), and a `listMembershipRoles` helper reads `workspace_members` through the same session.
+- Cast: Mateo = `admin` (the actor), Lucia = `target` (Member in the sandbox), so the teammate whose role the write targets is never an acting role account. The teammate write asks for `admin`, the self write for `owner`. Both writes are filtered by the sandbox `workspace_id`. A write counts as refused on 403 (PostgREST permission denied, migration 0118 revokes UPDATE) or on a 2xx that touches no row; any other status fails the ATC.
+- Deviation 5.1 does not apply here: "roles unchanged in the database" is read from `workspace_members` through the data API itself (the select policy lets the Admin read the workspace's rows), before and after the writes; the before-read also proves the session JWT is accepted, so a refusal cannot come from a dead token. The Owner is checked through `GET /workspaces/{id}`.
+
 ## 7. Risks and estimate
 
 | Risk | Handling |

@@ -2,6 +2,7 @@ import { appendFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 
 import { test } from '@playwright/test';
+import { maskSecretText } from '@utils/allure';
 import { config } from '@variables';
 import * as allure from 'allure-js-commons';
 
@@ -95,7 +96,7 @@ export function atc(testId: string, options: AtcOptions = {}) {
         return returnValue;
       }
       catch (error: unknown) {
-        result.error = error instanceof Error ? error.message : String(error);
+        result.error = maskSecretText(error instanceof Error ? error.message : String(error));
         result.duration = Date.now() - startTime;
 
         // A runtime test.skip() throws to stop the test: NOT RUN (ADR-0020), not a failure, so it must propagate.
@@ -169,9 +170,10 @@ function formatValue(value: unknown, key?: string): string {
   }
 
   if (typeof value === 'string') {
-    return value.length > MAX_STRING_LEN
-      ? `"${value.slice(0, MAX_STRING_LEN)}..."`
-      : `"${value}"`;
+    const text = maskSecretText(value);
+    return text.length > MAX_STRING_LEN
+      ? `"${text.slice(0, MAX_STRING_LEN)}..."`
+      : `"${text}"`;
   }
 
   if (typeof value === 'number' || typeof value === 'boolean') {

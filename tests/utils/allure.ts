@@ -23,7 +23,16 @@ const SECRET_KEY = /password|secret|token|authorization|cookie|api[-_]?key/i;
 
 export const MASK = '***';
 
+const SECRET_VALUE = /bk_pat_[\w.-]+|eyJ[\w-]{10,}\.[\w-]{10,}(?:\.[\w-]*)?|Bearer\s+[\w.~+/-]+=*|sb_secret_[\w-]+/g;
+
+export function maskSecretText(text: string): string {
+  return text.replace(SECRET_VALUE, MASK);
+}
+
 export function maskSecrets<T>(data: T): T {
+  if (typeof data === 'string') {
+    return maskSecretText(data) as T;
+  }
   if (Array.isArray(data)) {
     return data.map(item => maskSecrets(item)) as T;
   }

@@ -30,6 +30,17 @@ export interface DataApiAttempt {
 
 export type DataApiResult = [APIResponse, unknown, DataApiAttempt];
 
+export interface MembershipRow {
+  user_id: string
+  role: string
+}
+
+export interface DirectRoleWriteArgs {
+  workspaceId: string
+  teammateUserId: string
+  ownUserId: string
+}
+
 export const REFUSED_REFRESH_CODES = ['refresh_token_not_found', 'refresh_token_already_used', 'session_not_found'];
 
 const STAMP_TOLERANCE_MS = 5 * 60_000;
@@ -149,8 +160,35 @@ export class SupabaseApi extends ApiBase {
     return results;
   }
 
-  private async sendDataApiWrite(attempt: DataApiAttempt): Promise<[APIResponse, unknown]> {
-    const endpoint = '/rest/v1/access_tokens';
+  @step
+  async listMembershipRoles(workspaceId: string): Promise<[APIResponse, MembershipRow[]]> {
+    const [response, body] = await this.apiGET<MembershipRow[]>('/rest/v1/workspace_members', {
+      params: { workspace_id: `eq.${workspaceId}`, select: 'user_id,role' },
+    });
+    expect(response.status(), 'the session can read the memberships of its own workspace').toBe(200);
+    return [response, body];
+  }
+
+  @atc('BK-2673')
+  async refuseDirectDataApiRoleWrite(args: DirectRoleWriteArgs): Promise<DataApiResult[]> {
+    const membership = (userId: string) => ({ workspace_id: `eq.${args.workspaceId}`, user_id: `eq.${userId}` });
+    const attempts: DataApiAttempt[] = [
+      { label: 'raise a teammate to admin', method: 'PATCH', params: membership(args.teammateUserId), body: { role: 'admin' } },
+      { label: 'raise own role to owner', method: 'PATCH', params: membership(args.ownUserId), body: { role: 'owner' } },
+    ];
+    const results: DataApiResult[] = [];
+    for (const attempt of attempts) {
+      const [response, body] = await this.sendDataApiWrite(attempt, 'workspace_members');
+      const rowsReturned = Array.isArray(body) ? body.length : -1;
+      const refused = response.status() === 403 || (response.ok() && rowsReturned === 0);
+      expect(refused, `${attempt.label}: status ${response.status()}, rows ${rowsReturned}`).toBe(true);
+      results.push([response, body, attempt]);
+    }
+    return results;
+  }
+
+  private async sendDataApiWrite(attempt: DataApiAttempt, table = 'access_tokens'): Promise<[APIResponse, unknown]> {
+    const endpoint = `/rest/v1/${table}`;
     const options = { params: attempt.params, headers: { Prefer: 'return=representation' } };
     if (attempt.method === 'POST') {
       const [response, body] = await this.apiPOST<unknown>(endpoint, attempt.body ?? {}, options);

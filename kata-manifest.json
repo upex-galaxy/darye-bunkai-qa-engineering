@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-16T18:36:11.334Z",
+  "generatedAt": "2026-12-17T01:35:59.369Z",
   "components": {
     "api": [
       {
@@ -222,12 +222,17 @@
           {
             "id": "BK-2601",
             "method": "refuseRefreshAfterDefaultSignOut",
-            "line": 129
+            "line": 140
           },
           {
             "id": "BK-2639",
             "method": "refuseOwnerTokenTampering",
-            "line": 139
+            "line": 150
+          },
+          {
+            "id": "BK-2673",
+            "method": "refuseDirectDataApiRoleWrite",
+            "line": 172
           }
         ]
       },
@@ -601,7 +606,7 @@
   ],
   "summary": {
     "totalComponents": 17,
-    "totalATCs": 77,
+    "totalATCs": 78,
     "apiComponents": 11,
     "uiComponents": 6,
     "stepsModules": 6

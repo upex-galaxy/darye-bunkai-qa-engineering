@@ -227,7 +227,13 @@ git_strategy:
     # finding verbatim (`<branch>.<policy_field>`); verify moves matching findings from DRIFT
     # to ACCEPTED (exit 0) and warns when an entry no longer matches anything (stale entry).
     # `apply` preserves the host's side for accepted fields instead of deriving its own rule.
-    accepted_divergences: []
+    accepted_divergences:
+      - field: main.direct_push_to_protected
+        reason: seeding push of the empty public origin; the ProtectPublic ruleset is applied right after it
+      - field: repo.allowed_merge_methods
+        reason: set by git:policy apply right after the seeding push
+      - field: repo.pull_request_target
+        reason: the Actions policy is created by git:policy apply right after the seeding push
   branch_prefixes:
     precedence: [feat, fix, refactor, test, docs, chore]
     naming_with_key: '{prefix}/{ISSUE-KEY}-{kebab-slug}'

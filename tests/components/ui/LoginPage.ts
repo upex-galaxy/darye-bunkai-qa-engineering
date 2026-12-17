@@ -26,7 +26,7 @@ export class LoginPage extends UiBase {
     await this.page.goto(this.buildUrl('/login'));
   }
 
-  @atc('BK-TBD-SIGNIN-UI-SUCCESS')
+  @atc('BK-3360')
   async loginSuccessfully(credentials: LoginCredentials): Promise<void> {
     await this.fillAndSubmitLoginForm(credentials);
 
@@ -34,7 +34,7 @@ export class LoginPage extends UiBase {
     await expect(this.page.getByTestId('account-menu-trigger')).toBeVisible();
   }
 
-  @atc('BK-TBD-SIGNIN-UI-INVALID')
+  @atc('BK-3361')
   async loginWithInvalidCredentials(credentials: LoginCredentials): Promise<void> {
     await this.fillAndSubmitLoginForm(credentials);
 

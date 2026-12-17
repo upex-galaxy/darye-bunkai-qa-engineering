@@ -65,7 +65,7 @@ export class AuthApi extends ApiBase {
     return [response, body];
   }
 
-  @atc('BK-TBD-SIGNIN-API-SUCCESS')
+  @atc('BK-3358')
   async signInSuccessfully(
     credentials: LoginPayload,
   ): Promise<[APIResponse, SigninResponse, SigninPayload]> {
@@ -90,7 +90,7 @@ export class AuthApi extends ApiBase {
     return [response, body, sentPayload];
   }
 
-  @atc('BK-TBD-SIGNIN-API-INVALID')
+  @atc('BK-3359')
   async signInWithInvalidCredentials(
     credentials: LoginPayload,
   ): Promise<[APIResponse, ApiErrorResponse, LoginPayload]> {

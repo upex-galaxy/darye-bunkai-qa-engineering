@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T01:35:59.369Z",
+  "generatedAt": "2026-12-17T01:50:03.664Z",
   "components": {
     "api": [
       {
@@ -102,14 +102,14 @@
             "line": 200
           },
           {
-            "id": "BK-TBD-SIGNIN-API-INVALID",
-            "method": "signInWithInvalidCredentials",
-            "line": 93
-          },
-          {
-            "id": "BK-TBD-SIGNIN-API-SUCCESS",
+            "id": "BK-3358",
             "method": "signInSuccessfully",
             "line": 68
+          },
+          {
+            "id": "BK-3359",
+            "method": "signInWithInvalidCredentials",
+            "line": 93
           }
         ]
       },
@@ -351,14 +351,14 @@
         "relativePath": "tests/components/ui/LoginPage.ts",
         "atcs": [
           {
-            "id": "BK-TBD-SIGNIN-UI-INVALID",
-            "method": "loginWithInvalidCredentials",
-            "line": 37
-          },
-          {
-            "id": "BK-TBD-SIGNIN-UI-SUCCESS",
+            "id": "BK-3360",
             "method": "loginSuccessfully",
             "line": 29
+          },
+          {
+            "id": "BK-3361",
+            "method": "loginWithInvalidCredentials",
+            "line": 37
           }
         ]
       },

@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "84e3d5e9-d09d-4338-8e92-4d1f82a6787e",
+    "atcs": [
+      {
+        "id": "80eb909a-cb72-4787-8596-14ee4eca710a",
+        "steps": [
+          {
+            "id": "5c168098-f9e0-4d8f-97d2-716ce668398e",
+            "note": null,
+            "status": "failed",
+            "content": "compressing the transmitter won't do anything, we need to bypass the auxiliary THX application!",
+            "expected": "We need to copy the bluetooth JBOD capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "562f602a-09de-43c3-848a-048524530348",
+            "executed_at": "2026-12-18T05:45:59.369967+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5d0b0dee-1128-4502-9cf7-01851cbfe8f2",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      },
+      {
+        "id": "33154d54-2929-4779-83b1-d13e4e9fe78b",
+        "steps": [
+          {
+            "id": "52fd2724-0c2a-4fe9-8c67-cd5c7cae6a97",
+            "note": null,
+            "status": "failed",
+            "content": "I'll input the optical XSS sensor, that should feed the SAS alarm!",
+            "expected": "We need to override the wireless VGA system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "74e3617a-c7e3-4000-94f9-e1a42b7951be",
+            "executed_at": "2026-12-18T05:45:59.565758+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c733aafa-e027-4792-98d8-0ed7e542e4bd",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Archived probe in euros"
+      },
+      {
+        "id": "34aeb707-1d6d-4561-8665-f37855e7793f",
+        "steps": [
+          {
+            "id": "b2b0a404-55ee-4b2e-81b0-70ac6e94dcc3",
+            "note": null,
+            "status": "pending",
+            "content": "I'll connect the multi-byte TCP sensor, that should program the IP program!",
+            "expected": "Use the neural CSS port, then you can synthesize the solid state microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5728726b-f8a7-4608-a30f-6422a1382d05",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "715f1348-253b-4afa-88f4-00b2beea0c9a",
+        "status": "pending",
+        "position": 3,
+        "atc_title": "Archived-only probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "eb9b1873-54e0-420a-98e8-296bfd4ffd25",
+    "version": 1,
+    "atc_count": 3,
+    "module_id": "057cdfa5-4dce-4b44-862f-f998f72be2f3",
+    "created_at": "2026-12-18T05:45:59.152546+00:00",
+    "project_id": "d4b60864-fc22-4e25-b8ec-0e8751e1b91f",
+    "started_at": "2026-12-18T05:45:59.152546+00:00",
+    "step_count": 3,
+    "test_title": "qa-w4-mxskaf42zthk We need to back up the multi-byte XML firewall!",
+    "updated_at": "2026-12-18T05:45:59.152546+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a4b73345-b311-4860-b5f2-971b983ee922",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "0afe39c1-f5c8-4b3b-aa05-b7674f5ca403",
+    "environment_name": "qa-w4-mxskaf42zthk-env-ysus",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

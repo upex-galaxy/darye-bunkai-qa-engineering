@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "62a99903-25b6-4939-a88e-5f2538400676",
+    "slug": "rollup-lab/atc-48892671",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "62715fc6-26d0-4850-9ff8-25dab5253263",
+        "content": "You can't input the matrix without indexing the multi-byte PCI capacitor!",
+        "expected": "If we hack the application, we can get to the IB bus through the 1080p SCSI alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:45:42.533932+00:00",
+    "project_id": "4c697a16-1f97-4684-a878-dacf8cc42cb7",
+    "updated_at": "2026-12-18T05:45:42.533932+00:00",
+    "archived_at": null,
+    "user_story_id": "09308128-f82a-4629-8386-13d38ccdc760",
+    "acceptance_criterion_ids": [
+      "6e61d9f9-ea7f-4653-8b7a-6a6e136ded22"
+    ]
+  }
+}

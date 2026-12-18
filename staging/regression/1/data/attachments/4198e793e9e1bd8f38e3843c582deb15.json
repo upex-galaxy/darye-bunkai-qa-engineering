@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "a19e5240-4331-4f88-b198-c349927fc0f5",
+    "atcs": [
+      {
+        "id": "5e2b9cb2-a021-4487-90a8-7b1820cb5e4e",
+        "steps": [
+          {
+            "id": "a5f729bc-865f-4d9b-9feb-0ec1c928a92f",
+            "note": null,
+            "status": "pending",
+            "content": "You can't hack the monitor without hacking the auxiliary HEX circuit!",
+            "expected": "You can't transmit the bus without overriding the cross-platform XML bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "715907a8-b1d7-40e7-b94c-e34a8270ea06",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "86b3127b-23cd-4408-a0bb-a5b9dc3f5ae5",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxsk8jw4pa20 We need to parse the virtual RAM monitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "f4fa352c-7db1-4c72-aa52-8df9d8c02dc3",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "d69a7313-93a7-424c-862d-6448fed738b3",
+    "created_at": "2026-12-18T05:41:37.584014+00:00",
+    "project_id": "5e7e5c01-04d1-474a-9a98-22331ff4ecbc",
+    "started_at": "2026-12-18T05:41:37.584014+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsk8jw4pa20 hacking the port won't do anything, we need to back up the bluetooth USB bus!",
+    "updated_at": "2026-12-18T05:41:37.584014+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxsk8jw4pa20-module-5nv8",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "b2ba2f75-2c33-4809-afe8-fea479ae3589",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5d7000e0-5289-4462-8377-8c2d0b7b9b81",
+    "environment_name": "qa-w4-mxsk8jw4pa20-env-yhmb",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

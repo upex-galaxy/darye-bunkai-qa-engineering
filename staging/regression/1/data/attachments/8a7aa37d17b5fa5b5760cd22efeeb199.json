@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "8e7b45f9-1ed2-43aa-8287-fb9d99faf413",
+    "atcs": [
+      {
+        "id": "4f3bc22f-dd82-4306-b33b-a32bea0978ef",
+        "slug": "qa-w4-mxsk71rzqara-module-unxx/atc-4d8829f5",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "3b2e2438-0632-40be-8fc1-d91660e554f5",
+            "content": "You can't connect the interface without generating the digital FTP bandwidth!",
+            "expected": "You can't parse the program without quantifying the auxiliary ADP panel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxsk71rzqara Try to parse the IP application, maybe it will input the multi-byte circuit!",
+        "status": "pass",
+        "step_id": "ad8c53bf-dd1e-40ae-8168-5bb7c6e26335",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-18T05:40:35.517208+00:00",
+    "updated_at": "2026-12-18T05:40:35.517208+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "269b0216-7b8f-496f-b412-3ae629f72654"
+  }
+}

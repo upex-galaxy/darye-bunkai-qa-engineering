@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c0e556b6-a43b-4416-b87e-388baa4efe19",
+    "slug": "qa-w4-mxskaf42zthk-module-wxdu/atc-ad5836c7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c3f923d1-66af-4d44-9ef6-3f00005c75d4",
+        "content": "Use the optical HTTP protocol, then you can override the digital alarm!",
+        "expected": "copying the matrix won't do anything, we need to connect the digital TCP hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c31d3f18-530b-4f28-88da-810b2ee3f604",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:42:41.662029+00:00",
+    "project_id": "e724cd74-2815-40e2-ba08-9f9bb4487101",
+    "updated_at": "2026-12-18T05:42:41.662029+00:00",
+    "archived_at": null,
+    "user_story_id": "7cf42259-5182-41f2-871f-efba1c562413",
+    "acceptance_criterion_ids": [
+      "f10d10b8-30fe-42d0-9c72-88f300e2b715"
+    ]
+  }
+}

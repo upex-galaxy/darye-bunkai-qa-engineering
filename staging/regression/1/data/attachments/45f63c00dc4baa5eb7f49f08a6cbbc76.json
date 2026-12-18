@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to hack the VGA interface, maybe it will connect the online feed!",
+      "expected": "I'll connect the multi-byte AGP bandwidth, that should interface the SSD driver!"
+    }
+  ],
+  "module_id": "5be091eb-8b95-46fc-99e0-53dbf80c2de0",
+  "user_story_id": "05a298fe-80a3-4c6e-abfc-025c0bebe6c7",
+  "acceptance_criterion_ids": [
+    "fc2ec4d8-cf21-4d14-84be-85fc58f67cb6"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4f3bc22f-dd82-4306-b33b-a32bea0978ef",
+    "slug": "qa-w4-mxsk71rzqara-module-unxx/atc-4d8829f5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3b2e2438-0632-40be-8fc1-d91660e554f5",
+        "content": "You can't connect the interface without generating the digital FTP bandwidth!",
+        "expected": "You can't parse the program without quantifying the auxiliary ADP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk71rzqara Try to parse the IP application, maybe it will input the multi-byte circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e4692fc9-a6d8-4aa1-a5a7-14339257ccf9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:40:34.326035+00:00",
+    "project_id": "894647f8-dd81-41a2-9e79-b3c819586427",
+    "updated_at": "2026-12-18T05:40:34.326035+00:00",
+    "archived_at": null,
+    "user_story_id": "61ef851c-3c6c-4cac-be00-629ef47c15cc",
+    "acceptance_criterion_ids": [
+      "39df59ea-7d5d-48c2-becd-b214fba09f77"
+    ]
+  }
+}

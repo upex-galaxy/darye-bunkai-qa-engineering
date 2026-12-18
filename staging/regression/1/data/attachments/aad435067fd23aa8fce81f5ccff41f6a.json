@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "f3fad21f-328a-43a2-9ba2-40dde60fa9f8",
+    "atcs": [
+      {
+        "id": "65c056c0-0549-436b-b094-897c34bc7fc2",
+        "steps": [
+          {
+            "id": "6864c6fe-bb97-4370-8def-540ad097879e",
+            "note": null,
+            "status": "pending",
+            "content": "You can't navigate the sensor without copying the multi-byte IP feed!",
+            "expected": "I'll hack the back-end SMS feed, that should port the DNS bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a149b212-c3bf-4f3a-93da-66738651dec6",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "28c37d59-0d09-41cf-9894-44ba9455f358",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "96a0fb4a-1a50-4028-92dc-ee32175b6aa6",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "c31d3f18-530b-4f28-88da-810b2ee3f604",
+    "created_at": "2026-12-18T05:42:45.48998+00:00",
+    "project_id": "e724cd74-2815-40e2-ba08-9f9bb4487101",
+    "started_at": "2026-12-18T05:42:45.48998+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk You can't connect the program without overriding the bluetooth TCP matrix!",
+    "updated_at": "2026-12-18T05:42:45.48998+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-wxdu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5b16f6b7-7224-4305-8f0a-eb84ccdca83f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a7fa59ca-b3d2-4a02-ad92-22f6b0bc89d7",
+    "environment_name": "qa-w4-mxskaf42zthk-env-fmdd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

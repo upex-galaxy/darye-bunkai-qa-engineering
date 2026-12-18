@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "3a972058-92a1-4341-9bd6-3a60d7ba1d19",
+    "atcs": [
+      {
+        "id": "7438ca14-b1fe-4e41-884b-b82352939d9d",
+        "steps": [
+          {
+            "id": "15d94db4-2404-4a9f-92f8-d8f9a71c7480",
+            "note": null,
+            "status": "failed",
+            "content": "connecting the bandwidth won't do anything, we need to parse the optical IP pixel!",
+            "expected": "Use the virtual COM transmitter, then you can transmit the primary sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5d94f2eb-6e15-4918-b7c7-01ffd4331d54",
+            "executed_at": "2026-12-18T05:43:20.884449+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9faaef57-8299-4944-89fe-438b7532f96d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "be17b0a7-99ed-4ca2-9f82-1471825d7a33",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "0d86d26e-5e9f-49a3-a4a4-1da5bf554f4f",
+    "created_at": "2026-12-18T05:43:20.667319+00:00",
+    "project_id": "e34ec077-6b3a-4a27-9b7d-cd9b66966cd6",
+    "started_at": "2026-12-18T05:43:20.667319+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk programming the interface won't do anything, we need to back up the cross-platform RSS protocol!",
+    "updated_at": "2026-12-18T05:43:20.667319+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-r5vs",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "9c72e215-b2ac-4f45-9770-28e47a4d2ebf",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "853028bc-0e40-4d9c-8007-c66e4dcb2ac8",
+    "environment_name": "qa-w4-mxskaf42zthk-env-nv2v",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

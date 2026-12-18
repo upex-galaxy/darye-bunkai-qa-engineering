@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bef9d7e4-5e43-4333-83c0-90ed3e215644",
+    "slug": "checkout/atc-c7669dfc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "027b0132-cb34-41bf-880e-7aa1dd1043b1",
+        "content": "The EXE interface is down, connect the neural application so we can quantify the CSS microchip!",
+        "expected": "You can't parse the port without navigating the haptic VGA protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk I'll compress the 1080p ADP card, that should sensor the AGP system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fc078eb1-84a5-4bca-a4b6-020da0c0719d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:07.382077+00:00",
+    "project_id": "3b628d91-138b-4ad0-ba78-67af659002a8",
+    "updated_at": "2026-12-18T05:46:07.382077+00:00",
+    "archived_at": null,
+    "user_story_id": "62fb57fe-50dd-41bb-b185-105a7c7b141e",
+    "acceptance_criterion_ids": [
+      "6e81b679-95ca-474c-a90b-0136ec520fb0"
+    ]
+  }
+}

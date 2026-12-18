@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "46138254-e56e-4d36-8f20-72b0b8c6038c",
+    "slug": "qa-w4-mxskaf42zthk-module-ti7y/atc-ae984cc3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "32df2d6d-01cb-426e-a97f-86337959c5b8",
+        "content": "You can't reboot the port without transmitting the multi-byte VGA feed!",
+        "expected": "You can't bypass the transmitter without generating the mobile OCR microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "27cdf82b-9e72-431b-914f-5f21a7e90a20",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:45:32.751708+00:00",
+    "project_id": "2a0b38b0-8d9f-49e2-9edc-04a76415413e",
+    "updated_at": "2026-12-18T05:45:32.751708+00:00",
+    "archived_at": null,
+    "user_story_id": "25a394de-fce3-4672-a9e0-0d954bff4775",
+    "acceptance_criterion_ids": [
+      "f902d9d7-17c1-4852-b00d-20f4bc1d752c"
+    ]
+  }
+}

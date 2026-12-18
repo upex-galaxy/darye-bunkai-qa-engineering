@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "8c7a5f38-4480-4050-b062-a4937f014875",
+    "steps": [
+      {
+        "atc_id": "86b3127b-23cd-4408-a0bb-a5b9dc3f5ae5",
+        "position": 1
+      }
+    ],
+    "title": "Checkout declined card",
+    "created_at": "2026-12-18T05:41:38.373055+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "b2ba2f75-2c33-4809-afe8-fea479ae3589"
+  }
+}

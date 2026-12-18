@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b9890825-76e1-4d59-a5f7-efd5be2768e4",
+    "slug": "checkout/atc-9f5d80c4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b2e6d172-1f6f-4461-8858-fdc250d88c33",
+        "content": "Use the cross-platform JSON system, then you can override the virtual panel!",
+        "expected": "We need to index the redundant PNG application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk Try to quantify the XSS driver, maybe it will calculate the optical circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2a4233b5-e0d2-49cd-8867-589076d54530",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:47:05.336193+00:00",
+    "project_id": "1eb8bc95-72e5-4a79-8c72-4f33ab65f266",
+    "updated_at": "2026-12-18T05:47:05.336193+00:00",
+    "archived_at": null,
+    "user_story_id": "8522b3f4-9ef5-4f9d-925b-0c558bcf3eb8",
+    "acceptance_criterion_ids": [
+      "cf65e920-2218-4bfc-abd2-2578da71360f"
+    ]
+  }
+}

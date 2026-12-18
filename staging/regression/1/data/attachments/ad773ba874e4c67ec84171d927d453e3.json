@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "cce97d21-f1ef-45be-a8b1-2b6e8598dc8b",
+    "atcs": [
+      {
+        "id": "6cda7ff5-99da-44dd-af28-25253b278f51",
+        "steps": [
+          {
+            "id": "a8c8c8fb-0ef5-4479-8d6e-3c999f0303f1",
+            "note": null,
+            "status": "pending",
+            "content": "We need to parse the optical DRAM card!",
+            "expected": "Try to quantify the CLI sensor, maybe it will program the redundant capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "8467a2aa-3af2-4baa-8575-4f5fb45d97b4",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "dc7f9040-743a-45ac-887c-690373924014",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxskaf42zthk The RSS application is down, parse the online transmitter so we can reboot the XSS driver!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "41d13a26-8d19-467e-8fc3-1c2e71e74b33",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "be6f9aec-acf6-4f24-8085-5eebdf962f2a",
+    "created_at": "2026-12-18T05:46:21.210702+00:00",
+    "project_id": "cb6504cb-2db4-4789-8b9c-7efb05359b23",
+    "started_at": "2026-12-18T05:46:21.210702+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk Weekly digests test",
+    "updated_at": "2026-12-18T05:46:21.210702+00:00",
+    "finished_at": null,
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3502caf5-cf10-41b3-9f6d-d35c997cda24",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "28a3a840-3250-4c0f-b06a-17cf45d9ceae",
+    "environment_name": "qa-w4-mxskaf42zthk-env-g0jh",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

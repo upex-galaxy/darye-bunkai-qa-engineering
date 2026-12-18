@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "56e7dbd3-3e18-4ace-a93f-1dec29a853b7",
+    "slug": "qa-w4-mxsil251ecvp-module-p3qf/atc-eadd0491",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "52a735ec-434f-474c-b396-0f613db3f314",
+        "content": "You can't input the program without backing up the solid state CLI matrix!",
+        "expected": "Try to quantify the XML interface, maybe it will compress the solid state feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c144f17e-87cb-4091-bcb5-173d7d7de50a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T04:56:23.484661+00:00",
+    "project_id": "e74bfdf1-7ae5-428e-8b20-75e004891a59",
+    "updated_at": "2026-12-18T04:56:23.484661+00:00",
+    "archived_at": null,
+    "user_story_id": "85621585-852c-416b-bb58-132ec5c28f83",
+    "acceptance_criterion_ids": [
+      "7b8a22f3-e0dc-4e7f-a9e2-d3bc62a2fdd2"
+    ]
+  }
+}

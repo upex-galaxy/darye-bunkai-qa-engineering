@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "d0fb5270-c5e7-4284-a2e4-16e651a72178",
+    "atcs": [
+      {
+        "id": "610ced1e-d127-4b09-a2cd-09ef87731253",
+        "steps": [
+          {
+            "id": "a337230b-c51e-4111-85d2-a8ba5bd6fd35",
+            "note": null,
+            "status": "pending",
+            "content": "Use the optical HTTP protocol, then you can override the digital alarm!",
+            "expected": "copying the matrix won't do anything, we need to connect the digital TCP hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c3f923d1-66af-4d44-9ef6-3f00005c75d4",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c0e556b6-a43b-4416-b87e-388baa4efe19",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b2657618-7dbc-4f6a-9c5a-b483d885e82e",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "c31d3f18-530b-4f28-88da-810b2ee3f604",
+    "created_at": "2026-12-18T05:42:46.149973+00:00",
+    "project_id": "e724cd74-2815-40e2-ba08-9f9bb4487101",
+    "started_at": "2026-12-18T05:42:46.149973+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk Use the multi-byte GB sensor, then you can transmit the neural microchip!",
+    "updated_at": "2026-12-18T05:42:46.149973+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-wxdu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5b16f6b7-7224-4305-8f0a-eb84ccdca83f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a7fa59ca-b3d2-4a02-ad92-22f6b0bc89d7",
+    "environment_name": "qa-w4-mxskaf42zthk-env-fmdd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

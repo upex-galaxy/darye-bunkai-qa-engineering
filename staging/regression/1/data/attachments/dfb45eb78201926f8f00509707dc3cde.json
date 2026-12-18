@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4dcbe891-a8ae-4004-9cfc-657f96df5f4e",
+    "slug": "qa-w4-mxskaf42zthk-module-h6bw/atc-527465ad",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1fdf2100-e0e1-4903-977e-16f91f51c31f",
+        "content": "transmitting the pixel won't do anything, we need to program the bluetooth IB matrix!",
+        "expected": "We need to input the wireless HTTP bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "61abf05a-4d0e-4a0c-8e8a-a1907601a394",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:42:51.463475+00:00",
+    "project_id": "3d365dc8-a17b-49e3-b354-7ec6aece5ca6",
+    "updated_at": "2026-12-18T05:42:51.463475+00:00",
+    "archived_at": null,
+    "user_story_id": "86efe31a-a034-48b0-b94e-65bea6582593",
+    "acceptance_criterion_ids": [
+      "5ee9884f-0e14-463f-b332-851967ba7487"
+    ]
+  }
+}

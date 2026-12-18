@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "526172d2-720f-4dcd-b26d-87b47aa63b5e",
+    "slug": "search/atc-093f2efe",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "50b0cd66-c267-40e1-a079-3da147a93352",
+        "content": "Try to bypass the HDD application, maybe it will hack the neural sensor!",
+        "expected": "The HTTP firewall is down, back up the online port so we can index the JSON interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk If we override the system, we can get to the RSS feed through the online USB system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f9ab203c-9c19-479f-8464-4978deadff9b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:09.921787+00:00",
+    "project_id": "3b628d91-138b-4ad0-ba78-67af659002a8",
+    "updated_at": "2026-12-18T05:46:09.921787+00:00",
+    "archived_at": null,
+    "user_story_id": "d68b286e-aa57-432a-a310-f38e36e72d89",
+    "acceptance_criterion_ids": [
+      "e8d81c20-cb4d-419c-936a-84dccc8012f5"
+    ]
+  }
+}

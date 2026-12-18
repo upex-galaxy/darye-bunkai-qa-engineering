@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f0b4ac1f-9efa-43cc-828c-6828505f5f90",
+    "slug": "qa-w4-mxskaf42zthk-module-gzwz/atc-6c53decc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2019183f-cc7f-4e41-8cea-b67cbfeb0d14",
+        "content": "Try to hack the VGA interface, maybe it will connect the online feed!",
+        "expected": "I'll connect the multi-byte AGP bandwidth, that should interface the SSD driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5be091eb-8b95-46fc-99e0-53dbf80c2de0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:44:04.538765+00:00",
+    "project_id": "f869255f-234d-413b-875a-4938f6178515",
+    "updated_at": "2026-12-18T05:44:04.538765+00:00",
+    "archived_at": null,
+    "user_story_id": "05a298fe-80a3-4c6e-abfc-025c0bebe6c7",
+    "acceptance_criterion_ids": [
+      "fc2ec4d8-cf21-4d14-84be-85fc58f67cb6"
+    ]
+  }
+}

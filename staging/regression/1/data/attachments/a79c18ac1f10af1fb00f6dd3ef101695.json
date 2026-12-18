@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll program the virtual DNS application, that should monitor the SMS hard drive!",
+      "expected": "We need to hack the mobile AGP firewall!"
+    }
+  ],
+  "module_id": "ae75763a-3c09-4294-a6bc-7f5ff782b2ce",
+  "user_story_id": "43ad3018-97e0-4143-b69c-902bddcb89e7",
+  "acceptance_criterion_ids": [
+    "858f61c2-8295-4786-b5ba-91dbf47547c3"
+  ]
+}

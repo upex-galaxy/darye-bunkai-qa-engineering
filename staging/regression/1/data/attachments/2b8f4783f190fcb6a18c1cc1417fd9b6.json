@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxsk8jw4pa20 We need to parse the virtual RAM monitor!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't hack the monitor without hacking the auxiliary HEX circuit!",
+      "expected": "You can't transmit the bus without overriding the cross-platform XML bandwidth!"
+    }
+  ],
+  "module_id": "d69a7313-93a7-424c-862d-6448fed738b3",
+  "user_story_id": "445e704b-f43d-4f5c-8a62-3c28b0fa79a0",
+  "acceptance_criterion_ids": [
+    "63830fb4-ca5b-4417-b806-d16f69f6be97"
+  ]
+}

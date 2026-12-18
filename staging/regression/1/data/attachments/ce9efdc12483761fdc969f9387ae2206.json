@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a6a6d5db-ab45-4c4c-89b5-f29b6d278359",
+    "slug": "checkout/atc-bef1a0d0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8141dd09-93f0-4e1c-948b-eb1c9e167482",
+        "content": "synthesizing the array won't do anything, we need to index the auxiliary RSS matrix!",
+        "expected": "Use the back-end HDD firewall, then you can navigate the cross-platform array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk I'll parse the virtual DRAM transmitter, that should interface the VGA driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "05d996d2-8316-464b-a71f-8cbe61fc54c9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:18.941476+00:00",
+    "project_id": "cb6504cb-2db4-4789-8b9c-7efb05359b23",
+    "updated_at": "2026-12-18T05:46:18.941476+00:00",
+    "archived_at": null,
+    "user_story_id": "b407a438-a939-458b-80b5-0ada18c471f4",
+    "acceptance_criterion_ids": [
+      "fd315691-1660-4ec9-a1e0-74dcd4e7a4bf"
+    ]
+  }
+}

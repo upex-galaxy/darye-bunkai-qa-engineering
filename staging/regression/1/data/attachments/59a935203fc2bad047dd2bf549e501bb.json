@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll reboot the bluetooth VGA hard drive, that should microchip the GB microchip!",
+      "expected": "Try to index the SDD system, maybe it will reboot the bluetooth card!"
+    }
+  ],
+  "module_id": "58aeeb65-2d62-46f6-bcf5-c51d19ae656d",
+  "user_story_id": "ac7e2e47-d354-4516-bc50-5b7508fa0cea",
+  "acceptance_criterion_ids": [
+    "b1f43e90-78c0-44b0-b657-f0e621f99ace"
+  ]
+}

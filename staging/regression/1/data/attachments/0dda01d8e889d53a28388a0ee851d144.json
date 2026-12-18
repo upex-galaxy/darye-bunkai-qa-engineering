@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9e8ba5b1-71d3-4f78-9b67-7090e60054fb",
+    "slug": "rollup-lab/atc-fe7a4152",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0330eca7-dff9-4e8c-99bc-494c1d895cfb",
+        "content": "Use the 1080p PNG microchip, then you can override the optical matrix!",
+        "expected": "If we connect the matrix, we can get to the AGP alarm through the virtual JBOD hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:45:45.499559+00:00",
+    "project_id": "4c697a16-1f97-4684-a878-dacf8cc42cb7",
+    "updated_at": "2026-12-18T05:45:45.499559+00:00",
+    "archived_at": null,
+    "user_story_id": "3535b530-8b51-4d56-a791-4f5268a8c2ab",
+    "acceptance_criterion_ids": [
+      "77a64808-8c1d-4976-be4f-d4c080bcdee9"
+    ]
+  }
+}

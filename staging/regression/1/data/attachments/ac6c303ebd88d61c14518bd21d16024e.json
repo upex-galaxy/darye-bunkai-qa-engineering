@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "a1368fe9-930a-45d9-aad4-6b1f8c56e953",
+    "atcs": [
+      {
+        "id": "18554284-d6e7-44a0-a967-170a24962779",
+        "steps": [
+          {
+            "id": "e92b0e6b-423c-4b92-b63c-3bdb2e636ba2",
+            "note": null,
+            "status": "passed",
+            "content": "indexing the driver won't do anything, we need to compress the redundant USB transmitter!",
+            "expected": "Use the wireless RSS panel, then you can generate the mobile sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "6212dc5d-75b6-4e0b-8f03-2d802119ade3",
+            "executed_at": "2026-12-18T05:41:52.47921+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ea405f34-5c34-44cc-b2c9-db1bfc61d61b",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxsk8jw4pa20 You can't back up the bandwidth without synthesizing the virtual GB driver!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "38313d27-dc0e-4fd3-a037-6df572530f1c",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "bf791ba0-d523-442b-82c9-5811aa009724",
+    "created_at": "2026-12-18T05:41:52.208184+00:00",
+    "project_id": "3ddde934-26f3-4b21-8635-a020975382f7",
+    "started_at": "2026-12-18T05:41:52.208184+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsk8jw4pa20 You can't override the application without bypassing the cross-platform EXE interface!",
+    "updated_at": "2026-12-18T05:41:52.675574+00:00",
+    "finished_at": "2026-12-18T05:41:52.675574+00:00",
+    "module_name": "qa-w4-mxsk8jw4pa20-module-xvvc",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "06f21009-625b-4dc1-9eba-17bfcc2e4ae9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "76aef717-dab9-416a-80e9-12095020ee2b",
+    "environment_name": "qa-w4-mxsk8jw4pa20-env-mtkt",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

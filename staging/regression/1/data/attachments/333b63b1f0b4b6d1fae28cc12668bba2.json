@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "id": "f615ff76-d9c2-464a-9fba-6ec7711c4684",
+      "title": "qa-w4-mxsil251ecvp bug 1",
+      "module": {
+        "id": "65b2e520-fa6d-4e0a-8638-c01636e6c3d4",
+        "name": "qa-w4-mxsil251ecvp-module-rnry",
+        "path": "qa-w4-mxsil251ecvp-module-rnry"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-18T04:57:27.143186+00:00",
+      "project_id": "d0cd1664-7f3d-4195-a699-7078514cb7a5",
+      "project_name": "qa-w4-mxsil251ecvp-project-nmav",
+      "project_slug": "qa-w4-mxsil251ecvp-project-nmav",
+      "workspace_id": "05234300-224c-4729-9cc7-4920d7a17e59",
+      "assignee_user_id": null,
+      "assignee": null
+    }
+  ],
+  "aggregates": {
+    "by_status": {
+      "open": 51,
+      "closed": 0,
+      "resolved": 0,
+      "in_progress": 0
+    },
+    "by_severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 51,
+      "P4": 0
+    }
+  },
+  "next_cursor": null,
+  "workspace_bug_count": 51
+}

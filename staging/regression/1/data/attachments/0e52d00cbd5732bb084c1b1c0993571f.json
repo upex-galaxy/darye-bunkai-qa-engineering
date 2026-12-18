@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "0dab551f-5cf5-4cf1-9f5e-ec760a48fda2",
+    "atcs": [
+      {
+        "id": "32bac4e1-7807-4c38-8566-b6e9e57fb90c",
+        "slug": "qa-w4-mxsk8jw4pa20-module-pnf3/atc-e1f429e4",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "408a57d6-d61f-458f-92b9-3f06c673cd7a",
+            "content": "Use the haptic RAM circuit, then you can navigate the primary circuit!",
+            "expected": "You can't back up the card without copying the open-source SMS circuit!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxsk8jw4pa20 I'll bypass the auxiliary XSS monitor, that should alarm the JBOD interface!",
+        "status": "pass",
+        "step_id": "f06babea-944b-48dc-8a0f-83058d7cfdd7",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-18T05:41:25.713593+00:00",
+    "updated_at": "2026-12-18T05:41:25.713593+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "fa77d192-2d88-4923-9a95-95fc9e1eb317"
+  }
+}

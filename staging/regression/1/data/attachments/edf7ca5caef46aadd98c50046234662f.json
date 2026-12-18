@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The THX program is down, index the 1080p sensor so we can calculate the RAM alarm!",
+      "expected": "Try to synthesize the SQL circuit, maybe it will quantify the solid state pixel!"
+    }
+  ],
+  "module_id": "b92491e4-ad7c-44df-b775-39d495c77229",
+  "user_story_id": "61708b52-2c8a-444c-9262-7b076e1fae8b",
+  "acceptance_criterion_ids": [
+    "bcb8ae35-43fc-4b85-b0e1-3383daa7e37f"
+  ]
+}

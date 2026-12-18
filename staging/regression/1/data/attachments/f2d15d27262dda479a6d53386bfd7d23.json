@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "611b9a1c-5cee-4ded-b309-12dc0feee421",
+    "steps": [
+      {
+        "atc_id": "c2128e35-21d9-4d6e-b742-fff30d23eba3",
+        "position": 1
+      },
+      {
+        "atc_id": "be4fb754-70a9-44a6-8371-e238989dbdee",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-mxsil251ecvp Cart totals test",
+    "created_at": "2026-12-18T04:56:32.653581+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "2a69e0f0-3083-4d37-a5dc-63530918599e"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "280b19f1-7a1f-4801-b359-72c092f1e522",
+    "atcs": [
+      {
+        "id": "758e2cd3-18da-4f1e-9041-f8acfc9f4a5d",
+        "steps": [
+          {
+            "id": "c1a32200-76ab-4fa0-8ebd-3e22918e8a35",
+            "note": null,
+            "status": "pending",
+            "content": "Use the virtual AI capacitor, then you can override the digital transmitter!",
+            "expected": "The ADP feed is down, hack the cross-platform card so we can connect the HTTP firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b30eaca3-aa6c-4cba-915f-6cf754af25f0",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2fed9219-cfcc-4131-a155-215b56943d4e",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ccd33bd0-d883-4b13-aa88-a86e388d8285",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "61abf05a-4d0e-4a0c-8e8a-a1907601a394",
+    "created_at": "2026-12-18T05:42:55.652092+00:00",
+    "project_id": "3d365dc8-a17b-49e3-b354-7ec6aece5ca6",
+    "started_at": "2026-12-18T05:42:55.652092+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk The HEX panel is down, synthesize the multi-byte panel so we can transmit the HEX bus!",
+    "updated_at": "2026-12-18T05:42:55.652092+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-h6bw",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "31feef9b-a5f9-4a4c-b41a-e9a091fb4206",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "4e14852a-ab90-48ac-a7d5-ecfe28907113",
+    "environment_name": "qa-w4-mxskaf42zthk-env-uk8m",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

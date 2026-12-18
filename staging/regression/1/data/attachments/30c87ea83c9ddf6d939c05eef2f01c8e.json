@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "e861a329-f15e-465b-8a16-fccd9d575332",
+    "atcs": [
+      {
+        "id": "1c339680-95d4-4596-bf0c-b149874cc244",
+        "steps": [
+          {
+            "id": "96b5df1f-d7a7-4bfe-9d10-13775f63028e",
+            "note": null,
+            "status": "pending",
+            "content": "You can't connect the interface without generating the digital FTP bandwidth!",
+            "expected": "You can't parse the program without quantifying the auxiliary ADP panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "3b2e2438-0632-40be-8fc1-d91660e554f5",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "4f3bc22f-dd82-4306-b33b-a32bea0978ef",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxsk71rzqara Try to parse the IP application, maybe it will input the multi-byte circuit!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "26bb54c2-fe82-4708-ae09-6d14e14ebafd",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e4692fc9-a6d8-4aa1-a5a7-14339257ccf9",
+    "created_at": "2026-12-18T05:40:34.84776+00:00",
+    "project_id": "894647f8-dd81-41a2-9e79-b3c819586427",
+    "started_at": "2026-12-18T05:40:34.84776+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsk71rzqara You can't bypass the system without backing up the bluetooth SDD interface!",
+    "updated_at": "2026-12-18T05:40:34.84776+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxsk71rzqara-module-unxx",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "269b0216-7b8f-496f-b412-3ae629f72654",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e9dc3cff-1f96-4ba8-934e-9c8f680fbab3",
+    "environment_name": "qa-w4-mxsk71rzqara-env-2sz8",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

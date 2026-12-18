@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "a67bb58c-77c8-4341-a90f-a731095f5334",
+    "atcs": [
+      {
+        "id": "fd16d38d-511d-43ae-9e0a-962394a9dddc",
+        "slug": "qa-w4-mxsk8jw4pa20-module-6sie/atc-ac252cf3",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "add69959-2d3d-4d6c-b2bc-209abf3551ab",
+            "content": "I'll quantify the optical DRAM feed, that should driver the IP sensor!",
+            "expected": "The DNS program is down, back up the cross-platform interface so we can hack the API transmitter!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxsk8jw4pa20 Use the redundant AGP feed, then you can compress the solid state feed!",
+        "status": "pass",
+        "step_id": "fe106b4b-cd75-4073-996e-b94953ff2409",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-18T05:41:15.65099+00:00",
+    "updated_at": "2026-12-18T05:41:15.65099+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "947cbcef-7241-4b21-a387-d0cf9aed5399"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "0b62a4d9-0068-4563-9c03-a48d6e6a2cdc",
+    "atcs": [
+      {
+        "id": "32ad09ee-9440-4d9b-add6-7b00525139cc",
+        "steps": [
+          {
+            "id": "4a9bb84e-230d-499a-a57c-385e4ddb5f7d",
+            "note": null,
+            "status": "passed",
+            "content": "We need to synthesize the wireless COM card!",
+            "expected": "We need to calculate the neural HEX hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "87be8d03-8a27-4503-b8f0-07c178d85e17",
+            "executed_at": "2026-12-18T05:40:04.366171+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7bbf3b5b-1504-42ce-b0e7-35b2e5ba72d9",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxsk71rzqara I'll override the bluetooth COM panel, that should system the EXE microchip!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "236792d5-563a-492a-884a-e33fd42b2b22",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "319da9b8-01a4-4259-a9fb-b5690085fd1a",
+    "created_at": "2026-12-18T05:40:04.114904+00:00",
+    "project_id": "40d1af86-f220-4481-a255-71364fc60049",
+    "started_at": "2026-12-18T05:40:04.114904+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsk71rzqara You can't reboot the alarm without copying the auxiliary CSS bandwidth!",
+    "updated_at": "2026-12-18T05:40:04.531599+00:00",
+    "finished_at": "2026-12-18T05:40:04.531599+00:00",
+    "module_name": "qa-w4-mxsk71rzqara-module-ovub",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "1bc06fbd-a641-468d-8b23-9d3c466f7ffd",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "23ed519f-a603-4424-a811-ac4672a74f54",
+    "environment_name": "qa-w4-mxsk71rzqara-env-vsot",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

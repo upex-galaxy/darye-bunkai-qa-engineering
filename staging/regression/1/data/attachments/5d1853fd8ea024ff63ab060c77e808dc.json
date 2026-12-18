@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to quantify the PNG capacitor, maybe it will generate the mobile monitor!",
+      "expected": "We need to bypass the primary TCP application!"
+    }
+  ],
+  "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+  "user_story_id": "a499a152-bedf-414f-8cdc-c941b17126d4",
+  "acceptance_criterion_ids": [
+    "0407007d-5dbc-40a8-b6dd-bf5e4b63929f"
+  ]
+}

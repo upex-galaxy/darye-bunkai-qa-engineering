@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't input the matrix without indexing the multi-byte PCI capacitor!",
+      "expected": "If we hack the application, we can get to the IB bus through the 1080p SCSI alarm!"
+    }
+  ],
+  "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+  "user_story_id": "09308128-f82a-4629-8386-13d38ccdc760",
+  "acceptance_criterion_ids": [
+    "6e61d9f9-ea7f-4653-8b7a-6a6e136ded22"
+  ]
+}

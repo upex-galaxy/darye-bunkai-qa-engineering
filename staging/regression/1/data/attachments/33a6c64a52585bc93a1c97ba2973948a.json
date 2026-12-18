@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to generate the digital XML driver!",
+      "expected": "Use the auxiliary ADP interface, then you can transmit the haptic driver!"
+    }
+  ],
+  "module_id": "d41271fa-c765-4c92-ad58-f4f65ad5dfb9",
+  "user_story_id": "77ecc1af-9b88-43a3-ac1b-1fd9b933bc4c",
+  "acceptance_criterion_ids": [
+    "93fb9f07-ef99-4105-9bb8-b3678aa1d72c"
+  ]
+}

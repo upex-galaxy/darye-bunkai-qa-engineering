@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8fa75d06-d04f-4866-b457-59891b7062ad",
+    "slug": "checkout/atc-5a0bc9e8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4891f9d2-c3bf-42a1-a900-2a4b4ee1bc1d",
+        "content": "Use the bluetooth PNG matrix, then you can copy the cross-platform feed!",
+        "expected": "We need to transmit the wireless UDP microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk The ASCII microchip is down, synthesize the mobile feed so we can generate the UDP matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9419f7e8-9b63-4818-8975-1e1ddf7226aa",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:38.326139+00:00",
+    "project_id": "05b34b00-076d-43fd-9e09-54fc1b1f3c56",
+    "updated_at": "2026-12-18T05:46:38.326139+00:00",
+    "archived_at": null,
+    "user_story_id": "a67b0713-5f5f-4267-9d90-25a26c6355fd",
+    "acceptance_criterion_ids": [
+      "809966e0-73a9-4232-9155-a018aa5fa7dd"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "aabaca81-3447-4d01-b683-c471fa45d984",
+    "atcs": [
+      {
+        "id": "7f3d0621-e66d-45f9-aa19-d845a1274a6d",
+        "steps": [
+          {
+            "id": "22c75fb1-d55f-4eb8-92aa-c0308b83c076",
+            "note": null,
+            "status": "passed",
+            "content": "I'll copy the redundant AGP monitor, that should port the AI pixel!",
+            "expected": "Try to navigate the CLI port, maybe it will quantify the back-end alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "465ec850-cef2-4100-8810-a248ff4572d5",
+            "executed_at": "2026-12-18T05:43:12.689601+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "77e849d4-f146-43ee-bb52-b25c11f33486",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "b701d601-b482-4af8-9ff4-4101dd941979",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "23f7ae7b-aaa2-4460-9074-37b18df8fa09",
+    "created_at": "2026-12-18T05:43:12.472508+00:00",
+    "project_id": "42ac89d8-c1b0-4c60-b316-1e31d903c101",
+    "started_at": "2026-12-18T05:43:12.472508+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk If we connect the sensor, we can get to the SAS application through the 1080p AGP pixel!",
+    "updated_at": "2026-12-18T05:43:12.838166+00:00",
+    "finished_at": "2026-12-18T05:43:12.838166+00:00",
+    "module_name": "qa-w4-mxskaf42zthk-module-styd",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "766f10d6-097b-477c-8ffd-0830de0d2105",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "58bfbf8c-904c-4619-8039-917243c043d0",
+    "environment_name": "qa-w4-mxskaf42zthk-env-xaq7",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

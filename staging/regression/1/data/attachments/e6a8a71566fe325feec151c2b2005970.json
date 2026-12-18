@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "10de6b05-956e-4748-af7b-c234d303f551",
+    "atcs": [
+      {
+        "id": "384d7d2e-5e7c-4885-ae5c-fa87865465ea",
+        "steps": [
+          {
+            "id": "3b4ee0af-159b-404c-8d87-4cdbb602200b",
+            "note": null,
+            "status": "pending",
+            "content": "The THX program is down, index the 1080p sensor so we can calculate the RAM alarm!",
+            "expected": "Try to synthesize the SQL circuit, maybe it will quantify the solid state pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9522fb25-f658-4974-8cfd-023bdfa4559c",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "53e7db0c-32ff-47f1-9af4-3008c454ac76",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6ffe23ad-c1d2-4521-b5f9-fe9f638f70b2",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "b92491e4-ad7c-44df-b775-39d495c77229",
+    "created_at": "2026-12-18T05:45:58.369588+00:00",
+    "project_id": "d4b60864-fc22-4e25-b8ec-0e8751e1b91f",
+    "started_at": "2026-12-18T05:45:58.369588+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk You can't transmit the port without copying the back-end SQL pixel!",
+    "updated_at": "2026-12-18T05:45:58.369588+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a4b73345-b311-4860-b5f2-971b983ee922",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "0afe39c1-f5c8-4b3b-aa05-b7674f5ca403",
+    "environment_name": "qa-w4-mxskaf42zthk-env-ysus",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

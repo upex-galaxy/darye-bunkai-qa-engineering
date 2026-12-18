@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "d46f6f9f-fa17-45bb-a8af-ec0a14fb4ffb",
+    "atcs": [
+      {
+        "id": "264cb6a1-5756-4f23-a73c-9da58702ee0b",
+        "steps": [
+          {
+            "id": "5b2fd2d1-b676-45a9-aac1-143ad2da670f",
+            "note": null,
+            "status": "pending",
+            "content": "The UTF8 protocol is down, calculate the wireless feed so we can connect the CSS port!",
+            "expected": "If we generate the microchip, we can get to the GB hard drive through the optical DRAM card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "71bbd2b1-87a0-493c-bf9a-a3eb8610578b",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2bc6193a-8d3f-46cf-b719-a33aae6e6322",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "9bfbe206-86f8-435a-846a-4d81636356e6",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "41ebe481-fc2f-4c8f-b0a0-75f933dbcb8c",
+    "created_at": "2026-12-18T05:43:06.01667+00:00",
+    "project_id": "ff874598-076a-4e40-9676-a899664db5f2",
+    "started_at": "2026-12-18T05:43:06.01667+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk copying the feed won't do anything, we need to bypass the auxiliary UTF8 sensor!",
+    "updated_at": "2026-12-18T05:43:06.01667+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-2l9r",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "155c2271-87ea-4498-b17c-8a1eb386ed00",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "55273253-ec65-4a3f-b7ea-f45623da7252",
+    "environment_name": "qa-w4-mxskaf42zthk-env-mixd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

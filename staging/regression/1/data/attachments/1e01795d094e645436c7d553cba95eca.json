@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a3a0a945-6653-422b-99e6-6cf43ad55042",
+    "slug": "checkout/atc-aaa08444",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "85bd6a60-9067-4f33-90f7-02b5aca54417",
+        "content": "You can't index the application without navigating the mobile DRAM circuit!",
+        "expected": "overriding the firewall won't do anything, we need to index the wireless GB circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk We need to transmit the bluetooth FTP program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "05d996d2-8316-464b-a71f-8cbe61fc54c9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:16.871864+00:00",
+    "project_id": "cb6504cb-2db4-4789-8b9c-7efb05359b23",
+    "updated_at": "2026-12-18T05:46:16.871864+00:00",
+    "archived_at": null,
+    "user_story_id": "809fa2ab-385e-4ea8-b4f6-36ac20642be4",
+    "acceptance_criterion_ids": [
+      "b3654b22-e5b8-4bfb-a50a-e91b03f336b8"
+    ]
+  }
+}

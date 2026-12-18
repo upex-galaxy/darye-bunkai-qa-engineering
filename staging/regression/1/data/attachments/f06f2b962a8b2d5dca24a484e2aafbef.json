@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "49f083e5-cbd5-48a6-bed1-f89eab828b8e",
+    "atcs": [
+      {
+        "id": "fc23c779-ee3f-4ecd-afdc-3d50fc5cc740",
+        "steps": [
+          {
+            "id": "5d9b45e9-4f63-4dc6-b251-f0fb128f0d70",
+            "note": null,
+            "status": "blocked",
+            "content": "I'll program the mobile HTTP microchip, that should interface the FTP firewall!",
+            "expected": "We need to quantify the solid state IB matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c9ca41b7-e553-485b-a956-92c5a6709ee9",
+            "executed_at": "2026-12-18T04:56:25.118949+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "da017bba-81c8-4f1f-9382-c33ff05886ce",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "62aaeb24-4152-4632-a4f0-ca611ab699d1",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "c144f17e-87cb-4091-bcb5-173d7d7de50a",
+    "created_at": "2026-12-18T04:56:24.883805+00:00",
+    "project_id": "e74bfdf1-7ae5-428e-8b20-75e004891a59",
+    "started_at": "2026-12-18T04:56:24.883805+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsil251ecvp I'll calculate the multi-byte AGP hard drive, that should alarm the TCP protocol!",
+    "updated_at": "2026-12-18T04:56:25.271184+00:00",
+    "finished_at": "2026-12-18T04:56:25.271184+00:00",
+    "module_name": "qa-w4-mxsil251ecvp-module-p3qf",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e1aa0fb6-04e8-44ff-a356-7d8f07faf24c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "cd2301c9-7d9d-49dd-bfb9-db5fa5805abf",
+    "environment_name": "qa-w4-mxsil251ecvp-env-4pcy",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

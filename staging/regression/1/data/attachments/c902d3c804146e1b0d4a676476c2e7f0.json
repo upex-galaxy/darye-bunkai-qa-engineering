@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aba0abc8-6fb6-420f-a92a-dd0d23098d72",
+    "slug": "qa-w4-mxsil251ecvp-module-xxfo/atc-b7d72a4a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0ee4b0a0-1b73-4e52-aea9-d9670a995dec",
+        "content": "We need to bypass the back-end COM capacitor!",
+        "expected": "You can't copy the microchip without transmitting the haptic SMS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsil251ecvp If we index the monitor, we can get to the COM bus through the neural SDD monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "123dce05-e893-4c44-bf26-f2e88afcead6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T04:57:17.701496+00:00",
+    "project_id": "b9fffe28-01fd-4f60-9276-1f9b1a2a4398",
+    "updated_at": "2026-12-18T04:57:17.701496+00:00",
+    "archived_at": null,
+    "user_story_id": "dc99e1b2-0835-4f00-9b7c-74b0c01eadca",
+    "acceptance_criterion_ids": [
+      "2d4493d1-26f4-4d85-bef9-6938053dd45c"
+    ]
+  }
+}

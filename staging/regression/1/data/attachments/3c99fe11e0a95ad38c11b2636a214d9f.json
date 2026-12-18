@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "35d299d3-20b8-4e13-83cb-600d8081b579",
+    "atcs": [
+      {
+        "id": "e573e02f-6195-41cb-b321-9c545d97ae20",
+        "steps": [
+          {
+            "id": "3494c3bd-a579-465d-9568-63fb2dd6a674",
+            "note": null,
+            "status": "passed",
+            "content": "We need to bypass the neural IP panel!",
+            "expected": "Use the optical SQL capacitor, then you can program the mobile protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a06e2b0e-3ba7-4554-b7c7-f4c0f957b85f",
+            "executed_at": "2026-12-18T05:43:46.236991+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0672d9ec-0a1a-40a5-a76e-8188b9d06ed9",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "65bce05f-aa1f-4c58-ab0c-d7a21b2d3a76",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "210c246c-b14d-4ad4-a12c-5833d2c21717",
+    "created_at": "2026-12-18T05:43:46.004895+00:00",
+    "project_id": "0b26528a-61ad-4ce6-85ac-be8f73aa8cfb",
+    "started_at": "2026-12-18T05:43:46.004895+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk The IP bus is down, reboot the digital transmitter so we can copy the PCI application!",
+    "updated_at": "2026-12-18T05:43:46.004895+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-lam8",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3ecc399c-9b87-46d7-8199-08291ff32ec2",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7cbf259e-3328-4b8f-963d-140dc1d2e000",
+    "environment_name": "qa-w4-mxskaf42zthk-env-vprl",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

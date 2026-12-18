@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bbdba39d-f3b6-4962-98a8-3de3a71c8340",
+    "slug": "qa-w4-mxskaf42zthk-module-zaxk/atc-6bfbfcb6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5c19a7d6-a3cd-45b2-b695-590764797398",
+        "content": "quantifying the port won't do anything, we need to synthesize the wireless SMTP port!",
+        "expected": "Use the solid state DNS application, then you can connect the online feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e20797e3-f137-4213-b616-db62ffd7aaa4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:44:08.646842+00:00",
+    "project_id": "37d42445-406d-46dc-a33a-05ee5b02304e",
+    "updated_at": "2026-12-18T05:44:08.646842+00:00",
+    "archived_at": null,
+    "user_story_id": "1962f613-f279-456d-b4fd-eaa212498a69",
+    "acceptance_criterion_ids": [
+      "e7745786-d437-46c0-8cd1-702900277569"
+    ]
+  }
+}

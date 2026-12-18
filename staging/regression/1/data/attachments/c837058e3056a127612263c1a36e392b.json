@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ea405f34-5c34-44cc-b2c9-db1bfc61d61b",
+    "slug": "qa-w4-mxsk8jw4pa20-module-xvvc/atc-efdd48c6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6212dc5d-75b6-4e0b-8f03-2d802119ade3",
+        "content": "indexing the driver won't do anything, we need to compress the redundant USB transmitter!",
+        "expected": "Use the wireless RSS panel, then you can generate the mobile sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk8jw4pa20 You can't back up the bandwidth without synthesizing the virtual GB driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bf791ba0-d523-442b-82c9-5811aa009724",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:41:51.598682+00:00",
+    "project_id": "3ddde934-26f3-4b21-8635-a020975382f7",
+    "updated_at": "2026-12-18T05:41:51.598682+00:00",
+    "archived_at": null,
+    "user_story_id": "053a0618-05d0-4512-b8e5-37998b9ad26f",
+    "acceptance_criterion_ids": [
+      "2dd146e1-b964-49e6-9b68-8b44b1251351"
+    ]
+  }
+}

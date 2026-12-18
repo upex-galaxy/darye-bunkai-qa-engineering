@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "52c2249d-026d-42f8-ada1-19339a2c99a2",
+    "atcs": [
+      {
+        "id": "41c11674-8442-40dd-9772-e231bf1397ed",
+        "steps": [
+          {
+            "id": "6c218f54-35d9-446b-a39a-0e2da880b5e9",
+            "note": null,
+            "status": "failed",
+            "content": "I'll reboot the back-end HDD panel, that should hard drive the SSL driver!",
+            "expected": "You can't connect the capacitor without overriding the haptic PCI interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4ecd2f97-9a20-4778-9b52-daec8d9b71aa",
+            "executed_at": "2026-12-18T05:42:43.909502+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c15af612-64ec-4c98-a6da-2fb2e21f8baf",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "f3f2ea4e-cb23-4044-ad77-a185212ee3ed",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "c31d3f18-530b-4f28-88da-810b2ee3f604",
+    "created_at": "2026-12-18T05:42:43.688769+00:00",
+    "project_id": "e724cd74-2815-40e2-ba08-9f9bb4487101",
+    "started_at": "2026-12-18T05:42:43.688769+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk We need to index the mobile SDD interface!",
+    "updated_at": "2026-12-18T05:42:44.072596+00:00",
+    "finished_at": "2026-12-18T05:42:44.072596+00:00",
+    "module_name": "qa-w4-mxskaf42zthk-module-wxdu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5b16f6b7-7224-4305-8f0a-eb84ccdca83f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a7fa59ca-b3d2-4a02-ad92-22f6b0bc89d7",
+    "environment_name": "qa-w4-mxskaf42zthk-env-fmdd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

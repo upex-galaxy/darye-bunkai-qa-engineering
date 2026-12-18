@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "compressing the circuit won't do anything, we need to input the wireless HDD bus!",
+      "expected": "If we copy the driver, we can get to the DRAM microchip through the haptic GB port!"
+    }
+  ],
+  "module_id": "bf560120-6660-4502-b958-254292d61e93",
+  "user_story_id": "7d88cd35-16ab-49c1-8a7e-6e2defbe53da",
+  "acceptance_criterion_ids": [
+    "8c1c5c0e-c165-4d46-afef-2d72af6531fe"
+  ]
+}

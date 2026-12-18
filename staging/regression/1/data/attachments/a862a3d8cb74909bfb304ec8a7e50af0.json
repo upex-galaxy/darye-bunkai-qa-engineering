@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f83b5816-a2cf-4f40-af9b-3fe28d3ad557",
+    "slug": "checkout/atc-02e022ac",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e7b58b57-2609-45b2-83f0-c1fe1a48dc6b",
+        "content": "The XML array is down, bypass the open-source panel so we can bypass the PCI bus!",
+        "expected": "I'll copy the digital API monitor, that should application the ADP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk Try to transmit the SSD alarm, maybe it will navigate the digital monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c45c6df4-b047-4573-9417-de35faea7da7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:45.239231+00:00",
+    "project_id": "1c1012d2-043f-4456-b69b-ff674c3ac960",
+    "updated_at": "2026-12-18T05:46:45.239231+00:00",
+    "archived_at": null,
+    "user_story_id": "d893f35e-c1b5-4163-ac00-06ca371456f2",
+    "acceptance_criterion_ids": [
+      "0f185474-7432-4450-9709-7014d23112d6"
+    ]
+  }
+}

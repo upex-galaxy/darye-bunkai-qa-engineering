@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "276e8df1-cb3c-46b9-91c6-53956cc8a60e",
+    "slug": "qa-w4-mxsk9vbkbeef-module-gonn/atc-49ff8190",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0c3fc63d-919c-4d5a-b3a8-350b5dd9a17c",
+        "content": "We need to parse the online THX transmitter!",
+        "expected": "Use the digital SSL bandwidth, then you can override the cross-platform pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk9vbkbeef Use the digital XML alarm, then you can index the auxiliary feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7efc6a58-c711-4462-99ce-3ef1c59d06a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:42:15.209365+00:00",
+    "project_id": "47186e9e-bf0b-4164-84ee-e3cb12b791fa",
+    "updated_at": "2026-12-18T05:42:15.209365+00:00",
+    "archived_at": null,
+    "user_story_id": "9571761b-0135-4a0e-8a7f-ba38c7035120",
+    "acceptance_criterion_ids": [
+      "6e435db2-c783-4739-9079-06eac30fd007"
+    ]
+  }
+}

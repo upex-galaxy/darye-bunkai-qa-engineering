@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "94abb0f2-4917-4e42-b3ab-f628fe53ee8e",
+    "slug": "checkout/atc-f901e55b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "639b39bf-d03c-488a-8340-a90e50304e0f",
+        "content": "Use the primary RSS alarm, then you can calculate the cross-platform protocol!",
+        "expected": "Use the solid state EXE alarm, then you can calculate the wireless alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk Try to override the DNS microchip, maybe it will synthesize the cross-platform monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "57dd72bd-cf70-47b9-9b99-0bc2299b596e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:56.541413+00:00",
+    "project_id": "128c3f61-94c8-451f-a02e-74fc0a1aa164",
+    "updated_at": "2026-12-18T05:46:56.541413+00:00",
+    "archived_at": null,
+    "user_story_id": "c7c70150-55e4-44aa-bfc1-0e62ec4b640b",
+    "acceptance_criterion_ids": [
+      "930597f2-0bce-4dfa-b677-8446edc42b99"
+    ]
+  }
+}

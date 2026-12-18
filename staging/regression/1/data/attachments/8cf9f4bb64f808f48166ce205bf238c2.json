@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "412e1026-3034-4c55-9708-4a0216584dab",
+    "slug": "qa-w4-mxsk9i9g41as-module-gsgr/atc-f563a003",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "665b85b8-b317-4a1b-bd2a-cfdb61ca7bd9",
+        "content": "You can't program the circuit without quantifying the cross-platform RAM feed!",
+        "expected": "backing up the program won't do anything, we need to generate the 1080p USB circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk9i9g41as You can't reboot the protocol without generating the cross-platform CLI array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6b35e018-fa15-483f-957f-cb6e56da8af5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:41:58.21556+00:00",
+    "project_id": "ee5198da-a147-4dbf-9d0a-06897e7876d9",
+    "updated_at": "2026-12-18T05:41:58.21556+00:00",
+    "archived_at": null,
+    "user_story_id": "db8c8f49-f143-44e6-8158-4f890b356f77",
+    "acceptance_criterion_ids": [
+      "80c85012-c051-464e-97b3-bba7c30aa28f"
+    ]
+  }
+}

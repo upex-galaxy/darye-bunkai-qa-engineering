@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "9bfbe206-86f8-435a-846a-4d81636356e6",
+    "steps": [
+      {
+        "atc_id": "2bc6193a-8d3f-46cf-b719-a33aae6e6322",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk copying the feed won't do anything, we need to bypass the auxiliary UTF8 sensor!",
+    "created_at": "2026-12-18T05:43:05.693281+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "155c2271-87ea-4498-b17c-8a1eb386ed00"
+  }
+}

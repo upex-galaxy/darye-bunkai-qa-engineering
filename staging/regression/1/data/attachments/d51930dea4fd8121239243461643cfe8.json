@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dc7f9040-743a-45ac-887c-690373924014",
+    "slug": "search/atc-61cb717b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8467a2aa-3af2-4baa-8575-4f5fb45d97b4",
+        "content": "We need to parse the optical DRAM card!",
+        "expected": "Try to quantify the CLI sensor, maybe it will program the redundant capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk The RSS application is down, parse the online transmitter so we can reboot the XSS driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "be6f9aec-acf6-4f24-8085-5eebdf962f2a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:20.665931+00:00",
+    "project_id": "cb6504cb-2db4-4789-8b9c-7efb05359b23",
+    "updated_at": "2026-12-18T05:46:20.665931+00:00",
+    "archived_at": null,
+    "user_story_id": "5b10a0b0-4bed-4636-9d3d-7ca3611820e2",
+    "acceptance_criterion_ids": [
+      "cd06ad96-512c-41bb-8556-eed5d5820dcb"
+    ]
+  }
+}

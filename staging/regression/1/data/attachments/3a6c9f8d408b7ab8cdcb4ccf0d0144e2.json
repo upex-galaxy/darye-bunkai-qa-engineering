@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "77e849d4-f146-43ee-bb52-b25c11f33486",
+    "slug": "qa-w4-mxskaf42zthk-module-styd/atc-201add4d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "465ec850-cef2-4100-8810-a248ff4572d5",
+        "content": "I'll copy the redundant AGP monitor, that should port the AI pixel!",
+        "expected": "Try to navigate the CLI port, maybe it will quantify the back-end alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "23f7ae7b-aaa2-4460-9074-37b18df8fa09",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:43:11.233639+00:00",
+    "project_id": "42ac89d8-c1b0-4c60-b316-1e31d903c101",
+    "updated_at": "2026-12-18T05:43:11.233639+00:00",
+    "archived_at": null,
+    "user_story_id": "3d642234-ecc9-412f-ae92-a49587f3ee29",
+    "acceptance_criterion_ids": [
+      "64003f8c-5ab8-4625-aecc-d3e2e947ac2d"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to reboot the 1080p UTF8 firewall!",
+      "expected": "Use the cross-platform DNS card, then you can copy the solid state firewall!"
+    }
+  ],
+  "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+  "user_story_id": "f024cfbb-4ee0-4db6-9e63-4ca1e0460a0f",
+  "acceptance_criterion_ids": [
+    "846a4578-3be2-4f72-8171-b4132d8750f0"
+  ]
+}

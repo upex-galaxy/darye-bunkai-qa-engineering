@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0740e1dd-6e38-4d1d-ae13-9e64a63df412",
+    "slug": "rollup-lab/atc-e2c32fb3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ecfade72-7b11-4a06-b492-0fe2e6ec03b1",
+        "content": "Try to quantify the PNG capacitor, maybe it will generate the mobile monitor!",
+        "expected": "We need to bypass the primary TCP application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:45:41.809524+00:00",
+    "project_id": "4c697a16-1f97-4684-a878-dacf8cc42cb7",
+    "updated_at": "2026-12-18T05:45:41.809524+00:00",
+    "archived_at": null,
+    "user_story_id": "a499a152-bedf-414f-8cdc-c941b17126d4",
+    "acceptance_criterion_ids": [
+      "0407007d-5dbc-40a8-b6dd-bf5e4b63929f"
+    ]
+  }
+}

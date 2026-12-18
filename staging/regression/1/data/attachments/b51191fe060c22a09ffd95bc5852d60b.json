@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a27a9353-1236-414d-a4d9-099686fe1abe",
+    "slug": "qa-w4-mxsk9vbkbeef-module-sj9s/atc-d875ae1b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bee99265-4dd1-48c9-8978-c1915b7ab87d",
+        "content": "The VGA firewall is down, index the optical program so we can bypass the DNS sensor!",
+        "expected": "Use the digital SCSI interface, then you can program the neural feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk9vbkbeef If we parse the panel, we can get to the UDP bus through the primary IP microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9eecedea-ec32-40a5-8390-db8e83ac7169",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:42:24.430074+00:00",
+    "project_id": "4a6f4aff-8f54-4c50-8a2e-5d9a0468c88b",
+    "updated_at": "2026-12-18T05:42:24.430074+00:00",
+    "archived_at": null,
+    "user_story_id": "2db4f5ec-394d-4c42-9a25-9ab11c25610b",
+    "acceptance_criterion_ids": [
+      "766bf7c5-a47c-4c3f-acad-4c1ef79c143d"
+    ]
+  }
+}

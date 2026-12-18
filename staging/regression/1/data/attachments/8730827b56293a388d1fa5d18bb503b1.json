@@ -1,0 +1,16 @@
+{
+  "title": "Archived probe in euros",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll input the optical XSS sensor, that should feed the SAS alarm!",
+      "expected": "We need to override the wireless VGA system!"
+    }
+  ],
+  "module_id": "057cdfa5-4dce-4b44-862f-f998f72be2f3",
+  "user_story_id": "6811ab69-38d6-4aa0-9559-33cd2d40f4f6",
+  "acceptance_criterion_ids": [
+    "fc91e385-97e9-4f6a-9381-42513a143567"
+  ]
+}

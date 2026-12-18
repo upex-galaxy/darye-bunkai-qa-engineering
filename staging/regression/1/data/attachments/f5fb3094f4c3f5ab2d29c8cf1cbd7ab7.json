@@ -1,0 +1,13 @@
+{
+  "test_id": "0a2934a7-f501-470a-9d45-f9af5fc183d0",
+  "environment": "qa-w4-mxskaf42zthk-env-l9qc",
+  "verdict": "passed",
+  "duration_seconds": 7200,
+  "steps": [
+    {
+      "position": 1,
+      "result": "pass"
+    }
+  ],
+  "idempotency_key": "sub-1797572734268-CanlJx"
+}

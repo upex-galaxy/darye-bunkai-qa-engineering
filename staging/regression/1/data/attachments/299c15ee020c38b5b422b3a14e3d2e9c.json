@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9faaef57-8299-4944-89fe-438b7532f96d",
+    "slug": "qa-w4-mxskaf42zthk-module-r5vs/atc-b4075473",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5d94f2eb-6e15-4918-b7c7-01ffd4331d54",
+        "content": "connecting the bandwidth won't do anything, we need to parse the optical IP pixel!",
+        "expected": "Use the virtual COM transmitter, then you can transmit the primary sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0d86d26e-5e9f-49a3-a4a4-1da5bf554f4f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:43:20.169182+00:00",
+    "project_id": "e34ec077-6b3a-4a27-9b7d-cd9b66966cd6",
+    "updated_at": "2026-12-18T05:43:20.169182+00:00",
+    "archived_at": null,
+    "user_story_id": "a3b8731b-35fa-487b-8037-a483b36aca19",
+    "acceptance_criterion_ids": [
+      "87b992fa-0397-41a2-ad2e-1e314e340a20"
+    ]
+  }
+}

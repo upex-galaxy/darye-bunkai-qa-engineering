@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "2e9f5908-3a3e-4bee-9a77-e8f3248a969e",
+    "atcs": [
+      {
+        "id": "1c3b4758-857b-4b2e-8504-1619928ac24d",
+        "slug": "qa-w4-mxsk6krvws9h-module-oxf0/atc-6577ff91",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "b0afcf8e-0f5a-4768-8827-80d46a6f357c",
+            "content": "The CLI card is down, bypass the open-source capacitor so we can bypass the IB feed!",
+            "expected": "quantifying the panel won't do anything, we need to calculate the neural CLI sensor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxsk6krvws9h Try to transmit the CSS panel, maybe it will index the digital transmitter!",
+        "status": "pass",
+        "step_id": "23364bce-14ed-4041-b474-1807b60729a3",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-18T05:39:49.297044+00:00",
+    "updated_at": "2026-12-18T05:39:49.569195+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "e896f287-9a8c-4142-a121-719e191e1404"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code to a long cart",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll connect the haptic HEX interface, that should card the PNG matrix!",
+      "expected": "overriding the interface won't do anything, we need to parse the back-end PCI interface!"
+    }
+  ],
+  "module_id": "42be6c99-812c-456b-b315-1884b8154da6",
+  "user_story_id": "cccce1e8-df45-4d7f-ba3d-17be47f743b6",
+  "acceptance_criterion_ids": [
+    "68324e84-fc16-4ad5-8174-0fb2409d83ff"
+  ]
+}

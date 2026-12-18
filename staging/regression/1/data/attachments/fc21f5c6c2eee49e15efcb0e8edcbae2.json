@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d11477eb-4fea-4b11-850e-2811ca7c56e6",
+    "slug": "checkout/atc-83ccfd9f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "644baa95-155b-4e3f-a263-ffb8c3eb6531",
+        "content": "If we calculate the pixel, we can get to the SSD protocol through the redundant SDD interface!",
+        "expected": "Try to back up the DRAM transmitter, maybe it will reboot the bluetooth system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk If we parse the firewall, we can get to the SQL capacitor through the optical SSL bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ab150ab7-e0dd-4a7e-a4fc-b74175449485",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:27.296162+00:00",
+    "project_id": "2322303b-edc8-4ee3-993c-8b40349dfe3f",
+    "updated_at": "2026-12-18T05:46:27.296162+00:00",
+    "archived_at": null,
+    "user_story_id": "e2276405-86f6-458f-9eb1-61080030130c",
+    "acceptance_criterion_ids": [
+      "89fe932f-6188-43df-b205-f520464a5491"
+    ]
+  }
+}

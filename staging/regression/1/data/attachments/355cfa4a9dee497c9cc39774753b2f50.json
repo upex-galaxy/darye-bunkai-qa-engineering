@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8b7ff721-1395-47f4-a07f-2654f92bb059",
+    "slug": "qa-w4-mxsk8jw4pa20-module-sh6m/atc-43d393cf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5496eed6-da51-4cc7-84e7-f9bf7d9c3e55",
+        "content": "We need to program the online UDP alarm!",
+        "expected": "You can't bypass the monitor without compressing the multi-byte AI interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk8jw4pa20 Try to compress the HEX circuit, maybe it will connect the wireless system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0d89364f-2a2b-4a1c-9860-2bb68740c59f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:41:45.958827+00:00",
+    "project_id": "2a3f09f3-2208-4f17-b38d-8c3e0f64d8d8",
+    "updated_at": "2026-12-18T05:41:45.958827+00:00",
+    "archived_at": null,
+    "user_story_id": "b5236b95-123e-416f-82b2-ca5a21f0a419",
+    "acceptance_criterion_ids": [
+      "9d035e43-7f4b-4f54-9bcc-56d0f3563fc6"
+    ]
+  }
+}

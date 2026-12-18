@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The CSS array is down, bypass the haptic system so we can compress the ASCII transmitter!",
+      "expected": "generating the matrix won't do anything, we need to generate the digital AI card!"
+    }
+  ],
+  "module_id": "266b4ef8-3abc-4bb6-90ea-ab72e4b55017",
+  "user_story_id": "8facf3b6-4c94-4f0b-992c-26ecba16b341",
+  "acceptance_criterion_ids": [
+    "4e35ebd7-5140-43d8-8ec0-83fedd56de0d"
+  ]
+}

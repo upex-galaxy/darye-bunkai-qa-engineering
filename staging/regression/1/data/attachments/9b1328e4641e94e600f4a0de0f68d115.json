@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e4399c61-f67f-4f37-8cc4-0ed9add75bc9",
+    "slug": "qa-w4-mxsil251ecvp-module-xxfo/atc-dae86c4a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f93a26af-fb66-414a-9190-9cee613a1169",
+        "content": "We need to copy the bluetooth SSD driver!",
+        "expected": "The SMS feed is down, index the wireless card so we can compress the GB bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsil251ecvp Try to program the HTTP sensor, maybe it will index the wireless pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "123dce05-e893-4c44-bf26-f2e88afcead6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T04:57:16.280144+00:00",
+    "project_id": "b9fffe28-01fd-4f60-9276-1f9b1a2a4398",
+    "updated_at": "2026-12-18T04:57:16.280144+00:00",
+    "archived_at": null,
+    "user_story_id": "dc99e1b2-0835-4f00-9b7c-74b0c01eadca",
+    "acceptance_criterion_ids": [
+      "2d4493d1-26f4-4d85-bef9-6938053dd45c"
+    ]
+  }
+}

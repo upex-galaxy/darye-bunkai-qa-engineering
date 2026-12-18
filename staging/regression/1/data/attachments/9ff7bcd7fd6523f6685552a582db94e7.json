@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we generate the feed, we can get to the USB system through the 1080p IP feed!",
+      "expected": "You can't synthesize the alarm without backing up the redundant IP port!"
+    }
+  ],
+  "module_id": "c31d3f18-530b-4f28-88da-810b2ee3f604",
+  "user_story_id": "7cf42259-5182-41f2-871f-efba1c562413",
+  "acceptance_criterion_ids": [
+    "f10d10b8-30fe-42d0-9c72-88f300e2b715"
+  ]
+}

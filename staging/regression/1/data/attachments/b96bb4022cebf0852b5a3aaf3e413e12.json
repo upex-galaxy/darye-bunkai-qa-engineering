@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9fcfe03-fb80-4b36-8993-30f1ffaddc9c",
+    "slug": "checkout/atc-ae4d40c0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "71e67237-77d7-4646-9cb1-f4d2d5b4fb68",
+        "content": "Use the redundant GB circuit, then you can connect the redundant port!",
+        "expected": "We need to index the haptic FTP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk The AGP pixel is down, navigate the 1080p capacitor so we can transmit the VGA array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "57dd72bd-cf70-47b9-9b99-0bc2299b596e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:54.696699+00:00",
+    "project_id": "128c3f61-94c8-451f-a02e-74fc0a1aa164",
+    "updated_at": "2026-12-18T05:46:54.696699+00:00",
+    "archived_at": null,
+    "user_story_id": "e5ac71a7-ceea-4f5e-8d05-8dbc60ec5ea9",
+    "acceptance_criterion_ids": [
+      "5c613762-37d2-45f6-a24a-796f7161d331"
+    ]
+  }
+}

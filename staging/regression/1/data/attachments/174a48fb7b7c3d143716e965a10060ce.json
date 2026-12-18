@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1c154b8c-4e58-41da-a3be-52476ba5b5bf",
+    "slug": "qa-w4-mxskaf42zthk-module-djvu/atc-d03042bb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f33d59eb-10a1-48d4-8f91-eb5a12cd0dd6",
+        "content": "I'll program the virtual DNS application, that should monitor the SMS hard drive!",
+        "expected": "We need to hack the mobile AGP firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ae75763a-3c09-4294-a6bc-7f5ff782b2ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:43:28.053456+00:00",
+    "project_id": "1bf18a0c-46d9-4724-879d-0f86b5d68fc1",
+    "updated_at": "2026-12-18T05:43:28.053456+00:00",
+    "archived_at": null,
+    "user_story_id": "43ad3018-97e0-4143-b69c-902bddcb89e7",
+    "acceptance_criterion_ids": [
+      "858f61c2-8295-4786-b5ba-91dbf47547c3"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6df9311a-a9c4-4472-b9ea-9d1814d4f3be",
+    "slug": "qa-w4-mxskaf42zthk-module-2l9r/atc-fcc99656",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8fc1e5b1-9927-49c4-a8c4-c8fd3a8d7dbc",
+        "content": "Try to synthesize the AI feed, maybe it will program the virtual hard drive!",
+        "expected": "I'll transmit the virtual CSS circuit, that should sensor the ADP hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "41ebe481-fc2f-4c8f-b0a0-75f933dbcb8c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:43:01.425134+00:00",
+    "project_id": "ff874598-076a-4e40-9676-a899664db5f2",
+    "updated_at": "2026-12-18T05:43:01.425134+00:00",
+    "archived_at": null,
+    "user_story_id": "4ca0524a-15c4-4b83-8c14-13409001d05e",
+    "acceptance_criterion_ids": [
+      "355ec220-91e3-4584-90e5-c4522cd56787"
+    ]
+  }
+}

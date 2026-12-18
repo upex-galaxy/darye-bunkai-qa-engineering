@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "fbfd94a6-8546-4703-84f9-c9c077999c2e",
+    "steps": [
+      {
+        "atc_id": "23f837c4-e810-493a-a97d-d04f3d8b49e9",
+        "position": 1
+      }
+    ],
+    "title": "Guest checkout",
+    "created_at": "2026-12-18T05:39:57.711255+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "30c0609c-fa04-45b7-8f07-8a69df0c2388"
+  }
+}

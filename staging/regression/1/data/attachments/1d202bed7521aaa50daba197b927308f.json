@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d9c7e986-61a9-42c3-8788-41e1e3cf4ff1",
+    "atcs": [
+      {
+        "id": "696e22ef-c44e-45fd-8fb7-bad3bc164c93",
+        "steps": [
+          {
+            "id": "276c4a65-b80c-4231-bb91-b0cc5174f387",
+            "note": null,
+            "status": "passed",
+            "content": "Use the haptic RAM circuit, then you can navigate the primary circuit!",
+            "expected": "You can't back up the card without copying the open-source SMS circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "408a57d6-d61f-458f-92b9-3f06c673cd7a",
+            "executed_at": "2026-12-18T05:41:25.366806+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "32bac4e1-7807-4c38-8566-b6e9e57fb90c",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxsk8jw4pa20 I'll bypass the auxiliary XSS monitor, that should alarm the JBOD interface!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "fbe791f3-8a9e-4dad-b71f-e32c78d029c7",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "effd5da8-26cc-4e1e-be74-818e65018406",
+    "created_at": "2026-12-18T05:41:25.162594+00:00",
+    "project_id": "c83e4c47-f298-4634-856e-003bcb786a12",
+    "started_at": "2026-12-18T05:41:25.162594+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsk8jw4pa20 Use the online JSON sensor, then you can synthesize the open-source circuit!",
+    "updated_at": "2026-12-18T05:41:25.162594+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxsk8jw4pa20-module-pnf3",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fa77d192-2d88-4923-9a95-95fc9e1eb317",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c34c4088-e39b-4eb4-a21b-15bf455ad0cc",
+    "environment_name": "qa-w4-mxsk8jw4pa20-env-jk6o",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "a2427505-fb0b-4794-a3f6-92ffed87f9c4",
+    "atcs": [
+      {
+        "id": "30f455f5-3b4c-4380-a838-8796941e55c9",
+        "steps": [
+          {
+            "id": "41366640-3fee-43ea-97a2-0cf119a3e812",
+            "note": null,
+            "status": "pending",
+            "content": "The CLI card is down, bypass the open-source capacitor so we can bypass the IB feed!",
+            "expected": "quantifying the panel won't do anything, we need to calculate the neural CLI sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b0afcf8e-0f5a-4768-8827-80d46a6f357c",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1c3b4758-857b-4b2e-8504-1619928ac24d",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxsk6krvws9h Try to transmit the CSS panel, maybe it will index the digital transmitter!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ed2df396-a417-4c7f-af0b-9bf7523f08c0",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "b157a391-34ad-4744-ac6b-23ea3a8985ce",
+    "created_at": "2026-12-18T05:39:48.369754+00:00",
+    "project_id": "54af6ba5-204c-4e7c-ad3d-de76258127b8",
+    "started_at": "2026-12-18T05:39:48.369754+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxsk6krvws9h Use the wireless THX matrix, then you can connect the primary application!",
+    "updated_at": "2026-12-18T05:39:48.369754+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxsk6krvws9h-module-oxf0",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e896f287-9a8c-4142-a121-719e191e1404",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "d18ea0b1-39c5-4700-aeb7-3f0b6b20df24",
+    "environment_name": "qa-w4-mxsk6krvws9h-env-jurd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

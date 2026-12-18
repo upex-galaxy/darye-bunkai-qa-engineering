@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the optical HTTP protocol, then you can override the digital alarm!",
+      "expected": "copying the matrix won't do anything, we need to connect the digital TCP hard drive!"
+    }
+  ],
+  "module_id": "c31d3f18-530b-4f28-88da-810b2ee3f604",
+  "user_story_id": "7cf42259-5182-41f2-871f-efba1c562413",
+  "acceptance_criterion_ids": [
+    "f10d10b8-30fe-42d0-9c72-88f300e2b715"
+  ]
+}

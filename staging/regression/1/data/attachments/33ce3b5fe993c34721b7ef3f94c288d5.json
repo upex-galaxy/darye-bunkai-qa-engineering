@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to bypass the neural IP panel!",
+      "expected": "Use the optical SQL capacitor, then you can program the mobile protocol!"
+    }
+  ],
+  "module_id": "210c246c-b14d-4ad4-a12c-5833d2c21717",
+  "user_story_id": "4b9bd4fb-a53c-4ad8-b7e2-495f07de25ee",
+  "acceptance_criterion_ids": [
+    "57a01df1-c913-47f6-8f89-6765972a290e"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "86b3127b-23cd-4408-a0bb-a5b9dc3f5ae5",
+    "slug": "qa-w4-mxsk8jw4pa20-module-5nv8/atc-cac14c50",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "715907a8-b1d7-40e7-b94c-e34a8270ea06",
+        "content": "You can't hack the monitor without hacking the auxiliary HEX circuit!",
+        "expected": "You can't transmit the bus without overriding the cross-platform XML bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxsk8jw4pa20 We need to parse the virtual RAM monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d69a7313-93a7-424c-862d-6448fed738b3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:41:36.981869+00:00",
+    "project_id": "5e7e5c01-04d1-474a-9a98-22331ff4ecbc",
+    "updated_at": "2026-12-18T05:41:36.981869+00:00",
+    "archived_at": null,
+    "user_story_id": "445e704b-f43d-4f5c-8a62-3c28b0fa79a0",
+    "acceptance_criterion_ids": [
+      "63830fb4-ca5b-4417-b806-d16f69f6be97"
+    ]
+  }
+}

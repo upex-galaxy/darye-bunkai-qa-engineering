@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c99b45fe-8a16-4d15-b8d5-7e4f78bea55f",
+    "slug": "qa-w4-mxskaf42zthk-module-2l9r/atc-57b71ce0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c06ed7f4-3999-4dd9-9b79-07d380a14997",
+        "content": "The SSL port is down, reboot the optical panel so we can compress the SAS card!",
+        "expected": "You can't quantify the transmitter without compressing the bluetooth ASCII interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "41ebe481-fc2f-4c8f-b0a0-75f933dbcb8c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:43:01.895313+00:00",
+    "project_id": "ff874598-076a-4e40-9676-a899664db5f2",
+    "updated_at": "2026-12-18T05:43:01.895313+00:00",
+    "archived_at": null,
+    "user_story_id": "4ca0524a-15c4-4b83-8c14-13409001d05e",
+    "acceptance_criterion_ids": [
+      "355ec220-91e3-4584-90e5-c4522cd56787"
+    ]
+  }
+}

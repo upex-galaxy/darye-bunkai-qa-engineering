@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "4717daf4-56b1-4f00-af6a-3b0af7843320",
+    "atcs": [
+      {
+        "id": "057338b9-f0b3-401f-a8ab-fd9197de2da7",
+        "steps": [
+          {
+            "id": "ab87e2dd-d70a-4f8c-816a-6f67891569b0",
+            "note": null,
+            "status": "failed",
+            "content": "Try to hack the VGA interface, maybe it will connect the online feed!",
+            "expected": "I'll connect the multi-byte AGP bandwidth, that should interface the SSD driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2019183f-cc7f-4e41-8cea-b67cbfeb0d14",
+            "executed_at": "2026-12-18T05:44:05.343981+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f0b4ac1f-9efa-43cc-828c-6828505f5f90",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c6a2c07b-6998-4944-9c1b-ff1331c9c408",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "5be091eb-8b95-46fc-99e0-53dbf80c2de0",
+    "created_at": "2026-12-18T05:44:05.079761+00:00",
+    "project_id": "f869255f-234d-413b-875a-4938f6178515",
+    "started_at": "2026-12-18T05:44:05.079761+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxskaf42zthk We need to back up the back-end VGA matrix!",
+    "updated_at": "2026-12-18T05:44:05.079761+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxskaf42zthk-module-gzwz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "aaacb7b1-4282-445b-a59a-5f290238ac1a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "01dc9341-0871-4089-89e1-a2e84d897ace",
+    "environment_name": "qa-w4-mxskaf42zthk-env-cszz",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

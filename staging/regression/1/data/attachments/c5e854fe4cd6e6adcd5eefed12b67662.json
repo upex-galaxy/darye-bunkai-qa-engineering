@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "058c5c42-4821-4a73-b356-2670339ebfdd",
+    "slug": "checkout/atc-dc888808",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e184a04b-244b-4762-b00e-d1599beea45c",
+        "content": "We need to generate the solid state USB protocol!",
+        "expected": "The HTTP monitor is down, reboot the optical card so we can parse the SDD microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxskaf42zthk overriding the card won't do anything, we need to navigate the online DNS capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "57dd72bd-cf70-47b9-9b99-0bc2299b596e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:46:56.133407+00:00",
+    "project_id": "128c3f61-94c8-451f-a02e-74fc0a1aa164",
+    "updated_at": "2026-12-18T05:46:56.133407+00:00",
+    "archived_at": null,
+    "user_story_id": "c7c70150-55e4-44aa-bfc1-0e62ec4b640b",
+    "acceptance_criterion_ids": [
+      "59e071c8-f1ef-40c1-83d9-e02df3db7d19"
+    ]
+  }
+}

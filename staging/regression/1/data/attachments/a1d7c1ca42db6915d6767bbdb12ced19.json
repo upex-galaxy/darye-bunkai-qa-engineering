@@ -1,0 +1,13 @@
+{
+  "test_id": "c2824bb1-a1ce-42dc-89af-71a2e292707d",
+  "environment": "qa-w4-mxskaf42zthk-env-3jnk",
+  "verdict": "passed",
+  "duration_seconds": 60,
+  "steps": [
+    {
+      "position": 1,
+      "result": "pass"
+    }
+  ],
+  "idempotency_key": "sub-1797572725304-BkWODC"
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cf194722-665a-4e0f-85a9-975975af54f4",
+    "slug": "qa-w4-mxsil251ecvp-module-xilh/atc-b24f9560",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6434e7ca-2f26-41fe-8f97-4838b6ad4479",
+        "content": "We need to generate the digital XML driver!",
+        "expected": "Use the auxiliary ADP interface, then you can transmit the haptic driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d41271fa-c765-4c92-ad58-f4f65ad5dfb9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T04:56:18.553337+00:00",
+    "project_id": "dc7bef32-b29c-4c51-9478-da09f45e37cc",
+    "updated_at": "2026-12-18T04:56:18.553337+00:00",
+    "archived_at": null,
+    "user_story_id": "77ecc1af-9b88-43a3-ac1b-1fd9b933bc4c",
+    "acceptance_criterion_ids": [
+      "93fb9f07-ef99-4105-9bb8-b3678aa1d72c"
+    ]
+  }
+}

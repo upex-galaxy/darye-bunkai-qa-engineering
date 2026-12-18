@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll connect the multi-byte TCP sensor, that should program the IP program!",
+      "expected": "Use the neural CSS port, then you can synthesize the solid state microchip!"
+    }
+  ],
+  "module_id": "1620a89e-9ee4-4211-aa22-189a153ea7e6",
+  "user_story_id": "7bcf949b-8b0c-4cd1-82f5-e20394b747d9",
+  "acceptance_criterion_ids": [
+    "03427497-857f-4523-9b81-0b24ca951353"
+  ]
+}

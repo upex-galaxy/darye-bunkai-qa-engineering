@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0672d9ec-0a1a-40a5-a76e-8188b9d06ed9",
+    "slug": "qa-w4-mxskaf42zthk-module-lam8/atc-1b7a11cc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a06e2b0e-3ba7-4554-b7c7-f4c0f957b85f",
+        "content": "We need to bypass the neural IP panel!",
+        "expected": "Use the optical SQL capacitor, then you can program the mobile protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "210c246c-b14d-4ad4-a12c-5833d2c21717",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-18T05:43:45.51608+00:00",
+    "project_id": "0b26528a-61ad-4ce6-85ac-be8f73aa8cfb",
+    "updated_at": "2026-12-18T05:43:45.51608+00:00",
+    "archived_at": null,
+    "user_story_id": "4b9bd4fb-a53c-4ad8-b7e2-495f07de25ee",
+    "acceptance_criterion_ids": [
+      "57a01df1-c913-47f6-8f89-6765972a290e"
+    ]
+  }
+}

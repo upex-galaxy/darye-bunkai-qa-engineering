@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "055e165c-3ad5-4ab6-b4dd-8e3d9fe50e84",
+    "slug": "rollup-lab/atc-8f26e078",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bd1fef43-7a1c-48dd-a8e1-71d7a5c8fbb0",
+        "content": "If we transmit the monitor, we can get to the PCI system through the 1080p RAM interface!",
+        "expected": "transmitting the feed won't do anything, we need to program the optical COM capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:41.931904+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:41.931904+00:00",
+    "archived_at": null,
+    "user_story_id": "26afeff5-62c6-44b3-b895-ebff9b24e419",
+    "acceptance_criterion_ids": [
+      "d5c3dfef-809b-4bb3-a1b3-b594b3591097"
+    ]
+  }
+}

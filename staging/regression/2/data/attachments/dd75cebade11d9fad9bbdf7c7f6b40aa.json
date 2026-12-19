@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to generate the USB bus, maybe it will quantify the virtual microchip!",
+      "expected": "I'll reboot the digital SDD interface, that should application the SQL application!"
+    }
+  ],
+  "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+  "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+  "acceptance_criterion_ids": [
+    "46b712c6-1082-442d-837c-9fd1e34da27a"
+  ]
+}

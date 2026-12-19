@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "868c2b81-3dfe-4b98-9894-6739c30066f0",
+    "slug": "checkout/atc-648c4681",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8bfbfb2a-c877-40df-8e91-59e85b304aac",
+        "content": "The COM transmitter is down, hack the back-end pixel so we can transmit the UTF8 bus!",
+        "expected": "We need to quantify the virtual PCI interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxr4ohqg9e We need to index the digital PCI transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "716e852b-1e47-421f-99d8-5e2b1cd7820f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:49:03.305423+00:00",
+    "project_id": "136b20ff-f8fa-4e6c-89fc-133677168d21",
+    "updated_at": "2026-12-19T04:49:03.305423+00:00",
+    "archived_at": null,
+    "user_story_id": "4eb6b22d-fe70-4a3f-a8fe-25847ade62f5",
+    "acceptance_criterion_ids": [
+      "213d5755-7129-4d40-963a-c6de3dd68ca1"
+    ]
+  }
+}

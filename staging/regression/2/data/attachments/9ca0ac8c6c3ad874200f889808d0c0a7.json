@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "backing up the hard drive won't do anything, we need to reboot the haptic SSL hard drive!",
+      "expected": "The GB hard drive is down, quantify the optical pixel so we can compress the ASCII protocol!"
+    }
+  ],
+  "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+  "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+  "acceptance_criterion_ids": [
+    "46b712c6-1082-442d-837c-9fd1e34da27a"
+  ]
+}

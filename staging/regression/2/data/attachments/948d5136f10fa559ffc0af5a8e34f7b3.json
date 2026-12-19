@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "20fa01aa-57c2-43d2-b1db-df4fbcca2a4a",
+    "slug": "qa-w4-mxtxypk7xtve-module-pice/atc-7f66ff37",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2a97395c-d710-402c-9d36-a698808d2424",
+        "content": "If we copy the panel, we can get to the ADP application through the optical FTP bandwidth!",
+        "expected": "copying the capacitor won't do anything, we need to connect the optical CSS protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxypk7xtve Try to hack the RAM interface, maybe it will transmit the back-end capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "633afee5-fddf-44a4-b8ba-3f827ee1ff84",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:53:58.012148+00:00",
+    "project_id": "7a567d29-da38-40a9-8d0b-cd4303e8538f",
+    "updated_at": "2026-12-19T04:53:58.012148+00:00",
+    "archived_at": null,
+    "user_story_id": "d13c484f-6763-47d5-bb51-9a9d9966a3e3",
+    "acceptance_criterion_ids": [
+      "606942b3-aef2-42d6-996c-0d460121ee56"
+    ]
+  }
+}

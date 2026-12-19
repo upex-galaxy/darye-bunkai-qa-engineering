@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "parsing the circuit won't do anything, we need to navigate the optical ADP protocol!",
+      "expected": "I'll transmit the bluetooth UTF8 port, that should port the CLI panel!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "81242da8-dbac-474a-b733-c113bbb6085f",
+  "acceptance_criterion_ids": [
+    "5c19e93c-0818-4310-9e43-5863901742ab"
+  ]
+}

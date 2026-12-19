@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "453995af-0cf2-4d8e-bb7e-b6f4e81cdfef",
+    "atcs": [
+      {
+        "id": "8723ab55-ee3c-4d03-8ddc-cb05ad697b30",
+        "steps": [
+          {
+            "id": "226bb388-08ad-4819-82e6-27da0fe5c917",
+            "note": null,
+            "status": "passed",
+            "content": "We need to copy the back-end RSS interface!",
+            "expected": "We need to calculate the auxiliary HTTP protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "81767f77-74fb-4786-9839-09efeb8813cd",
+            "executed_at": "2026-12-19T04:59:09.180116+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a525bb5c-9344-40b0-b225-c9e965f2f58d",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "436ca72a-a925-491b-9e2a-4ea1331e7b94",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "4c78dee2-0884-4433-bd38-e450ace0802f",
+    "created_at": "2026-12-19T04:59:08.84743+00:00",
+    "project_id": "8c605616-64b2-4b86-b9f6-0cc8ab9ba92d",
+    "started_at": "2026-12-19T04:59:08.84743+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm The JBOD application is down, input the open-source hard drive so we can hack the XSS circuit!",
+    "updated_at": "2026-12-19T04:59:09.457582+00:00",
+    "finished_at": "2026-12-19T04:59:09.457582+00:00",
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "02076330-0ef6-4183-be64-e2271251dae7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "30f9ec76-67f7-4752-9b35-e9821bb8f116",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-g48b",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

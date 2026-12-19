@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "f9ba4f8a-ca3b-4687-b4d5-0590a825f411",
+    "atcs": [
+      {
+        "id": "380fd9c7-360d-4165-b031-27a0b7d4b6e7",
+        "steps": [
+          {
+            "id": "e2a66c3a-7dba-43c2-b362-66fdd92deaae",
+            "note": null,
+            "status": "failed",
+            "content": "The ADP array is down, input the multi-byte driver so we can hack the SSD panel!",
+            "expected": "You can't bypass the feed without transmitting the virtual CLI application!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "20dbf1ba-4cbc-4fe2-bd2c-862d1569baf4",
+            "executed_at": "2026-12-19T04:57:13.875442+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7aa5b4d7-b286-49c3-9bf4-ab07d5fbc893",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "6958dafb-2e39-4de3-937a-24cc757f05d1",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e3f68c09-073c-450a-80fc-3563aa3d7ab7",
+    "created_at": "2026-12-19T04:57:13.544068+00:00",
+    "project_id": "7d2a3785-97cc-4965-b657-ea603ae8549d",
+    "started_at": "2026-12-19T04:57:13.544068+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm Try to bypass the SSL transmitter, maybe it will index the mobile driver!",
+    "updated_at": "2026-12-19T04:57:14.157047+00:00",
+    "finished_at": "2026-12-19T04:57:14.157047+00:00",
+    "module_name": "qa-w4-mxty0xhzzxzm-module-w8fe",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5ab0f180-c5b2-44be-9bfa-14b190c4fa4f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "4821b965-7db8-43cc-8872-aedbb77347f7",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-txet",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

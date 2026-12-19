@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aff0ade1-24d2-4ae9-a312-f89085b97065",
+    "slug": "checkout/atc-cefd09fa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "191bedc0-89d8-4160-8692-debe73db621a",
+        "content": "Use the mobile SMTP hard drive, then you can input the auxiliary program!",
+        "expected": "The XML panel is down, program the wireless bandwidth so we can connect the TLS bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm You can't copy the hard drive without programming the haptic SDD pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "11b0a46f-19f0-45b2-af64-ed4f9bea176d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T05:00:25.104027+00:00",
+    "project_id": "d8ac5a16-6cbe-4e86-9efd-ac88a1ab6578",
+    "updated_at": "2026-12-19T05:00:25.104027+00:00",
+    "archived_at": null,
+    "user_story_id": "89004024-0cb9-4acb-b941-daf4f2b244ce",
+    "acceptance_criterion_ids": [
+      "261b230e-83f3-43cc-9dd7-5a5c9230b1c9"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxty0xhzzxzm generating the sensor won't do anything, we need to input the optical DRAM hard drive!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the primary UTF8 sensor, then you can parse the solid state matrix!",
+      "expected": "Use the digital HEX bandwidth, then you can hack the digital matrix!"
+    }
+  ],
+  "module_id": "148d496c-a130-4743-93e9-e65bf49e3852",
+  "user_story_id": "d20170a5-c7d9-473c-8a6c-babecd702e4e",
+  "acceptance_criterion_ids": [
+    "7c81bc1e-26b5-474a-93b5-1d980a034bb6"
+  ]
+}

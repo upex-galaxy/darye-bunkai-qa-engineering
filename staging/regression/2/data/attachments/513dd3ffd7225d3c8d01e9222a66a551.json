@@ -1,0 +1,76 @@
+{
+  "run": {
+    "id": "8b4b5276-de89-4504-9740-bc7d4a8254db",
+    "atcs": [
+      {
+        "id": "7a84ceef-c12c-458e-b75f-95fccfa3b3a5",
+        "steps": [
+          {
+            "id": "92f4646c-759c-4484-bf0d-ed47398f43b4",
+            "note": null,
+            "status": "pending",
+            "content": "If we transmit the monitor, we can get to the PCI system through the 1080p RAM interface!",
+            "expected": "transmitting the feed won't do anything, we need to program the optical COM capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "bd1fef43-7a1c-48dd-a8e1-71d7a5c8fbb0",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "055e165c-3ad5-4ab6-b4dd-8e3d9fe50e84",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Pair 3 second ATC"
+      },
+      {
+        "id": "9658a61e-bc15-41d5-935c-6a534c4a257c",
+        "steps": [
+          {
+            "id": "e90de0c8-9410-432b-9208-097cf306202f",
+            "note": null,
+            "status": "pending",
+            "content": "I'll parse the auxiliary IP system, that should program the UTF8 circuit!",
+            "expected": "You can't synthesize the system without navigating the bluetooth COM application!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a00c147a-d796-4886-8c80-e1371a5be17e",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5494887b-a4a7-4412-9974-e6a65fbd54b4",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 4 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "0f8502de-30a7-4fe9-b3e0-79ed86a7cd6d",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 2,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "created_at": "2026-12-19T04:58:52.254567+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "started_at": "2026-12-19T04:58:52.254567+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mxty0xhzzxzm You can't generate the protocol without navigating the mobile OCR pixel!",
+    "updated_at": "2026-12-19T04:58:52.254567+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3b7355de-b671-4d23-a16c-c2bcf12fb313",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "8d29a7d5-30c8-4070-8b54-4e233f5b1034",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-6a2o",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

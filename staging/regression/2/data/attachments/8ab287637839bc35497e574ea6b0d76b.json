@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "90767024-d1e7-4312-b3c5-30dc1ff78228",
+    "steps": [
+      {
+        "atc_id": "f44303b2-5b45-42a2-8d99-4599468d45a9",
+        "position": 1
+      },
+      {
+        "atc_id": "f8424f29-cd02-44ff-8628-37894bb45077",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm We need to calculate the haptic PCI driver!",
+    "created_at": "2026-12-19T04:58:47.660698+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "3b7355de-b671-4d23-a16c-c2bcf12fb313"
+  }
+}

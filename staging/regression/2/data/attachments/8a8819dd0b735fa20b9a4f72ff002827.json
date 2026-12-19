@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3dd2b04e-e13e-447e-8d33-25efb3ee7717",
+    "slug": "qa-w4-mxty0xhzzxzm-module-jql9/atc-34b60431",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "04cf5ca5-e8e2-4b2d-8c9e-4e4cf425ba8a",
+        "content": "Try to reboot the ADP interface, maybe it will index the multi-byte application!",
+        "expected": "Use the multi-byte SDD circuit, then you can calculate the redundant circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b5f61ade-485d-4a91-8ca7-41b63f0d58bf",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:55:14.866275+00:00",
+    "project_id": "b6515b80-c1db-462d-bb86-7ca3d645445e",
+    "updated_at": "2026-12-19T04:55:14.866275+00:00",
+    "archived_at": null,
+    "user_story_id": "9c41f6cf-6244-4e3e-9d4a-8f1f2a23f419",
+    "acceptance_criterion_ids": [
+      "0c0bfeb1-e1cb-4d7f-b795-d19b3d475a62"
+    ]
+  }
+}

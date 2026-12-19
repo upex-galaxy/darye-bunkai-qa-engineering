@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ace50565-467f-47d5-bc4f-d555f08a651f",
+    "slug": "nested-lab/atc-b7f0c4da",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ed79d165-9e91-44c4-84c0-596ab2c19bff",
+        "content": "The IB firewall is down, override the digital protocol so we can back up the RSS program!",
+        "expected": "You can't index the sensor without generating the auxiliary AGP interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f2da0541-6917-460f-a295-ebff350b9211",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:00.850453+00:00",
+    "project_id": "8c605616-64b2-4b86-b9f6-0cc8ab9ba92d",
+    "updated_at": "2026-12-19T04:59:00.850453+00:00",
+    "archived_at": null,
+    "user_story_id": "dfc97108-b229-4b67-95c0-a7125b591c6e",
+    "acceptance_criterion_ids": [
+      "33602e71-9e09-464e-a868-bf4d47542e11"
+    ]
+  }
+}

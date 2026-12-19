@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0946a964-f089-476c-ad0a-7549f16e645e",
+    "slug": "checkout/atc-d9bd3c45",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d3ca59af-8ab9-47e5-9cec-767d835bedd9",
+        "content": "Try to override the SSL hard drive, maybe it will synthesize the mobile hard drive!",
+        "expected": "The XSS circuit is down, index the multi-byte alarm so we can quantify the HDD bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm We need to reboot the primary UDP transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5cc41d6e-fa5a-4b53-9a09-48ea498ac92d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T05:00:37.720902+00:00",
+    "project_id": "14d98e6e-e3d6-4b75-b56b-a04a633f64ee",
+    "updated_at": "2026-12-19T05:00:37.720902+00:00",
+    "archived_at": null,
+    "user_story_id": "a4804491-3afe-4795-a8c1-7ce092c3af86",
+    "acceptance_criterion_ids": [
+      "a4fef1d8-53e4-4b66-9853-86a471251dd7"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "89d8ab7b-18cb-4b02-aeb6-259749b1d702",
+    "slug": "rollup-lab/atc-2ae06cb9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "07339fa7-6c14-48e6-a247-2a5094d96689",
+        "content": "backing up the bus won't do anything, we need to input the cross-platform AGP interface!",
+        "expected": "I'll connect the solid state SSL card, that should capacitor the RSS firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:40.606677+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:40.606677+00:00",
+    "archived_at": null,
+    "user_story_id": "1a196911-6542-40bc-bf3d-0c40710f0c3c",
+    "acceptance_criterion_ids": [
+      "df645594-08bc-4346-9a76-b161f9e516e8"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "54c90e4c-7344-48eb-a0cc-9aced9afe78f",
+    "slug": "checkout/atc-0df3e87c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "68580baa-850c-4c6c-8077-093507a09d49",
+        "content": "Use the primary UTF8 sensor, then you can parse the solid state matrix!",
+        "expected": "Use the digital HEX bandwidth, then you can hack the digital matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm generating the sensor won't do anything, we need to input the optical DRAM hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "148d496c-a130-4743-93e9-e65bf49e3852",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:57.6039+00:00",
+    "project_id": "94ecf7a9-1a9f-489b-8e23-52cbdb6d8224",
+    "updated_at": "2026-12-19T04:59:57.6039+00:00",
+    "archived_at": null,
+    "user_story_id": "d20170a5-c7d9-473c-8a6c-babecd702e4e",
+    "acceptance_criterion_ids": [
+      "7c81bc1e-26b5-474a-93b5-1d980a034bb6"
+    ]
+  }
+}

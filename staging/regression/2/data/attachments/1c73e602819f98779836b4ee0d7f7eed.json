@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxty0xhzzxzm We need to back up the wireless RSS bus!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to copy the SDD circuit, maybe it will copy the redundant circuit!",
+      "expected": "We need to copy the open-source RAM driver!"
+    }
+  ],
+  "module_id": "148d496c-a130-4743-93e9-e65bf49e3852",
+  "user_story_id": "d20170a5-c7d9-473c-8a6c-babecd702e4e",
+  "acceptance_criterion_ids": [
+    "c5e3579d-764f-433b-8bb6-637f9d7d2c9f"
+  ]
+}

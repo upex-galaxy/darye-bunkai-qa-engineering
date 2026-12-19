@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "71175180-ef7b-42fa-9a38-c139d75b6b33",
+    "atcs": [
+      {
+        "id": "a67bf705-424a-430b-83e5-cdf0c328d37e",
+        "steps": [
+          {
+            "id": "473c78ec-e33f-4e35-8f50-f07faa0bb37b",
+            "note": null,
+            "status": "pending",
+            "content": "You can't calculate the circuit without compressing the mobile USB interface!",
+            "expected": "I'll hack the cross-platform OCR sensor, that should card the DNS interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "8b4e66c2-2348-41e7-8fdc-f35c51ebd55f",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d4f5df05-3dac-447d-9ce1-705e1ff5602e",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "19715118-775f-44a5-b99e-e2fc882291b0",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e6c959ff-e78f-4c33-84f5-7729a975303a",
+    "created_at": "2026-12-19T04:56:29.492088+00:00",
+    "project_id": "7c1fa78d-6795-4296-a2e5-7f0c8ba19d4f",
+    "started_at": "2026-12-19T04:56:29.492088+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm We need to hack the haptic VGA circuit!",
+    "updated_at": "2026-12-19T04:56:29.492088+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxty0xhzzxzm-module-rpxa",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "ce37f8f7-0b23-4317-ae8e-866643a08566",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "da72a601-2da4-41e0-9db6-2ac62909823f",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-o3jt",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

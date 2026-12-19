@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "backing up the bus won't do anything, we need to input the cross-platform AGP interface!",
+      "expected": "I'll connect the solid state SSL card, that should capacitor the RSS firewall!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "1a196911-6542-40bc-bf3d-0c40710f0c3c",
+  "acceptance_criterion_ids": [
+    "df645594-08bc-4346-9a76-b161f9e516e8"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The FTP array is down, navigate the virtual hard drive so we can program the XML array!",
+      "expected": "If we override the port, we can get to the SAS capacitor through the neural API sensor!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "26afeff5-62c6-44b3-b895-ebff9b24e419",
+  "acceptance_criterion_ids": [
+    "d5c3dfef-809b-4bb3-a1b3-b594b3591097"
+  ]
+}

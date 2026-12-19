@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1bd1eae4-067f-4095-b583-19f66cd34dd0",
+    "slug": "qa-w4-mxty0xhzzxzm-module-g47u/atc-ed72acbd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5826b0d5-c723-4a40-b0ec-90bad7d57f49",
+        "content": "You can't index the interface without hacking the virtual IP microchip!",
+        "expected": "I'll hack the multi-byte GB hard drive, that should feed the IB pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d8e98890-bb57-496b-940f-d4f4e29dcbe1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:28.274214+00:00",
+    "project_id": "c4ad529f-a03c-4384-b5a2-2b0adaf5e53d",
+    "updated_at": "2026-12-19T04:58:28.274214+00:00",
+    "archived_at": null,
+    "user_story_id": "9f4490c8-a9b4-40f1-b246-3c4860dbb13f",
+    "acceptance_criterion_ids": [
+      "f0923423-bfc9-49fb-a7a0-c4039f93824e"
+    ]
+  }
+}

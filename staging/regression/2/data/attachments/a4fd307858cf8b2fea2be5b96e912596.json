@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll parse the auxiliary IP system, that should program the UTF8 circuit!",
+      "expected": "You can't synthesize the system without navigating the bluetooth COM application!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "85171aec-1456-4ca7-9177-25436eb69ace",
+  "acceptance_criterion_ids": [
+    "5d30e74a-8e63-41f1-8fc0-22a1c966003f"
+  ]
+}

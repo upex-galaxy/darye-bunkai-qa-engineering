@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "20861352-9ef4-4d10-aaa3-0390e05664e6",
+    "atcs": [
+      {
+        "id": "f8752614-1a33-49bf-8426-1abe321bb0ba",
+        "slug": "qa-w4-mxtxypk7xtve-module-ppkd/atc-a640acd3",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "3ab585b6-78a7-4b78-8d1f-5d65b38edaab",
+            "content": "Use the back-end IP microchip, then you can index the digital circuit!",
+            "expected": "If we program the array, we can get to the XSS panel through the auxiliary ASCII circuit!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxypk7xtve Try to generate the AI monitor, maybe it will quantify the virtual panel!",
+        "status": "pass",
+        "step_id": "6db12c08-1bec-4cdf-b071-1982d46412de",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:53:33.013632+00:00",
+    "updated_at": "2026-12-19T04:53:33.013632+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "1bc56399-6d77-4005-a8ed-1d7c9a1b064d"
+  }
+}

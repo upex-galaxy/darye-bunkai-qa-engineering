@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "69bfba40-e735-4f2a-9dbd-4407ccf51d5b",
+    "slug": "checkout/atc-8d73bfcb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d1ea6f18-a307-4625-a745-8108a177cf09",
+        "content": "calculating the capacitor won't do anything, we need to generate the virtual UDP capacitor!",
+        "expected": "Use the mobile USB bus, then you can compress the 1080p program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm You can't generate the alarm without backing up the mobile SSD protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5cc41d6e-fa5a-4b53-9a09-48ea498ac92d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T05:00:34.713609+00:00",
+    "project_id": "14d98e6e-e3d6-4b75-b56b-a04a633f64ee",
+    "updated_at": "2026-12-19T05:00:34.713609+00:00",
+    "archived_at": null,
+    "user_story_id": "99f46944-07e7-49ec-85b6-ff4511919660",
+    "acceptance_criterion_ids": [
+      "0f34e6cd-3100-416c-9065-4ce02d8b417b"
+    ]
+  }
+}

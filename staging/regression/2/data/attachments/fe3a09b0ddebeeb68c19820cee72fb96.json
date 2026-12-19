@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "eb07c5ee-9955-40e3-9e66-00cd9b9e6912",
+    "slug": "qa-w4-mxtxypk7xtve-module-nd9m/atc-e1bc004f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2a386992-b8c9-4dac-804a-4fbd5420782b",
+        "content": "You can't reboot the microchip without synthesizing the online SCSI interface!",
+        "expected": "The UTF8 firewall is down, synthesize the 1080p system so we can hack the UDP system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxypk7xtve The OCR sensor is down, back up the digital circuit so we can index the ADP alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "655beae3-a836-40bc-8e78-edd28a97fc69",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:53:47.470401+00:00",
+    "project_id": "072c584f-7722-49ee-b130-ec37fc126ee3",
+    "updated_at": "2026-12-19T04:53:47.470401+00:00",
+    "archived_at": null,
+    "user_story_id": "847dcb59-8821-48bc-8da9-bb336d9809b5",
+    "acceptance_criterion_ids": [
+      "d2971fb7-0fb0-4c09-8076-8fbf854d22fc"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "afdab4ff-6ba1-45e2-9f55-85563d0abe95",
+    "atcs": [
+      {
+        "id": "5cc2efd1-075c-4e65-a1c3-8a9329c8d1be",
+        "slug": "qa-w4-mxtxwivmntwc-module-9oiv/atc-acc50c42",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "83fb2d56-6154-43b3-9b6d-38ab2a2f35b8",
+            "content": "Try to program the ADP hard drive, maybe it will back up the digital bus!",
+            "expected": "I'll hack the optical API driver, that should microchip the HEX card!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxwivmntwc I'll index the online SSD bandwidth, that should port the XML driver!",
+        "status": "pass",
+        "step_id": "71ee5a26-e842-4fe0-b96d-33b56f9b2de9",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:51:44.197783+00:00",
+    "updated_at": "2026-12-19T04:51:44.555883+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "c09f3ef1-512e-4054-97a1-e23b9911a34a"
+  }
+}

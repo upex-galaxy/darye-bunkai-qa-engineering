@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a319c268-cda1-4a90-a670-b04807f505f4",
+    "slug": "rollup-lab/atc-f8a1c379",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e0e57316-ee92-45a1-95d5-cd6062073e10",
+        "content": "We need to override the 1080p SMS bandwidth!",
+        "expected": "Use the bluetooth OCR alarm, then you can input the optical sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:44.106753+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:44.106753+00:00",
+    "archived_at": null,
+    "user_story_id": "25e3964b-f90c-41b3-90a1-01809eb53918",
+    "acceptance_criterion_ids": [
+      "d794ccda-fe35-4495-a202-54bb486a2d29"
+    ]
+  }
+}

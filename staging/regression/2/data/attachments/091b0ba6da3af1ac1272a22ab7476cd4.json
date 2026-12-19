@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to override the 1080p SMS bandwidth!",
+      "expected": "Use the bluetooth OCR alarm, then you can input the optical sensor!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "25e3964b-f90c-41b3-90a1-01809eb53918",
+  "acceptance_criterion_ids": [
+    "d794ccda-fe35-4495-a202-54bb486a2d29"
+  ]
+}

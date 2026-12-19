@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3a0d53c8-e02b-4f20-a15d-69e2ede35fee",
+    "slug": "rollup-lab/atc-a4b1e25c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "459cf14c-e52a-46f7-a1ad-a14d3cb483b9",
+        "content": "You can't transmit the sensor without generating the online CLI driver!",
+        "expected": "bypassing the system won't do anything, we need to back up the online DRAM program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:38.984392+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:38.984392+00:00",
+    "archived_at": null,
+    "user_story_id": "963874a1-45d4-497b-8f73-1844ce6ad7d2",
+    "acceptance_criterion_ids": [
+      "01f25142-a2c1-4de9-9806-f2c583560f57"
+    ]
+  }
+}

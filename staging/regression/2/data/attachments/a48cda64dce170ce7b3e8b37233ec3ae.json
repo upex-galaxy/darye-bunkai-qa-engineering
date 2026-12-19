@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6c349024-2b6f-47b1-976e-709613eb107e",
+    "slug": "checkout/atc-6e498ed0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "578a5025-951b-4e62-a925-f3794d1e6ca1",
+        "content": "We need to back up the multi-byte GB sensor!",
+        "expected": "Use the haptic HDD hard drive, then you can override the cross-platform transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm hacking the transmitter won't do anything, we need to quantify the open-source HEX program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3adf80ad-865e-4fde-a727-8ca81e98243e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:40.873137+00:00",
+    "project_id": "e4624d99-4e15-4ba3-8a94-80adbd3c44a8",
+    "updated_at": "2026-12-19T04:59:40.873137+00:00",
+    "archived_at": null,
+    "user_story_id": "6f97851a-4fa4-482e-8842-6cedd1f56b8b",
+    "acceptance_criterion_ids": [
+      "84d8264f-fc47-4919-8247-0938f306b637"
+    ]
+  }
+}

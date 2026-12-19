@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't parse the application without parsing the mobile UDP hard drive!",
+      "expected": "The UTF8 circuit is down, parse the digital hard drive so we can reboot the TLS circuit!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "85171aec-1456-4ca7-9177-25436eb69ace",
+  "acceptance_criterion_ids": [
+    "5d30e74a-8e63-41f1-8fc0-22a1c966003f"
+  ]
+}

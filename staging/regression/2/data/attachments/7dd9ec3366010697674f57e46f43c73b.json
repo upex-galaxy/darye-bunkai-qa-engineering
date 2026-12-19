@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e913f181-ae1a-43b6-9cf5-4e59ba16c1b0",
+    "slug": "checkout/atc-0d598d1d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b8cf8c9f-1191-48e7-b00b-4f371f6852d1",
+        "content": "We need to compress the optical AI driver!",
+        "expected": "synthesizing the port won't do anything, we need to generate the bluetooth XML system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm If we back up the microchip, we can get to the SSL application through the primary TCP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3adf80ad-865e-4fde-a727-8ca81e98243e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:40.228414+00:00",
+    "project_id": "e4624d99-4e15-4ba3-8a94-80adbd3c44a8",
+    "updated_at": "2026-12-19T04:59:40.228414+00:00",
+    "archived_at": null,
+    "user_story_id": "6f97851a-4fa4-482e-8842-6cedd1f56b8b",
+    "acceptance_criterion_ids": [
+      "bfa4f964-52e0-465f-a767-10929562560b"
+    ]
+  }
+}

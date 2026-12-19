@@ -1,0 +1,12 @@
+{
+  "acceptance_criterion": {
+    "id": "0c0bfeb1-e1cb-4d7f-b795-d19b3d475a62",
+    "title": "qa-w4-mxty0xhzzxzm transmitting the alarm won't do anything, we need to override the redundant SMTP bus!",
+    "position": 1,
+    "created_at": "2026-12-19T04:55:13.570912+00:00",
+    "archived_at": null,
+    "description": null,
+    "user_story_id": "9c41f6cf-6244-4e3e-9d4a-8f1f2a23f419",
+    "archive_batch_id": null
+  }
+}

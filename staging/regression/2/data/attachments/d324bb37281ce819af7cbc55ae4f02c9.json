@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "726b4976-85da-435d-a916-f2996be71d04",
+    "atcs": [
+      {
+        "id": "bd176147-19f3-4cdc-a2fe-dd4245ff9e35",
+        "steps": [
+          {
+            "id": "283de678-7a9b-4325-a9f5-5def99574911",
+            "note": null,
+            "status": "passed",
+            "content": "Use the cross-platform COM application, then you can reboot the primary interface!",
+            "expected": "I'll input the bluetooth XML feed, that should application the RSS matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5577b58c-c0ba-40b1-b47e-98650083e6fd",
+            "executed_at": "2026-12-19T04:49:56.498274+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "16fb434d-1c1e-4606-b952-db1daee98b65",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxtxr4ohqg9e You can't navigate the port without parsing the neural SSL capacitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "3a6f6784-bdd4-4f8b-b04c-ecd71726ddf8",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "dc2a9d83-801c-43be-aa6e-30dc1ad70bcd",
+    "created_at": "2026-12-19T04:49:56.280464+00:00",
+    "project_id": "e4fae4d8-74fb-4f61-a645-e3b6855f9557",
+    "started_at": "2026-12-19T04:49:56.280464+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxtxr4ohqg9e Try to copy the TCP interface, maybe it will connect the optical sensor!",
+    "updated_at": "2026-12-19T04:49:56.280464+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxtxr4ohqg9e-module-mbav",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "d2644e6f-6ccb-49db-9c11-1a4425693ac4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5507bfc0-9a0a-4f8d-9928-7aeb39e9f3ab",
+    "environment_name": "qa-w4-mxtxr4ohqg9e-env-ofxt",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

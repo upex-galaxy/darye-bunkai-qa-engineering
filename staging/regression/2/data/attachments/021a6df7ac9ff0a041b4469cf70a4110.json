@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a525bb5c-9344-40b0-b225-c9e965f2f58d",
+    "slug": "nested-lab-promo-codes/atc-9829460c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "81767f77-74fb-4786-9839-09efeb8813cd",
+        "content": "We need to copy the back-end RSS interface!",
+        "expected": "We need to calculate the auxiliary HTTP protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4c78dee2-0884-4433-bd38-e450ace0802f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:01.181473+00:00",
+    "project_id": "8c605616-64b2-4b86-b9f6-0cc8ab9ba92d",
+    "updated_at": "2026-12-19T04:59:01.181473+00:00",
+    "archived_at": null,
+    "user_story_id": "7b91305f-41fe-4078-a4fd-f882a2f8a4aa",
+    "acceptance_criterion_ids": [
+      "1e87ee6a-2ea8-4714-869b-c2ffece98ae0"
+    ]
+  }
+}

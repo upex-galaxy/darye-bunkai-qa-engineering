@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6f564339-b2d7-491e-860e-da172a56c35c",
+    "slug": "qa-w4-mxty0xhzzxzm-module-ukq8/atc-a9c38fb6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c88fd822-bc3e-4870-a805-e98159deee8b",
+        "content": "Use the cross-platform TLS firewall, then you can input the digital pixel!",
+        "expected": "calculating the capacitor won't do anything, we need to generate the back-end JBOD application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b7faa98b-97ae-41b2-b6b1-494bdafad036",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:55:28.325903+00:00",
+    "project_id": "1e5eb055-220e-4cb2-8e80-2af2a702d2bf",
+    "updated_at": "2026-12-19T04:55:28.325903+00:00",
+    "archived_at": null,
+    "user_story_id": "34610bf6-9f9b-4d03-82c0-675f1d59ee4e",
+    "acceptance_criterion_ids": [
+      "5f5241f2-f98b-4ceb-86dd-6f868a43a9ea"
+    ]
+  }
+}

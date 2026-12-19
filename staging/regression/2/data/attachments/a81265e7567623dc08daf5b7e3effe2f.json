@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "3b80ea50-4c5a-48e6-a554-1f871297edd0",
+    "atcs": [
+      {
+        "id": "b5c47288-ade6-40a4-9fce-50e96fd376b3",
+        "steps": [
+          {
+            "id": "3362ba60-a027-4787-aef2-e385a890b63f",
+            "note": null,
+            "status": "failed",
+            "content": "Use the cross-platform TCP panel, then you can quantify the 1080p program!",
+            "expected": "parsing the array won't do anything, we need to index the mobile SQL interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "371652bb-9547-4c17-a49b-0095d26bfd58",
+            "executed_at": "2026-12-19T04:48:46.994953+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3c68c4d5-e028-403a-b272-bdf814e76151",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "d79f2a28-cf3b-4742-89a8-b0994742ac4e",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "45b9b80c-86f6-4659-a8cf-d3222441baf9",
+    "created_at": "2026-12-19T04:48:46.704671+00:00",
+    "project_id": "9c7a54fe-b6c4-435e-88b9-40f90ab9b2d0",
+    "started_at": "2026-12-19T04:48:46.704671+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxtxr4ohqg9e You can't navigate the circuit without copying the open-source SSD bus!",
+    "updated_at": "2026-12-19T04:48:46.704671+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxtxr4ohqg9e-module-zcrk",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "4bdc1ed4-e3d8-4807-ac1d-ef86d65a7b12",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "71735dc7-4a04-404c-b32a-dd7966e08568",
+    "environment_name": "qa-w4-mxtxr4ohqg9e-env-ycfl",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

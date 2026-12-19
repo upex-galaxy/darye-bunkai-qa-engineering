@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7654a0de-ebbe-41ed-994b-1ab9ff24f8ba",
+    "slug": "qa-w4-mxtxypk7xtve-module-jn11/atc-a6afa2e6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b6da4a3f-c8ee-4f7c-8a18-261e01bc60e2",
+        "content": "quantifying the pixel won't do anything, we need to index the back-end SSD firewall!",
+        "expected": "I'll override the 1080p RAM feed, that should panel the HDD panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxypk7xtve You can't synthesize the application without overriding the redundant SDD transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "636a02d9-85b9-471e-9aa2-a7b24a8f4256",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:53:17.509935+00:00",
+    "project_id": "84bf5971-4c60-4f6f-bdfb-87a6ef850fe8",
+    "updated_at": "2026-12-19T04:53:17.509935+00:00",
+    "archived_at": null,
+    "user_story_id": "029c8db7-db44-4315-8136-53d254204cc6",
+    "acceptance_criterion_ids": [
+      "84bc3157-08ee-416c-8795-85289e440abd"
+    ]
+  }
+}

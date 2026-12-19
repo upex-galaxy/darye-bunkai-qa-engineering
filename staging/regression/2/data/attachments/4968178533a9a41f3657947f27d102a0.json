@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to transmit the UDP application, maybe it will hack the digital program!",
+      "expected": "You can't transmit the panel without indexing the bluetooth IP bus!"
+    }
+  ],
+  "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+  "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+  "acceptance_criterion_ids": [
+    "46b712c6-1082-442d-837c-9fd1e34da27a"
+  ]
+}

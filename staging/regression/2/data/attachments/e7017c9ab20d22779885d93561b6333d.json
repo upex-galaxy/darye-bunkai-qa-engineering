@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "03dcc05e-0b52-4c06-8c36-e1e025b0ab0a",
+    "slug": "search/atc-956fdd3a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5c4d66f8-091f-49dc-bd5e-50e2dcb1484e",
+        "content": "Use the haptic IP capacitor, then you can back up the digital transmitter!",
+        "expected": "I'll hack the back-end COM array, that should bus the PNG protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm Try to navigate the IP sensor, maybe it will program the back-end feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cc8d27a5-f6df-4e07-8f86-75ca471fc9a9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T05:00:40.615814+00:00",
+    "project_id": "14d98e6e-e3d6-4b75-b56b-a04a633f64ee",
+    "updated_at": "2026-12-19T05:00:40.615814+00:00",
+    "archived_at": null,
+    "user_story_id": "877acf0f-675b-4cd2-aad9-10aab84a3d56",
+    "acceptance_criterion_ids": [
+      "936da26a-362d-4c5b-b89f-fe5477ebf638"
+    ]
+  }
+}

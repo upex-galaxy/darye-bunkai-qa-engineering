@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "58d5578a-2a82-49fc-993d-a145183c0f94",
+    "slug": "search/atc-6e2778db",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2bc895c5-160a-40d8-b212-35a5b88b95d7",
+        "content": "I'll navigate the primary PCI port, that should interface the SCSI alarm!",
+        "expected": "You can't connect the feed without quantifying the cross-platform XSS card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm I'll copy the virtual XML capacitor, that should protocol the IP firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f1e39e84-9653-4b05-bbf4-4bb9117746ee",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:16.916257+00:00",
+    "project_id": "499e6e8a-89bf-42ae-8d37-0231237e47b9",
+    "updated_at": "2026-12-19T04:59:16.916257+00:00",
+    "archived_at": null,
+    "user_story_id": "37a3bf9a-ccf4-458e-9592-fa96b4e7d4f9",
+    "acceptance_criterion_ids": [
+      "f9390673-446f-4509-b11a-af11c35713e4"
+    ]
+  }
+}

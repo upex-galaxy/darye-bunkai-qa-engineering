@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we transmit the monitor, we can get to the PCI panel through the virtual CLI panel!",
+      "expected": "I'll calculate the mobile AGP circuit, that should sensor the DNS protocol!"
+    }
+  ],
+  "module_id": "f7a3f9d1-2343-424e-8840-ab78979665b6",
+  "user_story_id": "8860a1ba-55eb-401e-81d6-f904a38efea9",
+  "acceptance_criterion_ids": [
+    "8295a397-4695-4044-b06d-36424535edfd"
+  ]
+}

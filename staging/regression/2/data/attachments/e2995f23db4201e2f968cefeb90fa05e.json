@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The IB firewall is down, override the digital protocol so we can back up the RSS program!",
+      "expected": "You can't index the sensor without generating the auxiliary AGP interface!"
+    }
+  ],
+  "module_id": "f2da0541-6917-460f-a295-ebff350b9211",
+  "user_story_id": "dfc97108-b229-4b67-95c0-a7125b591c6e",
+  "acceptance_criterion_ids": [
+    "33602e71-9e09-464e-a868-bf4d47542e11"
+  ]
+}

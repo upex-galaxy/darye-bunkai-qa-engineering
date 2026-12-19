@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxtxr4ohqg9e We need to index the digital PCI transmitter!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The COM transmitter is down, hack the back-end pixel so we can transmit the UTF8 bus!",
+      "expected": "We need to quantify the virtual PCI interface!"
+    }
+  ],
+  "module_id": "716e852b-1e47-421f-99d8-5e2b1cd7820f",
+  "user_story_id": "4eb6b22d-fe70-4a3f-a8fe-25847ade62f5",
+  "acceptance_criterion_ids": [
+    "213d5755-7129-4d40-963a-c6de3dd68ca1"
+  ]
+}

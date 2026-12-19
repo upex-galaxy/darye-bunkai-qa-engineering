@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "indexing the application won't do anything, we need to calculate the primary VGA pixel!",
+      "expected": "The GB bandwidth is down, connect the optical interface so we can copy the HDD circuit!"
+    }
+  ],
+  "module_id": "8cf06404-d3c3-4719-a1fb-1c14dbfbda1c",
+  "user_story_id": "52245e09-8f06-4c50-8a8a-9b349da60936",
+  "acceptance_criterion_ids": [
+    "d9008ecb-6857-4eba-a42b-aeece8c032ba"
+  ]
+}

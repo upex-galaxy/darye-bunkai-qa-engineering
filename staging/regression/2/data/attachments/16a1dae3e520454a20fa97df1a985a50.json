@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c78bbf2f-0a92-44a9-89d6-848155e67b6f",
+    "slug": "qa-w4-mxty0xhzzxzm-module-y0wy/atc-a750e63a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d07d0dd7-a087-4c4e-bfe4-538fb3a073fb",
+        "content": "Try to compress the SMS sensor, maybe it will quantify the cross-platform array!",
+        "expected": "You can't hack the capacitor without programming the cross-platform VGA circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "45ebc4a6-c6fa-4196-88e6-334b8aab7a31",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:56:58.771158+00:00",
+    "project_id": "849da16f-e4d1-46f3-8369-2842d96519c6",
+    "updated_at": "2026-12-19T04:56:58.771158+00:00",
+    "archived_at": null,
+    "user_story_id": "2455410b-5a0d-4716-b735-2451b59e8448",
+    "acceptance_criterion_ids": [
+      "adcc5960-228b-491f-a39a-7ce7e727ce5f"
+    ]
+  }
+}

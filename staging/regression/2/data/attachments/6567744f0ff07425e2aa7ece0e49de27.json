@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't transmit the sensor without generating the online CLI driver!",
+      "expected": "bypassing the system won't do anything, we need to back up the online DRAM program!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "963874a1-45d4-497b-8f73-1844ce6ad7d2",
+  "acceptance_criterion_ids": [
+    "01f25142-a2c1-4de9-9806-f2c583560f57"
+  ]
+}

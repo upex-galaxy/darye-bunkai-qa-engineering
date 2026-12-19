@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to reboot the online SSD bus!",
+      "expected": "The XML transmitter is down, override the back-end port so we can override the DNS matrix!"
+    }
+  ],
+  "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+  "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+  "acceptance_criterion_ids": [
+    "46b712c6-1082-442d-837c-9fd1e34da27a"
+  ]
+}

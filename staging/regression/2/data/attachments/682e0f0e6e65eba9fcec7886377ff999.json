@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b745b08c-36bf-4b6d-8a0f-696a3c3548aa",
+    "slug": "checkout/atc-324942b9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a2c1146c-8a75-4ec5-bed1-9928f04b075a",
+        "content": "If we generate the capacitor, we can get to the TLS program through the wireless COM monitor!",
+        "expected": "You can't transmit the interface without navigating the open-source USB program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm The IB capacitor is down, copy the bluetooth system so we can compress the API firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "11b0a46f-19f0-45b2-af64-ed4f9bea176d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T05:00:22.620035+00:00",
+    "project_id": "d8ac5a16-6cbe-4e86-9efd-ac88a1ab6578",
+    "updated_at": "2026-12-19T05:00:22.620035+00:00",
+    "archived_at": null,
+    "user_story_id": "2f1ef3a3-fb1e-4ff9-926d-e730963554f3",
+    "acceptance_criterion_ids": [
+      "78a972cd-b7fc-4184-bf27-f638a4d8c13c"
+    ]
+  }
+}

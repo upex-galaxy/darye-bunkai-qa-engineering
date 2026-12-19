@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "2352f685-fed4-4d02-b328-ac8d5850f6cb",
+    "atcs": [
+      {
+        "id": "f3e6b26e-de0b-43f1-a7a8-e8ceecf8d59b",
+        "steps": [
+          {
+            "id": "edd35e52-136a-4752-bdf3-c13942106929",
+            "note": null,
+            "status": "skipped",
+            "content": "overriding the panel won't do anything, we need to generate the neural CSS driver!",
+            "expected": "Use the cross-platform THX transmitter, then you can index the primary sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5b5ade8e-bbed-4356-9b83-a0b6182f59a0",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "656bfbd2-02a3-4027-81d7-c0e3f6fc1463",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Pair 1 second ATC"
+      },
+      {
+        "id": "2d3558d5-172c-4be6-8640-581fa51a02c2",
+        "steps": [
+          {
+            "id": "a1ccaa1d-896b-4f26-82f3-5fc8b08c7881",
+            "note": null,
+            "status": "skipped",
+            "content": "The SSD alarm is down, synthesize the virtual protocol so we can navigate the AGP firewall!",
+            "expected": "If we program the system, we can get to the UTF8 panel through the 1080p UTF8 interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c0f8e940-fe34-4422-9025-fa5849c3d9d1",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "59a648e4-2181-4eec-9205-1a846d55d00f",
+        "status": "skipped",
+        "position": 2,
+        "atc_title": "Pair 2 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "cac23f56-ebbe-4514-9a06-dc23cf951397",
+    "version": 2,
+    "atc_count": 2,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "created_at": "2026-12-19T04:58:51.314927+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "started_at": "2026-12-19T04:58:51.314927+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mxty0xhzzxzm bypassing the program won't do anything, we need to hack the back-end SSD pixel!",
+    "updated_at": "2026-12-19T04:58:51.589408+00:00",
+    "finished_at": "2026-12-19T04:58:51.589408+00:00",
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3b7355de-b671-4d23-a16c-c2bcf12fb313",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "8d29a7d5-30c8-4070-8b54-4e233f5b1034",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-6a2o",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

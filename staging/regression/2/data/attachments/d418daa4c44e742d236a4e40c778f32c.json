@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9e37064a-2fcd-467e-8518-be03d1a05d3f",
+    "slug": "qa-w4-mxty0c1up5lb-module-qomz/atc-48d488b0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "83ac0711-7c53-4ac5-9ddb-3e899783d1d0",
+        "content": "If we hack the card, we can get to the DNS monitor through the mobile AI card!",
+        "expected": "I'll parse the redundant RSS protocol, that should system the UTF8 transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0c1up5lb If we reboot the microchip, we can get to the SSD capacitor through the mobile TCP capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c55d5539-be9d-4c4a-9e06-143835108440",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:54:41.965662+00:00",
+    "project_id": "85b5001b-2b6c-45ee-afed-6ca83b77363f",
+    "updated_at": "2026-12-19T04:54:41.965662+00:00",
+    "archived_at": null,
+    "user_story_id": "a4d4c4a7-8648-401c-af8f-e3bc6b672572",
+    "acceptance_criterion_ids": [
+      "8cce85ed-3823-423f-8df0-702a1e79f49e"
+    ]
+  }
+}

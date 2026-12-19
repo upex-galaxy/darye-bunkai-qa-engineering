@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d4f5df05-3dac-447d-9ce1-705e1ff5602e",
+    "slug": "qa-w4-mxty0xhzzxzm-module-rpxa/atc-0274ccda",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8b4e66c2-2348-41e7-8fdc-f35c51ebd55f",
+        "content": "You can't calculate the circuit without compressing the mobile USB interface!",
+        "expected": "I'll hack the cross-platform OCR sensor, that should card the DNS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e6c959ff-e78f-4c33-84f5-7729a975303a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:56:28.722641+00:00",
+    "project_id": "7c1fa78d-6795-4296-a2e5-7f0c8ba19d4f",
+    "updated_at": "2026-12-19T04:56:28.722641+00:00",
+    "archived_at": null,
+    "user_story_id": "84febd97-2eb0-4c67-bb74-f417ecd94764",
+    "acceptance_criterion_ids": [
+      "e042c355-8c94-4c67-add9-e3ffc1f9937b"
+    ]
+  }
+}

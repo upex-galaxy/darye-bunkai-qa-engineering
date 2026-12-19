@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "435371b3-943b-41da-a085-7583c792c560",
+    "slug": "qa-w4-mxtxwivmntwc-module-j0rk/atc-6f4fce9a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fe7918ad-7fa4-4f7d-b20d-5b7b996ad857",
+        "content": "Try to parse the SMTP system, maybe it will input the optical sensor!",
+        "expected": "navigating the panel won't do anything, we need to copy the primary IB bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxwivmntwc You can't copy the protocol without calculating the wireless PNG driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "569adc03-57ef-4a87-9c2d-addd98030b54",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:51:52.576373+00:00",
+    "project_id": "87b9e605-b2a3-4230-a0b2-67bfb0b410c4",
+    "updated_at": "2026-12-19T04:51:52.576373+00:00",
+    "archived_at": null,
+    "user_story_id": "2c457a1a-0706-42e7-8fdd-cbfe95734dec",
+    "acceptance_criterion_ids": [
+      "f936e3eb-24d3-4510-b735-319106d5f7d1"
+    ]
+  }
+}

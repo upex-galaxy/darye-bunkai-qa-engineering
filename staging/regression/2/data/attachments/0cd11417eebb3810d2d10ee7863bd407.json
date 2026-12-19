@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c82af59d-0e86-4c80-b0e3-83c4bb5a0620",
+    "slug": "qa-w4-mxty0xhzzxzm-module-z91m/atc-df963704",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "309a4628-e43d-4314-a707-714748308302",
+        "content": "We need to reboot the online SSD bus!",
+        "expected": "The XML transmitter is down, override the back-end port so we can override the DNS matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:54:59.450742+00:00",
+    "project_id": "feb7f3d0-e1ad-4719-8a02-1e4e9b913cef",
+    "updated_at": "2026-12-19T04:54:59.450742+00:00",
+    "archived_at": null,
+    "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+    "acceptance_criterion_ids": [
+      "46b712c6-1082-442d-837c-9fd1e34da27a"
+    ]
+  }
+}

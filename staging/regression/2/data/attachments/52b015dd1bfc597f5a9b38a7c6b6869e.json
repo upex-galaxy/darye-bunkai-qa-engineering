@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the bluetooth COM microchip, then you can bypass the optical hard drive!",
+      "expected": "I'll program the auxiliary HDD interface, that should pixel the DRAM system!"
+    }
+  ],
+  "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+  "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+  "acceptance_criterion_ids": [
+    "46b712c6-1082-442d-837c-9fd1e34da27a"
+  ]
+}

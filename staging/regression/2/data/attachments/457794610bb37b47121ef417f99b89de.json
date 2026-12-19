@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "38946166-c4d6-4eec-ba0b-3756ec2f6bfc",
+    "slug": "rollup-lab/atc-54a06d68",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d97b1919-23d6-4999-9f32-193aa40ae520",
+        "content": "You can't synthesize the capacitor without transmitting the 1080p SDD matrix!",
+        "expected": "We need to transmit the online HEX port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:45.383497+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:45.383497+00:00",
+    "archived_at": null,
+    "user_story_id": "81242da8-dbac-474a-b733-c113bbb6085f",
+    "acceptance_criterion_ids": [
+      "5c19e93c-0818-4310-9e43-5863901742ab"
+    ]
+  }
+}

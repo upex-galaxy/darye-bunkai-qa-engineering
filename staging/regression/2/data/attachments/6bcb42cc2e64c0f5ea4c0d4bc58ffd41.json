@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "422220f3-9539-42de-9a70-62caee954da0",
+    "slug": "checkout/atc-f96c9eed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "43e01afe-0471-4911-a3bf-e8a25a833907",
+        "content": "Try to copy the SDD circuit, maybe it will copy the redundant circuit!",
+        "expected": "We need to copy the open-source RAM driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm We need to back up the wireless RSS bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "148d496c-a130-4743-93e9-e65bf49e3852",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:58.232248+00:00",
+    "project_id": "94ecf7a9-1a9f-489b-8e23-52cbdb6d8224",
+    "updated_at": "2026-12-19T04:59:58.232248+00:00",
+    "archived_at": null,
+    "user_story_id": "d20170a5-c7d9-473c-8a6c-babecd702e4e",
+    "acceptance_criterion_ids": [
+      "c5e3579d-764f-433b-8bb6-637f9d7d2c9f"
+    ]
+  }
+}

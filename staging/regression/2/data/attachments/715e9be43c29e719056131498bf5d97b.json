@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "6bcb5291-bcd8-49e8-a55a-6b98e4f0fe57",
+    "atcs": [
+      {
+        "id": "bbd413e7-adae-483c-9384-07be4e5b52ad",
+        "slug": "qa-w4-mxtxwivmntwc-module-o1dm/atc-74bc240d",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "21513592-0302-4dd2-ae23-e8cb3f42ebc0",
+            "content": "If we hack the feed, we can get to the CLI array through the auxiliary XML alarm!",
+            "expected": "Try to input the RSS transmitter, maybe it will bypass the auxiliary transmitter!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxwivmntwc We need to transmit the mobile UDP bandwidth!",
+        "status": "pass",
+        "step_id": "bc429478-4c23-47c0-9a4d-1bf535c7fb52",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:52:42.219803+00:00",
+    "updated_at": "2026-12-19T04:52:42.553778+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "77238cbe-a4ef-4f25-8bfc-7d9aa6eca537"
+  }
+}

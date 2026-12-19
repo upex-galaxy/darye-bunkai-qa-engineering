@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5e672981-651f-4e2b-931c-43f0f9f8afcf",
+    "slug": "checkout/atc-4c5d370f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "061ab143-b8ed-4155-92b0-4063c52faca0",
+        "content": "We need to back up the haptic SAS capacitor!",
+        "expected": "Use the bluetooth XML bandwidth, then you can connect the bluetooth driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm Try to navigate the SMTP circuit, maybe it will back up the optical matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ea1bf857-cd68-412b-b71c-d9763c6cb811",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T05:00:08.679971+00:00",
+    "project_id": "153fb61a-4233-46c1-8a34-5302d8254d08",
+    "updated_at": "2026-12-19T05:00:08.679971+00:00",
+    "archived_at": null,
+    "user_story_id": "32e3ba5a-9f9c-42dc-8208-2376806a138f",
+    "acceptance_criterion_ids": [
+      "05c005cd-87b5-47ca-81db-335d21c258af"
+    ]
+  }
+}

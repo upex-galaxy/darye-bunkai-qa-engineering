@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "a8f11671-f6f4-4573-8138-333de3148f3a",
+      "entity_type": "workspace_member",
+      "action": "member.role_changed",
+      "action_label": "changed a teammate's role",
+      "actor": {
+        "user_id": "3e7acae8-7a34-46ed-88ec-780f76f82d22",
+        "email": "bk-auto-w4-admin-2988a9@olkiveneat.resend.app"
+      },
+      "item": {
+        "label": "bk-auto-w4-target-160458@olkiveneat.resend.app",
+        "entity_id": "80b9520a-20df-459c-88e1-d8ccb661d3fe",
+        "href": null
+      },
+      "payload": {
+        "role": "admin",
+        "user_id": "80b9520a-20df-459c-88e1-d8ccb661d3fe",
+        "previous_role": "member"
+      },
+      "created_at": "2026-12-19T04:50:45.685349+00:00"
+    }
+  ],
+  "next_cursor": null
+}

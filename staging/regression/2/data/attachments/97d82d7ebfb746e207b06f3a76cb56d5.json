@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1b927574-f35d-49e0-84a1-c52003e549a4",
+    "slug": "qa-w4-mxty0xhzzxzm-module-z91m/atc-75a98047",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "67ac1094-e9c7-4fe5-882f-7eb4e5244b0c",
+        "content": "You can't parse the sensor without overriding the back-end PNG circuit!",
+        "expected": "parsing the transmitter won't do anything, we need to connect the open-source THX card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:55:01.296774+00:00",
+    "project_id": "feb7f3d0-e1ad-4719-8a02-1e4e9b913cef",
+    "updated_at": "2026-12-19T04:55:01.296774+00:00",
+    "archived_at": null,
+    "user_story_id": "7c3882a7-de81-4ca5-a47e-5d4ad2ea4369",
+    "acceptance_criterion_ids": [
+      "46b712c6-1082-442d-837c-9fd1e34da27a"
+    ]
+  }
+}

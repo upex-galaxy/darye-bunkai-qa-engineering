@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "521852e4-b63b-444e-8b47-d37dbff41468",
+    "atcs": [
+      {
+        "id": "435371b3-943b-41da-a085-7583c792c560",
+        "slug": "qa-w4-mxtxwivmntwc-module-j0rk/atc-6f4fce9a",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "fe7918ad-7fa4-4f7d-b20d-5b7b996ad857",
+            "content": "Try to parse the SMTP system, maybe it will input the optical sensor!",
+            "expected": "navigating the panel won't do anything, we need to copy the primary IB bandwidth!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxwivmntwc You can't copy the protocol without calculating the wireless PNG driver!",
+        "status": "pass",
+        "step_id": "07dfee99-9bee-41b7-bbfc-773b847180bf",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:51:54.241077+00:00",
+    "updated_at": "2026-12-19T04:51:57.77638+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "acf51e1a-eed4-4bfa-afa3-37242f38cd0b"
+  }
+}

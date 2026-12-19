@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7aa5b4d7-b286-49c3-9bf4-ab07d5fbc893",
+    "slug": "qa-w4-mxty0xhzzxzm-module-w8fe/atc-1bf91140",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "20dbf1ba-4cbc-4fe2-bd2c-862d1569baf4",
+        "content": "The ADP array is down, input the multi-byte driver so we can hack the SSD panel!",
+        "expected": "You can't bypass the feed without transmitting the virtual CLI application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e3f68c09-073c-450a-80fc-3563aa3d7ab7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:57:12.828331+00:00",
+    "project_id": "7d2a3785-97cc-4965-b657-ea603ae8549d",
+    "updated_at": "2026-12-19T04:57:12.828331+00:00",
+    "archived_at": null,
+    "user_story_id": "00633039-a992-42f2-aac1-36d092d8d35e",
+    "acceptance_criterion_ids": [
+      "5685a54c-7958-493a-a655-0ffdea05d2ea"
+    ]
+  }
+}

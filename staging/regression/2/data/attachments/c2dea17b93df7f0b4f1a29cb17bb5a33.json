@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3a1d5365-c160-4abf-ab43-b0a53080cc0b",
+    "slug": "checkout/atc-0b629b6f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b66ad520-6223-44fa-b70e-03afc0e6fd17",
+        "content": "I'll index the 1080p HTTP matrix, that should transmitter the JSON microchip!",
+        "expected": "I'll connect the optical AI bus, that should matrix the SSD capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm Use the haptic AI pixel, then you can program the redundant capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ed4b7dcf-c550-4c11-b2c1-d94efd05935e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:28.490292+00:00",
+    "project_id": "62389427-7080-4f25-a5cb-978ade217769",
+    "updated_at": "2026-12-19T04:59:28.490292+00:00",
+    "archived_at": null,
+    "user_story_id": "6c88fa22-e937-4019-afbd-e61ab3abbbfe",
+    "acceptance_criterion_ids": [
+      "5a1fc0c2-179b-41aa-aaf9-2c12e5c6e352"
+    ]
+  }
+}

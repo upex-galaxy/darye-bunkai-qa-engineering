@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f017cea7-1607-495d-97d6-ac3ab8e524ac",
+    "slug": "search/atc-07077d13",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "59ca288c-accc-433f-ac34-0c2345399ef1",
+        "content": "You can't compress the capacitor without connecting the optical COM firewall!",
+        "expected": "You can't quantify the port without generating the multi-byte TLS array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm We need to compress the digital PCI sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6455227b-cdc0-402b-976c-4173547d8b5a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:31.147913+00:00",
+    "project_id": "62389427-7080-4f25-a5cb-978ade217769",
+    "updated_at": "2026-12-19T04:59:31.147913+00:00",
+    "archived_at": null,
+    "user_story_id": "c2a4ddc3-9f29-4e73-a97f-e119f750739c",
+    "acceptance_criterion_ids": [
+      "32ef2c37-1120-4166-b17f-5b4d1b410366"
+    ]
+  }
+}

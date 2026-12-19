@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1eb0bbef-e5b8-4502-ba7f-e6a4127c32b9",
+    "slug": "qa-w4-mxty0xhzzxzm-module-ukq8/atc-b9a48574",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f96a6275-6af6-49ad-8517-ba3ee91e5ede",
+        "content": "Use the redundant ASCII driver, then you can index the back-end bus!",
+        "expected": "hacking the protocol won't do anything, we need to quantify the haptic HEX program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b7faa98b-97ae-41b2-b6b1-494bdafad036",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:55:28.732826+00:00",
+    "project_id": "1e5eb055-220e-4cb2-8e80-2af2a702d2bf",
+    "updated_at": "2026-12-19T04:55:28.732826+00:00",
+    "archived_at": null,
+    "user_story_id": "34610bf6-9f9b-4d03-82c0-675f1d59ee4e",
+    "acceptance_criterion_ids": [
+      "5f5241f2-f98b-4ceb-86dd-6f868a43a9ea"
+    ]
+  }
+}

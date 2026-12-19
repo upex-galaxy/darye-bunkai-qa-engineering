@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f4456792-aa45-4326-81d7-3cc53cc43a6e",
+    "slug": "qa-w4-mxtxr4ohqg9e-module-mbav/atc-929663c3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9319cce2-9426-4c0e-94de-9d0e5afa645c",
+        "content": "The HDD alarm is down, navigate the primary monitor so we can input the IB application!",
+        "expected": "Use the primary IB sensor, then you can quantify the wireless bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxr4ohqg9e The EXE bus is down, synthesize the neural bandwidth so we can parse the TLS driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "dc2a9d83-801c-43be-aa6e-30dc1ad70bcd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:49:57.125645+00:00",
+    "project_id": "e4fae4d8-74fb-4f61-a645-e3b6855f9557",
+    "updated_at": "2026-12-19T04:49:57.125645+00:00",
+    "archived_at": null,
+    "user_story_id": "8c5898b1-d407-4f74-a2a3-e07ba8f587d2",
+    "acceptance_criterion_ids": [
+      "7495e72b-8d85-43fa-aff0-82b46656f2dd"
+    ]
+  }
+}

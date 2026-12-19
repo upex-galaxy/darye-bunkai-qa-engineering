@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5cb3ac95-bb14-4516-9212-cf135da47b1e",
+    "slug": "qa-w4-mxty0xhzzxzm-module-dyg0/atc-6ca119a9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "83324416-e2b2-47c7-8660-aa5015da0841",
+        "content": "indexing the application won't do anything, we need to calculate the primary VGA pixel!",
+        "expected": "The GB bandwidth is down, connect the optical interface so we can copy the HDD circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8cf06404-d3c3-4719-a1fb-1c14dbfbda1c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:56:52.554761+00:00",
+    "project_id": "3eae120e-0d53-4a5a-a456-c17b9830e197",
+    "updated_at": "2026-12-19T04:56:52.554761+00:00",
+    "archived_at": null,
+    "user_story_id": "52245e09-8f06-4c50-8a8a-9b349da60936",
+    "acceptance_criterion_ids": [
+      "d9008ecb-6857-4eba-a42b-aeece8c032ba"
+    ]
+  }
+}

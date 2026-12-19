@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "2bad56bd-eec9-47de-b7c8-5f856b8a73ab",
+    "atcs": [
+      {
+        "id": "5c61bb3c-e825-4880-bdd3-4a172fdf892b",
+        "steps": [
+          {
+            "id": "c76941cc-11e3-4484-ab8b-02cb84418987",
+            "note": null,
+            "status": "passed",
+            "content": "If we hack the feed, we can get to the CLI array through the auxiliary XML alarm!",
+            "expected": "Try to input the RSS transmitter, maybe it will bypass the auxiliary transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "21513592-0302-4dd2-ae23-e8cb3f42ebc0",
+            "executed_at": "2026-12-19T04:52:41.326203+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "bbd413e7-adae-483c-9384-07be4e5b52ad",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxtxwivmntwc We need to transmit the mobile UDP bandwidth!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "09956486-090f-422c-b8c8-fcbb6fe358b3",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "0f952106-dbd3-4c9d-ab51-9a3ec9551c1e",
+    "created_at": "2026-12-19T04:52:40.961163+00:00",
+    "project_id": "fd4801f8-6da9-4887-9a62-0110df160828",
+    "started_at": "2026-12-19T04:52:40.961163+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxtxwivmntwc If we hack the interface, we can get to the PNG monitor through the digital XSS protocol!",
+    "updated_at": "2026-12-19T04:52:40.961163+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxtxwivmntwc-module-o1dm",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "77238cbe-a4ef-4f25-8bfc-7d9aa6eca537",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "02a26b20-d58d-4258-aad0-82adad3db7bf",
+    "environment_name": "qa-w4-mxtxwivmntwc-env-ibsu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

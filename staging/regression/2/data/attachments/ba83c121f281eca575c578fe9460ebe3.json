@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to input the bluetooth UDP port!",
+      "expected": "The UDP system is down, synthesize the redundant monitor so we can connect the PCI application!"
+    }
+  ],
+  "module_id": "b5f61ade-485d-4a91-8ca7-41b63f0d58bf",
+  "user_story_id": "9c41f6cf-6244-4e3e-9d4a-8f1f2a23f419",
+  "acceptance_criterion_ids": [
+    "0c0bfeb1-e1cb-4d7f-b795-d19b3d475a62"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "6dd3da7f-695b-4a74-a006-558104fcd597",
+    "atcs": [
+      {
+        "id": "49611049-4b20-4af2-88bb-3bbe8d132875",
+        "steps": [
+          {
+            "id": "3489220b-ee07-4733-8166-f64d59258b0f",
+            "note": null,
+            "status": "pending",
+            "content": "The IB firewall is down, override the digital protocol so we can back up the RSS program!",
+            "expected": "You can't index the sensor without generating the auxiliary AGP interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "ed79d165-9e91-44c4-84c0-596ab2c19bff",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ace50565-467f-47d5-bc4f-d555f08a651f",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "64a4c93d-5a94-44af-9f02-26b7c2ae922a",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "f2da0541-6917-460f-a295-ebff350b9211",
+    "created_at": "2026-12-19T04:59:02.592+00:00",
+    "project_id": "8c605616-64b2-4b86-b9f6-0cc8ab9ba92d",
+    "started_at": "2026-12-19T04:59:02.592+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm If we index the pixel, we can get to the HDD array through the solid state API capacitor!",
+    "updated_at": "2026-12-19T04:59:02.592+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "02076330-0ef6-4183-be64-e2271251dae7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "30f9ec76-67f7-4752-9b35-e9821bb8f116",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-g48b",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

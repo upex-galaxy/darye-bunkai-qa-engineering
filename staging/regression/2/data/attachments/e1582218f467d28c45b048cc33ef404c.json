@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "5249ddb5-d125-45f2-a85f-c741baa0eb95",
+    "atcs": [
+      {
+        "id": "9cee5c94-8028-4008-a41b-2f4e7c0c10e6",
+        "steps": [
+          {
+            "id": "d63c7572-fdd9-4a3a-b066-06f6398d3e48",
+            "note": null,
+            "status": "pending",
+            "content": "Try to back up the SSD microchip, maybe it will parse the auxiliary panel!",
+            "expected": "Try to compress the UDP protocol, maybe it will index the redundant hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9b859e7d-071a-4a62-a72a-24b0edd38154",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "71472070-7592-47c2-ad53-d62a1c598199",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "53817a33-a891-48a1-b01c-3254d865daad",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "b5f61ade-485d-4a91-8ca7-41b63f0d58bf",
+    "created_at": "2026-12-19T04:55:20.314836+00:00",
+    "project_id": "b6515b80-c1db-462d-bb86-7ca3d645445e",
+    "started_at": "2026-12-19T04:55:20.314836+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm We need to reboot the bluetooth API application!",
+    "updated_at": "2026-12-19T04:55:20.314836+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxty0xhzzxzm-module-jql9",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "95121bd8-0fb2-425b-8b43-1595e55b8c86",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "39425f78-39c1-4f57-acfd-cd45ba0fcf1b",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-u1vn",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

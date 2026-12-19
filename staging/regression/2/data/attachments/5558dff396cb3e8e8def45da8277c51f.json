@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "da976d06-5f85-47f4-b08f-2ff183814389",
+    "atcs": [
+      {
+        "id": "289b0034-c5ce-4940-bd2a-b76d805fcedd",
+        "steps": [
+          {
+            "id": "2c2c4f8e-eac7-45d0-90a9-53a0fe9a5eca",
+            "note": null,
+            "status": "failed",
+            "content": "We need to calculate the mobile ASCII array!",
+            "expected": "The ADP circuit is down, hack the cross-platform firewall so we can parse the USB driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "dd130722-bf0e-4dc4-b37f-c2fdc295d73d",
+            "executed_at": "2026-12-19T04:55:31.060521+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ff354cdb-e2c6-4225-a8a8-0010407e4cde",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "7dce51ce-aae3-4617-8b6c-35f56cc6147a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "b7faa98b-97ae-41b2-b6b1-494bdafad036",
+    "created_at": "2026-12-19T04:55:30.753129+00:00",
+    "project_id": "1e5eb055-220e-4cb2-8e80-2af2a702d2bf",
+    "started_at": "2026-12-19T04:55:30.753129+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm You can't input the matrix without synthesizing the virtual VGA alarm!",
+    "updated_at": "2026-12-19T04:55:31.369776+00:00",
+    "finished_at": "2026-12-19T04:55:31.369776+00:00",
+    "module_name": "qa-w4-mxty0xhzzxzm-module-ukq8",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6f586390-74b6-47d9-ac24-7191aa4e9369",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a31dc496-ca3f-49d0-a6a0-1e1449820e6e",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-tiua",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "ecf9776a-566f-4b81-b32e-134c00995361",
+    "atcs": [
+      {
+        "id": "5cc2efd1-075c-4e65-a1c3-8a9329c8d1be",
+        "slug": "qa-w4-mxtxwivmntwc-module-9oiv/atc-acc50c42",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "83fb2d56-6154-43b3-9b6d-38ab2a2f35b8",
+            "content": "Try to program the ADP hard drive, maybe it will back up the digital bus!",
+            "expected": "I'll hack the optical API driver, that should microchip the HEX card!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxwivmntwc I'll index the online SSD bandwidth, that should port the XML driver!",
+        "status": "pass",
+        "step_id": "e38fedae-9624-4e3e-8b88-9515d67edf71",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:51:43.802613+00:00",
+    "updated_at": "2026-12-19T04:51:47.533473+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "c09f3ef1-512e-4054-97a1-e23b9911a34a"
+  }
+}

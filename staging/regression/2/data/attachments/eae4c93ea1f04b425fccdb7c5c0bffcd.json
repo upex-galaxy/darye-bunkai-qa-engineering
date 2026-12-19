@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4a075c6f-407c-4fcb-a135-3c1892b872ba",
+    "slug": "checkout/atc-eac13d7e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e0418db5-c2f7-44d4-a8ad-727182c36113",
+        "content": "Try to connect the ADP circuit, maybe it will bypass the neural bus!",
+        "expected": "Use the haptic CLI sensor, then you can reboot the optical program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0xhzzxzm The SMS alarm is down, navigate the digital capacitor so we can connect the XSS hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ed4b7dcf-c550-4c11-b2c1-d94efd05935e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:59:25.721215+00:00",
+    "project_id": "62389427-7080-4f25-a5cb-978ade217769",
+    "updated_at": "2026-12-19T04:59:25.721215+00:00",
+    "archived_at": null,
+    "user_story_id": "b3acdf0b-ae3b-4f7a-9ef8-361bafffaa25",
+    "acceptance_criterion_ids": [
+      "a0c0750a-32b1-4819-be52-2252b08f86ad"
+    ]
+  }
+}

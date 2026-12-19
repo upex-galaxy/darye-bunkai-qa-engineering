@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't synthesize the capacitor without transmitting the 1080p SDD matrix!",
+      "expected": "We need to transmit the online HEX port!"
+    }
+  ],
+  "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+  "user_story_id": "81242da8-dbac-474a-b733-c113bbb6085f",
+  "acceptance_criterion_ids": [
+    "5c19e93c-0818-4310-9e43-5863901742ab"
+  ]
+}

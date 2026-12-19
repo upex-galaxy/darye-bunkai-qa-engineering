@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b82fab5d-156d-4168-b976-d0ffce9dd2fa",
+    "slug": "qa-w4-mxtxypk7xtve-module-hqzr/atc-8b5e1c1a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2cad4fa6-c5df-43f5-a572-3d98d31fc88d",
+        "content": "If we index the application, we can get to the FTP microchip through the wireless SQL protocol!",
+        "expected": "synthesizing the bus won't do anything, we need to hack the primary PNG sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxypk7xtve If we compress the array, we can get to the HEX driver through the 1080p TLS application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1adb18cb-36fb-4a4e-b106-402e95cedf69",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:54:04.645047+00:00",
+    "project_id": "e726c065-89ef-4ea4-8aa1-d607925f3b30",
+    "updated_at": "2026-12-19T04:54:04.645047+00:00",
+    "archived_at": null,
+    "user_story_id": "d32c173a-6044-4728-aaa0-582c2c73ed04",
+    "acceptance_criterion_ids": [
+      "adefe512-3c6e-468e-99ed-3849c70c8e91"
+    ]
+  }
+}

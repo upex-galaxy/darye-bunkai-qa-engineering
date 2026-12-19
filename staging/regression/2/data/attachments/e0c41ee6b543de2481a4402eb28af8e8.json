@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "6a45d812-8d43-4071-a59b-0ff21365050b",
+    "atcs": [
+      {
+        "id": "7c2d10ce-98e9-411b-b373-f1d4ce59df9d",
+        "steps": [
+          {
+            "id": "550a930d-efd5-405d-b36a-50baf53abf60",
+            "note": null,
+            "status": "passed",
+            "content": "If we hack the card, we can get to the DNS monitor through the mobile AI card!",
+            "expected": "I'll parse the redundant RSS protocol, that should system the UTF8 transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "83ac0711-7c53-4ac5-9ddb-3e899783d1d0",
+            "executed_at": "2026-12-19T04:54:43.118951+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9e37064a-2fcd-467e-8518-be03d1a05d3f",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxty0c1up5lb If we reboot the microchip, we can get to the SSD capacitor through the mobile TCP capacitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "8f468090-7dcc-476a-94f4-0973b5e9ff23",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "c55d5539-be9d-4c4a-9e06-143835108440",
+    "created_at": "2026-12-19T04:54:42.763772+00:00",
+    "project_id": "85b5001b-2b6c-45ee-afed-6ca83b77363f",
+    "started_at": "2026-12-19T04:54:42.763772+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0c1up5lb If we bypass the protocol, we can get to the API sensor through the haptic API hard drive!",
+    "updated_at": "2026-12-19T04:54:43.388178+00:00",
+    "finished_at": "2026-12-19T04:54:43.388178+00:00",
+    "module_name": "qa-w4-mxty0c1up5lb-module-qomz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7a585c7b-3a9f-45bc-8ef3-a87a98315fb5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c224a560-383a-4b63-a510-cf54ef8d4f0b",
+    "environment_name": "qa-w4-mxty0c1up5lb-env-g8dw",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

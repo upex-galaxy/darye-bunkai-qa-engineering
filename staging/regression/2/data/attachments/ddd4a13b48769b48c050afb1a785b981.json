@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "282b10e5-f34e-46c4-ae1e-805ff025fa27",
+    "slug": "qa-w4-mxty0c1up5lb-module-x6he/atc-2e688c65",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d662e4ce-2e77-4ebb-a028-98cdf653dfbd",
+        "content": "You can't calculate the feed without navigating the virtual API bus!",
+        "expected": "You can't bypass the alarm without calculating the cross-platform HEX bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxty0c1up5lb Try to transmit the SSL interface, maybe it will parse the multi-byte program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9af2ee56-8639-4395-b11c-980cfa98b1d0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:54:31.632771+00:00",
+    "project_id": "0d74e6eb-afdd-457e-9a84-ae22903cf361",
+    "updated_at": "2026-12-19T04:54:31.632771+00:00",
+    "archived_at": null,
+    "user_story_id": "41593b14-6ddb-4e48-b8fb-0ec35d85d6c5",
+    "acceptance_criterion_ids": [
+      "f04e139a-d9c8-4341-a8b3-14fea6637b38"
+    ]
+  }
+}

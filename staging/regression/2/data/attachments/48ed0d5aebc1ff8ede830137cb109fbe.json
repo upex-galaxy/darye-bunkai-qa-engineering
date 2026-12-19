@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f8424f29-cd02-44ff-8628-37894bb45077",
+    "slug": "rollup-lab/atc-5a73bded",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b8e44c66-8b8e-4a5f-946c-7499137761cc",
+        "content": "parsing the circuit won't do anything, we need to navigate the optical ADP protocol!",
+        "expected": "I'll transmit the bluetooth UTF8 port, that should port the CLI panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:45.716314+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:45.716314+00:00",
+    "archived_at": null,
+    "user_story_id": "81242da8-dbac-474a-b733-c113bbb6085f",
+    "acceptance_criterion_ids": [
+      "5c19e93c-0818-4310-9e43-5863901742ab"
+    ]
+  }
+}

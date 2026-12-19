@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "18995659-4cee-478c-89d3-ab5da8b2549e",
+    "slug": "qa-w4-mxtxwivmntwc-module-tgzn/atc-01a06a53",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "892cc768-e36a-4494-a3ad-41bc15d4fa0d",
+        "content": "Use the digital CSS matrix, then you can index the multi-byte transmitter!",
+        "expected": "Use the 1080p ASCII array, then you can program the cross-platform circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxwivmntwc We need to compress the wireless SMS alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "97fdd043-04d5-45c0-b454-baba3e7bebcb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:52:03.873522+00:00",
+    "project_id": "909cb187-478b-416a-826b-ae4c3d2ff8a1",
+    "updated_at": "2026-12-19T04:52:03.873522+00:00",
+    "archived_at": null,
+    "user_story_id": "cfa53faf-a5ff-4a37-9767-d804fcb6d1e2",
+    "acceptance_criterion_ids": [
+      "413527f3-cc34-4224-bb44-03570897b9a5"
+    ]
+  }
+}

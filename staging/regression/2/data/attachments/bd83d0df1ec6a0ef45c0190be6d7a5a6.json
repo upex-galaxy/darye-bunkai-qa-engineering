@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "21595531-9b81-4427-aeb8-c565e49d637d",
+    "atcs": [
+      {
+        "id": "3c2a5842-84e4-43e3-abeb-0c7b4c158acc",
+        "steps": [
+          {
+            "id": "9488b6c4-75ef-4f9a-8e01-759a52ebee38",
+            "note": null,
+            "status": "failed",
+            "content": "We need to reboot the online SSD bus!",
+            "expected": "The XML transmitter is down, override the back-end port so we can override the DNS matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "309a4628-e43d-4314-a707-714748308302",
+            "executed_at": "2026-12-19T04:55:04.070417+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c82af59d-0e86-4c80-b0e3-83c4bb5a0620",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "313cc578-fb63-4698-bd9f-150a1693852a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+    "created_at": "2026-12-19T04:55:03.726318+00:00",
+    "project_id": "feb7f3d0-e1ad-4719-8a02-1e4e9b913cef",
+    "started_at": "2026-12-19T04:55:03.726318+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm indexing the alarm won't do anything, we need to compress the 1080p AGP monitor!",
+    "updated_at": "2026-12-19T04:55:04.330201+00:00",
+    "finished_at": "2026-12-19T04:55:04.330201+00:00",
+    "module_name": "qa-w4-mxty0xhzzxzm-module-z91m",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5ff2f603-4cce-4b44-857f-03ab0f2008b4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "80cfe066-af42-41a1-921c-7ab9c1aab604",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-6rrv",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "f026923e-80ee-450b-9127-9a75b1c8592a",
+    "atcs": [
+      {
+        "id": "ce54e1d2-ac3d-4e18-a39a-71579b173560",
+        "steps": [
+          {
+            "id": "749de0fb-576c-4b95-9dc9-d17c1007432f",
+            "note": null,
+            "status": "passed",
+            "content": "You can't parse the sensor without overriding the back-end PNG circuit!",
+            "expected": "parsing the transmitter won't do anything, we need to connect the open-source THX card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "67ac1094-e9c7-4fe5-882f-7eb4e5244b0c",
+            "executed_at": "2026-12-19T04:55:02.751878+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1b927574-f35d-49e0-84a1-c52003e549a4",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "e955d142-c946-4fa9-b202-2822817fdd71",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e2599bbe-90c1-4213-afd1-efea6c0d375d",
+    "created_at": "2026-12-19T04:55:02.378964+00:00",
+    "project_id": "feb7f3d0-e1ad-4719-8a02-1e4e9b913cef",
+    "started_at": "2026-12-19T04:55:02.378964+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm I'll copy the multi-byte PCI interface, that should protocol the JSON protocol!",
+    "updated_at": "2026-12-19T04:55:03.008578+00:00",
+    "finished_at": "2026-12-19T04:55:03.008578+00:00",
+    "module_name": "qa-w4-mxty0xhzzxzm-module-z91m",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5ff2f603-4cce-4b44-857f-03ab0f2008b4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "80cfe066-af42-41a1-921c-7ab9c1aab604",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-6rrv",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

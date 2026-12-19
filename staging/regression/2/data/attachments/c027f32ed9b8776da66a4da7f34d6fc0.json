@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ee235223-b999-4175-b8be-d269c73dbb08",
+    "slug": "qa-w4-mxty0xhzzxzm-module-eub1/atc-36f7b1d7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "805d4400-4384-4e6f-aaf4-e437659a6f7b",
+        "content": "If we parse the hard drive, we can get to the RSS hard drive through the bluetooth CLI bus!",
+        "expected": "copying the interface won't do anything, we need to quantify the virtual SCSI bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "64c04a6a-3090-4d3b-a558-7bc1864d3f8a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:55:40.749513+00:00",
+    "project_id": "a2130f07-53eb-4129-83c7-4bc4bed11ded",
+    "updated_at": "2026-12-19T04:55:40.749513+00:00",
+    "archived_at": null,
+    "user_story_id": "9b030e26-fc71-4939-b404-01abd5ecbd7f",
+    "acceptance_criterion_ids": [
+      "2bc24482-1c5b-477b-81f7-70855c859716"
+    ]
+  }
+}

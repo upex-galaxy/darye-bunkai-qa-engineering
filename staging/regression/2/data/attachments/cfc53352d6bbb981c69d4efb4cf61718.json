@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1fb0af73-63aa-433c-a558-ad1039b7c54e",
+    "slug": "rollup-lab/atc-a8dadaef",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7d64a99a-956a-4a66-a4fe-6d334cef9a05",
+        "content": "You can't parse the application without parsing the mobile UDP hard drive!",
+        "expected": "The UTF8 circuit is down, parse the digital hard drive so we can reboot the TLS circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0891954c-746a-4dde-80cc-15e3a97f2887",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:58:43.182529+00:00",
+    "project_id": "66899439-ef9c-47ab-9c48-613bb9981fcf",
+    "updated_at": "2026-12-19T04:58:43.182529+00:00",
+    "archived_at": null,
+    "user_story_id": "85171aec-1456-4ca7-9177-25436eb69ace",
+    "acceptance_criterion_ids": [
+      "5d30e74a-8e63-41f1-8fc0-22a1c966003f"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "2ac62ccf-2161-47ee-b45f-429dc0b4839c",
+    "atcs": [
+      {
+        "id": "d51df5a9-8bf7-4b57-a91f-74aac8e978e3",
+        "steps": [
+          {
+            "id": "6467e637-d25b-4122-ae39-e1598ca6c22a",
+            "note": null,
+            "status": "failed",
+            "content": "If we parse the hard drive, we can get to the RSS hard drive through the bluetooth CLI bus!",
+            "expected": "copying the interface won't do anything, we need to quantify the virtual SCSI bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "805d4400-4384-4e6f-aaf4-e437659a6f7b",
+            "executed_at": "2026-12-19T04:55:41.796248+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ee235223-b999-4175-b8be-d269c73dbb08",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "616b18e3-31b4-4c32-82aa-5c6decae687f",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "64c04a6a-3090-4d3b-a558-7bc1864d3f8a",
+    "created_at": "2026-12-19T04:55:41.471072+00:00",
+    "project_id": "a2130f07-53eb-4129-83c7-4bc4bed11ded",
+    "started_at": "2026-12-19T04:55:41.471072+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm Use the back-end PCI firewall, then you can navigate the bluetooth alarm!",
+    "updated_at": "2026-12-19T04:55:42.053575+00:00",
+    "finished_at": "2026-12-19T04:55:42.053575+00:00",
+    "module_name": "qa-w4-mxty0xhzzxzm-module-eub1",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0aa925ca-7a0c-4635-bf30-e725a0b9984d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b1883f51-348b-4886-9312-ea9b89b1e57d",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-jhfr",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

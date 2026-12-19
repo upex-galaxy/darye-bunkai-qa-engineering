@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "11505542-f5c0-4207-849e-ee7b59ab7d94",
+    "atcs": [
+      {
+        "id": "e74da334-fdb9-4ae7-8c42-087588d8d1ba",
+        "slug": "qa-w4-mxtxwivmntwc-module-xxt5/atc-edf9e014",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "62855d00-5229-439d-8ecf-643aaebe47b6",
+            "content": "You can't reboot the driver without navigating the redundant FTP program!",
+            "expected": "I'll copy the digital AGP program, that should firewall the SMTP interface!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxwivmntwc If we override the matrix, we can get to the XML interface through the digital TCP interface!",
+        "status": "pass",
+        "step_id": "75f4ba0c-baa5-4a5b-96a6-19a8aa904dc6",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:52:53.490642+00:00",
+    "updated_at": "2026-12-19T04:52:53.490642+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "24dc1172-e2c4-40bd-91b7-a1a169d0255d"
+  }
+}

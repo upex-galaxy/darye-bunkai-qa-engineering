@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f8752614-1a33-49bf-8426-1abe321bb0ba",
+    "slug": "qa-w4-mxtxypk7xtve-module-ppkd/atc-a640acd3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3ab585b6-78a7-4b78-8d1f-5d65b38edaab",
+        "content": "Use the back-end IP microchip, then you can index the digital circuit!",
+        "expected": "If we program the array, we can get to the XSS panel through the auxiliary ASCII circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxtxypk7xtve Try to generate the AI monitor, maybe it will quantify the virtual panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0137e5f2-f45c-4b0c-82cf-575224d80051",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:53:31.027004+00:00",
+    "project_id": "3f36ea9c-d0c4-4e47-8a12-f662217c2f77",
+    "updated_at": "2026-12-19T04:53:31.027004+00:00",
+    "archived_at": null,
+    "user_story_id": "fb013de9-deb6-4d85-8be3-acba1699a170",
+    "acceptance_criterion_ids": [
+      "a8a90c63-7d24-4a26-b51a-979caf0e7da1"
+    ]
+  }
+}

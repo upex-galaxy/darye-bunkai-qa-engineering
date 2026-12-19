@@ -1,0 +1,12 @@
+{
+  "acceptance_criterion": {
+    "id": "f0923423-bfc9-49fb-a7a0-c4039f93824e",
+    "title": "qa-w4-mxty0xhzzxzm generating the array won't do anything, we need to hack the digital SCSI bus!",
+    "position": 1,
+    "created_at": "2026-12-19T04:58:27.950574+00:00",
+    "archived_at": null,
+    "description": null,
+    "user_story_id": "9f4490c8-a9b4-40f1-b246-3c4860dbb13f",
+    "archive_batch_id": null
+  }
+}

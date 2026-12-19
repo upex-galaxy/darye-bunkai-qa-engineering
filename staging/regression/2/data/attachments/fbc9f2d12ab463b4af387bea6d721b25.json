@@ -1,0 +1,16 @@
+{
+  "title": "Reject an expired code in euros",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to copy the back-end RSS interface!",
+      "expected": "We need to calculate the auxiliary HTTP protocol!"
+    }
+  ],
+  "module_id": "4c78dee2-0884-4433-bd38-e450ace0802f",
+  "user_story_id": "7b91305f-41fe-4078-a4fd-f882a2f8a4aa",
+  "acceptance_criterion_ids": [
+    "1e87ee6a-2ea8-4714-869b-c2ffece98ae0"
+  ]
+}

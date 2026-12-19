@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "30bcd192-c9c3-46a8-80d2-495c84dc0d72",
+    "atcs": [
+      {
+        "id": "bbd413e7-adae-483c-9384-07be4e5b52ad",
+        "slug": "qa-w4-mxtxwivmntwc-module-o1dm/atc-74bc240d",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "21513592-0302-4dd2-ae23-e8cb3f42ebc0",
+            "content": "If we hack the feed, we can get to the CLI array through the auxiliary XML alarm!",
+            "expected": "Try to input the RSS transmitter, maybe it will bypass the auxiliary transmitter!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxtxwivmntwc We need to transmit the mobile UDP bandwidth!",
+        "status": "pass",
+        "step_id": "f206ae85-61a3-4c0f-aa9a-00896929f5a8",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-19T04:52:41.889202+00:00",
+    "updated_at": "2026-12-19T04:52:41.889202+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "77238cbe-a4ef-4f25-8bfc-7d9aa6eca537"
+  }
+}

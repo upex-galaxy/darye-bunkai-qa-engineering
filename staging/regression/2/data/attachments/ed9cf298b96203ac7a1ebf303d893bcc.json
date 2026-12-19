@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "9a9ab678-7d8c-45be-b93d-a6f73d34c055",
+    "atcs": [
+      {
+        "id": "8ba9a92e-25c8-44f6-985c-bc17f3ca58ed",
+        "steps": [
+          {
+            "id": "eb045df4-6643-44c3-8fca-3b5f8a361cde",
+            "note": null,
+            "status": "passed",
+            "content": "Use the haptic IP capacitor, then you can back up the digital transmitter!",
+            "expected": "I'll hack the back-end COM array, that should bus the PNG protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5c4d66f8-091f-49dc-bd5e-50e2dcb1484e",
+            "executed_at": "2026-12-19T05:00:41.660497+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "03dcc05e-0b52-4c06-8c36-e1e025b0ab0a",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxty0xhzzxzm Try to navigate the IP sensor, maybe it will program the back-end feed!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "ee8621c8-0899-460c-9b6d-9b522dc2d92e",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "cc8d27a5-f6df-4e07-8f86-75ca471fc9a9",
+    "created_at": "2026-12-19T05:00:41.326766+00:00",
+    "project_id": "14d98e6e-e3d6-4b75-b56b-a04a633f64ee",
+    "started_at": "2026-12-19T05:00:41.326766+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxty0xhzzxzm Weekly digests test",
+    "updated_at": "2026-12-19T05:00:42.060519+00:00",
+    "finished_at": "2026-12-19T05:00:42.060519+00:00",
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e667c782-f63c-4c40-82f3-18e655bb9dc6",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "ee48dff8-1385-44cd-bb7f-165bfe673c92",
+    "environment_name": "qa-w4-mxty0xhzzxzm-env-4ddn",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

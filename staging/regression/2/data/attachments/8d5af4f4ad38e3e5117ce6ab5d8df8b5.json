@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "60e2d8ab-3b4b-4026-ba98-4b5a43668e11",
+    "slug": "qa-w4-mxtxr4ohqg9e-module-vkws/atc-3013f0d9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9bae0a43-9337-40c3-b26c-a325235faa56",
+        "content": "The SMTP matrix is down, connect the back-end firewall so we can parse the AI firewall!",
+        "expected": "We need to index the multi-byte TCP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "be58a123-d980-4117-8f0d-33821cd47254",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-19T04:48:51.807767+00:00",
+    "project_id": "be1f3e7e-0ce3-46bf-b942-825a3a48d3f1",
+    "updated_at": "2026-12-19T04:48:51.807767+00:00",
+    "archived_at": null,
+    "user_story_id": "064ddbbd-2d21-4570-958f-245a3b9a37f1",
+    "acceptance_criterion_ids": [
+      "5bc317fa-26de-4ffb-88c1-c6acf10f0f44"
+    ]
+  }
+}

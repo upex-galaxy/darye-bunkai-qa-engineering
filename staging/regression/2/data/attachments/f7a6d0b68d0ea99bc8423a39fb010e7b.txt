@@ -1,0 +1,9 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/517a04d2-a5f7-43d5-a76d-62ef02f8a7f1/invites
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/invites/accept
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+✅ [BK-2644] raiseMemberToAdminFromRoleControl - PASS (1681ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/517a04d2-a5f7-43d5-a76d-62ef02f8a7f1/members/80b9520a-20df-459c-88e1-d8ccb661d3fe
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/517a04d2-a5f7-43d5-a76d-62ef02f8a7f1

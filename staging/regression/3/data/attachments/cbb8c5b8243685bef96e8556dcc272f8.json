@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "cb332f0b-5496-4f59-9f1c-78c675336609",
+    "atcs": [
+      {
+        "id": "b91f3daf-af32-41ec-97ff-2c9376ac7361",
+        "steps": [
+          {
+            "id": "283fd5f7-ed07-445d-88a3-a9bb51c4289b",
+            "note": null,
+            "status": "failed",
+            "content": "You can't generate the program without compressing the open-source RAM pixel!",
+            "expected": "Try to parse the ADP bus, maybe it will synthesize the online card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c88aaf33-b72c-4dd8-b97b-875ae634fba2",
+            "executed_at": "2026-12-20T04:48:17.670702+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2865b4ef-f16b-42b3-b827-0ecc62fb4e4c",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "150ddea9-65cb-4952-ab95-3b74ba3ebd4c",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "68cbb0ea-8892-4301-ac54-fb2614442db2",
+    "created_at": "2026-12-20T04:48:17.336769+00:00",
+    "project_id": "89715aa4-cf9d-4926-9df6-0a941949e293",
+    "started_at": "2026-12-20T04:48:17.336769+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 You can't bypass the matrix without synthesizing the wireless SAS pixel!",
+    "updated_at": "2026-12-20T04:48:17.945274+00:00",
+    "finished_at": "2026-12-20T04:48:17.945274+00:00",
+    "module_name": "qa-w4-mxvd5pc6shq7-module-o3ed",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3baad5a5-0f57-438c-b7ac-2540de64f839",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "97e3243d-6e4a-4a8c-b198-c7f95ac3d313",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-m3vq",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

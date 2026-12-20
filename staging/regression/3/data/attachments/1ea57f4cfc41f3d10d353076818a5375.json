@@ -1,0 +1,30 @@
+{
+  "bug": {
+    "id": "49b3fe6e-5083-451e-b1c0-cc23d15a0f8a",
+    "title": "qa-w4-mxvcu4lnlh3t bug 15",
+    "atc_id": null,
+    "module": {
+      "id": "9da849b4-6d4b-4be9-9d1b-4169e6814339",
+      "name": "qa-w4-mxvcu4lnlh3t-module-jt32",
+      "path": "qa-w4-mxvcu4lnlh3t-module-jt32",
+      "archived_at": null
+    },
+    "origin": null,
+    "run_id": null,
+    "status": "open",
+    "severity": "P3",
+    "module_id": "9da849b4-6d4b-4be9-9d1b-4169e6814339",
+    "created_at": "2026-12-20T04:41:05.518932+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "project_id": "783fe842-523c-4cf0-a527-c640462235f8",
+    "updated_at": "2026-12-20T04:41:05.518932+00:00",
+    "description": null,
+    "run_step_id": null,
+    "workspace_id": "924944cd-36f5-48a0-b06f-14c04b51e424",
+    "evidence_urls": [],
+    "content_version": 1,
+    "assignee_user_id": null,
+    "steps_to_reproduce": "",
+    "evidence_attachments": []
+  }
+}

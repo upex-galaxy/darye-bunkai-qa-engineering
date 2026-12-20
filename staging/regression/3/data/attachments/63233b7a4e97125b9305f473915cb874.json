@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the multi-byte SCSI sensor, then you can index the neural hard drive!",
+      "expected": "Use the auxiliary PCI application, then you can calculate the solid state protocol!"
+    }
+  ],
+  "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+  "user_story_id": "d53bdaf9-7d82-4fed-b758-32094fe19971",
+  "acceptance_criterion_ids": [
+    "fddd2d4d-4407-4f05-acc1-55b828a49968"
+  ]
+}

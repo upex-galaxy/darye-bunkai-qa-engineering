@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "8780f571-191a-4c89-9a23-f2c96575a4f5",
+    "atcs": [
+      {
+        "id": "5ce47e00-d1ea-403d-bffb-d19b5be6b6ef",
+        "steps": [
+          {
+            "id": "0844684c-cb2e-41c3-8d38-5ffd40415ce2",
+            "note": null,
+            "status": "pending",
+            "content": "Try to quantify the IB bandwidth, maybe it will hack the solid state bus!",
+            "expected": "Try to compress the COM panel, maybe it will bypass the mobile alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "49169eeb-3493-4e75-beae-e58d2485e184",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "53d01f4a-06da-42a6-a62d-921d13759714",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "4ee775c9-438f-4efe-98d3-0f1a2969b94a",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "49331443-056b-466a-b8fc-ecbdc0e88fa8",
+    "created_at": "2026-12-20T04:46:39.350103+00:00",
+    "project_id": "5e804098-6522-4e7a-9774-aa1bebafe288",
+    "started_at": "2026-12-20T04:46:39.350103+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 Try to bypass the CSS matrix, maybe it will generate the 1080p capacitor!",
+    "updated_at": "2026-12-20T04:46:39.350103+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvd5pc6shq7-module-xvvz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7e3a749d-b1cf-4b3c-bbfc-ed4a6fcff838",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2baadf5f-47c3-4065-8d8a-0900be9d96fb",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-aicp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

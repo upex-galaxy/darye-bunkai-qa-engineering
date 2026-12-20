@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The API circuit is down, compress the back-end capacitor so we can generate the COM feed!",
+      "expected": "If we compress the bus, we can get to the COM application through the solid state SSL monitor!"
+    }
+  ],
+  "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+  "user_story_id": "d53bdaf9-7d82-4fed-b758-32094fe19971",
+  "acceptance_criterion_ids": [
+    "fddd2d4d-4407-4f05-acc1-55b828a49968"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6dce8a67-1343-4b7b-ac00-48ddea49c9d5",
+    "slug": "qa-w4-mxvd5pc6shq7-module-23rb/atc-94c531dc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "69a92c18-3aee-4cd5-b9cd-df31ecf9d46d",
+        "content": "I'll reboot the multi-byte PNG transmitter, that should firewall the PNG panel!",
+        "expected": "Use the neural RAM bus, then you can back up the back-end protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1bbcbeed-ea7d-4fd5-8ed5-5ac9ff23bd76",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:47:40.314279+00:00",
+    "project_id": "e27a08a4-3ada-4b49-831d-c4d92214106f",
+    "updated_at": "2026-12-20T04:47:40.314279+00:00",
+    "archived_at": null,
+    "user_story_id": "2c1aa91a-db99-4829-a7d5-12a2a61c238b",
+    "acceptance_criterion_ids": [
+      "1b55df42-6c11-47f8-9943-84a625d06632"
+    ]
+  }
+}

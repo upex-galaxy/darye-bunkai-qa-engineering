@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a QR code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The PCI bandwidth is down, compress the online bus so we can hack the ASCII sensor!",
+      "expected": "If we input the sensor, we can get to the SAS sensor through the optical EXE system!"
+    }
+  ],
+  "module_id": "1f7af1c5-f217-4dc1-b13c-948ae4537fcf",
+  "user_story_id": "689403eb-0ff8-4ced-8b43-3e120628c151",
+  "acceptance_criterion_ids": [
+    "66458ea5-5657-48f1-aac7-233d7bf14cbe"
+  ]
+}

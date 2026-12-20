@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "05913571-e324-4940-8592-c3928fec9b67",
+    "slug": "qa-w4-mxvd3f1kqekd-module-i3bb/atc-37f042eb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "aba992a3-64e1-42bc-ac7c-8fff6d8cee19",
+        "content": "Try to connect the TLS driver, maybe it will override the optical feed!",
+        "expected": "If we back up the feed, we can get to the THX firewall through the auxiliary AI protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd You can't copy the capacitor without parsing the open-source SMTP firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "84db2efb-bca2-4d18-a54c-a72147c66773",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:44:59.745502+00:00",
+    "project_id": "18f3a64f-1ff1-4fe1-a8ed-982f9a7bc61c",
+    "updated_at": "2026-12-20T04:44:59.745502+00:00",
+    "archived_at": null,
+    "user_story_id": "2098c884-1d19-4b28-990c-c0002626e8a1",
+    "acceptance_criterion_ids": [
+      "01cbe6f3-4c73-424f-95fb-6550075bd570"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3fe3c0e1-a67c-486a-80ba-7858ce105685",
+    "slug": "qa-w4-mxvd52vdzaqm-module-qoht/atc-8dadf1f0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4b899887-44ba-45c7-b382-c7e83d4463d3",
+        "content": "If we parse the firewall, we can get to the ASCII port through the digital SQL pixel!",
+        "expected": "Try to calculate the VGA transmitter, maybe it will transmit the cross-platform pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd52vdzaqm The SMTP transmitter is down, override the back-end hard drive so we can synthesize the CLI firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3dfdda95-011a-446e-87ae-d2d449c07e19",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:46:04.765772+00:00",
+    "project_id": "35df3f62-f543-411c-b0f0-31625d4ea82e",
+    "updated_at": "2026-12-20T04:46:04.765772+00:00",
+    "archived_at": null,
+    "user_story_id": "1066ebd8-77ae-4654-b7c4-6266f1c01f44",
+    "acceptance_criterion_ids": [
+      "f0f6f3ff-65eb-47fc-b27e-ef92a57a66dd"
+    ]
+  }
+}

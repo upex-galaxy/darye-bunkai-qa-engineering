@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "e6359226-a637-4d44-a58e-fb8e333b92b6",
+    "steps": [
+      {
+        "atc_id": "ad6412b4-f333-4e54-a665-56a315932b42",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-mxvd52vdzaqm We need to bypass the haptic DRAM circuit!",
+    "created_at": "2026-12-20T04:45:53.831111+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "fe02f521-4311-4a32-ae32-ad19f4346903"
+  }
+}

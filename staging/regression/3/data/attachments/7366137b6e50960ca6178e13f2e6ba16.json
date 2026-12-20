@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ee350b22-d27e-49b5-be43-9d7a8da51ecf",
+    "slug": "qa-w4-mxvd3f1kqekd-module-ypyr/atc-4103620c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0423c419-5bb8-43c6-939e-b0587b348693",
+        "content": "generating the system won't do anything, we need to generate the virtual SMTP firewall!",
+        "expected": "Try to synthesize the SSD hard drive, maybe it will override the back-end hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd If we parse the array, we can get to the XML driver through the primary DNS bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fc66ca75-746e-449d-a43b-fc42360dd948",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:45:28.457185+00:00",
+    "project_id": "f9957407-73e4-416d-820e-875b2b189750",
+    "updated_at": "2026-12-20T04:45:28.457185+00:00",
+    "archived_at": null,
+    "user_story_id": "0e448138-4165-4d47-9aa3-fc73ac6fb002",
+    "acceptance_criterion_ids": [
+      "32b1f934-22e7-4dff-85c3-1e1da1fdb8e1"
+    ]
+  }
+}

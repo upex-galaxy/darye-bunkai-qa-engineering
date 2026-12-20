@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "75f7eae5-6c2b-4ff0-8e16-bb7a4fcce0a6",
+    "slug": "nested-lab-promo-codes/atc-daf74eda",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3119eca9-e53f-4c81-8f0c-512f77a0719e",
+        "content": "I'll copy the optical RSS capacitor, that should firewall the VGA port!",
+        "expected": "Use the online USB transmitter, then you can copy the open-source transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived probe in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cf70553d-2b9d-4848-afcc-aab84995e059",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:25.560415+00:00",
+    "project_id": "1862aa22-cb0a-4714-95c6-0d112f098305",
+    "updated_at": "2026-12-20T04:50:25.560415+00:00",
+    "archived_at": null,
+    "user_story_id": "abf6be1d-8cae-44be-9c15-36a7a5ff1521",
+    "acceptance_criterion_ids": [
+      "bdbce33e-b664-43f0-bcfd-6d16f86b280d"
+    ]
+  }
+}

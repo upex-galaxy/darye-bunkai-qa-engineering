@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "11442b46-09a5-4f3c-9055-423a4398694a",
+    "slug": "qa-w4-mxvd5pc6shq7-module-15ep/atc-9d5187d3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2324b80e-e700-4a5f-ae0a-733e504de894",
+        "content": "The PCI bandwidth is down, compress the online bus so we can hack the ASCII sensor!",
+        "expected": "If we input the sensor, we can get to the SAS sensor through the optical EXE system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1f7af1c5-f217-4dc1-b13c-948ae4537fcf",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:49:50.663382+00:00",
+    "project_id": "bb582dc4-264d-410b-8ed1-b6453a3e79c2",
+    "updated_at": "2026-12-20T04:49:50.663382+00:00",
+    "archived_at": null,
+    "user_story_id": "689403eb-0ff8-4ced-8b43-3e120628c151",
+    "acceptance_criterion_ids": [
+      "66458ea5-5657-48f1-aac7-233d7bf14cbe"
+    ]
+  }
+}

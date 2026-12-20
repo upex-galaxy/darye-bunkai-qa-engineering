@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ad6412b4-f333-4e54-a665-56a315932b42",
+    "slug": "qa-w4-mxvd52vdzaqm-module-6i29/atc-4e036e7c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3f98d876-f171-48c5-8f02-61a882c882f7",
+        "content": "We need to bypass the mobile ASCII bus!",
+        "expected": "I'll program the solid state JBOD application, that should sensor the EXE pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd52vdzaqm compressing the sensor won't do anything, we need to synthesize the wireless IB matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eb4c870b-83f2-49a7-a80d-cda9a03c1dcc",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:45:53.474482+00:00",
+    "project_id": "5472d87e-fcd5-4933-9726-47c0118c9cf9",
+    "updated_at": "2026-12-20T04:45:53.474482+00:00",
+    "archived_at": null,
+    "user_story_id": "f26fd5eb-c9d0-4f76-92e4-23d4dbada0d9",
+    "acceptance_criterion_ids": [
+      "1d482e3a-669f-4719-bbfe-00a8a13f1ef6"
+    ]
+  }
+}

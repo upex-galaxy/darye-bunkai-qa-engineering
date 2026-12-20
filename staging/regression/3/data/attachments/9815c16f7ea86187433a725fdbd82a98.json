@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "471f4655-a600-4e50-adca-16ca6aefea39",
+    "slug": "qa-w4-mxvd5pc6shq7-module-dmdf/atc-94fef377",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4edbae62-f7e7-4865-95e6-8d8b4af076c8",
+        "content": "Use the auxiliary HEX application, then you can index the redundant bandwidth!",
+        "expected": "Use the haptic HDD firewall, then you can copy the cross-platform program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a63397e4-7bd4-498b-afab-92019f8d7707",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:46:23.755581+00:00",
+    "project_id": "b3dee4f0-c0f9-48ed-9d15-d0638938643e",
+    "updated_at": "2026-12-20T04:46:23.755581+00:00",
+    "archived_at": null,
+    "user_story_id": "09a4191b-1818-4be7-8bc8-ddc525044863",
+    "acceptance_criterion_ids": [
+      "d720f81b-b664-42eb-b264-9fd3342c6b05"
+    ]
+  }
+}

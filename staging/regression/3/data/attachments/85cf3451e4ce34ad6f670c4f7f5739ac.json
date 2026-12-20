@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "926d1e68-34cc-446a-82b0-cc875a3d4c79",
+    "slug": "qa-w4-mxvd5pc6shq7-module-gbo7/atc-f9ac8e9b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "dd9edfe9-2fc6-4834-a4c8-a145105ceb9e",
+        "content": "calculating the capacitor won't do anything, we need to generate the cross-platform GB monitor!",
+        "expected": "hacking the matrix won't do anything, we need to navigate the optical OCR bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "aa37d566-9959-4041-85ef-b79a0f63b0c4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:46:51.705879+00:00",
+    "project_id": "c249b5ae-ac72-4399-923a-fc480e7716c2",
+    "updated_at": "2026-12-20T04:46:51.705879+00:00",
+    "archived_at": null,
+    "user_story_id": "7982eb74-170e-4f33-adce-f7baa7b1e8b1",
+    "acceptance_criterion_ids": [
+      "c326f8ce-d693-44be-9e8c-b2b8f035a83c"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9af0b605-76d5-43b2-a3b2-98125958762e",
+    "slug": "qa-w4-mxvd11hxpzat-module-hffb/atc-1875ed05",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8f2b0e3d-5708-42f1-8a55-3a77a3d818ed",
+        "content": "The FTP feed is down, connect the online protocol so we can copy the UTF8 capacitor!",
+        "expected": "If we synthesize the port, we can get to the UTF8 capacitor through the primary RSS array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd11hxpzat Use the redundant SMTP alarm, then you can quantify the open-source circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2a496a3c-30c4-4ad1-9329-d140cc305766",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:43:03.910781+00:00",
+    "project_id": "3c1d86ad-5dba-493c-88b6-975b4a1b3ea3",
+    "updated_at": "2026-12-20T04:43:03.910781+00:00",
+    "archived_at": null,
+    "user_story_id": "4deb6929-498e-4386-ab7a-c7b0609767b4",
+    "acceptance_criterion_ids": [
+      "1f4d33c9-7984-4e5d-8089-7723010e425e"
+    ]
+  }
+}

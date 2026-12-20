@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "b679cc7a-dd58-4702-9e96-3c65b0eefed2",
+    "steps": [
+      {
+        "atc_id": "20afbe2b-4882-4941-aa79-2b88d611abc8",
+        "position": 1
+      },
+      {
+        "atc_id": "149e427e-7472-4aed-9556-69b098d37cc7",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 We need to synthesize the cross-platform SSL driver!",
+    "created_at": "2026-12-20T04:50:12.111463+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "740cc326-055d-41c2-8f49-aa8041f6d7fa"
+  }
+}

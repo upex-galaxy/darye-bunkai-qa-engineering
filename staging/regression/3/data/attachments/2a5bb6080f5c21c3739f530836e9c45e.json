@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f30c9250-304b-4d0c-a7fe-c359d34db428",
+    "slug": "checkout/atc-90478f79",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9225a565-93dd-498d-a6eb-1cf418ae472d",
+        "content": "If we program the sensor, we can get to the SAS matrix through the 1080p ADP interface!",
+        "expected": "calculating the monitor won't do anything, we need to quantify the virtual DRAM microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 If we copy the transmitter, we can get to the TLS pixel through the open-source XSS microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f86a9b09-9834-47ed-9284-e71c3ca13b2d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:48.782443+00:00",
+    "project_id": "cb9249fe-f2f3-438e-9124-9ff2e3cf4404",
+    "updated_at": "2026-12-20T04:51:48.782443+00:00",
+    "archived_at": null,
+    "user_story_id": "2a9d78bb-8c6e-4714-9cdd-b2c773f5600d",
+    "acceptance_criterion_ids": [
+      "e3f4e8db-3140-45a1-a412-6a727484fe12"
+    ]
+  }
+}

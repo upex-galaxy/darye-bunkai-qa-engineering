@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "de2671a8-978d-4af0-84b1-56c81936feaa",
+    "slug": "empty-lab/atc-ce8e3788",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c06f5ab3-ae40-42d8-a3ad-f520501995b7",
+        "content": "The PNG matrix is down, calculate the digital driver so we can quantify the JBOD hard drive!",
+        "expected": "We need to parse the wireless SSD panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived-only probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e7266ddb-9a3f-4b00-8ada-9f33ae51da8e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:25.893536+00:00",
+    "project_id": "1862aa22-cb0a-4714-95c6-0d112f098305",
+    "updated_at": "2026-12-20T04:50:25.893536+00:00",
+    "archived_at": null,
+    "user_story_id": "5d7b9cd3-1caf-4efe-9477-7ae603846cba",
+    "acceptance_criterion_ids": [
+      "67ef6181-ca40-4bcd-af81-b872a22fad03"
+    ]
+  }
+}

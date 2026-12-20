@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "75092bc3-645c-4900-ba45-1dddbdbd3ba1",
+    "slug": "search/atc-99558335",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d1e05f7c-77df-4119-b0c3-a1ba45bd03d9",
+        "content": "We need to program the optical GB monitor!",
+        "expected": "We need to generate the redundant COM alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 The SCSI protocol is down, input the auxiliary system so we can copy the HTTP capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "73f52f1d-8493-4ac6-92b4-a2087ab03366",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:52:02.997094+00:00",
+    "project_id": "17943f36-ebf0-4235-b879-cd643efca285",
+    "updated_at": "2026-12-20T04:52:02.997094+00:00",
+    "archived_at": null,
+    "user_story_id": "1d13adaf-c520-4231-a7cb-2c5f4730edb0",
+    "acceptance_criterion_ids": [
+      "5fba94f5-fbf4-488e-9363-f23af8b85cc9"
+    ]
+  }
+}

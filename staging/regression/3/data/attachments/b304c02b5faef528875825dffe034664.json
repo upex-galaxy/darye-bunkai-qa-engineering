@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "34fb74bf-662a-42d7-86c1-466ea0d22742",
+    "slug": "checkout/atc-9d1cfe35",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c0c9c491-a07b-4ae2-a4c9-929c0ce00223",
+        "content": "If we parse the port, we can get to the UTF8 bandwidth through the 1080p CLI monitor!",
+        "expected": "The SQL driver is down, program the redundant array so we can connect the HTTP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 You can't program the hard drive without connecting the wireless FTP transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f86a9b09-9834-47ed-9284-e71c3ca13b2d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:48.214347+00:00",
+    "project_id": "cb9249fe-f2f3-438e-9124-9ff2e3cf4404",
+    "updated_at": "2026-12-20T04:51:48.214347+00:00",
+    "archived_at": null,
+    "user_story_id": "2a9d78bb-8c6e-4714-9cdd-b2c773f5600d",
+    "acceptance_criterion_ids": [
+      "8fb6bbde-1239-4b6e-9db9-b51c05c2e8f4"
+    ]
+  }
+}

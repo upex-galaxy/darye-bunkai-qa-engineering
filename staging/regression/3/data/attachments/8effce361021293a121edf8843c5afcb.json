@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dcb9dc71-a5ad-4e8a-9c83-ad389d41476d",
+    "slug": "checkout/atc-b21e1f34",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "aac62d1a-55cd-4c0d-a02e-30bb87b7b071",
+        "content": "We need to hack the digital SSD array!",
+        "expected": "generating the pixel won't do anything, we need to index the 1080p FTP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvcu4lnlh3t If we program the hard drive, we can get to the JSON transmitter through the open-source SSL circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5b292200-07e8-4081-9cb0-9013b8c443dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:39:23.521881+00:00",
+    "project_id": "3c89ec56-1685-4cac-a3b1-a059fca0bf1c",
+    "updated_at": "2026-12-20T04:39:23.521881+00:00",
+    "archived_at": null,
+    "user_story_id": "957b23c1-b0ef-44bb-b288-8feb29c367cd",
+    "acceptance_criterion_ids": [
+      "dc97644b-c80d-44a2-953c-6e1f9c8414a8"
+    ]
+  }
+}

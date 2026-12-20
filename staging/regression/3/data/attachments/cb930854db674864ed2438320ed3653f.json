@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3370aa99-1495-483c-8065-0fd2e3c7b0da",
+    "slug": "qa-w4-mxvd11hxpzat-module-od0x/atc-f39f935f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7bd47bc0-1088-4cb6-83ea-cf284ea4ae08",
+        "content": "Try to navigate the ADP program, maybe it will hack the neural bandwidth!",
+        "expected": "The USB feed is down, transmit the neural application so we can bypass the GB bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd11hxpzat The RAM circuit is down, bypass the bluetooth protocol so we can override the SAS bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cf0e58cb-9776-4908-bf38-6891edb7121d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:43:15.045332+00:00",
+    "project_id": "c8d0ee99-6625-4598-ac2e-e89980a69afc",
+    "updated_at": "2026-12-20T04:43:15.045332+00:00",
+    "archived_at": null,
+    "user_story_id": "cefefb37-1491-4af1-ab60-5c1c5fb030d0",
+    "acceptance_criterion_ids": [
+      "676d7f62-5eb8-4b9c-b03e-2a30a0b51e03"
+    ]
+  }
+}

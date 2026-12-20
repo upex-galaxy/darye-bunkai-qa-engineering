@@ -1,0 +1,28 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/b73f5832-d6a3-4d04-b4aa-4c83a29e5a19/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/753340a6-811d-4389-83b2-45fca14d1332/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/753340a6-811d-4389-83b2-45fca14d1332/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/753340a6-811d-4389-83b2-45fca14d1332/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/245a0c64-75b0-44a9-9491-dcd27345dec6/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/245a0c64-75b0-44a9-9491-dcd27345dec6/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/14c60da3-4ec8-4d67-bcce-539d150bf259/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/245a0c64-75b0-44a9-9491-dcd27345dec6/user-stories
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/6622c13e-d1d1-4e3c-b4a8-146778d09b10
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/14c60da3-4ec8-4d67-bcce-539d150bf259/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/b73f5832-d6a3-4d04-b4aa-4c83a29e5a19/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/71fee6ba-074b-476c-84ae-efb6d87060d7/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/524cae49-2109-41fd-b824-f56a0f2afdae/user-stories
+❌ [BK-2762] showsSameNotFoundForBadStoryValues - FAIL: expect(locator).toContainText(expected) failed
+
+Locator: getByTestId('traceability-no-story-selected')
+Expected substring: "Select a user story"
+Error: strict mode violation: getByTestId('traceability-no-story-selected') resolved to 2 elements:
+    1) <div data-testid="traceability-no-story-selected" class="flex flex-1 flex-col items-center gap-2 p-8 text-center">…</div> aka getByRole('main').getByTestId('traceability-no-story-selected')
+    2) <div data-testid="traceability-no-story-selected" class="flex flex-1 flex-col items-center gap-2 p-8 text-center">…</div> aka getByTestId('traceability-no-story-selected').nth(1)
+
+Call log:
+  - Expect "toContainText" getByTestId('traceability-no-story-selected') with timeout 10000ms
+  - waiting for getByTestId('traceability-no-story-selected')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/b73f5832-d6a3-4d04-b4aa-4c83a29e5a19

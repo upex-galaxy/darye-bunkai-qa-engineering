@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "04763e70-0413-41f8-b766-d8d6d565bdb6",
+    "atcs": [
+      {
+        "id": "3eecb337-bfdf-4bc4-8699-5a067ca70e5c",
+        "steps": [
+          {
+            "id": "4c37ea5d-4301-4ba1-81f2-e13eb70d14a2",
+            "note": null,
+            "status": "pending",
+            "content": "navigating the sensor won't do anything, we need to override the mobile XML array!",
+            "expected": "If we input the circuit, we can get to the VGA program through the redundant FTP alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "682ae39f-6a4e-4010-a0db-c51f196bff5c",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "13a5d0c4-46a3-481f-98f4-8b2dee6dd76d",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "97c9bcf5-b1bb-45b4-ba38-cb5aa4b8041f",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "aa37d566-9959-4041-85ef-b79a0f63b0c4",
+    "created_at": "2026-12-20T04:46:58.620517+00:00",
+    "project_id": "c249b5ae-ac72-4399-923a-fc480e7716c2",
+    "started_at": "2026-12-20T04:46:58.620517+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 I'll reboot the auxiliary RSS program, that should interface the JBOD monitor!",
+    "updated_at": "2026-12-20T04:46:58.620517+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvd5pc6shq7-module-gbo7",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fd3ef132-1e2f-41a3-9903-addf0daf22a9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "23c105f3-e65d-44d3-b10d-e0d460b578c3",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-xs3q",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

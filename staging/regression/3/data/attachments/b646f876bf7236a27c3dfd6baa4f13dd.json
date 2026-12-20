@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "81b28acb-4e93-4b1d-8982-ba2ce7a555bb",
+    "slug": "rollup-lab/atc-0d09a396",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "44802076-50f0-4c0f-acda-ab50c3573a75",
+        "content": "We need to bypass the redundant SQL system!",
+        "expected": "We need to navigate the primary AI program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:08.161598+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:08.161598+00:00",
+    "archived_at": null,
+    "user_story_id": "9a26d1bd-7183-4dfb-af5e-ee1273299afd",
+    "acceptance_criterion_ids": [
+      "3914f3bd-6d1e-4c07-b9c0-2b34f391cda6"
+    ]
+  }
+}

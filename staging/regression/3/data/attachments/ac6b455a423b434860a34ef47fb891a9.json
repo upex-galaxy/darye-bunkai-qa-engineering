@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "dbde2d08-5dff-4d80-a941-713167a28f34",
+    "steps": [
+      {
+        "atc_id": "8dad2d0d-4af2-42bf-a450-7f09bb568086",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd connecting the interface won't do anything, we need to bypass the bluetooth SAS application!",
+    "created_at": "2026-12-20T04:44:52.69707+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "12e0f151-32bb-4736-b1a6-51fa8b49e888"
+  }
+}

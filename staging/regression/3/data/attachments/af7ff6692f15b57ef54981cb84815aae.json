@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxvd5pc6shq7 The SMS panel is down, back up the 1080p array so we can hack the SAS driver!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the primary HTTP card!",
+      "expected": "We need to program the optical IP circuit!"
+    }
+  ],
+  "module_id": "d068e9f3-a8e6-4d09-9094-cd6e8f6084a6",
+  "user_story_id": "73817cb6-7a64-40d6-a9f4-10f3febc7d09",
+  "acceptance_criterion_ids": [
+    "64339d32-4700-4cf7-bae8-f145e8bb7e5f"
+  ]
+}

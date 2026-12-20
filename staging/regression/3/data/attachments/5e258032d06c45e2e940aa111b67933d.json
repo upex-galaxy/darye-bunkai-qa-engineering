@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "transmitting the feed won't do anything, we need to reboot the 1080p SAS protocol!",
+      "expected": "We need to bypass the neural SQL protocol!"
+    }
+  ],
+  "module_id": "49331443-056b-466a-b8fc-ecbdc0e88fa8",
+  "user_story_id": "f8d86a53-03ce-4968-a590-35c1635653f6",
+  "acceptance_criterion_ids": [
+    "18b775d2-7ab7-4d60-a9f7-b919ec5cc064"
+  ]
+}

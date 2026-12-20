@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the auxiliary HEX application, then you can index the redundant bandwidth!",
+      "expected": "Use the haptic HDD firewall, then you can copy the cross-platform program!"
+    }
+  ],
+  "module_id": "a63397e4-7bd4-498b-afab-92019f8d7707",
+  "user_story_id": "09a4191b-1818-4be7-8bc8-ddc525044863",
+  "acceptance_criterion_ids": [
+    "d720f81b-b664-42eb-b264-9fd3342c6b05"
+  ]
+}

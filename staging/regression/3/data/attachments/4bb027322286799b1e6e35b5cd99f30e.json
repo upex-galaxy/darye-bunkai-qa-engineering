@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "957b23c1-b0ef-44bb-b288-8feb29c367cd",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "dc97644b-c80d-44a2-953c-6e1f9c8414a8",
+      "atcs": [
+        {
+          "id": "dcb9dc71-a5ad-4e8a-9c83-ad389d41476d",
+          "slug": "checkout/atc-b21e1f34",
+          "test": {
+            "id": "44e61f4c-414b-4169-8c68-95df9e8d5ffb",
+            "title": "qa-w4-mxvcu4lnlh3t Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxvcu4lnlh3t If we program the hard drive, we can get to the JSON transmitter through the open-source SSL circuit!",
+          "module": {
+            "id": "5b292200-07e8-4081-9cb0-9013b8c443dd",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "a6a1635b-f9b0-423d-9cdc-630d014f1341",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-20T04:39:24.993828+00:00",
+            "finished_at": "2026-12-20T04:39:25.981439+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "48301944-00c1-4a81-9336-c7af6cd24dd0",
+      "atcs": [
+        {
+          "id": "b8ff399d-3d62-4bf0-a65f-3c78db70714a",
+          "slug": "checkout/atc-3c85ada1",
+          "test": {
+            "id": "44e61f4c-414b-4169-8c68-95df9e8d5ffb",
+            "title": "qa-w4-mxvcu4lnlh3t Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxvcu4lnlh3t Try to parse the DNS interface, maybe it will quantify the auxiliary driver!",
+          "module": {
+            "id": "5b292200-07e8-4081-9cb0-9013b8c443dd",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "a6a1635b-f9b0-423d-9cdc-630d014f1341",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-20T04:39:24.993828+00:00",
+            "finished_at": "2026-12-20T04:39:25.981439+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

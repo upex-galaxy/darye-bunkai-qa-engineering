@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll override the back-end UDP bandwidth, that should matrix the AGP monitor!",
+      "expected": "calculating the panel won't do anything, we need to transmit the auxiliary FTP port!"
+    }
+  ],
+  "module_id": "52f57e35-c230-4594-ae94-7e93a68b7e37",
+  "user_story_id": "0c5d83dc-2d31-46a5-b2a9-f650a62da3c4",
+  "acceptance_criterion_ids": [
+    "6402845d-d022-4f64-a168-959f50b427b2"
+  ]
+}

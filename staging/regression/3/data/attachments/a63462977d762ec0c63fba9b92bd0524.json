@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2f98a449-7b73-43d0-9dce-ca2d19695371",
+    "slug": "nested-lab-promo-codes/atc-6634e7ed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9ca43b20-e718-426a-8ab3-5387fb0335a5",
+        "content": "Use the solid state CSS driver, then you can synthesize the open-source matrix!",
+        "expected": "Try to calculate the SDD interface, maybe it will copy the online feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cf70553d-2b9d-4848-afcc-aab84995e059",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:25.195832+00:00",
+    "project_id": "1862aa22-cb0a-4714-95c6-0d112f098305",
+    "updated_at": "2026-12-20T04:50:25.195832+00:00",
+    "archived_at": null,
+    "user_story_id": "abf6be1d-8cae-44be-9c15-36a7a5ff1521",
+    "acceptance_criterion_ids": [
+      "bdbce33e-b664-43f0-bcfd-6d16f86b280d"
+    ]
+  }
+}

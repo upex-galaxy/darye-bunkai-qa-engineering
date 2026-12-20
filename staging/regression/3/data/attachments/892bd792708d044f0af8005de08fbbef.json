@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The PNG matrix is down, calculate the digital driver so we can quantify the JBOD hard drive!",
+      "expected": "We need to parse the wireless SSD panel!"
+    }
+  ],
+  "module_id": "e7266ddb-9a3f-4b00-8ada-9f33ae51da8e",
+  "user_story_id": "5d7b9cd3-1caf-4efe-9477-7ae603846cba",
+  "acceptance_criterion_ids": [
+    "67ef6181-ca40-4bcd-af81-b872a22fad03"
+  ]
+}

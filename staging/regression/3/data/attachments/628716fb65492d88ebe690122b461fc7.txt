@@ -1,0 +1,27 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/762726a5-3e9b-4563-be3c-ad8108af7d9b/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/35df3f62-f543-411c-b0f0-31625d4ea82e/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/35df3f62-f543-411c-b0f0-31625d4ea82e/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/3dfdda95-011a-446e-87ae-d2d449c07e19/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/1066ebd8-77ae-4654-b7c4-6266f1c01f44/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/40228fe6-3ee8-44f6-b468-1abe31bf1f22/steps/e8b18dba-9243-473d-adf4-289c76f4640d/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/40228fe6-3ee8-44f6-b468-1abe31bf1f22/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+❌ [BK-3047] parseTagEntry - FAIL: expect(locator).toHaveCount(expected) failed
+
+Locator:  getByTestId('tests-bulk-modal')
+Expected: 0
+Received: 1
+Timeout:  10000ms
+
+Call log:
+  - Expect "toHaveCount" getByTestId('tests-bulk-modal') with timeout 10000ms
+  - waiting for getByTestId('tests-bulk-modal')
+    24 × locator resolved to 1 element
+       - unexpected value "1"
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/762726a5-3e9b-4563-be3c-ad8108af7d9b

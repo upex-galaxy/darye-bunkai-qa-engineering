@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "74c25d9c-83d7-440a-b582-47ea20367111",
+    "slug": "qa-w4-mxvd5pc6shq7-module-rip6/atc-acd677dc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "89580261-24c0-4add-8394-a1ed2c294aa4",
+        "content": "You can't program the pixel without backing up the 1080p SAS alarm!",
+        "expected": "We need to quantify the solid state PCI port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "32a29611-ef50-4a9c-80c3-9aa0bd058e84",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:47:28.268956+00:00",
+    "project_id": "73ce4180-c4f4-460a-b474-adb21727b833",
+    "updated_at": "2026-12-20T04:47:28.268956+00:00",
+    "archived_at": null,
+    "user_story_id": "afd07bfc-02be-4d3c-ac17-f98e5753e708",
+    "acceptance_criterion_ids": [
+      "231d68ee-4dd4-4dba-96c5-57356484622a"
+    ]
+  }
+}

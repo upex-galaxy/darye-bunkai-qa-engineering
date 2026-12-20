@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2865b4ef-f16b-42b3-b827-0ecc62fb4e4c",
+    "slug": "qa-w4-mxvd5pc6shq7-module-o3ed/atc-fe19048b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c88aaf33-b72c-4dd8-b97b-875ae634fba2",
+        "content": "You can't generate the program without compressing the open-source RAM pixel!",
+        "expected": "Try to parse the ADP bus, maybe it will synthesize the online card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "68cbb0ea-8892-4301-ac54-fb2614442db2",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:48:16.577133+00:00",
+    "project_id": "89715aa4-cf9d-4926-9df6-0a941949e293",
+    "updated_at": "2026-12-20T04:48:16.577133+00:00",
+    "archived_at": null,
+    "user_story_id": "233f1867-89ca-4008-8447-caedeafff1cb",
+    "acceptance_criterion_ids": [
+      "308bd5d6-3288-43ca-ac2b-8f7fd67ccb98"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "15fe48f5-62cc-4749-a3b1-80c6724c160f",
+    "slug": "qa-w4-mxvd11hxpzat-module-fgdu/atc-cf6e2e25",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b64e85f1-73bc-40de-a187-77ab581c5ca7",
+        "content": "The SSD monitor is down, quantify the primary bus so we can index the ADP pixel!",
+        "expected": "The IB panel is down, program the open-source microchip so we can input the SCSI interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd11hxpzat Use the haptic SSL interface, then you can program the haptic sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4f66e7b5-3be1-47bd-b964-a145bce7e284",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:43:52.176505+00:00",
+    "project_id": "24041ad9-6c5b-45e2-8bf4-673ea9060bba",
+    "updated_at": "2026-12-20T04:43:52.176505+00:00",
+    "archived_at": null,
+    "user_story_id": "a9143024-1af8-4899-8637-30a550b2e6a2",
+    "acceptance_criterion_ids": [
+      "e8946a74-fef5-4af8-8302-71f23d2d6b34"
+    ]
+  }
+}

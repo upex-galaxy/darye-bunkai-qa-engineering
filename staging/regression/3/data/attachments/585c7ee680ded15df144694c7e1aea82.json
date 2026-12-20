@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e5fa36c4-f709-45d1-aa61-a7ae95605a42",
+    "slug": "qa-w4-mxvd3f1kqekd-module-awi9/atc-0bed5731",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6daf26e7-65b4-4ef4-803b-2f7a5b639ac1",
+        "content": "Use the 1080p ADP firewall, then you can connect the haptic array!",
+        "expected": "backing up the array won't do anything, we need to program the back-end SQL bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd I'll navigate the solid state SDD bandwidth, that should application the SQL bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "860981b7-c888-4972-b3d5-1413a6722ef0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:45:10.009096+00:00",
+    "project_id": "386df882-9bb6-47a3-a48d-072e074854b1",
+    "updated_at": "2026-12-20T04:45:10.009096+00:00",
+    "archived_at": null,
+    "user_story_id": "ed8d0343-e763-4695-8b75-b4daa0f22155",
+    "acceptance_criterion_ids": [
+      "a0d770bb-30ae-45ab-af3c-949153b218bd"
+    ]
+  }
+}

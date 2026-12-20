@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "87766bcb-5c2f-4ccb-b527-99249428c957",
+    "slug": "qa-w4-mxvd5pc6shq7-module-dmdf/atc-1fc3bdf0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d0f78b8f-74a5-452c-9368-638a66b3d101",
+        "content": "The API feed is down, override the primary card so we can compress the SDD pixel!",
+        "expected": "Try to parse the THX microchip, maybe it will quantify the solid state feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a63397e4-7bd4-498b-afab-92019f8d7707",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:46:23.018381+00:00",
+    "project_id": "b3dee4f0-c0f9-48ed-9d15-d0638938643e",
+    "updated_at": "2026-12-20T04:46:23.018381+00:00",
+    "archived_at": null,
+    "user_story_id": "09a4191b-1818-4be7-8bc8-ddc525044863",
+    "acceptance_criterion_ids": [
+      "d720f81b-b664-42eb-b264-9fd3342c6b05"
+    ]
+  }
+}

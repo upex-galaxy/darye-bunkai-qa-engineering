@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "c05ecd90-fe8e-4740-8a06-07cbca2eff16",
+    "atcs": [
+      {
+        "id": "afa14cf5-a3c6-4cf3-adf5-0741ee8b378e",
+        "steps": [
+          {
+            "id": "97c2633e-a188-4bbe-9423-305b1f31c19a",
+            "note": null,
+            "status": "pending",
+            "content": "We need to program the optical GB monitor!",
+            "expected": "We need to generate the redundant COM alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d1e05f7c-77df-4119-b0c3-a1ba45bd03d9",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "75092bc3-645c-4900-ba45-1dddbdbd3ba1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxvd5pc6shq7 The SCSI protocol is down, input the auxiliary system so we can copy the HTTP capacitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "fe84a852-5d2c-4fdf-81d1-1beff7ee6ed7",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "73f52f1d-8493-4ac6-92b4-a2087ab03366",
+    "created_at": "2026-12-20T04:52:03.694754+00:00",
+    "project_id": "17943f36-ebf0-4235-b879-cd643efca285",
+    "started_at": "2026-12-20T04:52:03.694754+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 Weekly digests test",
+    "updated_at": "2026-12-20T04:52:03.694754+00:00",
+    "finished_at": null,
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "29b3f9e9-1b9d-49d7-ad76-0f7a72d8dce9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "87f3733f-eec2-4ad9-9202-23d5d5426fac",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-gbop",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

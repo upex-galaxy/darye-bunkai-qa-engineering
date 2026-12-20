@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "afbfe072-4d8c-4334-86e7-5ea2287d95aa",
+    "slug": "search/atc-83781b18",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a76bde66-bf0b-464b-a2f8-021ff34cb771",
+        "content": "The SSL firewall is down, generate the bluetooth firewall so we can index the API sensor!",
+        "expected": "I'll hack the redundant EXE panel, that should system the USB sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 I'll reboot the mobile COM interface, that should firewall the TCP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ba6517db-9264-4588-ba0b-9bf573211c3d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:57.498691+00:00",
+    "project_id": "cfcb0652-3ab8-4733-8e83-3ad721726994",
+    "updated_at": "2026-12-20T04:50:57.498691+00:00",
+    "archived_at": null,
+    "user_story_id": "502401f7-9ce3-4743-8039-4b6699653362",
+    "acceptance_criterion_ids": [
+      "e416bbe9-bd25-45d6-9859-27951714e07d"
+    ]
+  }
+}

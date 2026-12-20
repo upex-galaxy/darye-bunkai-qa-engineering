@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "48aa84fe-3c5c-4b4a-bf2f-101d30172854",
+    "slug": "checkout/atc-c82e05b3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6f0b41cc-b236-43d5-8d28-a7793360a54a",
+        "content": "If we connect the circuit, we can get to the HTTP card through the neural DRAM firewall!",
+        "expected": "Use the mobile API driver, then you can reboot the primary feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 We need to index the optical CLI circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f86a9b09-9834-47ed-9284-e71c3ca13b2d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:46.026227+00:00",
+    "project_id": "cb9249fe-f2f3-438e-9124-9ff2e3cf4404",
+    "updated_at": "2026-12-20T04:51:46.026227+00:00",
+    "archived_at": null,
+    "user_story_id": "e98c391e-2feb-4e26-a83c-12226b81536f",
+    "acceptance_criterion_ids": [
+      "46b2974e-b638-420a-809a-d54ea4763364"
+    ]
+  }
+}

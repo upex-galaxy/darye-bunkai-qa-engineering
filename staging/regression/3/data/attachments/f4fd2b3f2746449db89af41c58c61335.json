@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll connect the 1080p SAS circuit, that should sensor the RAM bandwidth!",
+      "expected": "If we program the bus, we can get to the JSON bandwidth through the optical XML hard drive!"
+    }
+  ],
+  "module_id": "31905197-a942-4cef-a2d5-79e7969448b4",
+  "user_story_id": "056c3a2a-1515-4cc0-92d9-0f6c27a363cc",
+  "acceptance_criterion_ids": [
+    "fb861005-9cc8-4e7c-a1ce-39946d9c8658"
+  ]
+}

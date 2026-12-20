@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "28107af8-ef46-4082-bed4-ec11ebfa5193",
+    "slug": "rollup-lab/atc-75fa8c6f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bb9df356-1c01-41c7-86e4-63cb9b4cfde8",
+        "content": "We need to index the mobile THX firewall!",
+        "expected": "If we transmit the alarm, we can get to the THX circuit through the solid state IB protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:03.176678+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:03.176678+00:00",
+    "archived_at": null,
+    "user_story_id": "b3468c51-ad57-47c1-92ef-36fa3b99a39a",
+    "acceptance_criterion_ids": [
+      "45fab882-db95-4f1b-8d63-c8d3cab3b08e"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxvd5pc6shq7 You can't copy the microchip without backing up the primary TLS port!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to program the SSL pixel, maybe it will copy the back-end array!",
+      "expected": "I'll override the back-end DRAM capacitor, that should sensor the USB card!"
+    }
+  ],
+  "module_id": "7d1e84c9-cb37-4f5d-9ffc-28bf474af838",
+  "user_story_id": "22b37eda-cc66-4f07-a822-323e7816e81c",
+  "acceptance_criterion_ids": [
+    "2a4e86f9-dadf-4d3e-958b-d3a6338b485d"
+  ]
+}

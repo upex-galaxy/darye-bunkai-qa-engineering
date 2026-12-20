@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "62145cfe-1e93-4b9c-a88c-68ea8c560f7c",
+    "slug": "qa-w4-mxvd5pc6shq7-module-xxqa/atc-ef8a2548",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "77ab6be9-dead-4d8d-a9a8-3ef0944a40e6",
+        "content": "We need to compress the redundant DNS panel!",
+        "expected": "If we generate the circuit, we can get to the VGA bandwidth through the multi-byte IP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e6f70cd0-33e1-40bb-8a59-b567b9f31bbf",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:47:17.656234+00:00",
+    "project_id": "7974a460-42ba-45ef-9985-ffa4db63275b",
+    "updated_at": "2026-12-20T04:47:17.656234+00:00",
+    "archived_at": null,
+    "user_story_id": "35969fe8-21c5-49e1-84c7-7033057c0ca1",
+    "acceptance_criterion_ids": [
+      "758f3263-e313-4ca7-a5bb-8f75c351d83f"
+    ]
+  }
+}

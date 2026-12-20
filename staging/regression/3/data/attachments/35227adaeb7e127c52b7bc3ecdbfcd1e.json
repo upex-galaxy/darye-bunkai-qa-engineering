@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the cross-platform PCI driver, then you can generate the back-end feed!",
+      "expected": "If we reboot the transmitter, we can get to the IP microchip through the virtual ADP microchip!"
+    }
+  ],
+  "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+  "user_story_id": "65cd04ae-c881-4ea0-a5e5-962d3e1ff6d1",
+  "acceptance_criterion_ids": [
+    "ca678585-1f81-49d4-bd75-0b9251018923"
+  ]
+}

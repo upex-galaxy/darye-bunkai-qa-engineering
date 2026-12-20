@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b579defb-1891-49b6-ad20-ff95f2fed2f2",
+    "slug": "checkout/atc-aa1bda55",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "eeff3b12-495c-4c2a-a372-f095688e8754",
+        "content": "Use the bluetooth THX monitor, then you can compress the auxiliary alarm!",
+        "expected": "The SMTP matrix is down, compress the primary firewall so we can reboot the VGA driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 The SSL program is down, quantify the digital transmitter so we can override the OCR interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7625d1bf-d653-497c-8a3b-655c06f18780",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:57.490159+00:00",
+    "project_id": "17943f36-ebf0-4235-b879-cd643efca285",
+    "updated_at": "2026-12-20T04:51:57.490159+00:00",
+    "archived_at": null,
+    "user_story_id": "dfff66c0-3edc-4e78-90b4-9432cd0a6bc4",
+    "acceptance_criterion_ids": [
+      "06c77688-4803-492e-91f7-403cae7e7921"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "parsing the card won't do anything, we need to hack the bluetooth RSS circuit!",
+      "expected": "indexing the protocol won't do anything, we need to parse the 1080p RAM matrix!"
+    }
+  ],
+  "module_id": "a63397e4-7bd4-498b-afab-92019f8d7707",
+  "user_story_id": "09a4191b-1818-4be7-8bc8-ddc525044863",
+  "acceptance_criterion_ids": [
+    "d720f81b-b664-42eb-b264-9fd3342c6b05"
+  ]
+}

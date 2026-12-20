@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "12a226b0-913f-4d47-8247-94a710dbe2ab",
+    "slug": "checkout/atc-c988c197",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b1d284ec-d636-4851-b805-ad5718f22374",
+        "content": "Use the auxiliary DRAM firewall, then you can override the primary transmitter!",
+        "expected": "If we navigate the driver, we can get to the PCI transmitter through the 1080p COM application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 We need to back up the solid state SAS monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ab10df44-5752-4f92-9cd5-8e20da869dc1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:51.871416+00:00",
+    "project_id": "cfcb0652-3ab8-4733-8e83-3ad721726994",
+    "updated_at": "2026-12-20T04:50:51.871416+00:00",
+    "archived_at": null,
+    "user_story_id": "84c96dc1-68d9-4dbf-99c8-a8c9f01807b5",
+    "acceptance_criterion_ids": [
+      "6340709f-603d-4222-ae81-b2fa70d7996e"
+    ]
+  }
+}

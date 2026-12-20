@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5e9b4b1d-da6a-4b9a-9908-6d5427d8f579",
+    "slug": "qa-w4-mxvcu4lnlh3t-module-xe3h/atc-96560a23",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "eacbf7d8-52df-4603-b755-87f53d72f350",
+        "content": "You can't back up the card without indexing the multi-byte SMTP alarm!",
+        "expected": "We need to calculate the solid state DRAM program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3afb569d-12b5-446a-8a88-df63fdb0728d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:38:59.009582+00:00",
+    "project_id": "24075c2b-2007-42ac-9a81-7d2e2a038d78",
+    "updated_at": "2026-12-20T04:38:59.009582+00:00",
+    "archived_at": null,
+    "user_story_id": "f0fc5504-1912-4c61-a53e-3823f1a1751d",
+    "acceptance_criterion_ids": [
+      "fdc5d08c-5253-47f1-a66f-00e69489e9dd"
+    ]
+  }
+}

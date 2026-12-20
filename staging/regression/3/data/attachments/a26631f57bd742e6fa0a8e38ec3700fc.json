@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "4ac6702d-89d0-4e2f-9f1e-1dd77581b00c",
+    "atcs": [
+      {
+        "id": "88f0e4e5-a130-4bed-a583-765187b4b1cc",
+        "steps": [
+          {
+            "id": "3dbe7b26-715f-4984-b105-2610382acb8c",
+            "note": null,
+            "status": "pending",
+            "content": "The HEX matrix is down, override the redundant array so we can bypass the CLI panel!",
+            "expected": "compressing the hard drive won't do anything, we need to program the auxiliary GB panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4a13ad49-9057-4e0f-8848-72df9a420b8e",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f8103a6b-375e-49ac-8036-5d07283ccae1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "270ffcca-9402-4710-acf4-7747c99d9a73",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "6c74b1ef-78c0-4c48-a430-aff91c684d84",
+    "created_at": "2026-12-20T04:39:09.185876+00:00",
+    "project_id": "3e40b23a-e9c9-488b-8ed0-6aa69a23070e",
+    "started_at": "2026-12-20T04:39:09.185876+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvcu4lnlh3t If we program the circuit, we can get to the DNS capacitor through the primary SQL hard drive!",
+    "updated_at": "2026-12-20T04:39:09.185876+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvcu4lnlh3t-module-f3si",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8944c412-3bff-435c-90c0-b272a31bacae",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a2ba0b96-123f-4733-b400-f2ef67887308",
+    "environment_name": "qa-w4-mxvcu4lnlh3t-env-mxve",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

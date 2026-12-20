@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "e8c6f59e-82d0-43fa-aadc-1314a4860b33",
+    "atcs": [
+      {
+        "id": "15fe48f5-62cc-4749-a3b1-80c6724c160f",
+        "slug": "qa-w4-mxvd11hxpzat-module-fgdu/atc-cf6e2e25",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "b64e85f1-73bc-40de-a187-77ab581c5ca7",
+            "content": "The SSD monitor is down, quantify the primary bus so we can index the ADP pixel!",
+            "expected": "The IB panel is down, program the open-source microchip so we can input the SCSI interface!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxvd11hxpzat Use the haptic SSL interface, then you can program the haptic sensor!",
+        "status": "pass",
+        "step_id": "9e916408-f6d0-47e4-9bd2-ee6ba6f91685",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-20T04:43:54.293464+00:00",
+    "updated_at": "2026-12-20T04:43:54.633141+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "a281a2a0-b2a9-4df1-b44e-e52c6f9ca02a"
+  }
+}

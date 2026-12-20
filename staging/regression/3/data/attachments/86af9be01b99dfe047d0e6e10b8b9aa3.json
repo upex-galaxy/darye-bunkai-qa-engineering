@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "8f12d2e4-382b-47e0-a8ca-56010638c268",
+    "atcs": [
+      {
+        "id": "c37e788e-b0b2-4531-90ce-21b59241a5c8",
+        "steps": [
+          {
+            "id": "17b08ba0-735f-437c-857a-15593dc66bf9",
+            "note": null,
+            "status": "pending",
+            "content": "You can't compress the array without quantifying the virtual UDP circuit!",
+            "expected": "Use the primary VGA card, then you can input the virtual system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b4473e36-7dd5-40b8-8d2c-938c04ced828",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b8c38831-9915-444d-a74c-54cea86902a0",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a0c75597-f95f-44b0-a1f3-9b428c3885e1",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "49331443-056b-466a-b8fc-ecbdc0e88fa8",
+    "created_at": "2026-12-20T04:46:40.65447+00:00",
+    "project_id": "5e804098-6522-4e7a-9774-aa1bebafe288",
+    "started_at": "2026-12-20T04:46:40.65447+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 Try to program the HEX microchip, maybe it will connect the digital transmitter!",
+    "updated_at": "2026-12-20T04:46:40.65447+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvd5pc6shq7-module-xvvz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7e3a749d-b1cf-4b3c-bbfc-ed4a6fcff838",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2baadf5f-47c3-4065-8d8a-0900be9d96fb",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-aicp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "e26a99df-3d23-4b9f-a1b4-6f81ef22a6bc",
+    "atcs": [
+      {
+        "id": "038eb54c-ecbd-4734-bb56-936e55d15514",
+        "steps": [
+          {
+            "id": "521d89c9-bacc-4f71-b6a6-aa6c32a2d798",
+            "note": null,
+            "status": "pending",
+            "content": "We need to compress the redundant DNS panel!",
+            "expected": "If we generate the circuit, we can get to the VGA bandwidth through the multi-byte IP capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "77ab6be9-dead-4d8d-a9a8-3ef0944a40e6",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "62145cfe-1e93-4b9c-a88c-68ea8c560f7c",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "41fa1929-3b56-4b77-a76f-d5490504daff",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e6f70cd0-33e1-40bb-8a59-b567b9f31bbf",
+    "created_at": "2026-12-20T04:47:18.539136+00:00",
+    "project_id": "7974a460-42ba-45ef-9985-ffa4db63275b",
+    "started_at": "2026-12-20T04:47:18.539136+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 You can't quantify the system without copying the optical UTF8 hard drive!",
+    "updated_at": "2026-12-20T04:47:18.539136+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvd5pc6shq7-module-xxqa",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "74922a7e-3b87-4383-b4dc-823a9f89e825",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7863e179-92af-4100-a167-8097c0246cec",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-j3wc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

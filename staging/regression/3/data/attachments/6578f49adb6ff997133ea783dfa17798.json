@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The CLI bus is down, bypass the online capacitor so we can synthesize the HDD panel!",
+      "expected": "Use the mobile THX program, then you can copy the wireless card!"
+    }
+  ],
+  "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+  "user_story_id": "c5acef45-928d-421d-afff-50450cc59cad",
+  "acceptance_criterion_ids": [
+    "6d6ae37d-c889-4f8b-920a-f67ff906426c"
+  ]
+}

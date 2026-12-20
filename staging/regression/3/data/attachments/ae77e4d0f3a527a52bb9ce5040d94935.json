@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b8c38831-9915-444d-a74c-54cea86902a0",
+    "slug": "qa-w4-mxvd5pc6shq7-module-xvvz/atc-8d2010ec",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b4473e36-7dd5-40b8-8d2c-938c04ced828",
+        "content": "You can't compress the array without quantifying the virtual UDP circuit!",
+        "expected": "Use the primary VGA card, then you can input the virtual system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "49331443-056b-466a-b8fc-ecbdc0e88fa8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:46:37.006+00:00",
+    "project_id": "5e804098-6522-4e7a-9774-aa1bebafe288",
+    "updated_at": "2026-12-20T04:46:37.006+00:00",
+    "archived_at": null,
+    "user_story_id": "f8d86a53-03ce-4968-a590-35c1635653f6",
+    "acceptance_criterion_ids": [
+      "18b775d2-7ab7-4d60-a9f7-b919ec5cc064"
+    ]
+  }
+}

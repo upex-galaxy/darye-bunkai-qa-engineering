@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to quantify the IB bandwidth, maybe it will hack the solid state bus!",
+      "expected": "Try to compress the COM panel, maybe it will bypass the mobile alarm!"
+    }
+  ],
+  "module_id": "49331443-056b-466a-b8fc-ecbdc0e88fa8",
+  "user_story_id": "f8d86a53-03ce-4968-a590-35c1635653f6",
+  "acceptance_criterion_ids": [
+    "18b775d2-7ab7-4d60-a9f7-b919ec5cc064"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f1820ccb-1411-4387-83f7-6dd0c2b3187c",
+    "slug": "qa-w4-mxvd3f1kqekd-module-yh1k/atc-9750ca10",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1dcb8de2-7113-4c4f-9d2a-03a06f12b7ee",
+        "content": "You can't input the circuit without navigating the primary AI panel!",
+        "expected": "I'll input the open-source UTF8 interface, that should hard drive the AI card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd Use the cross-platform IP driver, then you can reboot the solid state card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a7763db2-c581-4f1a-81bc-5edea1db4bf8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:45:21.508215+00:00",
+    "project_id": "33bed9ff-2bb9-48d2-8b9b-ce2a921d3632",
+    "updated_at": "2026-12-20T04:45:21.508215+00:00",
+    "archived_at": null,
+    "user_story_id": "5b3d9b41-2e6b-44aa-9be5-7248155c07ac",
+    "acceptance_criterion_ids": [
+      "cc9b7b0d-201c-426f-a9ab-911999970197"
+    ]
+  }
+}

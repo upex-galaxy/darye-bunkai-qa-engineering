@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to transmit the SMTP hard drive, maybe it will compress the wireless card!",
+      "expected": "You can't copy the transmitter without bypassing the wireless HDD panel!"
+    }
+  ],
+  "module_id": "65c3a1d9-08b6-40c1-88b1-87f9bc420644",
+  "user_story_id": "b8eb7942-cd87-41ba-98f0-8599be775d82",
+  "acceptance_criterion_ids": [
+    "b2953869-d5c6-4ff1-9b1d-35e886d251ea"
+  ]
+}

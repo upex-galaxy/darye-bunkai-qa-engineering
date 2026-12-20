@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2e3bb342-4ac1-4f93-b6ad-a00e826741a5",
+    "slug": "checkout/atc-91cd4006",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6b627e84-d095-4e1d-aa29-0c54482cd626",
+        "content": "If we calculate the hard drive, we can get to the DNS monitor through the solid state ADP alarm!",
+        "expected": "Try to input the DRAM capacitor, maybe it will calculate the bluetooth capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 I'll input the neural GB capacitor, that should protocol the THX port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d068e9f3-a8e6-4d09-9094-cd6e8f6084a6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:06.821936+00:00",
+    "project_id": "f94a2ed8-9b4c-47fd-80d6-17c7601018f7",
+    "updated_at": "2026-12-20T04:51:06.821936+00:00",
+    "archived_at": null,
+    "user_story_id": "73817cb6-7a64-40d6-a9f4-10f3febc7d09",
+    "acceptance_criterion_ids": [
+      "fc2ec67b-eb50-4816-aa5b-09e989e291f9"
+    ]
+  }
+}

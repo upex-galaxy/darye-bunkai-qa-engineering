@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "350291b7-dc74-4b44-bbf9-8b4894b1548c",
+    "slug": "qa-w4-mxvd5pc6shq7-module-jwzx/atc-9ac0f708",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "cb0badd6-2eb3-4daa-8a33-183ab77f7e85",
+        "content": "Try to program the RSS array, maybe it will synthesize the wireless pixel!",
+        "expected": "You can't navigate the driver without bypassing the haptic SAS firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0bb8508a-cfd2-4fd1-bf8e-bdc967c07136",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:48:22.290555+00:00",
+    "project_id": "67172fe4-1752-420c-9049-0de8c51d04e0",
+    "updated_at": "2026-12-20T04:48:22.290555+00:00",
+    "archived_at": null,
+    "user_story_id": "74a18c62-9002-4f6f-a42d-22e0a43289bf",
+    "acceptance_criterion_ids": [
+      "61862310-5727-4b6e-b070-1e35204e64e7"
+    ]
+  }
+}

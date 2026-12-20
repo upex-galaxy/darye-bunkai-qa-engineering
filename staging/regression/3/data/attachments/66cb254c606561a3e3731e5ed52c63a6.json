@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "forbidden",
+    "message": "Sign-out ends a browser session. A personal access token cannot sign itself out.",
+    "request_id": "d7a100eb-82f3-45c8-bd3e-7acf88edd14e"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "6c3b93f4-c08b-472d-9419-43939b44ace3",
+    "atcs": [
+      {
+        "id": "704e6a89-6a35-4538-9099-5ba06a5354c4",
+        "steps": [
+          {
+            "id": "f77039c5-5b15-4aa9-8b8c-61aa5c6c2e75",
+            "note": null,
+            "status": "blocked",
+            "content": "Use the multi-byte SCSI sensor, then you can index the neural hard drive!",
+            "expected": "Use the auxiliary PCI application, then you can calculate the solid state protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c1406efe-54ad-4766-910c-7e35b2e705d2",
+            "executed_at": "2026-12-20T04:50:12.990562+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "20afbe2b-4882-4941-aa79-2b88d611abc8",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pair 4 second ATC"
+      },
+      {
+        "id": "f73738f3-d9dd-4a40-8e8a-d4ab312f3274",
+        "steps": [
+          {
+            "id": "712f0b8c-7b52-4238-bcf2-cc6333280265",
+            "note": null,
+            "status": "blocked",
+            "content": "bypassing the feed won't do anything, we need to generate the wireless API port!",
+            "expected": "Try to synthesize the THX firewall, maybe it will program the auxiliary feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0ead0f79-8cde-4efe-93cc-cdc67620befb",
+            "executed_at": "2026-12-20T04:50:13.298182+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "149e427e-7472-4aed-9556-69b098d37cc7",
+        "status": "blocked",
+        "position": 2,
+        "atc_title": "Pair 5 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "b679cc7a-dd58-4702-9e96-3c65b0eefed2",
+    "version": 2,
+    "atc_count": 2,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "created_at": "2026-12-20T04:50:12.631087+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "started_at": "2026-12-20T04:50:12.631087+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mxvd5pc6shq7 We need to synthesize the cross-platform SSL driver!",
+    "updated_at": "2026-12-20T04:50:13.576191+00:00",
+    "finished_at": "2026-12-20T04:50:13.576191+00:00",
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "740cc326-055d-41c2-8f49-aa8041f6d7fa",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "ba042762-e35e-4d7f-a698-613072e53d50",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-1bqi",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

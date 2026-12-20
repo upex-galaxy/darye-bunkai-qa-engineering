@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ffdc529a-08f2-435f-8238-a36b1db5a089",
+    "slug": "search/atc-985ef0f0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b7f15319-a82b-4a0b-a04a-9009bed6e16e",
+        "content": "The CSS alarm is down, copy the multi-byte array so we can back up the UDP program!",
+        "expected": "Use the back-end API hard drive, then you can index the redundant alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 Use the primary ADP protocol, then you can override the bluetooth bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ac69fc18-a39d-4d00-8e36-10647a103f3b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:42.626371+00:00",
+    "project_id": "1482ab47-ceb8-40b3-aad0-1d354f76e0e5",
+    "updated_at": "2026-12-20T04:50:42.626371+00:00",
+    "archived_at": null,
+    "user_story_id": "1fcb7a13-5402-45e1-a6f0-44dc7e9b26d1",
+    "acceptance_criterion_ids": [
+      "bcf53b41-951b-49cf-a9ac-b7d8329d9dd9"
+    ]
+  }
+}

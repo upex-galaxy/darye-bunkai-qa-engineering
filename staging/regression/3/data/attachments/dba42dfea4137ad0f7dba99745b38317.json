@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8dad2d0d-4af2-42bf-a450-7f09bb568086",
+    "slug": "qa-w4-mxvd3f1kqekd-module-myzp/atc-a505c537",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "65108f26-2e23-4299-bd2e-0614983fa0fd",
+        "content": "bypassing the protocol won't do anything, we need to transmit the 1080p CLI matrix!",
+        "expected": "You can't bypass the bandwidth without navigating the auxiliary HTTP interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd We need to quantify the auxiliary SSD application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "046aa838-834e-40b2-80ae-9d1a473c23b9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:44:52.297124+00:00",
+    "project_id": "3bf6df92-7cb1-4f63-8e66-534e06c575db",
+    "updated_at": "2026-12-20T04:44:52.297124+00:00",
+    "archived_at": null,
+    "user_story_id": "fb483591-857d-492b-b4de-2e979033d9cb",
+    "acceptance_criterion_ids": [
+      "e5ad8439-3499-4561-ad04-9a738cdeaf36"
+    ]
+  }
+}

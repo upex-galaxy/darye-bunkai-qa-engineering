@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b8ff399d-3d62-4bf0-a65f-3c78db70714a",
+    "slug": "checkout/atc-3c85ada1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4066f325-6743-4c48-8354-6e84d4fdcb6a",
+        "content": "We need to synthesize the redundant SSL application!",
+        "expected": "Use the haptic VGA bandwidth, then you can back up the optical program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvcu4lnlh3t Try to parse the DNS interface, maybe it will quantify the auxiliary driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5b292200-07e8-4081-9cb0-9013b8c443dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:39:24.255562+00:00",
+    "project_id": "3c89ec56-1685-4cac-a3b1-a059fca0bf1c",
+    "updated_at": "2026-12-20T04:39:24.255562+00:00",
+    "archived_at": null,
+    "user_story_id": "957b23c1-b0ef-44bb-b288-8feb29c367cd",
+    "acceptance_criterion_ids": [
+      "48301944-00c1-4a81-9336-c7af6cd24dd0"
+    ]
+  }
+}

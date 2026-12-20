@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e930c7f3-098a-4726-a85f-d214ce8e004c",
+    "atcs": [
+      {
+        "id": "669dcc50-f635-4b37-ad26-5849eeb69b28",
+        "steps": [
+          {
+            "id": "2f79aa13-0ee7-49c8-a07c-0dd429db7d16",
+            "note": null,
+            "status": "blocked",
+            "content": "If we index the feed, we can get to the SMTP bus through the neural GB card!",
+            "expected": "The CLI bus is down, bypass the open-source pixel so we can calculate the AI firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "377340b3-51b5-4ee8-83ca-1cec04b54530",
+            "executed_at": "2026-12-20T04:39:10.699208+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9ac0cb1b-8194-4c9d-82d3-70de00749c74",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "e564a744-c5f6-4b2f-8d9b-c324f3da28f2",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "6c74b1ef-78c0-4c48-a430-aff91c684d84",
+    "created_at": "2026-12-20T04:39:10.349119+00:00",
+    "project_id": "3e40b23a-e9c9-488b-8ed0-6aa69a23070e",
+    "started_at": "2026-12-20T04:39:10.349119+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvcu4lnlh3t We need to calculate the bluetooth AI bandwidth!",
+    "updated_at": "2026-12-20T04:39:10.97802+00:00",
+    "finished_at": "2026-12-20T04:39:10.97802+00:00",
+    "module_name": "qa-w4-mxvcu4lnlh3t-module-f3si",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8944c412-3bff-435c-90c0-b272a31bacae",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a2ba0b96-123f-4733-b400-f2ef67887308",
+    "environment_name": "qa-w4-mxvcu4lnlh3t-env-mxve",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

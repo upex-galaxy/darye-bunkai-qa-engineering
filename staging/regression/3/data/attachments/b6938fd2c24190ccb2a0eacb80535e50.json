@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "20afbe2b-4882-4941-aa79-2b88d611abc8",
+    "slug": "rollup-lab/atc-c160036c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c1406efe-54ad-4766-910c-7e35b2e705d2",
+        "content": "Use the multi-byte SCSI sensor, then you can index the neural hard drive!",
+        "expected": "Use the auxiliary PCI application, then you can calculate the solid state protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:05.80476+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:05.80476+00:00",
+    "archived_at": null,
+    "user_story_id": "d53bdaf9-7d82-4fed-b758-32094fe19971",
+    "acceptance_criterion_ids": [
+      "fddd2d4d-4407-4f05-acc1-55b828a49968"
+    ]
+  }
+}

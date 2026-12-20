@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to connect the mobile GB program!",
+      "expected": "compressing the port won't do anything, we need to compress the back-end SCSI matrix!"
+    }
+  ],
+  "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+  "user_story_id": "c5acef45-928d-421d-afff-50450cc59cad",
+  "acceptance_criterion_ids": [
+    "6d6ae37d-c889-4f8b-920a-f67ff906426c"
+  ]
+}

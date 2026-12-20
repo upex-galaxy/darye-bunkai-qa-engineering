@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxvd11hxpzat The RAM circuit is down, bypass the bluetooth protocol so we can override the SAS bandwidth!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to navigate the ADP program, maybe it will hack the neural bandwidth!",
+      "expected": "The USB feed is down, transmit the neural application so we can bypass the GB bandwidth!"
+    }
+  ],
+  "module_id": "cf0e58cb-9776-4908-bf38-6891edb7121d",
+  "user_story_id": "cefefb37-1491-4af1-ab60-5c1c5fb030d0",
+  "acceptance_criterion_ids": [
+    "676d7f62-5eb8-4b9c-b03e-2a30a0b51e03"
+  ]
+}

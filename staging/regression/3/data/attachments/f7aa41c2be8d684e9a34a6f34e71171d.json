@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "75bae7a9-cc1b-4bff-a39e-84e17825a23a",
+    "slug": "checkout/atc-b05dcf77",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5a0e263a-30aa-41db-9a6e-fc7bfabcf8e4",
+        "content": "If we back up the system, we can get to the ASCII protocol through the bluetooth TLS pixel!",
+        "expected": "Try to parse the HTTP bus, maybe it will program the bluetooth program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 I'll connect the auxiliary OCR array, that should card the AGP monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "58943993-8f07-4d18-b918-a65107221856",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:24.959885+00:00",
+    "project_id": "e38c6847-9e98-488c-83e4-1e22bdca2572",
+    "updated_at": "2026-12-20T04:51:24.959885+00:00",
+    "archived_at": null,
+    "user_story_id": "a3aa3ffc-fd79-41c5-82e7-8fdd2e7a6b91",
+    "acceptance_criterion_ids": [
+      "a2c752ef-5fd3-4202-a6ff-1045a2e6e48d"
+    ]
+  }
+}

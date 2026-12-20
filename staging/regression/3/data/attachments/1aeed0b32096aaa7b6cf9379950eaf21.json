@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ada7671f-edb8-4f6a-90b4-aa3f25f3fdae",
+    "slug": "rollup-lab/atc-4a84b96c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e17528f4-e708-4f44-aa02-8ddf8cf638d7",
+        "content": "You can't connect the bandwidth without programming the back-end RAM protocol!",
+        "expected": "If we compress the transmitter, we can get to the FTP application through the back-end SSL sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:02.808935+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:02.808935+00:00",
+    "archived_at": null,
+    "user_story_id": "b3468c51-ad57-47c1-92ef-36fa3b99a39a",
+    "acceptance_criterion_ids": [
+      "45fab882-db95-4f1b-8d63-c8d3cab3b08e"
+    ]
+  }
+}

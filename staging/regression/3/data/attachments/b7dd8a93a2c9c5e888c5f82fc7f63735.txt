@@ -1,0 +1,9 @@
+✅ [BK-2618] refuseSignOutWithSupabaseJwt - PASS (253ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/auth/sign-out
+✅ [BK-2619] refuseSignOutWithoutCredentials - PASS (216ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/357877bc-c98e-435d-ad34-e73e1b70dc32
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/2eddb6d6-2627-4d94-9c61-6e74836ca61c

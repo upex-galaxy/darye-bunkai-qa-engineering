@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5f053e96-1c46-44ae-9446-53d0ea3aab49",
+    "slug": "qa-w4-mxvd3f1kqekd-module-h8op/atc-d691d59f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "219db330-6c6a-4d52-8903-1e485d8d842a",
+        "content": "Use the optical CSS system, then you can compress the bluetooth monitor!",
+        "expected": "Use the 1080p THX microchip, then you can hack the online monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd3f1kqekd You can't synthesize the driver without synthesizing the online USB port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "42ecc40b-70d5-4720-82ad-a175950ed343",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:44:37.591845+00:00",
+    "project_id": "0405f77d-152c-4062-9b52-1cf728e53a83",
+    "updated_at": "2026-12-20T04:44:37.591845+00:00",
+    "archived_at": null,
+    "user_story_id": "343b218e-4f68-489d-9109-44def436c5c3",
+    "acceptance_criterion_ids": [
+      "bed678c3-20f5-46e2-af3a-c2e3144935c9"
+    ]
+  }
+}

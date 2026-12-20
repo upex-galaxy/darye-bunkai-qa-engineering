@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "dd634bfb-7eb4-4eb1-b12f-20a9c31f7afb",
+    "atcs": [
+      {
+        "id": "8dad2d0d-4af2-42bf-a450-7f09bb568086",
+        "slug": "qa-w4-mxvd3f1kqekd-module-myzp/atc-a505c537",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "65108f26-2e23-4299-bd2e-0614983fa0fd",
+            "content": "bypassing the protocol won't do anything, we need to transmit the 1080p CLI matrix!",
+            "expected": "You can't bypass the bandwidth without navigating the auxiliary HTTP interface!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxvd3f1kqekd We need to quantify the auxiliary SSD application!",
+        "status": "pass",
+        "step_id": "411dedb7-8b10-4fce-b308-7746f8cc9ca0",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-20T04:44:54.021915+00:00",
+    "updated_at": "2026-12-20T04:44:54.021915+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "12e0f151-32bb-4736-b1a6-51fa8b49e888"
+  }
+}

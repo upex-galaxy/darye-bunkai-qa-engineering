@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "a1c7185e-fe0f-4d70-a298-6856a983ed14",
+    "atcs": [
+      {
+        "id": "69f3c2d8-7bb8-42f1-a66e-baed2f412090",
+        "steps": [
+          {
+            "id": "b45c21d9-96c5-4abd-8e0e-e0de6ab60814",
+            "note": null,
+            "status": "passed",
+            "content": "You can't input the circuit without navigating the primary AI panel!",
+            "expected": "I'll input the open-source UTF8 interface, that should hard drive the AI card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1dcb8de2-7113-4c4f-9d2a-03a06f12b7ee",
+            "executed_at": "2026-12-20T04:45:22.60355+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f1820ccb-1411-4387-83f7-6dd0c2b3187c",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxvd3f1kqekd Use the cross-platform IP driver, then you can reboot the solid state card!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "bbef8208-c781-480c-8e11-de9e55eb0263",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "a7763db2-c581-4f1a-81bc-5edea1db4bf8",
+    "created_at": "2026-12-20T04:45:22.253204+00:00",
+    "project_id": "33bed9ff-2bb9-48d2-8b9b-ce2a921d3632",
+    "started_at": "2026-12-20T04:45:22.253204+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd3f1kqekd I'll generate the back-end UTF8 matrix, that should bus the PCI pixel!",
+    "updated_at": "2026-12-20T04:45:22.869421+00:00",
+    "finished_at": "2026-12-20T04:45:22.869421+00:00",
+    "module_name": "qa-w4-mxvd3f1kqekd-module-yh1k",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "ba48fc3e-24d4-4fd0-81a3-84efddd2988c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "4dc9b01d-770b-4261-b0f2-72867f8264bf",
+    "environment_name": "qa-w4-mxvd3f1kqekd-env-ov0u",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

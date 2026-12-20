@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "c709eac1-1a10-4552-8bc1-7a0450a70b0b",
+    "atcs": [
+      {
+        "id": "1cd5e8c2-3548-4812-a6b7-5e8280d1f4bf",
+        "steps": [
+          {
+            "id": "1b44f941-dc58-42b8-8b12-f7bfd1db51a2",
+            "note": null,
+            "status": "pending",
+            "content": "I'll override the back-end UDP bandwidth, that should matrix the AGP monitor!",
+            "expected": "calculating the panel won't do anything, we need to transmit the auxiliary FTP port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d99b8d70-cf7e-495a-926f-d476a964945f",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "488f7c93-2fe9-49b7-8d1a-b89b4aa78511",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "99c72750-dd4f-418e-8841-62285e0fe918",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "52f57e35-c230-4594-ae94-7e93a68b7e37",
+    "created_at": "2026-12-20T04:47:53.847497+00:00",
+    "project_id": "2377848a-bde3-436f-9020-929c2dfe8b02",
+    "started_at": "2026-12-20T04:47:53.847497+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 Use the solid state XML feed, then you can bypass the solid state driver!",
+    "updated_at": "2026-12-20T04:47:53.847497+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvd5pc6shq7-module-4hwj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "01e4cce0-682d-4032-86bf-fde69665398e",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "abcc425e-488d-4cb1-a670-5d0ed7982f99",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-km8c",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

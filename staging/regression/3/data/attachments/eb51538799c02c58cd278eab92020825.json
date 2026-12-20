@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8c77d813-e357-4239-affd-28e70c09faf0",
+    "slug": "rollup-lab/atc-92de7ac4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3d524aa9-8019-4e94-8d4d-5833535f8259",
+        "content": "We need to quantify the back-end AI card!",
+        "expected": "I'll synthesize the cross-platform DNS monitor, that should pixel the IB application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:01.427308+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:01.427308+00:00",
+    "archived_at": null,
+    "user_story_id": "d72471d0-cc04-48e5-8d35-0387e5978e3c",
+    "acceptance_criterion_ids": [
+      "d4e0b185-a619-4218-9ead-d3c53b598f89"
+    ]
+  }
+}

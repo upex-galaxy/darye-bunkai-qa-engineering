@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll reboot the multi-byte PNG transmitter, that should firewall the PNG panel!",
+      "expected": "Use the neural RAM bus, then you can back up the back-end protocol!"
+    }
+  ],
+  "module_id": "1bbcbeed-ea7d-4fd5-8ed5-5ac9ff23bd76",
+  "user_story_id": "2c1aa91a-db99-4829-a7d5-12a2a61c238b",
+  "acceptance_criterion_ids": [
+    "1b55df42-6c11-47f8-9943-84a625d06632"
+  ]
+}

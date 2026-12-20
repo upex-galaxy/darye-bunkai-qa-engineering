@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "68a9e950-b1aa-4bb8-87cd-65d125d33064",
+    "atcs": [
+      {
+        "id": "d0b18135-86b8-4337-bd09-eef5baa17953",
+        "steps": [
+          {
+            "id": "4eadc27c-71fe-4afb-846c-97cea87be9d2",
+            "note": null,
+            "status": "skipped",
+            "content": "If we quantify the circuit, we can get to the SDD sensor through the bluetooth FTP application!",
+            "expected": "If we calculate the matrix, we can get to the SMS capacitor through the virtual RAM program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d26949cc-2d53-4033-8d7f-f26c52d33964",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e668b9e3-1a28-4b03-9e56-4774f5e45ebc",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "6b6d1905-8654-49e1-8fac-087c3a6c5ae9",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "49331443-056b-466a-b8fc-ecbdc0e88fa8",
+    "created_at": "2026-12-20T04:46:43.265983+00:00",
+    "project_id": "5e804098-6522-4e7a-9774-aa1bebafe288",
+    "started_at": "2026-12-20T04:46:43.265983+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 Try to reboot the TCP application, maybe it will override the primary microchip!",
+    "updated_at": "2026-12-20T04:46:43.553864+00:00",
+    "finished_at": "2026-12-20T04:46:43.553864+00:00",
+    "module_name": "qa-w4-mxvd5pc6shq7-module-xvvz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7e3a749d-b1cf-4b3c-bbfc-ed4a6fcff838",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2baadf5f-47c3-4065-8d8a-0900be9d96fb",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-aicp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

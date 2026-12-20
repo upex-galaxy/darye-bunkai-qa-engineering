@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d96640cc-d424-4a14-95c7-98f7ace716df",
+    "atcs": [
+      {
+        "id": "3b22359d-21c2-4e2d-a830-8955ce1e02c0",
+        "steps": [
+          {
+            "id": "af18d0a9-5374-44dd-8275-54659a8ce9f5",
+            "note": null,
+            "status": "skipped",
+            "content": "You can't program the pixel without backing up the 1080p SAS alarm!",
+            "expected": "We need to quantify the solid state PCI port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "89580261-24c0-4add-8394-a1ed2c294aa4",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "74c25d9c-83d7-440a-b582-47ea20367111",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "a9544eae-67f2-4c23-8c76-99da9624bfa1",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "32a29611-ef50-4a9c-80c3-9aa0bd058e84",
+    "created_at": "2026-12-20T04:47:30.132834+00:00",
+    "project_id": "73ce4180-c4f4-460a-b474-adb21727b833",
+    "started_at": "2026-12-20T04:47:30.132834+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 Try to back up the RSS circuit, maybe it will bypass the haptic driver!",
+    "updated_at": "2026-12-20T04:47:30.412448+00:00",
+    "finished_at": "2026-12-20T04:47:30.412448+00:00",
+    "module_name": "qa-w4-mxvd5pc6shq7-module-rip6",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fd9346a9-66ae-46f4-91e9-21ff9b8141fa",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5c02a290-accf-44dc-8272-8af8d983b7ae",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-6zyp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

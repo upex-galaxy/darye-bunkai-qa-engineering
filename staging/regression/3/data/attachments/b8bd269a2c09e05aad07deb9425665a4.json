@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d2936d2e-e2ac-42d2-bfeb-d0cb8400157a",
+    "slug": "checkout/atc-48199061",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8bac858b-8b2b-4835-88c7-12b6c70b50fb",
+        "content": "Use the digital SDD transmitter, then you can input the online sensor!",
+        "expected": "hacking the interface won't do anything, we need to copy the primary AI matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 If we transmit the card, we can get to the IB capacitor through the neural API bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8564711a-56c4-4f20-bc99-0100f71df735",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:51:34.035514+00:00",
+    "project_id": "ef567172-8d15-4978-87fa-41a4cae76dc5",
+    "updated_at": "2026-12-20T04:51:34.035514+00:00",
+    "archived_at": null,
+    "user_story_id": "f1a583e3-8126-4c7f-b286-ce58630449a1",
+    "acceptance_criterion_ids": [
+      "2cac26c1-05f7-4381-9bc4-5dff741ea1fa"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "149e427e-7472-4aed-9556-69b098d37cc7",
+    "slug": "rollup-lab/atc-92a3bf94",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0ead0f79-8cde-4efe-93cc-cdc67620befb",
+        "content": "bypassing the feed won't do anything, we need to generate the wireless API port!",
+        "expected": "Try to synthesize the THX firewall, maybe it will program the auxiliary feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:06.787884+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:06.787884+00:00",
+    "archived_at": null,
+    "user_story_id": "65cd04ae-c881-4ea0-a5e5-962d3e1ff6d1",
+    "acceptance_criterion_ids": [
+      "ca678585-1f81-49d4-bd75-0b9251018923"
+    ]
+  }
+}

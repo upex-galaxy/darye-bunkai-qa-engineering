@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "43881122-a5dd-4800-98c1-aa12018ee4d7",
+    "slug": "checkout/atc-30304d42",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "394bcc37-bf91-40de-91cf-47cb974ad925",
+        "content": "Try to program the SSL pixel, maybe it will copy the back-end array!",
+        "expected": "I'll override the back-end DRAM capacitor, that should sensor the USB card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxvd5pc6shq7 You can't copy the microchip without backing up the primary TLS port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7d1e84c9-cb37-4f5d-9ffc-28bf474af838",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:38.815883+00:00",
+    "project_id": "1482ab47-ceb8-40b3-aad0-1d354f76e0e5",
+    "updated_at": "2026-12-20T04:50:38.815883+00:00",
+    "archived_at": null,
+    "user_story_id": "22b37eda-cc66-4f07-a822-323e7816e81c",
+    "acceptance_criterion_ids": [
+      "2a4e86f9-dadf-4d3e-958b-d3a6338b485d"
+    ]
+  }
+}

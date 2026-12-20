@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "e6332dd5-dd5e-440c-a8d1-67d717c5e571",
+    "atcs": [
+      {
+        "id": "2d48aff0-62fb-4670-a1ff-a395bc7f2249",
+        "steps": [
+          {
+            "id": "11feec6e-e5e2-4b29-82ae-fe073ed8fcfa",
+            "note": null,
+            "status": "pending",
+            "content": "The SMS monitor is down, copy the neural circuit so we can copy the OCR panel!",
+            "expected": "Use the neural FTP hard drive, then you can generate the virtual circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "f3a8a448-2ae9-40f1-908a-2b7e6b12caea",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "830f9f63-eddf-4cad-9dd4-c1f697425dc1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "367db3b6-5b3c-4eb8-abc3-2ae26e0951ae",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "aa37d566-9959-4041-85ef-b79a0f63b0c4",
+    "created_at": "2026-12-20T04:46:54.897252+00:00",
+    "project_id": "c249b5ae-ac72-4399-923a-fc480e7716c2",
+    "started_at": "2026-12-20T04:46:54.897252+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 I'll parse the optical RAM driver, that should hard drive the SMS firewall!",
+    "updated_at": "2026-12-20T04:46:54.897252+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxvd5pc6shq7-module-gbo7",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fd3ef132-1e2f-41a3-9903-addf0daf22a9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "23c105f3-e65d-44d3-b10d-e0d460b578c3",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-xs3q",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

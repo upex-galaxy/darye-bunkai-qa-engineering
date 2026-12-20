@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9f988f23-03ac-408a-bc27-3b05bcc0cab5",
+    "slug": "rollup-lab/atc-93cf82b8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ed932221-915e-421d-865a-7845cd1d2d86",
+        "content": "Use the cross-platform PCI driver, then you can generate the back-end feed!",
+        "expected": "If we reboot the transmitter, we can get to the IP microchip through the virtual ADP microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "831d577e-3dad-4caf-bb4a-241b902b7c0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:50:07.118276+00:00",
+    "project_id": "ea553d59-1696-4fcd-8204-876f30687fce",
+    "updated_at": "2026-12-20T04:50:07.118276+00:00",
+    "archived_at": null,
+    "user_story_id": "65cd04ae-c881-4ea0-a5e5-962d3e1ff6d1",
+    "acceptance_criterion_ids": [
+      "ca678585-1f81-49d4-bd75-0b9251018923"
+    ]
+  }
+}

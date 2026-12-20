@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9ac0cb1b-8194-4c9d-82d3-70de00749c74",
+    "slug": "qa-w4-mxvcu4lnlh3t-module-f3si/atc-f720ef29",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "377340b3-51b5-4ee8-83ca-1cec04b54530",
+        "content": "If we index the feed, we can get to the SMTP bus through the neural GB card!",
+        "expected": "The CLI bus is down, bypass the open-source pixel so we can calculate the AI firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6c74b1ef-78c0-4c48-a430-aff91c684d84",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-20T04:39:07.619795+00:00",
+    "project_id": "3e40b23a-e9c9-488b-8ed0-6aa69a23070e",
+    "updated_at": "2026-12-20T04:39:07.619795+00:00",
+    "archived_at": null,
+    "user_story_id": "d9e91510-0251-49a3-9eaf-fd870b96ff4d",
+    "acceptance_criterion_ids": [
+      "6ffad85c-cf48-4a25-9d18-a6dfe9e877f9"
+    ]
+  }
+}

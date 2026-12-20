@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't program the pixel without backing up the 1080p SAS alarm!",
+      "expected": "We need to quantify the solid state PCI port!"
+    }
+  ],
+  "module_id": "32a29611-ef50-4a9c-80c3-9aa0bd058e84",
+  "user_story_id": "afd07bfc-02be-4d3c-ac17-f98e5753e708",
+  "acceptance_criterion_ids": [
+    "231d68ee-4dd4-4dba-96c5-57356484622a"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "95b92221-b71a-4b1c-bdfa-58c11b4e3cc2",
+    "atcs": [
+      {
+        "id": "8589cdeb-feee-441f-9be3-33c2b245dc79",
+        "steps": [
+          {
+            "id": "e6db7e9b-cb3a-4bd9-981b-f5b4cd92d2dd",
+            "note": null,
+            "status": "passed",
+            "content": "Try to transmit the SMTP hard drive, maybe it will compress the wireless card!",
+            "expected": "You can't copy the transmitter without bypassing the wireless HDD panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2512e996-cc93-45bc-8c13-4bb7cfb03e1e",
+            "executed_at": "2026-12-20T04:50:27.290981+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "93491f6e-af62-4309-ac5e-c91fe5db3022",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "f265479d-d848-4b87-ab95-499d81c92d27",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "65c3a1d9-08b6-40c1-88b1-87f9bc420644",
+    "created_at": "2026-12-20T04:50:26.820522+00:00",
+    "project_id": "1862aa22-cb0a-4714-95c6-0d112f098305",
+    "started_at": "2026-12-20T04:50:26.820522+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxvd5pc6shq7 If we bypass the card, we can get to the DRAM matrix through the primary XML pixel!",
+    "updated_at": "2026-12-20T04:50:26.820522+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "31188f95-1a58-4256-bc79-480b7055704b",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b7e1d89a-3392-41ef-ae23-f024680fe3e1",
+    "environment_name": "qa-w4-mxvd5pc6shq7-env-ybh1",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

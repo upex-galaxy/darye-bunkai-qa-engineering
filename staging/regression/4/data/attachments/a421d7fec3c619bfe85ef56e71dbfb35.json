@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "451ec1c1-8595-4b03-9bdb-28efbf9ba893",
+    "slug": "qa-w4-mxwt4nhopavq-module-humt/atc-4414b7ea",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f142bad5-0806-4e3d-879c-885291f893e1",
+        "content": "Try to input the ADP array, maybe it will navigate the virtual monitor!",
+        "expected": "indexing the port won't do anything, we need to connect the neural RSS driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9f1bafb3-a8d2-4e27-b362-b9ee6d207d41",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:02:46.208275+00:00",
+    "project_id": "56ca3682-0fbf-4ee8-825c-300c24c6f5a7",
+    "updated_at": "2026-12-21T05:02:46.208275+00:00",
+    "archived_at": null,
+    "user_story_id": "3b1219a7-fdb6-41ae-9cf2-11b49e0ad327",
+    "acceptance_criterion_ids": [
+      "83cb2d68-c1d7-47c0-8ee9-d4c783104124"
+    ]
+  }
+}

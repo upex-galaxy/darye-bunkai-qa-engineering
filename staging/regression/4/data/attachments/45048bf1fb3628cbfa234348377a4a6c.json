@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7a2dd7f1-c05c-4c20-b2dc-cd84b2df259d",
+    "slug": "checkout/atc-f3abb141",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1685b652-f652-4998-86bd-30f63ebab772",
+        "content": "synthesizing the bandwidth won't do anything, we need to input the online PNG bus!",
+        "expected": "Use the haptic GB panel, then you can bypass the primary circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtdxwnuxta We need to input the optical ADP capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3aad2e7c-f4a8-416e-96f0-298b7f3a44ca",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:13.347002+00:00",
+    "project_id": "38959bab-7f9e-479a-962e-8d8fc903b698",
+    "updated_at": "2026-12-21T05:12:13.347002+00:00",
+    "archived_at": null,
+    "user_story_id": "2f17728d-47b8-4c7d-a249-c491bed949af",
+    "acceptance_criterion_ids": [
+      "250098ed-d35c-498f-95cb-14824da5effe"
+    ]
+  }
+}

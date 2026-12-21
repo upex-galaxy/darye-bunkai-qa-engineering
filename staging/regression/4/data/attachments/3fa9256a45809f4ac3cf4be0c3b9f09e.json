@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "parsing the monitor won't do anything, we need to index the 1080p FTP system!",
+      "expected": "You can't reboot the interface without connecting the redundant JSON bandwidth!"
+    }
+  ],
+  "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+  "user_story_id": "85b51f00-a7e0-4bdc-bb27-dcfc656ee7eb",
+  "acceptance_criterion_ids": [
+    "b7de2823-9dfc-4fc5-b320-0c8738d0188a"
+  ]
+}

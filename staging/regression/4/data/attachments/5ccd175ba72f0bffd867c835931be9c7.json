@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "76ea0890-1524-436b-88fe-8d34d26610bc",
+    "slug": "checkout/atc-71beac5b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "401fe7c5-b146-4d57-8047-aeafcbaf0279",
+        "content": "If we generate the circuit, we can get to the SDD alarm through the redundant HEX hard drive!",
+        "expected": "Try to compress the DRAM bus, maybe it will synthesize the primary system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l If we bypass the application, we can get to the TCP port through the digital PNG port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0f0cfd08-fb44-48ee-a843-536d839bcf02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:22.342876+00:00",
+    "project_id": "94c116b6-1d0f-4c31-9852-0946795718f8",
+    "updated_at": "2026-12-21T05:12:22.342876+00:00",
+    "archived_at": null,
+    "user_story_id": "e0126308-cb5c-42c8-8c39-7ebf0cbf7ee3",
+    "acceptance_criterion_ids": [
+      "a457f519-4a0a-43e9-8ab6-555e7d56e6ee"
+    ]
+  }
+}

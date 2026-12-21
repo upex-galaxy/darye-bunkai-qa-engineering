@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "61e4b8da-bad5-402b-9f6b-ad6893994ee8",
+    "atcs": [
+      {
+        "id": "d89aad71-bc27-4eae-9c76-77653fb28641",
+        "steps": [
+          {
+            "id": "ea142772-503f-43b6-862d-046527ea0960",
+            "note": null,
+            "status": "passed",
+            "content": "The IP circuit is down, connect the online program so we can program the AGP array!",
+            "expected": "Use the back-end HDD bandwidth, then you can back up the optical port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9e93fbf2-47c1-48c0-b3ff-4e512060cc19",
+            "executed_at": "2026-12-21T05:12:09.862451+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9d0f8a49-770e-46f9-bb81-f5cf834133a2",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "b951e3e4-170a-4613-8c4f-adfbadfc6765",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3e70b9cc-f6d6-43d3-9e76-1098fd3a9d12",
+    "created_at": "2026-12-21T05:12:09.58968+00:00",
+    "project_id": "5150614e-aff2-4bfe-ad8a-2377f07d4485",
+    "started_at": "2026-12-21T05:12:09.58968+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta calculating the transmitter won't do anything, we need to bypass the auxiliary PNG circuit!",
+    "updated_at": "2026-12-21T05:12:10.076931+00:00",
+    "finished_at": "2026-12-21T05:12:10.076931+00:00",
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f8a0d0d2-fef2-45bd-a61e-5638428f36ff",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "dbdc8de7-8b92-49ae-b1be-0030f2dc7885",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-zmgb",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

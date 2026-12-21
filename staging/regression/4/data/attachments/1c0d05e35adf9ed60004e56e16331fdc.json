@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "72b2cdf9-758f-4b86-a540-e4b0bd800ba7",
+    "atcs": [
+      {
+        "id": "fe49765e-c8d5-4c3c-83a6-6bf7fe78f68a",
+        "steps": [
+          {
+            "id": "a875c521-9001-4791-8acb-b28f9be0b523",
+            "note": null,
+            "status": "failed",
+            "content": "Use the multi-byte RSS card, then you can bypass the open-source array!",
+            "expected": "Try to index the GB protocol, maybe it will reboot the haptic interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7d6f32be-cad7-40a2-a160-3dfad66da38e",
+            "executed_at": "2026-12-21T05:11:34.239168+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "8ae6fe93-e1e3-46e4-a5ad-c76d22074938",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "d0aaecf6-6e02-4f3d-b1b8-f5c042fae8a3",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "59cb0dbb-f66b-47be-8b04-19d12bbdb604",
+    "created_at": "2026-12-21T05:11:33.952582+00:00",
+    "project_id": "da42df2a-687e-431b-8ab6-6de502a6385f",
+    "started_at": "2026-12-21T05:11:33.952582+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta Use the auxiliary RSS sensor, then you can connect the online transmitter!",
+    "updated_at": "2026-12-21T05:11:33.952582+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtdxwnuxta-module-kipu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "ff90629b-9e92-4fc6-a9e3-9bb2b1a8ae62",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "ee336b40-5286-4af5-bdea-c9d1e874472b",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-f78f",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "68499fb1-ae0f-4769-91ea-27c1f499e986",
+    "slug": "rollup-lab/atc-81966afa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3d137821-32c4-4178-b786-f4856c162f35",
+        "content": "I'll reboot the mobile SCSI card, that should matrix the IB monitor!",
+        "expected": "We need to quantify the haptic XSS panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:49.54357+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:49.54357+00:00",
+    "archived_at": null,
+    "user_story_id": "38f5481b-c6e1-40b4-8462-f9e1e75f1ae0",
+    "acceptance_criterion_ids": [
+      "03b053cb-237a-4812-8712-e7b77edc7c56"
+    ]
+  }
+}

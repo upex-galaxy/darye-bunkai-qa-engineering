@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "efd3fc75-2f79-4a83-8b1f-33c92e244b50",
+    "slug": "qa-w4-mxwtdxwnuxta-module-ghij/atc-5e0de6a7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6deb31be-d45d-44e3-ace1-b19aedce8f89",
+        "content": "Use the wireless IB port, then you can back up the optical bus!",
+        "expected": "calculating the alarm won't do anything, we need to reboot the open-source SQL firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:26.391319+00:00",
+    "project_id": "54c3388f-3083-4748-9fd0-b73910cc71e8",
+    "updated_at": "2026-12-21T05:08:26.391319+00:00",
+    "archived_at": null,
+    "user_story_id": "85b51f00-a7e0-4bdc-bb27-dcfc656ee7eb",
+    "acceptance_criterion_ids": [
+      "b7de2823-9dfc-4fc5-b320-0c8738d0188a"
+    ]
+  }
+}

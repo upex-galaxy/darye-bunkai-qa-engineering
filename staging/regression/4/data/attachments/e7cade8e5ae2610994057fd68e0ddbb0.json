@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7d5a987e-3670-493e-b54a-67d64897fd8b",
+    "slug": "qa-w4-mxwtbwuvtc7v-module-zpwy/atc-12eb4a03",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a2239fcf-d13e-4b76-9397-871939811df3",
+        "content": "We need to navigate the auxiliary HTTP matrix!",
+        "expected": "I'll compress the redundant SDD bus, that should port the ADP feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtbwuvtc7v We need to index the cross-platform SDD card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ff3d7fec-62d1-4eae-a666-ca8354812e4c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:07:11.431006+00:00",
+    "project_id": "8d3a9f6d-c919-4465-8a70-9a2d9ef423ef",
+    "updated_at": "2026-12-21T05:07:11.431006+00:00",
+    "archived_at": null,
+    "user_story_id": "32e20d23-0e8a-4391-9a93-67e5ee2ede4a",
+    "acceptance_criterion_ids": [
+      "b6e6a49d-24af-4565-a024-965c7a2d6e28"
+    ]
+  }
+}

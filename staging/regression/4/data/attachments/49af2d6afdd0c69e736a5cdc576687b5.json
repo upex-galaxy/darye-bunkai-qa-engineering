@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll reboot the mobile SCSI card, that should matrix the IB monitor!",
+      "expected": "We need to quantify the haptic XSS panel!"
+    }
+  ],
+  "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+  "user_story_id": "38f5481b-c6e1-40b4-8462-f9e1e75f1ae0",
+  "acceptance_criterion_ids": [
+    "03b053cb-237a-4812-8712-e7b77edc7c56"
+  ]
+}

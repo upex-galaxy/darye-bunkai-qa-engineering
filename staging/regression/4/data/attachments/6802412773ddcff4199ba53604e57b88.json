@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "3293dd67-2976-4420-ac58-0637a94ba5fd",
+    "atcs": [
+      {
+        "id": "25652e46-99de-4d2d-b34f-ed3aca4fa600",
+        "steps": [
+          {
+            "id": "76290a2c-40e6-4704-af7e-d11a14ce6006",
+            "note": null,
+            "status": "failed",
+            "content": "The IP circuit is down, connect the online program so we can program the AGP array!",
+            "expected": "Use the back-end HDD bandwidth, then you can back up the optical port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9e93fbf2-47c1-48c0-b3ff-4e512060cc19",
+            "executed_at": "2026-12-21T05:12:05.506272+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9d0f8a49-770e-46f9-bb81-f5cf834133a2",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      },
+      {
+        "id": "e8683d0e-1710-4281-b68c-23685a9b362e",
+        "steps": [
+          {
+            "id": "7da0ede8-08da-4f10-b645-5e85edc5ee89",
+            "note": null,
+            "status": "failed",
+            "content": "navigating the port won't do anything, we need to reboot the virtual API bandwidth!",
+            "expected": "The JSON feed is down, back up the haptic driver so we can navigate the API matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "50a69ec5-c0e4-4b45-a7ed-ee2e005b53af",
+            "executed_at": "2026-12-21T05:12:05.722702+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d08a450f-2762-4fb9-b92e-00d29f3d871d",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Archived probe in euros"
+      },
+      {
+        "id": "5fbee425-6603-4779-adf5-5f12ffc1a80f",
+        "steps": [
+          {
+            "id": "90d317f7-932c-4ed9-9292-a7d82b44911a",
+            "note": null,
+            "status": "failed",
+            "content": "If we navigate the alarm, we can get to the GB feed through the bluetooth SSL matrix!",
+            "expected": "Use the online SSL protocol, then you can calculate the auxiliary circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9e93e0eb-93dc-46a8-bf87-e1a971e282d7",
+            "executed_at": "2026-12-21T05:12:05.963679+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5ebcad3a-5d02-42e5-8114-d7d9f20a335e",
+        "status": "failed",
+        "position": 3,
+        "atc_title": "Archived-only probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "8e5c05a9-4df2-42de-9ade-1fe4a41c97b3",
+    "version": 2,
+    "atc_count": 3,
+    "module_id": "3e70b9cc-f6d6-43d3-9e76-1098fd3a9d12",
+    "created_at": "2026-12-21T05:12:05.270593+00:00",
+    "project_id": "5150614e-aff2-4bfe-ad8a-2377f07d4485",
+    "started_at": "2026-12-21T05:12:05.270593+00:00",
+    "step_count": 3,
+    "test_title": "qa-w4-mxwtdxwnuxta The GB monitor is down, parse the virtual pixel so we can reboot the RSS driver!",
+    "updated_at": "2026-12-21T05:12:06.152694+00:00",
+    "finished_at": "2026-12-21T05:12:06.152694+00:00",
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f8a0d0d2-fef2-45bd-a61e-5638428f36ff",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "dbdc8de7-8b92-49ae-b1be-0030f2dc7885",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-zmgb",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

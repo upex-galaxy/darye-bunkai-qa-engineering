@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxwtjyxns25e If we connect the circuit, we can get to the SAS alarm through the virtual API driver!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to reboot the primary GB protocol!",
+      "expected": "Try to input the CLI bus, maybe it will copy the primary driver!"
+    }
+  ],
+  "module_id": "e9261619-cf6b-41de-8f82-9a4092901bbc",
+  "user_story_id": "e0c69188-844e-4e9d-bc6a-4c3e4172bb92",
+  "acceptance_criterion_ids": [
+    "df2b516a-d1f3-423c-a872-1b0a37fbbee0"
+  ]
+}

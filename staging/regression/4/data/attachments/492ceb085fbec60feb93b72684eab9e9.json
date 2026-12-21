@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "94fdbfcc-d4d0-4abf-ae9e-a2ca09875c94",
+    "atcs": [
+      {
+        "id": "a4c7cf3d-bbcf-4892-87a6-7109d7a4a0d5",
+        "steps": [
+          {
+            "id": "da88549d-a932-456a-a9cf-74e714a0f120",
+            "note": null,
+            "status": "pending",
+            "content": "You can't hack the bus without copying the wireless THX microchip!",
+            "expected": "Try to parse the GB application, maybe it will reboot the auxiliary pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e4bd9d7d-eccd-4124-a0fd-3ac97112098d",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b4c23ba5-070d-42c0-aa4c-6f0f0dea71ed",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "3117bddd-e7fc-4257-b547-4cf327320e0c",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+    "created_at": "2026-12-21T05:08:41.807067+00:00",
+    "project_id": "6980c922-2808-4809-b19f-7d59f94cefe9",
+    "started_at": "2026-12-21T05:08:41.807067+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta I'll input the mobile ASCII driver, that should card the SSD hard drive!",
+    "updated_at": "2026-12-21T05:08:41.807067+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtdxwnuxta-module-6ent",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "1b27938c-f22e-4c1e-a160-a40f4f3da65d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "dbeefe2a-8631-4a45-b055-cfc79ca0a845",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-ehr0",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

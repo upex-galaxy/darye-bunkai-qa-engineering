@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The UTF8 microchip is down, generate the redundant alarm so we can parse the JSON system!",
+      "expected": "I'll program the wireless API transmitter, that should feed the PCI pixel!"
+    }
+  ],
+  "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+  "user_story_id": "85b51f00-a7e0-4bdc-bb27-dcfc656ee7eb",
+  "acceptance_criterion_ids": [
+    "b7de2823-9dfc-4fc5-b320-0c8738d0188a"
+  ]
+}

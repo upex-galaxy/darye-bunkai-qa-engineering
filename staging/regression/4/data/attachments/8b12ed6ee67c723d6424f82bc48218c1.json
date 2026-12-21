@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d0f7bcba-f839-4e90-936a-eeb90427f207",
+    "slug": "qa-w4-mxwta0bckrkt-module-nf5y/atc-4cb3b3a8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "dc8439f3-87d3-4562-979a-648038c6b98c",
+        "content": "The CSS system is down, bypass the multi-byte array so we can input the CSS panel!",
+        "expected": "Use the wireless AI panel, then you can compress the redundant program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwta0bckrkt I'll connect the optical HTTP capacitor, that should array the CLI port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "529e9a30-728b-4a18-99ca-4e17c81b0901",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:05:49.040162+00:00",
+    "project_id": "fdc63e17-2fbd-49e5-b14a-514dd5508521",
+    "updated_at": "2026-12-21T05:05:49.040162+00:00",
+    "archived_at": null,
+    "user_story_id": "1267c0ed-cc88-4d13-b886-7e6a6fd22f90",
+    "acceptance_criterion_ids": [
+      "8a043dca-231e-463c-b2d2-5829b4145c74"
+    ]
+  }
+}

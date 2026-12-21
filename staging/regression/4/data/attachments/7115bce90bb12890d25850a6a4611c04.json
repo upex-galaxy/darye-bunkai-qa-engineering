@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f457f29a-fa24-45d6-b1db-f9c9a9c10652",
+    "slug": "search/atc-1793a170",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8bed9cf8-de37-47a2-acdb-4cf1c64a72df",
+        "content": "The IB protocol is down, compress the back-end transmitter so we can override the COM feed!",
+        "expected": "generating the sensor won't do anything, we need to compress the redundant VGA microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l The DRAM port is down, bypass the haptic protocol so we can program the HTTP sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "40a0c839-9fb0-4068-bb26-2fab4bfbebb6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:26.883561+00:00",
+    "project_id": "94c116b6-1d0f-4c31-9852-0946795718f8",
+    "updated_at": "2026-12-21T05:12:26.883561+00:00",
+    "archived_at": null,
+    "user_story_id": "dc82a544-0d73-4d39-a4e7-5ddcfba625de",
+    "acceptance_criterion_ids": [
+      "5e9e6b8e-03d0-4242-a94e-c4e47bd795bf"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d83b6fd1-5cd9-48e2-862e-e6bb673cc043",
+    "atcs": [
+      {
+        "id": "87c610f1-0da6-4bd3-9d41-4333015d3d76",
+        "steps": [
+          {
+            "id": "206de9b0-502c-4608-afcd-56e8c9cb24ca",
+            "note": null,
+            "status": "skipped",
+            "content": "You can't input the matrix without connecting the cross-platform SCSI bandwidth!",
+            "expected": "synthesizing the sensor won't do anything, we need to hack the virtual IP program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "09c64b34-023f-4873-aa3a-5a23aef5f1cb",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "250200b4-b0f9-48d5-b8f4-d7fb35517567",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "7d789529-2e73-412b-9c32-9ce65be29948",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+    "created_at": "2026-12-21T05:08:42.774767+00:00",
+    "project_id": "6980c922-2808-4809-b19f-7d59f94cefe9",
+    "started_at": "2026-12-21T05:08:42.774767+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta If we synthesize the bus, we can get to the SMTP card through the online IB interface!",
+    "updated_at": "2026-12-21T05:08:42.959769+00:00",
+    "finished_at": "2026-12-21T05:08:42.959769+00:00",
+    "module_name": "qa-w4-mxwtdxwnuxta-module-6ent",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "1b27938c-f22e-4c1e-a160-a40f4f3da65d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "dbeefe2a-8631-4a45-b055-cfc79ca0a845",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-ehr0",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

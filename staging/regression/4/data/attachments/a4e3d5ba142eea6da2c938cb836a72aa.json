@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "633227c6-fda6-4699-9be4-0028c203f5c1",
+    "slug": "qa-w4-mxwtdxwnuxta-module-5tq1/atc-e4fce268",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f412a34c-74ef-4075-aa72-a883debbc212",
+        "content": "You can't program the hard drive without quantifying the auxiliary USB alarm!",
+        "expected": "We need to parse the 1080p EXE sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3fd6bda4-cb04-48d0-965f-f7e6e5992d8c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:09:10.718199+00:00",
+    "project_id": "cbdfe1b7-a8cb-4014-92d8-d40c8f8d99cd",
+    "updated_at": "2026-12-21T05:09:10.718199+00:00",
+    "archived_at": null,
+    "user_story_id": "c442a40e-1517-46c1-a0f0-e7f8b3440b20",
+    "acceptance_criterion_ids": [
+      "aca21829-5f42-469f-9b11-8e8ddcff2177"
+    ]
+  }
+}

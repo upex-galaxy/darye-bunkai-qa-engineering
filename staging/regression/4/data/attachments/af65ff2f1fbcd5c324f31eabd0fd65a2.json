@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ad59a80e-68a6-49f7-be78-fe7eaf6910f9",
+    "slug": "qa-w4-mxwtbwuvtc7v-module-thcv/atc-fd4ff88f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5f9510cc-c57e-4a31-bb51-7b3a2461f485",
+        "content": "Use the digital TCP hard drive, then you can reboot the redundant microchip!",
+        "expected": "Use the multi-byte UTF8 application, then you can transmit the solid state hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtbwuvtc7v The FTP sensor is down, reboot the mobile panel so we can synthesize the ADP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fb71bc24-7c5a-43a4-a592-025ef1185c1a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:07:28.605832+00:00",
+    "project_id": "57440079-d1dd-43f9-a49e-e7e7dfdf1395",
+    "updated_at": "2026-12-21T05:07:28.605832+00:00",
+    "archived_at": null,
+    "user_story_id": "56d22f45-adba-44f0-88ea-c46b75b1ffbc",
+    "acceptance_criterion_ids": [
+      "fd7a7113-b550-41d5-82b9-00bdfccaaea2"
+    ]
+  }
+}

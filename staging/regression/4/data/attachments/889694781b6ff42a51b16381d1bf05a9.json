@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "6f53d869-4fcf-4084-8c83-58a33e4ec531",
+    "atcs": [
+      {
+        "id": "7b7fb365-295b-46e0-8245-517b6f6f41c9",
+        "slug": "qa-w4-mxwtbgf3jtqj-module-upge/atc-2522298c",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "61f4fcee-fd15-4e04-8db2-8673b60db565",
+            "content": "You can't connect the port without indexing the optical SSL capacitor!",
+            "expected": "If we bypass the system, we can get to the CSS protocol through the open-source ASCII feed!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxwtbgf3jtqj We need to override the redundant JBOD circuit!",
+        "status": "pass",
+        "step_id": "6eed10d5-5814-45c0-90be-5e6b29edec19",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "Login"
+    ],
+    "plans": [],
+    "title": "Profile photo upload",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-21T05:06:32.389709+00:00",
+    "updated_at": "2026-12-21T05:06:32.645817+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "d51ce276-4cc7-4b5e-b42d-7cea2c1c5af2"
+  }
+}

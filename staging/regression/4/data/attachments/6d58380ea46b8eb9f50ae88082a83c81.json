@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we navigate the alarm, we can get to the GB feed through the bluetooth SSL matrix!",
+      "expected": "Use the online SSL protocol, then you can calculate the auxiliary circuit!"
+    }
+  ],
+  "module_id": "6f557120-45f8-4c4a-b61d-a52c9a225e15",
+  "user_story_id": "2c4b0da0-d33f-4d91-99ad-7a35734e721c",
+  "acceptance_criterion_ids": [
+    "402fbbbc-578a-4d2d-acdb-ac17dc1df1c7"
+  ]
+}

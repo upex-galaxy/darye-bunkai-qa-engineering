@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d38e24e6-2222-4969-9e17-1286dd99f469",
+    "atcs": [
+      {
+        "id": "709d6965-00c8-426f-8298-ad6b09724c45",
+        "steps": [
+          {
+            "id": "5192f570-7c5c-4056-8fa3-12261f2930f0",
+            "note": null,
+            "status": "passed",
+            "content": "We need to navigate the auxiliary HTTP matrix!",
+            "expected": "I'll compress the redundant SDD bus, that should port the ADP feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a2239fcf-d13e-4b76-9397-871939811df3",
+            "executed_at": "2026-12-21T05:07:12.406908+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7d5a987e-3670-493e-b54a-67d64897fd8b",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxwtbwuvtc7v We need to index the cross-platform SDD card!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "17216797-790e-42bf-be09-70933f5d83fd",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "ff3d7fec-62d1-4eae-a666-ca8354812e4c",
+    "created_at": "2026-12-21T05:07:12.119585+00:00",
+    "project_id": "8d3a9f6d-c919-4465-8a70-9a2d9ef423ef",
+    "started_at": "2026-12-21T05:07:12.119585+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtbwuvtc7v You can't copy the sensor without programming the wireless XML bus!",
+    "updated_at": "2026-12-21T05:07:12.119585+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtbwuvtc7v-module-zpwy",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8aea8b2e-b55b-4b05-90e7-b7688ab6b57e",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "8ed3dcbd-b9e5-49db-8d10-046e4851f84a",
+    "environment_name": "qa-w4-mxwtbwuvtc7v-env-tk1f",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SCSI port is down, transmit the haptic pixel so we can bypass the SDD hard drive!",
+      "expected": "We need to bypass the back-end IP panel!"
+    }
+  ],
+  "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+  "user_story_id": "5d458948-0415-4c0c-8440-314f2e104f06",
+  "acceptance_criterion_ids": [
+    "83af4b0e-7262-4ff2-b298-3e1c377bfb66"
+  ]
+}

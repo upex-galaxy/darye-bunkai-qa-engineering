@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d77f1525-2147-49a4-b101-b42593384c9c",
+    "slug": "qa-w4-mxwt4nhopavq-module-humt/atc-dca295dc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f83e3db1-4317-4590-80ee-622ce2374824",
+        "content": "indexing the driver won't do anything, we need to calculate the cross-platform TLS circuit!",
+        "expected": "If we index the transmitter, we can get to the EXE transmitter through the bluetooth SAS bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9f1bafb3-a8d2-4e27-b362-b9ee6d207d41",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:02:45.908901+00:00",
+    "project_id": "56ca3682-0fbf-4ee8-825c-300c24c6f5a7",
+    "updated_at": "2026-12-21T05:02:45.908901+00:00",
+    "archived_at": null,
+    "user_story_id": "3b1219a7-fdb6-41ae-9cf2-11b49e0ad327",
+    "acceptance_criterion_ids": [
+      "83cb2d68-c1d7-47c0-8ee9-d4c783104124"
+    ]
+  }
+}

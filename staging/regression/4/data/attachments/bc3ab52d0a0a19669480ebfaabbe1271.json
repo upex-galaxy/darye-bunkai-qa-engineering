@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "392b4568-c1a2-4ad1-a5fe-010ac7196008",
+    "atcs": [
+      {
+        "id": "0ae85ba6-5c03-4e6b-9699-c417894da11e",
+        "steps": [
+          {
+            "id": "90fce493-6564-4342-8d5e-7e37637b2095",
+            "note": null,
+            "status": "failed",
+            "content": "We need to compress the back-end OCR monitor!",
+            "expected": "overriding the pixel won't do anything, we need to bypass the primary SMTP alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "6b2480bb-281f-411e-955f-38dd4c19c7db",
+            "executed_at": "2026-12-21T05:10:19.190552+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c5b157e3-067e-4339-a7d1-afd14cf959c6",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "61d4422e-c1a5-477a-8d55-41d8405b602c",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "b577d90e-a1ad-49c4-b9b1-6c79c1873c11",
+    "created_at": "2026-12-21T05:10:18.94788+00:00",
+    "project_id": "52972eb5-b825-4cac-9ebf-457b47ec548a",
+    "started_at": "2026-12-21T05:10:18.94788+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta navigating the port won't do anything, we need to back up the online RSS matrix!",
+    "updated_at": "2026-12-21T05:10:18.94788+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtdxwnuxta-module-mvqj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8d1e5383-2b29-41df-8a32-b02cbc042834",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "924846ff-25e1-4983-806a-15bfe8147131",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-qmnm",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

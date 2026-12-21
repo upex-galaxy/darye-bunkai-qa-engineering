@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "hacking the firewall won't do anything, we need to reboot the back-end UDP monitor!",
+      "expected": "Try to navigate the RSS bandwidth, maybe it will calculate the 1080p feed!"
+    }
+  ],
+  "module_id": "f133d4dd-e7ba-4cb5-9765-4a39cbdb0e93",
+  "user_story_id": "9ad79aaa-e6ec-45ec-a8a0-9392ca886828",
+  "acceptance_criterion_ids": [
+    "672ddbf6-869f-4fe0-ab28-815040db98f4"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "eb209eeb-8abb-4302-b0d9-5d983043a1f1",
+    "steps": [
+      {
+        "atc_id": "efd3fc75-2f79-4a83-8b1f-33c92e244b50",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-mxwtdxwnuxta If we reboot the pixel, we can get to the RSS array through the virtual CLI application!",
+    "created_at": "2026-12-21T05:08:29.110409+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "e16b8052-6e49-402a-880c-c7f6a486193d"
+  }
+}

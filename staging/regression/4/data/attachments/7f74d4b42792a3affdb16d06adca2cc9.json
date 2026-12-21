@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0327b66b-bb56-49e1-8dd3-0a16746351ee",
+    "slug": "qa-w4-mxwtdxwnuxta-module-azjs/atc-986d5fc4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7634d866-5cac-4f60-982c-8233c4079010",
+        "content": "You can't connect the capacitor without connecting the cross-platform IP alarm!",
+        "expected": "compressing the feed won't do anything, we need to navigate the multi-byte XSS sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e62f7191-afef-45f7-ad06-9b38f2043381",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:10:01.602505+00:00",
+    "project_id": "2678e8f1-ea34-4697-9cf1-81a0aa49a47d",
+    "updated_at": "2026-12-21T05:10:01.602505+00:00",
+    "archived_at": null,
+    "user_story_id": "b7ffb421-2739-4df1-893f-9942f048aab6",
+    "acceptance_criterion_ids": [
+      "72c6a2dc-f46a-4752-8f90-198f05eddf68"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5ad45157-7196-4d18-b1cb-b42f246f4ddb",
+    "slug": "rollup-lab/atc-44c54260",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "222725d2-2dc2-49b2-8446-0d7e3d971378",
+        "content": "The XML port is down, quantify the auxiliary capacitor so we can navigate the GB panel!",
+        "expected": "We need to navigate the haptic RSS panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:46.192157+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:46.192157+00:00",
+    "archived_at": null,
+    "user_story_id": "f5536239-fc74-4676-91eb-62a9c449445c",
+    "acceptance_criterion_ids": [
+      "3e91b088-1714-40f2-b712-4896bd1129b8"
+    ]
+  }
+}

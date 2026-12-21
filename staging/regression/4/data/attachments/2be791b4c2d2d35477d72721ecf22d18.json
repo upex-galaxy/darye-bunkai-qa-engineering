@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "84ce9a17-4255-445d-bfd6-4ed39b27bbe2",
+    "atcs": [
+      {
+        "id": "2760aaab-7126-4167-97a8-462bb9ce27a1",
+        "steps": [
+          {
+            "id": "c95a9b03-0398-4f7b-ada8-dec61d05dedf",
+            "note": null,
+            "status": "passed",
+            "content": "Use the bluetooth EXE circuit, then you can synthesize the auxiliary system!",
+            "expected": "If we transmit the panel, we can get to the IP transmitter through the cross-platform SAS monitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "62c1d2b7-faa8-48d1-ba2d-100606e6bd62",
+            "executed_at": "2026-12-21T05:06:53.675519+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "00727643-44dd-4046-9d15-fc5dd14d8a15",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxwtbwuvtc7v We need to hack the bluetooth EXE bus!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "60a40739-0276-4797-9a33-57802d102858",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "7fe247c1-09ea-4e55-99a7-467c1d2c6b57",
+    "created_at": "2026-12-21T05:06:53.419751+00:00",
+    "project_id": "0d6c0a36-2ad4-48ca-b5c0-baed56cd6b7f",
+    "started_at": "2026-12-21T05:06:53.419751+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtbwuvtc7v The SMS microchip is down, synthesize the virtual card so we can copy the TLS monitor!",
+    "updated_at": "2026-12-21T05:06:53.419751+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtbwuvtc7v-module-ged8",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e81a32c5-3c09-4471-b045-8d11fbe17bf9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1edc62d8-6bbf-416e-93c5-e728b69cc8c7",
+    "environment_name": "qa-w4-mxwtbwuvtc7v-env-rdgu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

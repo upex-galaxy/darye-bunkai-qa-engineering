@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "35e592f1-3687-4846-9fad-cd5b5344c16d",
+    "atcs": [
+      {
+        "id": "c5ea1daa-cd58-4b26-8ac5-e139a0fb1290",
+        "steps": [
+          {
+            "id": "afa635da-6c52-4efc-9695-fd109c37175f",
+            "note": null,
+            "status": "pending",
+            "content": "You can't parse the circuit without hacking the redundant THX capacitor!",
+            "expected": "bypassing the feed won't do anything, we need to bypass the auxiliary TLS port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b8e8a241-5df9-4363-ba5c-77f25d13d582",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c2398fbf-4d10-4ac8-906d-4e1ab8764ad3",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "22986aa9-a04b-4550-b797-f265093426e6",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "8697d484-acdd-4f92-9a71-d7674fd035f6",
+    "created_at": "2026-12-21T05:08:53.589555+00:00",
+    "project_id": "f3832a34-3f92-488e-a39d-a57b6aadab7c",
+    "started_at": "2026-12-21T05:08:53.589555+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta I'll bypass the mobile IP capacitor, that should feed the API alarm!",
+    "updated_at": "2026-12-21T05:08:53.589555+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtdxwnuxta-module-eb51",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3bd9b111-2c6b-48cd-b7b8-455d5e154dcd",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e9c38322-e1db-4715-8c92-dec2907e1e8e",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-bdmj",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

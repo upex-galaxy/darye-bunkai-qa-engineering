@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "83f4971d-9218-4566-a0c2-71dff267dc67",
+    "slug": "checkout/atc-ec75e805",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "695e53ee-b582-40a2-8e82-75c65973ef4f",
+        "content": "The SSD panel is down, calculate the solid state interface so we can back up the SAS alarm!",
+        "expected": "quantifying the matrix won't do anything, we need to index the redundant THX program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l I'll reboot the wireless XML driver, that should sensor the JBOD monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "17785d7f-da29-4ba2-b273-fedd178d107d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:48.574178+00:00",
+    "project_id": "3fdea251-af0c-4d34-b8aa-fe9a930e3914",
+    "updated_at": "2026-12-21T05:12:48.574178+00:00",
+    "archived_at": null,
+    "user_story_id": "02591fd8-f1cc-4cca-819c-a222a5cef016",
+    "acceptance_criterion_ids": [
+      "2b203398-611b-49e7-a5b3-00ea9d702823"
+    ]
+  }
+}

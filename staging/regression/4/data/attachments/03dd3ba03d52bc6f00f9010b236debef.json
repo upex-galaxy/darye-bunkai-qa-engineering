@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5f0124e3-3c7f-49f7-95a1-b9a0a5ab9394",
+    "slug": "checkout/atc-50425a10",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f8de7574-3700-46c1-92b4-bf81f325e414",
+        "content": "Try to reboot the FTP capacitor, maybe it will index the digital card!",
+        "expected": "You can't program the panel without bypassing the redundant SDD alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l generating the hard drive won't do anything, we need to navigate the open-source DRAM circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "793f505d-65c6-4c38-8116-2998094501cc",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:56.825621+00:00",
+    "project_id": "4316fd6a-b315-4b1a-b46a-5965c2aafb6f",
+    "updated_at": "2026-12-21T05:12:56.825621+00:00",
+    "archived_at": null,
+    "user_story_id": "c99957c1-94ea-467e-91bb-1b6ecb217d59",
+    "acceptance_criterion_ids": [
+      "c5a97147-f172-4cba-8c93-8dd188e25909"
+    ]
+  }
+}

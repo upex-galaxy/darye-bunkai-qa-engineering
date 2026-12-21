@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8d050309-5b51-41b2-8011-6760e3b2931b",
+    "slug": "qa-w4-mxwtdxwnuxta-module-tsp3/atc-53acbf33",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "810adab3-7bb4-45a7-a82c-29477babccb9",
+        "content": "If we compress the system, we can get to the AGP card through the bluetooth HEX port!",
+        "expected": "The SQL alarm is down, parse the auxiliary program so we can reboot the PNG pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1f776206-b444-4340-aac1-1ea24013266c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:09:19.752701+00:00",
+    "project_id": "914e4538-02e7-47f8-a561-465968778f9e",
+    "updated_at": "2026-12-21T05:09:19.752701+00:00",
+    "archived_at": null,
+    "user_story_id": "feeb0f65-63d1-4de3-aba4-bebccbb0c629",
+    "acceptance_criterion_ids": [
+      "58c93200-e9cf-443a-a9af-546c292acf02"
+    ]
+  }
+}

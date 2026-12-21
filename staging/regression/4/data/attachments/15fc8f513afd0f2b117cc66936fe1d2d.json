@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2a5510d4-6b43-4353-afd7-253fd4c62e63",
+    "slug": "rollup-lab/atc-c7d48ed8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fb4f2044-8a1c-4b90-98ea-f71b4378de5e",
+        "content": "I'll generate the mobile ASCII array, that should port the JBOD bus!",
+        "expected": "The HEX system is down, back up the bluetooth card so we can quantify the USB circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:43.935424+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:43.935424+00:00",
+    "archived_at": null,
+    "user_story_id": "bdc163de-3c2c-439e-9352-324491a1b130",
+    "acceptance_criterion_ids": [
+      "2e6d5c12-0bc9-4e2c-8a70-36b6a6743be7"
+    ]
+  }
+}

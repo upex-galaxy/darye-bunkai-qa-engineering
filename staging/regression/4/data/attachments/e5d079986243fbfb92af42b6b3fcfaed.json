@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d835f15f-530e-40d8-9b0d-dc8a04b2a7ff",
+    "slug": "qa-w4-mxwtbwuvtc7v-module-turh/atc-5c960309",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fc3a164a-5222-40e0-a39e-1d7dd81ec442",
+        "content": "Use the bluetooth CSS card, then you can program the auxiliary sensor!",
+        "expected": "quantifying the system won't do anything, we need to compress the mobile THX system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtbwuvtc7v calculating the array won't do anything, we need to parse the bluetooth EXE hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9744d123-46d5-4b6d-8b8c-795e12da43e4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:07:19.4761+00:00",
+    "project_id": "1d786e4a-10ee-4323-a9d2-a31c240e929f",
+    "updated_at": "2026-12-21T05:07:19.4761+00:00",
+    "archived_at": null,
+    "user_story_id": "594617da-44d7-47a1-bae2-99936cb51a74",
+    "acceptance_criterion_ids": [
+      "6fbac3f2-545b-4067-b141-49cf2fd8f607"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "548c0f26-9b34-4750-97c6-3ae5173c7f80",
+    "slug": "qa-w4-mxwtdxwnuxta-module-vmju/atc-6fc439d9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0213737e-32c8-4d24-9272-c527197de206",
+        "content": "I'll back up the mobile DRAM transmitter, that should array the RSS hard drive!",
+        "expected": "You can't connect the monitor without quantifying the redundant FTP interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "930f8208-eede-4d27-bd4a-9c3d98f09943",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:10:06.585129+00:00",
+    "project_id": "9ce75179-b998-49f2-9003-b375bb57933d",
+    "updated_at": "2026-12-21T05:10:06.585129+00:00",
+    "archived_at": null,
+    "user_story_id": "7addfa92-b1c1-48f9-8e79-b4d69122d065",
+    "acceptance_criterion_ids": [
+      "87d5c69e-cde5-4405-bb26-f88cb713d1ff"
+    ]
+  }
+}

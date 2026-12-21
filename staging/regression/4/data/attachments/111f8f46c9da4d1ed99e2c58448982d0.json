@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c5b157e3-067e-4339-a7d1-afd14cf959c6",
+    "slug": "qa-w4-mxwtdxwnuxta-module-mvqj/atc-76608e74",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6b2480bb-281f-411e-955f-38dd4c19c7db",
+        "content": "We need to compress the back-end OCR monitor!",
+        "expected": "overriding the pixel won't do anything, we need to bypass the primary SMTP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b577d90e-a1ad-49c4-b9b1-6c79c1873c11",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:10:18.440489+00:00",
+    "project_id": "52972eb5-b825-4cac-9ebf-457b47ec548a",
+    "updated_at": "2026-12-21T05:10:18.440489+00:00",
+    "archived_at": null,
+    "user_story_id": "c99add01-0a95-4c75-8dc5-01a3b72c823a",
+    "acceptance_criterion_ids": [
+      "b9c410f7-7e70-4285-898c-b6a72ca89a50"
+    ]
+  }
+}

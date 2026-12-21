@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "6529e43d-b322-4534-8a84-e485fbd5deec",
+    "atcs": [
+      {
+        "id": "0f49befe-2dae-4b5f-9662-7f4e6983bf7a",
+        "steps": [
+          {
+            "id": "59f0d6d9-4484-4df1-9b0a-73075ff70594",
+            "note": null,
+            "status": "failed",
+            "content": "You can't connect the capacitor without connecting the cross-platform IP alarm!",
+            "expected": "compressing the feed won't do anything, we need to navigate the multi-byte XSS sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7634d866-5cac-4f60-982c-8233c4079010",
+            "executed_at": "2026-12-21T05:10:02.569712+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0327b66b-bb56-49e1-8dd3-0a16746351ee",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "b281e89c-6dad-4144-8157-b5883a7a24c0",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e62f7191-afef-45f7-ad06-9b38f2043381",
+    "created_at": "2026-12-21T05:10:02.292433+00:00",
+    "project_id": "2678e8f1-ea34-4697-9cf1-81a0aa49a47d",
+    "started_at": "2026-12-21T05:10:02.292433+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta Use the mobile SAS pixel, then you can program the optical sensor!",
+    "updated_at": "2026-12-21T05:10:02.782766+00:00",
+    "finished_at": "2026-12-21T05:10:02.782766+00:00",
+    "module_name": "qa-w4-mxwtdxwnuxta-module-azjs",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0111d823-a1e5-40c5-a900-1e8f2c100b45",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b67325b7-b09b-4237-8e40-4f01b47f2da2",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-pcij",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

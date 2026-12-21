@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1caa1752-73af-4f57-a539-055b7c01cbc8",
+    "slug": "qa-w4-mxwtdxwnuxta-module-6ent/atc-47ad4c04",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "16833bf6-6b18-4125-9e4e-3f56924ed3bc",
+        "content": "Try to calculate the VGA protocol, maybe it will reboot the bluetooth port!",
+        "expected": "I'll compress the cross-platform COM feed, that should microchip the ADP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:39.06116+00:00",
+    "project_id": "6980c922-2808-4809-b19f-7d59f94cefe9",
+    "updated_at": "2026-12-21T05:08:39.06116+00:00",
+    "archived_at": null,
+    "user_story_id": "31168465-261a-46f1-86dd-f6701b2b9dc7",
+    "acceptance_criterion_ids": [
+      "9d3448e8-d0f5-453a-bb9a-301cdb4ecf00"
+    ]
+  }
+}

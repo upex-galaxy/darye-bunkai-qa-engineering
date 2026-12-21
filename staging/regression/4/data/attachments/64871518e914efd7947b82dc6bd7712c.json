@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ecddad88-db85-485e-91fb-ffdd672035d5",
+    "slug": "checkout/atc-ba1f5ea5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4645f0c6-c410-4ebc-9112-0f6d7f06bfe5",
+        "content": "quantifying the bus won't do anything, we need to connect the wireless RSS bus!",
+        "expected": "We need to copy the 1080p JBOD bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l We need to back up the bluetooth HTTP firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0f0cfd08-fb44-48ee-a843-536d839bcf02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:24.309873+00:00",
+    "project_id": "94c116b6-1d0f-4c31-9852-0946795718f8",
+    "updated_at": "2026-12-21T05:12:24.309873+00:00",
+    "archived_at": null,
+    "user_story_id": "6f184aae-58ce-492e-82ec-658261e37ed4",
+    "acceptance_criterion_ids": [
+      "bd30715c-79bb-4e20-b7ab-b44383d9b963"
+    ]
+  }
+}

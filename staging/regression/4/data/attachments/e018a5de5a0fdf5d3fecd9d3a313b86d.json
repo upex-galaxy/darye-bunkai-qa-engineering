@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to connect the multi-byte RSS program!",
+      "expected": "You can't compress the application without generating the auxiliary SMS panel!"
+    }
+  ],
+  "module_id": "7dd64c27-61cb-4220-b696-37273b642511",
+  "user_story_id": "f0538c65-08f7-46bf-98bb-af0b05e44227",
+  "acceptance_criterion_ids": [
+    "d28584a1-0b07-4c67-85dd-07c4bfe821a1"
+  ]
+}

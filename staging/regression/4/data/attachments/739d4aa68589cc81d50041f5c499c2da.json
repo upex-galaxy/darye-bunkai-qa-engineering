@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the online JBOD hard drive, then you can reboot the wireless port!",
+      "expected": "The CSS program is down, index the virtual hard drive so we can input the AGP circuit!"
+    }
+  ],
+  "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+  "user_story_id": "31168465-261a-46f1-86dd-f6701b2b9dc7",
+  "acceptance_criterion_ids": [
+    "9d3448e8-d0f5-453a-bb9a-301cdb4ecf00"
+  ]
+}

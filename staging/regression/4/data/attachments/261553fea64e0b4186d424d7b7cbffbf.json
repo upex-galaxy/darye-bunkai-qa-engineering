@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a1da8ad8-e1fc-4f2e-95d8-96285e6b3c0a",
+    "slug": "qa-w4-mxwtdxwnuxta-module-g6zb/atc-5bf207c7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c0b81e3e-a352-4be1-803e-f72540b7ed5f",
+        "content": "Use the 1080p DRAM interface, then you can parse the cross-platform panel!",
+        "expected": "copying the microchip won't do anything, we need to override the multi-byte SMTP array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "00f0ed44-875e-43d7-9e3f-b1c6cde20926",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:09:00.064036+00:00",
+    "project_id": "f727843c-ac8d-4f9f-b916-e56a04b9afe3",
+    "updated_at": "2026-12-21T05:09:00.064036+00:00",
+    "archived_at": null,
+    "user_story_id": "483d914f-a7bb-4703-8930-0301558e19ff",
+    "acceptance_criterion_ids": [
+      "b1616d35-7e0c-434c-86be-c06b8aaa1169"
+    ]
+  }
+}

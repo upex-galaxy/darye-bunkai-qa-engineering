@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "250200b4-b0f9-48d5-b8f4-d7fb35517567",
+    "slug": "qa-w4-mxwtdxwnuxta-module-6ent/atc-d575324f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "09c64b34-023f-4873-aa3a-5a23aef5f1cb",
+        "content": "You can't input the matrix without connecting the cross-platform SCSI bandwidth!",
+        "expected": "synthesizing the sensor won't do anything, we need to hack the virtual IP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:38.799234+00:00",
+    "project_id": "6980c922-2808-4809-b19f-7d59f94cefe9",
+    "updated_at": "2026-12-21T05:08:38.799234+00:00",
+    "archived_at": null,
+    "user_story_id": "31168465-261a-46f1-86dd-f6701b2b9dc7",
+    "acceptance_criterion_ids": [
+      "9d3448e8-d0f5-453a-bb9a-301cdb4ecf00"
+    ]
+  }
+}

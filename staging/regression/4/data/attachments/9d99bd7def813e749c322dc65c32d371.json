@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5a3d521a-7580-44ad-a66b-d5e8ca04993b",
+    "slug": "checkout/atc-b7e39655",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d44695ff-db72-4ea8-980a-ed7dab2c86ea",
+        "content": "quantifying the feed won't do anything, we need to reboot the bluetooth SCSI interface!",
+        "expected": "You can't parse the microchip without quantifying the mobile IP pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l The SMTP feed is down, generate the multi-byte feed so we can transmit the HEX monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "70883497-ba77-43de-8929-c7b634e3b085",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:34.642575+00:00",
+    "project_id": "2cfb0205-a26a-4593-b3ab-b750d57700d7",
+    "updated_at": "2026-12-21T05:12:34.642575+00:00",
+    "archived_at": null,
+    "user_story_id": "e31223a3-6364-4369-a92a-5ca93f7a5c03",
+    "acceptance_criterion_ids": [
+      "51b09a9e-4106-4d3d-a155-929537b6735b"
+    ]
+  }
+}

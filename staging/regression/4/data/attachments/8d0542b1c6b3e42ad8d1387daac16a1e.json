@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "9dc0b486-d484-441c-a844-9c4d42ff3b9e",
+    "atcs": [
+      {
+        "id": "365e17b5-5349-492d-a61e-f696b3f5139a",
+        "steps": [
+          {
+            "id": "9ed44c7b-bf99-495f-b0c4-77786d99b5a6",
+            "note": null,
+            "status": "pending",
+            "content": "backing up the system won't do anything, we need to compress the virtual SMTP feed!",
+            "expected": "I'll reboot the open-source IB transmitter, that should driver the SSD interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "ebbf573a-4a44-4859-9ef8-990cf31309dc",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a95a4b5c-874d-46a8-9759-5d5ad15adac7",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "cc84d31d-ffc6-41b5-9ce3-6f5ea630ad6c",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+    "created_at": "2026-12-21T05:08:32.202468+00:00",
+    "project_id": "54c3388f-3083-4748-9fd0-b73910cc71e8",
+    "started_at": "2026-12-21T05:08:32.202468+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta Try to bypass the FTP transmitter, maybe it will synthesize the cross-platform alarm!",
+    "updated_at": "2026-12-21T05:08:32.202468+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtdxwnuxta-module-ghij",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e16b8052-6e49-402a-880c-c7f6a486193d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3766b72f-ffcb-4361-8c9b-2197201a4e24",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-7v9g",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

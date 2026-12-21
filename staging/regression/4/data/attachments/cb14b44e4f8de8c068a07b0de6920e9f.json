@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3f4eeaec-4249-49d2-a42e-3f2b5350a3d5",
+    "slug": "checkout/atc-b9fbd475",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d439053b-c133-41cd-a262-2e580c587cbb",
+        "content": "I'll reboot the primary HEX pixel, that should protocol the USB interface!",
+        "expected": "We need to connect the neural UTF8 firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwt4nhopavq We need to bypass the wireless HDD array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f28173a1-3ddb-4562-a72d-034a3a64d0bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:02:56.955812+00:00",
+    "project_id": "661e7af2-3280-4b11-b6ad-70610ce6f1fa",
+    "updated_at": "2026-12-21T05:02:56.955812+00:00",
+    "archived_at": null,
+    "user_story_id": "18f424dd-c0c2-4101-a514-5a734a804781",
+    "acceptance_criterion_ids": [
+      "805ea74a-3c49-411e-b651-c186e851770a"
+    ]
+  }
+}

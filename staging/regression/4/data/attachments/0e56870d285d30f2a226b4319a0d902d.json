@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "f0e7be05-45a8-4cee-9a1e-1836e958580b",
+    "atcs": [
+      {
+        "id": "a74a4530-9fa1-49ac-a2f4-799d22d02212",
+        "steps": [
+          {
+            "id": "70f05c6a-eb1a-474b-afc9-2bc82ac2b3d4",
+            "note": null,
+            "status": "pending",
+            "content": "Use the bluetooth CSS card, then you can program the auxiliary sensor!",
+            "expected": "quantifying the system won't do anything, we need to compress the mobile THX system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fc3a164a-5222-40e0-a39e-1d7dd81ec442",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d835f15f-530e-40d8-9b0d-dc8a04b2a7ff",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxwtbwuvtc7v calculating the array won't do anything, we need to parse the bluetooth EXE hard drive!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "19a7a837-af29-48d3-9f80-0980dac60c8b",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "9744d123-46d5-4b6d-8b8c-795e12da43e4",
+    "created_at": "2026-12-21T05:07:20.113355+00:00",
+    "project_id": "1d786e4a-10ee-4323-a9d2-a31c240e929f",
+    "started_at": "2026-12-21T05:07:20.113355+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtbwuvtc7v Use the redundant USB hard drive, then you can reboot the optical monitor!",
+    "updated_at": "2026-12-21T05:07:20.113355+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtbwuvtc7v-module-turh",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6a7891df-ae63-48cd-ad92-35704b81110c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "cf7cee26-296c-405a-8967-d459bd09e8d4",
+    "environment_name": "qa-w4-mxwtbwuvtc7v-env-krx4",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

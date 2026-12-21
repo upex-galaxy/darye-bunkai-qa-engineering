@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the primary HDD capacitor, then you can generate the digital microchip!",
+      "expected": "Use the digital JBOD system, then you can input the online driver!"
+    }
+  ],
+  "module_id": "a99e3886-7f4c-4c43-a41a-011b449afa70",
+  "user_story_id": "213094c5-f73d-482f-8c3d-cc31bcbafec4",
+  "acceptance_criterion_ids": [
+    "7fd093e5-2581-4082-bebd-cca10b82c5b2"
+  ]
+}

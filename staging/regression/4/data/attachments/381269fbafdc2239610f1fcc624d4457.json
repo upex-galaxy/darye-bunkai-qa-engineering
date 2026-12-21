@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "18f424dd-c0c2-4101-a514-5a734a804781",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "266a35e0-252e-43ca-b716-1fab4767e42d",
+      "atcs": [
+        {
+          "id": "4492afed-bdf5-48b9-8cc5-705bd26ee108",
+          "slug": "checkout/atc-92817b56",
+          "test": {
+            "id": "6debc5db-5686-4cfb-a325-9413d78d9d10",
+            "title": "qa-w4-mxwt4nhopavq Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxwt4nhopavq I'll generate the optical SAS panel, that should matrix the HTTP card!",
+          "module": {
+            "id": "f28173a1-3ddb-4562-a72d-034a3a64d0bd",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "3eec6c43-7bb9-4996-b9e8-18f4456f46a1",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-21T05:02:57.558709+00:00",
+            "finished_at": "2026-12-21T05:02:58.259294+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "805ea74a-3c49-411e-b651-c186e851770a",
+      "atcs": [
+        {
+          "id": "3f4eeaec-4249-49d2-a42e-3f2b5350a3d5",
+          "slug": "checkout/atc-b9fbd475",
+          "test": {
+            "id": "6debc5db-5686-4cfb-a325-9413d78d9d10",
+            "title": "qa-w4-mxwt4nhopavq Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxwt4nhopavq We need to bypass the wireless HDD array!",
+          "module": {
+            "id": "f28173a1-3ddb-4562-a72d-034a3a64d0bd",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "3eec6c43-7bb9-4996-b9e8-18f4456f46a1",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-21T05:02:57.558709+00:00",
+            "finished_at": "2026-12-21T05:02:58.259294+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "2cbfed1c-7423-4590-9d6a-c37d5c8c36ea",
+    "atcs": [
+      {
+        "id": "fc0c4bbd-761d-435d-9702-bee230464406",
+        "steps": [
+          {
+            "id": "8b50fbe7-bf7c-4324-85e2-1c47039c2087",
+            "note": null,
+            "status": "pending",
+            "content": "The IB protocol is down, compress the back-end transmitter so we can override the COM feed!",
+            "expected": "generating the sensor won't do anything, we need to compress the redundant VGA microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "8bed9cf8-de37-47a2-acdb-4cf1c64a72df",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f457f29a-fa24-45d6-b1db-f9c9a9c10652",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxwtizqpln4l The DRAM port is down, bypass the haptic protocol so we can program the HTTP sensor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c89655af-1495-4c5f-9112-20756c91219f",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "40a0c839-9fb0-4068-bb26-2fab4bfbebb6",
+    "created_at": "2026-12-21T05:12:27.470983+00:00",
+    "project_id": "94c116b6-1d0f-4c31-9852-0946795718f8",
+    "started_at": "2026-12-21T05:12:27.470983+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtizqpln4l Weekly digests test",
+    "updated_at": "2026-12-21T05:12:27.470983+00:00",
+    "finished_at": null,
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "ba75c1b2-6fc4-4f16-94b3-580fe4e00468",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "0e2b4ad2-8810-42dd-b58d-d45a2815ca48",
+    "environment_name": "qa-w4-mxwtizqpln4l-env-4wfr",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

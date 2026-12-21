@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "84ae5108-060e-440d-8d97-d8af91e514b2",
+    "atcs": [
+      {
+        "id": "dbc11b7a-c8f1-4851-8f3d-8eaa1c2de331",
+        "steps": [
+          {
+            "id": "7f76d322-0888-47d1-a884-8e0abc012576",
+            "note": null,
+            "status": "passed",
+            "content": "We need to navigate the redundant SQL feed!",
+            "expected": "transmitting the microchip won't do anything, we need to copy the primary UTF8 transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "07598b30-3d75-407c-94b0-b99e99b11158",
+            "executed_at": "2026-12-21T05:07:05.685907+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2a7c0722-f151-43a5-ab4e-6449ad2230e8",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxwtbwuvtc7v If we calculate the transmitter, we can get to the AI system through the virtual JBOD matrix!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "b191210d-c411-4a98-9850-c81714091e64",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e378962f-1e93-4a6b-88e3-82ffa8d6ffb6",
+    "created_at": "2026-12-21T05:07:05.401785+00:00",
+    "project_id": "7edd0dad-6949-458e-8b8a-d68b54aaf060",
+    "started_at": "2026-12-21T05:07:05.401785+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtbwuvtc7v Use the digital TLS driver, then you can reboot the mobile matrix!",
+    "updated_at": "2026-12-21T05:07:05.863403+00:00",
+    "finished_at": "2026-12-21T05:07:05.863403+00:00",
+    "module_name": "qa-w4-mxwtbwuvtc7v-module-nnsx",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e2aefbe8-bd3c-454c-8eff-aaab11d6f6df",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3d5f01cb-e9d7-4db1-9955-903aa120489b",
+    "environment_name": "qa-w4-mxwtbwuvtc7v-env-6cp2",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

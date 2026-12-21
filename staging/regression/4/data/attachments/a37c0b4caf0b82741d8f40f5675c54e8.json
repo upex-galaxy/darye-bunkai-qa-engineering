@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3f4eb1f6-953e-4e3d-921d-c85ea8afa384",
+    "slug": "qa-w4-mxwt4nhopavq-module-fn7f/atc-b69032a3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7a001411-1205-4847-8fa7-6a4f1d456965",
+        "content": "We need to parse the wireless SMTP card!",
+        "expected": "overriding the panel won't do anything, we need to compress the cross-platform PNG card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwt4nhopavq We need to back up the primary RAM bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a5dcdf3c-586b-4de7-b10c-d5d8edcc4633",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:03:46.008244+00:00",
+    "project_id": "a1eedbd4-79ed-4274-9dc6-41819f4fa07a",
+    "updated_at": "2026-12-21T05:03:46.008244+00:00",
+    "archived_at": null,
+    "user_story_id": "d3012995-a61f-4c8c-8f96-1d5197cb1527",
+    "acceptance_criterion_ids": [
+      "d4427a13-581a-486e-9308-f1a93ffb7e4e"
+    ]
+  }
+}

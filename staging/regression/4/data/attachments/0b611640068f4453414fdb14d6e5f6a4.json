@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7b7fb365-295b-46e0-8245-517b6f6f41c9",
+    "slug": "qa-w4-mxwtbgf3jtqj-module-upge/atc-2522298c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "61f4fcee-fd15-4e04-8db2-8673b60db565",
+        "content": "You can't connect the port without indexing the optical SSL capacitor!",
+        "expected": "If we bypass the system, we can get to the CSS protocol through the open-source ASCII feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtbgf3jtqj We need to override the redundant JBOD circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "da02c68a-8e28-47d8-b846-1b8c3edb1e4e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:06:30.375618+00:00",
+    "project_id": "37f1180f-edf6-4f1f-81ce-f2425f9dc8a0",
+    "updated_at": "2026-12-21T05:06:30.375618+00:00",
+    "archived_at": null,
+    "user_story_id": "78dd8396-2c89-4fa0-9c94-dc0a917f3d79",
+    "acceptance_criterion_ids": [
+      "8545e55f-3d4e-4b29-98d2-f9255a8408fd"
+    ]
+  }
+}

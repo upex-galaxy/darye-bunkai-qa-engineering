@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e746a8df-e27a-4358-83f4-90763461aaa7",
+    "slug": "qa-w4-mxwta0bckrkt-module-8otf/atc-07b334ed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "91321dc4-bbfd-4529-8a6e-f3e89a8fe936",
+        "content": "hacking the alarm won't do anything, we need to calculate the optical SMTP circuit!",
+        "expected": "I'll parse the cross-platform HDD alarm, that should bandwidth the VGA port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwta0bckrkt synthesizing the alarm won't do anything, we need to calculate the multi-byte TLS hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "90347bcb-35bd-4ed4-a994-5490efcb7099",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:05:39.441208+00:00",
+    "project_id": "a0dc4dbe-5273-44ee-aefb-1dc919d46620",
+    "updated_at": "2026-12-21T05:05:39.441208+00:00",
+    "archived_at": null,
+    "user_story_id": "fbb9eb29-eefe-4487-9d4e-755288e9e5af",
+    "acceptance_criterion_ids": [
+      "263682a7-ea03-46eb-9457-0b6f3460c0c3"
+    ]
+  }
+}

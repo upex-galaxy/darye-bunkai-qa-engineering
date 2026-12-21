@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "77f6ee41-edcc-44d2-a460-4ad763e0146b",
+    "atcs": [
+      {
+        "id": "df1097e4-c067-4379-9e0c-ea34cc8f7ead",
+        "slug": "qa-w4-mxwta0bckrkt-module-z8jw/atc-5f5d3af5",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "b4d4a9e0-1ef6-439a-8b7d-3d98ed337bd4",
+            "content": "You can't generate the panel without parsing the multi-byte SCSI pixel!",
+            "expected": "We need to quantify the primary USB port!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxwta0bckrkt You can't connect the sensor without synthesizing the online ADP feed!",
+        "status": "pass",
+        "step_id": "2fb98629-da94-4aa3-932a-ff2b6e20dd59",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-21T05:06:24.157425+00:00",
+    "updated_at": "2026-12-21T05:06:24.376935+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "de853ae1-1888-4f5c-a74c-a4059cd2034e"
+  }
+}

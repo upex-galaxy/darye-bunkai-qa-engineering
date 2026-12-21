@@ -1,0 +1,6 @@
+{
+  "code": "42501",
+  "details": null,
+  "hint": "Grant the required privileges to the current role with: GRANT DELETE ON public.access_tokens TO authenticated;",
+  "message": "permission denied for table access_tokens"
+}

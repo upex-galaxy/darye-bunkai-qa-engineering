@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4492afed-bdf5-48b9-8cc5-705bd26ee108",
+    "slug": "checkout/atc-92817b56",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7dc77aee-11c6-4aa2-af63-c1de6ddbc04b",
+        "content": "If we connect the interface, we can get to the RSS protocol through the open-source THX application!",
+        "expected": "Try to index the HTTP firewall, maybe it will generate the online panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwt4nhopavq I'll generate the optical SAS panel, that should matrix the HTTP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f28173a1-3ddb-4562-a72d-034a3a64d0bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:02:56.472653+00:00",
+    "project_id": "661e7af2-3280-4b11-b6ad-70610ce6f1fa",
+    "updated_at": "2026-12-21T05:02:56.472653+00:00",
+    "archived_at": null,
+    "user_story_id": "18f424dd-c0c2-4101-a514-5a734a804781",
+    "acceptance_criterion_ids": [
+      "266a35e0-252e-43ca-b716-1fab4767e42d"
+    ]
+  }
+}

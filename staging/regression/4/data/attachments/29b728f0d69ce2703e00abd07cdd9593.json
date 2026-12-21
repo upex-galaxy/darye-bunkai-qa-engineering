@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "521c6eab-6045-4221-8f8e-a24d39e53924",
+    "atcs": [
+      {
+        "id": "496c8db7-6585-4abc-aabd-293182d7cd62",
+        "slug": "qa-w4-mxwta0bckrkt-module-sx2y/atc-8fa607b9",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "2315c56b-a29f-4309-b201-2fbe46c97b8d",
+            "content": "We need to copy the optical SMTP interface!",
+            "expected": "transmitting the transmitter won't do anything, we need to transmit the neural HEX capacitor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxwta0bckrkt The PCI panel is down, hack the online bandwidth so we can generate the SCSI feed!",
+        "status": "pass",
+        "step_id": "af3e8682-327b-4a2c-bf11-d8770f72ff9e",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-21T05:05:31.574525+00:00",
+    "updated_at": "2026-12-21T05:05:35.044389+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "d77a1f88-fec3-48f6-80b6-d9daf38e19df"
+  }
+}

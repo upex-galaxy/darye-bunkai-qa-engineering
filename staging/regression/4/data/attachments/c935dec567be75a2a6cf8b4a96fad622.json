@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "acc416c2-bba2-4ae9-9ed8-4b142c074172",
+    "atcs": [
+      {
+        "id": "a97eda78-c76e-41c8-b5dd-e946861f022f",
+        "steps": [
+          {
+            "id": "ccabbb07-e98a-43a6-b7d1-115d1951cbd6",
+            "note": null,
+            "status": "blocked",
+            "content": "The UTF8 microchip is down, generate the redundant alarm so we can parse the JSON system!",
+            "expected": "I'll program the wireless API transmitter, that should feed the PCI pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "f7931d5a-de11-4f8e-94c6-f4904b20fdca",
+            "executed_at": "2026-12-21T05:08:30.723063+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d3608926-c539-4efa-96fb-ecb6e522b475",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "b521d27e-3d88-4b76-bea1-bc2838b94105",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+    "created_at": "2026-12-21T05:08:30.455309+00:00",
+    "project_id": "54c3388f-3083-4748-9fd0-b73910cc71e8",
+    "started_at": "2026-12-21T05:08:30.455309+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta You can't hack the program without overriding the 1080p HDD feed!",
+    "updated_at": "2026-12-21T05:08:30.900009+00:00",
+    "finished_at": "2026-12-21T05:08:30.900009+00:00",
+    "module_name": "qa-w4-mxwtdxwnuxta-module-ghij",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e16b8052-6e49-402a-880c-c7f6a486193d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3766b72f-ffcb-4361-8c9b-2197201a4e24",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-7v9g",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

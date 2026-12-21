@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll generate the mobile ASCII array, that should port the JBOD bus!",
+      "expected": "The HEX system is down, back up the bluetooth card so we can quantify the USB circuit!"
+    }
+  ],
+  "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+  "user_story_id": "bdc163de-3c2c-439e-9352-324491a1b130",
+  "acceptance_criterion_ids": [
+    "2e6d5c12-0bc9-4e2c-8a70-36b6a6743be7"
+  ]
+}

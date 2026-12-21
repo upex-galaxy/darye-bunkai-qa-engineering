@@ -1,0 +1,59 @@
+{
+  "test": {
+    "id": "4d6059bd-24e0-4197-8abd-5df417e8e05e",
+    "atcs": [
+      {
+        "id": "df1097e4-c067-4379-9e0c-ea34cc8f7ead",
+        "slug": "qa-w4-mxwta0bckrkt-module-z8jw/atc-5f5d3af5",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "b4d4a9e0-1ef6-439a-8b7d-3d98ed337bd4",
+            "content": "You can't generate the panel without parsing the multi-byte SCSI pixel!",
+            "expected": "We need to quantify the primary USB port!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxwta0bckrkt You can't connect the sensor without synthesizing the online ADP feed!",
+        "status": "pass",
+        "step_id": "5af413d1-c294-48b0-8aca-31f1e1abd1af",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "i01",
+      "i02",
+      "i03",
+      "i04",
+      "i05",
+      "i06",
+      "i07",
+      "i08",
+      "i09",
+      "i10",
+      "i11",
+      "i12",
+      "i13",
+      "i14",
+      "i15",
+      "i16",
+      "i17",
+      "i18",
+      "i19",
+      "i20"
+    ],
+    "plans": [],
+    "title": "Invoice export",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-21T05:06:24.599128+00:00",
+    "updated_at": "2026-12-21T05:06:24.827404+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "de853ae1-1888-4f5c-a74c-a4059cd2034e"
+  }
+}

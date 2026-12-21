@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "09570f69-bc60-4f35-9326-95565ff41880",
+    "slug": "checkout/atc-e85d971c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7a62fc6b-a1a0-4863-a832-442b70779cdb",
+        "content": "We need to generate the redundant XSS firewall!",
+        "expected": "quantifying the program won't do anything, we need to back up the back-end COM pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtjyxns25e bypassing the interface won't do anything, we need to compress the digital HDD driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5a2d32c7-ea16-4080-96c5-83bd1257777f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:13:09.21967+00:00",
+    "project_id": "5170b8fa-c4ca-4dd7-83d9-2ce899e847ec",
+    "updated_at": "2026-12-21T05:13:09.21967+00:00",
+    "archived_at": null,
+    "user_story_id": "722c45c3-0369-495d-bba0-82d1f39559be",
+    "acceptance_criterion_ids": [
+      "1fef44a8-cfaa-4e8b-99bd-baf9f45d1409"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1f4b4de3-5c94-455b-a8d7-60040749d6c8",
+    "slug": "rollup-lab/atc-610762de",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "159281a5-3ca4-42ad-a131-d82dfabe4c7e",
+        "content": "Try to compress the PNG system, maybe it will quantify the multi-byte system!",
+        "expected": "If we calculate the sensor, we can get to the PNG program through the wireless TCP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:46.483045+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:46.483045+00:00",
+    "archived_at": null,
+    "user_story_id": "f5536239-fc74-4676-91eb-62a9c449445c",
+    "acceptance_criterion_ids": [
+      "3e91b088-1714-40f2-b712-4896bd1129b8"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "beadc8f2-d7ed-47fc-b4e0-9a0132829756",
+    "atcs": [
+      {
+        "id": "4ef0c981-bc7e-4329-968d-b9353f38e620",
+        "steps": [
+          {
+            "id": "d28677a6-1c3e-431c-8b13-d26405786ae3",
+            "note": null,
+            "status": "pending",
+            "content": "You can't bypass the program without bypassing the optical RSS microchip!",
+            "expected": "The IP panel is down, compress the optical capacitor so we can copy the OCR bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e9190444-a888-42ec-a735-165649ae2938",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "49b2d47c-450e-4528-833f-b95c880d1b50",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxwtddi3hftw I'll reboot the haptic SSL application, that should protocol the EXE monitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "77c469b5-2005-47e2-b013-efc038d38ff8",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "4a28676a-b973-4d98-8ec3-a3839a442b4d",
+    "created_at": "2026-12-21T05:08:00.627073+00:00",
+    "project_id": "0c577862-b3c3-4a59-b606-9299860ea901",
+    "started_at": "2026-12-21T05:08:00.627073+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtddi3hftw The SCSI alarm is down, program the digital application so we can program the DNS application!",
+    "updated_at": "2026-12-21T05:08:00.627073+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtddi3hftw-module-vd26",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "780078ff-4dd7-4a00-baef-52ba2fe8bdc3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "81449d16-931f-4335-bb15-9eea6485a28f",
+    "environment_name": "qa-w4-mxwtddi3hftw-env-abnp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

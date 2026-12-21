@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "49b2d47c-450e-4528-833f-b95c880d1b50",
+    "slug": "qa-w4-mxwtddi3hftw-module-vd26/atc-ecf14b87",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e9190444-a888-42ec-a735-165649ae2938",
+        "content": "You can't bypass the program without bypassing the optical RSS microchip!",
+        "expected": "The IP panel is down, compress the optical capacitor so we can copy the OCR bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtddi3hftw I'll reboot the haptic SSL application, that should protocol the EXE monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4a28676a-b973-4d98-8ec3-a3839a442b4d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:07:59.899379+00:00",
+    "project_id": "0c577862-b3c3-4a59-b606-9299860ea901",
+    "updated_at": "2026-12-21T05:07:59.899379+00:00",
+    "archived_at": null,
+    "user_story_id": "0e1ab39a-c3e4-4d71-81ff-399c05ac4fa6",
+    "acceptance_criterion_ids": [
+      "69bb425b-21eb-4d51-a441-b2e15c52d158"
+    ]
+  }
+}

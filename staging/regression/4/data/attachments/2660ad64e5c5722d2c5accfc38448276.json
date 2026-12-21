@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "ba7d7797-55cd-47d8-91f4-26ddc2d66499",
+    "atcs": [
+      {
+        "id": "0b3c2f95-46e2-45ae-a2d9-4c78aaa347da",
+        "steps": [
+          {
+            "id": "e7f9b27b-1d46-4b8a-9b54-02e2cda97a8f",
+            "note": null,
+            "status": "passed",
+            "content": "I'll generate the wireless COM transmitter, that should monitor the THX protocol!",
+            "expected": "Try to hack the PCI protocol, maybe it will navigate the virtual program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "36fe0117-3fc2-4d4b-a601-ea4e1d034e03",
+            "executed_at": "2026-12-21T05:12:04.565768+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "cbc7506d-13fe-41e9-a4ee-bf170f517b56",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c6ab4560-7561-48a4-90d6-a28af68c95a7",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "17e7353c-fa90-41b7-a863-300b2c4f41c5",
+    "created_at": "2026-12-21T05:12:04.326439+00:00",
+    "project_id": "5150614e-aff2-4bfe-ad8a-2377f07d4485",
+    "started_at": "2026-12-21T05:12:04.326439+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta Try to reboot the SSD array, maybe it will compress the bluetooth matrix!",
+    "updated_at": "2026-12-21T05:12:04.326439+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f8a0d0d2-fef2-45bd-a61e-5638428f36ff",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "dbdc8de7-8b92-49ae-b1be-0030f2dc7885",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-zmgb",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

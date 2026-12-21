@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "f769c490-1d3c-4e51-bf15-cc68cb788d86",
+    "atcs": [
+      {
+        "id": "57656fd9-08da-45eb-8577-fd3fa59119c9",
+        "steps": [
+          {
+            "id": "92191577-8daf-4567-85e0-bc0c5ad5cee0",
+            "note": null,
+            "status": "pending",
+            "content": "hacking the alarm won't do anything, we need to calculate the optical SMTP circuit!",
+            "expected": "I'll parse the cross-platform HDD alarm, that should bandwidth the VGA port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "91321dc4-bbfd-4529-8a6e-f3e89a8fe936",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e746a8df-e27a-4358-83f4-90763461aaa7",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxwta0bckrkt synthesizing the alarm won't do anything, we need to calculate the multi-byte TLS hard drive!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b2c23a24-ea93-4efb-9be4-39f6ddc59d32",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "90347bcb-35bd-4ed4-a994-5490efcb7099",
+    "created_at": "2026-12-21T05:05:40.142863+00:00",
+    "project_id": "a0dc4dbe-5273-44ee-aefb-1dc919d46620",
+    "started_at": "2026-12-21T05:05:40.142863+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwta0bckrkt The SSD capacitor is down, parse the solid state interface so we can connect the SSL hard drive!",
+    "updated_at": "2026-12-21T05:05:40.142863+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwta0bckrkt-module-8otf",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2fc54a01-b08b-4e4e-a25c-1ced31db3ab9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b8c85751-4404-4a99-9489-f72a2e2bbe0f",
+    "environment_name": "qa-w4-mxwta0bckrkt-env-opbg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

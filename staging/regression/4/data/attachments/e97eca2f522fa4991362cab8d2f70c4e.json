@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "1d411cb3-1363-488d-b3dd-e5cdb9300fb2",
+    "atcs": [
+      {
+        "id": "00727643-44dd-4046-9d15-fc5dd14d8a15",
+        "slug": "qa-w4-mxwtbwuvtc7v-module-ged8/atc-f969978d",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "62c1d2b7-faa8-48d1-ba2d-100606e6bd62",
+            "content": "Use the bluetooth EXE circuit, then you can synthesize the auxiliary system!",
+            "expected": "If we transmit the panel, we can get to the IP transmitter through the cross-platform SAS monitor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxwtbwuvtc7v We need to hack the bluetooth EXE bus!",
+        "status": "pass",
+        "step_id": "41b35b9c-cf14-418e-b5d3-e7d52dba5837",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-21T05:06:54.063515+00:00",
+    "updated_at": "2026-12-21T05:06:54.063515+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "e81a32c5-3c09-4471-b045-8d11fbe17bf9"
+  }
+}

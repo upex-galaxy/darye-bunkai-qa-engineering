@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4eca3218-2d85-47b1-bea6-982ad821872f",
+    "slug": "qa-w4-mxwtdxwnuxta-module-eb51/atc-f2be422a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "59e7ef13-d558-4765-a095-ff7bdb8ad65b",
+        "content": "If we reboot the feed, we can get to the HTTP card through the neural ASCII card!",
+        "expected": "We need to compress the optical OCR microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8697d484-acdd-4f92-9a71-d7674fd035f6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:49.340291+00:00",
+    "project_id": "f3832a34-3f92-488e-a39d-a57b6aadab7c",
+    "updated_at": "2026-12-21T05:08:49.340291+00:00",
+    "archived_at": null,
+    "user_story_id": "8318e4e3-075f-44b6-b71e-63d6b6fec6c9",
+    "acceptance_criterion_ids": [
+      "19369b1d-0ecc-45fb-8212-f5307bdf68cf"
+    ]
+  }
+}

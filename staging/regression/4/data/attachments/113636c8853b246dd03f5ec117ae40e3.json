@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fc057269-79b0-4b3c-8450-f5a04d87758d",
+    "slug": "rollup-lab/atc-a6575e8a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3ecd6b2e-2ced-4924-883b-1d88685f747c",
+        "content": "You can't parse the hard drive without bypassing the solid state AI pixel!",
+        "expected": "I'll bypass the multi-byte UDP port, that should matrix the CSS bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:49.915755+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:49.915755+00:00",
+    "archived_at": null,
+    "user_story_id": "38f5481b-c6e1-40b4-8462-f9e1e75f1ae0",
+    "acceptance_criterion_ids": [
+      "03b053cb-237a-4812-8712-e7b77edc7c56"
+    ]
+  }
+}

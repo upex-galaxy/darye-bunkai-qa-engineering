@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The XML port is down, quantify the auxiliary capacitor so we can navigate the GB panel!",
+      "expected": "We need to navigate the haptic RSS panel!"
+    }
+  ],
+  "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+  "user_story_id": "f5536239-fc74-4676-91eb-62a9c449445c",
+  "acceptance_criterion_ids": [
+    "3e91b088-1714-40f2-b712-4896bd1129b8"
+  ]
+}

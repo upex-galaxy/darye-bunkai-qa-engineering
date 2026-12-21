@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "451ec1c1-8595-4b03-9bdb-28efbf9ba893",
+      "slug": "qa-w4-mxwt4nhopavq-module-humt/atc-4414b7ea",
+      "layer": "API",
+      "title": "Reject a malformed promo code",
+      "status": "unrun",
+      "module_path": "qa-w4-mxwt4nhopavq-module-humt"
+    },
+    {
+      "id": "d77f1525-2147-49a4-b101-b42593384c9c",
+      "slug": "qa-w4-mxwt4nhopavq-module-humt/atc-dca295dc",
+      "layer": "API",
+      "title": "Apply a promo code over the cart limit",
+      "status": "blocked",
+      "module_path": "qa-w4-mxwt4nhopavq-module-humt"
+    },
+    {
+      "id": "92abacdb-8bdd-4d0b-a7c8-8ec12387b350",
+      "slug": "qa-w4-mxwt4nhopavq-module-humt/atc-72dadf62",
+      "layer": "API",
+      "title": "Apply a stackable promo code",
+      "status": "fail",
+      "module_path": "qa-w4-mxwt4nhopavq-module-humt"
+    }
+  ]
+}

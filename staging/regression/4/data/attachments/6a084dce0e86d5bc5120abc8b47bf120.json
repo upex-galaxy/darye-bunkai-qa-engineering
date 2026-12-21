@@ -1,0 +1,16 @@
+{
+  "title": "Archived probe in euros",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "navigating the port won't do anything, we need to reboot the virtual API bandwidth!",
+      "expected": "The JSON feed is down, back up the haptic driver so we can navigate the API matrix!"
+    }
+  ],
+  "module_id": "3e70b9cc-f6d6-43d3-9e76-1098fd3a9d12",
+  "user_story_id": "54c64db2-c6ac-4b59-89dd-3857a2426db3",
+  "acceptance_criterion_ids": [
+    "5757a893-cebc-438a-b4f1-cb1778f82e72"
+  ]
+}

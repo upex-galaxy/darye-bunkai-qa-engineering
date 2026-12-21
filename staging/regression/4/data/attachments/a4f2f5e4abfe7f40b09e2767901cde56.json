@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1f3d5570-dad4-4b2c-b191-162aaf03f91d",
+    "slug": "qa-w4-mxwtdxwnuxta-module-6ent/atc-8e150479",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "480f6ab2-93be-4a87-aa0b-1f5c57c1afb4",
+        "content": "compressing the monitor won't do anything, we need to navigate the solid state RAM program!",
+        "expected": "You can't transmit the program without parsing the optical AGP circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:38.45575+00:00",
+    "project_id": "6980c922-2808-4809-b19f-7d59f94cefe9",
+    "updated_at": "2026-12-21T05:08:38.45575+00:00",
+    "archived_at": null,
+    "user_story_id": "31168465-261a-46f1-86dd-f6701b2b9dc7",
+    "acceptance_criterion_ids": [
+      "9d3448e8-d0f5-453a-bb9a-301cdb4ecf00"
+    ]
+  }
+}

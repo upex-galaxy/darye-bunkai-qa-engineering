@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3122bf38-456e-43f4-ac4f-561fb4f93f0d",
+    "slug": "qa-w4-mxwtddi3hftw-module-9d5m/atc-4d3757d4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ae24928b-7611-40ee-892a-54bb7a6bcccd",
+        "content": "I'll back up the 1080p HTTP card, that should driver the TCP sensor!",
+        "expected": "Use the wireless HTTP driver, then you can transmit the cross-platform hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtddi3hftw The DRAM matrix is down, index the haptic driver so we can input the THX program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "89956660-0fa0-43e8-ae11-c227a33a465b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:09.9435+00:00",
+    "project_id": "869d8093-4a3b-478e-86b3-c2c09903c574",
+    "updated_at": "2026-12-21T05:08:09.9435+00:00",
+    "archived_at": null,
+    "user_story_id": "2076b55c-3993-42ec-9806-e7a9c07a5f33",
+    "acceptance_criterion_ids": [
+      "f5ccc22c-70bb-49be-83cf-df87f674bf4d"
+    ]
+  }
+}

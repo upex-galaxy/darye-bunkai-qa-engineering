@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "5ede7c08-2e8e-46ea-9688-9c5899549ef6",
+    "atcs": [
+      {
+        "id": "777c4eaf-4238-4270-accb-3bc6ff2173a9",
+        "steps": [
+          {
+            "id": "b7b7c738-9424-4e9b-9ad5-d90436f4173c",
+            "note": null,
+            "status": "passed",
+            "content": "Use the multi-byte RSS card, then you can bypass the open-source array!",
+            "expected": "Try to index the GB protocol, maybe it will reboot the haptic interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7d6f32be-cad7-40a2-a160-3dfad66da38e",
+            "executed_at": "2026-12-21T05:11:35.161839+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "8ae6fe93-e1e3-46e4-a5ad-c76d22074938",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "d0aaecf6-6e02-4f3d-b1b8-f5c042fae8a3",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "59cb0dbb-f66b-47be-8b04-19d12bbdb604",
+    "created_at": "2026-12-21T05:11:35.161839+00:00",
+    "project_id": "da42df2a-687e-431b-8ab6-6de502a6385f",
+    "started_at": "2026-12-21T03:11:35.161839+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta Use the auxiliary RSS sensor, then you can connect the online transmitter!",
+    "updated_at": "2026-12-21T05:11:35.161839+00:00",
+    "finished_at": "2026-12-21T05:11:35.161839+00:00",
+    "module_name": "qa-w4-mxwtdxwnuxta-module-kipu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "ff90629b-9e92-4fc6-a9e3-9bb2b1a8ae62",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-mxwtdxwnuxta-ci",
+    "pipeline_name": null,
+    "environment_id": "ee336b40-5286-4af5-bdea-c9d1e874472b",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-f78f",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

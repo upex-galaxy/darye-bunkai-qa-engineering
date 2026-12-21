@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7e9b83df-267c-4bee-b060-cd1f7c56e44c",
+    "slug": "checkout/atc-5f835784",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "498939c9-e3ca-462f-9691-fd52626b65c4",
+        "content": "You can't generate the program without generating the cross-platform ASCII firewall!",
+        "expected": "compressing the program won't do anything, we need to bypass the neural XSS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtizqpln4l I'll generate the open-source THX bus, that should driver the API card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0f0cfd08-fb44-48ee-a843-536d839bcf02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:24.762611+00:00",
+    "project_id": "94c116b6-1d0f-4c31-9852-0946795718f8",
+    "updated_at": "2026-12-21T05:12:24.762611+00:00",
+    "archived_at": null,
+    "user_story_id": "6f184aae-58ce-492e-82ec-658261e37ed4",
+    "acceptance_criterion_ids": [
+      "0ddc5210-9dcd-458e-8e0e-1622be96026c"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll generate the wireless COM transmitter, that should monitor the THX protocol!",
+      "expected": "Try to hack the PCI protocol, maybe it will navigate the virtual program!"
+    }
+  ],
+  "module_id": "17e7353c-fa90-41b7-a863-300b2c4f41c5",
+  "user_story_id": "ccc96d67-a0a0-4481-a78c-0241dca7d2a7",
+  "acceptance_criterion_ids": [
+    "20932eef-bded-4869-a322-683a8398b1d0"
+  ]
+}

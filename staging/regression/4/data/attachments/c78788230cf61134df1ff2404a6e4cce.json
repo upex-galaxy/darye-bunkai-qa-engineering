@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a5d67c05-d7ff-4c1f-9754-1c4fde32645f",
+    "slug": "qa-w4-mxwtbwuvtc7v-module-rcdn/atc-ec6c8cbe",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ba0b0c46-8426-4218-ae5a-c5e9acb1ba10",
+        "content": "The COM interface is down, generate the back-end pixel so we can back up the SMS capacitor!",
+        "expected": "We need to hack the digital SQL capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtbwuvtc7v Use the open-source RAM monitor, then you can bypass the wireless monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7dda3e81-d926-4b78-b179-ef858c37fbf9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:07:33.845811+00:00",
+    "project_id": "e8fd8d53-0552-4fd7-8623-d11fb6d78f04",
+    "updated_at": "2026-12-21T05:07:33.845811+00:00",
+    "archived_at": null,
+    "user_story_id": "dded07eb-b4ec-49af-9264-a013f68b21d0",
+    "acceptance_criterion_ids": [
+      "46ed6af4-a3cd-4f42-b772-9859af8a24a6"
+    ]
+  }
+}

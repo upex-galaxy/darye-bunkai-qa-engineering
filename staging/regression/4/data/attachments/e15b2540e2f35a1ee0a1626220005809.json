@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "755b236d-1f5e-4ad4-af3f-5edfbcb2b9a5",
+    "slug": "checkout/atc-de5f052e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fe11d89c-91ec-413b-8531-4c5110b2c6ce",
+        "content": "I'll synthesize the bluetooth UDP array, that should matrix the AI pixel!",
+        "expected": "The FTP circuit is down, reboot the wireless matrix so we can compress the CLI sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtjyxns25e If we calculate the application, we can get to the API program through the wireless IP port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5a2d32c7-ea16-4080-96c5-83bd1257777f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:13:07.583531+00:00",
+    "project_id": "5170b8fa-c4ca-4dd7-83d9-2ce899e847ec",
+    "updated_at": "2026-12-21T05:13:07.583531+00:00",
+    "archived_at": null,
+    "user_story_id": "ac910ab8-c7c9-45b5-a22d-5713e5f471c3",
+    "acceptance_criterion_ids": [
+      "f80d61c4-4180-4e71-ab3d-6192ac56aba4"
+    ]
+  }
+}

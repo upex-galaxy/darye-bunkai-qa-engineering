@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9317999d-88d1-4764-b5d1-2c8c7a82651b",
+    "slug": "rollup-lab/atc-ccddb52e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5e4b7eb8-0964-4b71-b815-521b72c961bf",
+        "content": "The SCSI port is down, transmit the haptic pixel so we can bypass the SDD hard drive!",
+        "expected": "We need to bypass the back-end IP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:44.824004+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:44.824004+00:00",
+    "archived_at": null,
+    "user_story_id": "5d458948-0415-4c0c-8440-314f2e104f06",
+    "acceptance_criterion_ids": [
+      "83af4b0e-7262-4ff2-b298-3e1c377bfb66"
+    ]
+  }
+}

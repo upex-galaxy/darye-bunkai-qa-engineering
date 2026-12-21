@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "bad_request",
+    "message": "User id must be a UUID.",
+    "request_id": "99c05306-91e8-4135-9beb-c32b2383ae74"
+  }
+}

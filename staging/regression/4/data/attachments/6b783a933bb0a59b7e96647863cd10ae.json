@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "1acc4cf3-fa8a-4117-9124-b4265a5c68ee",
+    "atcs": [
+      {
+        "id": "e746a8df-e27a-4358-83f4-90763461aaa7",
+        "slug": "qa-w4-mxwta0bckrkt-module-8otf/atc-07b334ed",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "91321dc4-bbfd-4529-8a6e-f3e89a8fe936",
+            "content": "hacking the alarm won't do anything, we need to calculate the optical SMTP circuit!",
+            "expected": "I'll parse the cross-platform HDD alarm, that should bandwidth the VGA port!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxwta0bckrkt synthesizing the alarm won't do anything, we need to calculate the multi-byte TLS hard drive!",
+        "status": "pass",
+        "step_id": "e3dea8ec-3090-4812-be68-ea311a49b22b",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-21T05:05:40.9009+00:00",
+    "updated_at": "2026-12-21T05:05:44.456817+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "2fc54a01-b08b-4e4e-a25c-1ced31db3ab9"
+  }
+}

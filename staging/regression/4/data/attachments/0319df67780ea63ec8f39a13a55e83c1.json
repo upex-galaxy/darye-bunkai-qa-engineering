@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to input the haptic AGP bandwidth!",
+      "expected": "We need to navigate the cross-platform JBOD sensor!"
+    }
+  ],
+  "module_id": "8697d484-acdd-4f92-9a71-d7674fd035f6",
+  "user_story_id": "8318e4e3-075f-44b6-b71e-63d6b6fec6c9",
+  "acceptance_criterion_ids": [
+    "19369b1d-0ecc-45fb-8212-f5307bdf68cf"
+  ]
+}

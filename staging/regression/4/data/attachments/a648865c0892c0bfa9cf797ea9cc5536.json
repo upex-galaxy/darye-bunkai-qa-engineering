@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d8ddfc31-5932-4f7b-b6d5-7a2bd65fd6e3",
+    "slug": "qa-w4-mxwtdxwnuxta-module-ghij/atc-ebcb3631",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d4a95a06-b7d2-4f8c-8f28-40081802975a",
+        "content": "compressing the transmitter won't do anything, we need to index the optical IP sensor!",
+        "expected": "I'll program the haptic AGP protocol, that should port the SMTP feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:27.900481+00:00",
+    "project_id": "54c3388f-3083-4748-9fd0-b73910cc71e8",
+    "updated_at": "2026-12-21T05:08:27.900481+00:00",
+    "archived_at": null,
+    "user_story_id": "85b51f00-a7e0-4bdc-bb27-dcfc656ee7eb",
+    "acceptance_criterion_ids": [
+      "b7de2823-9dfc-4fc5-b320-0c8738d0188a"
+    ]
+  }
+}

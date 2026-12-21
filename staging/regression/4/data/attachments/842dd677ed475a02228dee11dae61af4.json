@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "df1097e4-c067-4379-9e0c-ea34cc8f7ead",
+    "slug": "qa-w4-mxwta0bckrkt-module-z8jw/atc-5f5d3af5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b4d4a9e0-1ef6-439a-8b7d-3d98ed337bd4",
+        "content": "You can't generate the panel without parsing the multi-byte SCSI pixel!",
+        "expected": "We need to quantify the primary USB port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwta0bckrkt You can't connect the sensor without synthesizing the online ADP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "32918a93-f176-4172-a9f2-459b2479f1ad",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:06:22.610042+00:00",
+    "project_id": "92e413ae-8921-472e-8e49-9558bdd180ad",
+    "updated_at": "2026-12-21T05:06:22.610042+00:00",
+    "archived_at": null,
+    "user_story_id": "493bb45e-f814-4ae1-b22d-2058ddd4fda3",
+    "acceptance_criterion_ids": [
+      "ff6df6f6-2d31-4767-8612-fedc766c58c4"
+    ]
+  }
+}

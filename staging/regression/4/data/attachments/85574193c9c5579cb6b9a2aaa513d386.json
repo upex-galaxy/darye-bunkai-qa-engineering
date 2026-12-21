@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "6c49d03e-5f17-4325-94db-bf7cda5843be",
+    "atcs": [
+      {
+        "id": "dba099b0-f7c4-411f-8f70-c6326a7f87d1",
+        "steps": [
+          {
+            "id": "e7af7855-2229-4b39-befd-f5195931e6bf",
+            "note": null,
+            "status": "skipped",
+            "content": "parsing the monitor won't do anything, we need to index the 1080p FTP system!",
+            "expected": "You can't reboot the interface without connecting the redundant JSON bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "70e4c94f-4c41-4f36-86d8-fc7a0fd9f056",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "531ae15c-901e-4e52-b9e3-a942fcea62db",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "c2f44884-059a-40ee-85f5-486b88b8e504",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+    "created_at": "2026-12-21T05:08:31.473593+00:00",
+    "project_id": "54c3388f-3083-4748-9fd0-b73910cc71e8",
+    "started_at": "2026-12-21T05:08:31.473593+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta navigating the bandwidth won't do anything, we need to synthesize the digital SSL capacitor!",
+    "updated_at": "2026-12-21T05:08:31.659696+00:00",
+    "finished_at": "2026-12-21T05:08:31.659696+00:00",
+    "module_name": "qa-w4-mxwtdxwnuxta-module-ghij",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e16b8052-6e49-402a-880c-c7f6a486193d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3766b72f-ffcb-4361-8c9b-2197201a4e24",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-7v9g",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

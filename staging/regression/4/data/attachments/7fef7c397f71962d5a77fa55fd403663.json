@@ -1,0 +1,76 @@
+{
+  "run": {
+    "id": "e49d6c07-4c3f-4022-bfcc-3aa2b2d83ec8",
+    "atcs": [
+      {
+        "id": "16942bc0-0c8e-470e-abaa-cbe80638ac42",
+        "steps": [
+          {
+            "id": "7a9311fc-fc6f-40ce-a105-50603916675a",
+            "note": null,
+            "status": "pending",
+            "content": "We need to copy the cross-platform SSD driver!",
+            "expected": "We need to compress the optical TCP hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "77762f20-5486-451c-b706-e40041c1f3d6",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "bbf12b3f-981b-4f50-84f2-cac007051076",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Pair 1 first ATC"
+      },
+      {
+        "id": "f53c065e-21e0-4257-950b-e4edb53eec41",
+        "steps": [
+          {
+            "id": "6a5475e4-792d-44ed-b385-c4c61b9675f2",
+            "note": null,
+            "status": "pending",
+            "content": "I'll reboot the mobile SCSI card, that should matrix the IB monitor!",
+            "expected": "We need to quantify the haptic XSS panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "3d137821-32c4-4178-b786-f4856c162f35",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "68499fb1-ae0f-4769-91ea-27c1f499e986",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 6 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "9ce40b10-2641-466d-a8d2-6175f6246a0b",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 2,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "created_at": "2026-12-21T05:11:50.547909+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "started_at": "2026-12-21T05:11:50.547909+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mxwtdxwnuxta I'll reboot the mobile DNS monitor, that should application the XML system!",
+    "updated_at": "2026-12-21T05:11:50.547909+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "97bc9f66-e53c-46d6-aa5b-3772cb3957d4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "242ff4b2-eab7-424d-a624-a1f51ea6bcf0",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-iu2e",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

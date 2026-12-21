@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't program the hard drive without quantifying the auxiliary USB alarm!",
+      "expected": "We need to parse the 1080p EXE sensor!"
+    }
+  ],
+  "module_id": "3fd6bda4-cb04-48d0-965f-f7e6e5992d8c",
+  "user_story_id": "c442a40e-1517-46c1-a0f0-e7f8b3440b20",
+  "acceptance_criterion_ids": [
+    "aca21829-5f42-469f-9b11-8e8ddcff2177"
+  ]
+}

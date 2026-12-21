@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "42029c00-9aea-4e6f-a227-8d334d92f695",
+    "slug": "qa-w4-mxwtdxwnuxta-module-jicz/atc-e3e1a700",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "23c7deee-a2d1-4dc9-b76f-c143b45ad74a",
+        "content": "You can't reboot the array without indexing the haptic AI hard drive!",
+        "expected": "If we compress the transmitter, we can get to the ADP sensor through the 1080p OCR port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2a83948f-2707-46fa-882a-3185220d6123",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:09:52.436331+00:00",
+    "project_id": "18fed63b-af73-4385-8ac2-7621b6cee799",
+    "updated_at": "2026-12-21T05:09:52.436331+00:00",
+    "archived_at": null,
+    "user_story_id": "4866778c-8ad5-4e20-afba-a56ba53acd88",
+    "acceptance_criterion_ids": [
+      "f2c3e2fd-f626-40e2-9b59-8b2a7631ac27"
+    ]
+  }
+}

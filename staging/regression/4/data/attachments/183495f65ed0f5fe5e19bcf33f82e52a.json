@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b4c23ba5-070d-42c0-aa4c-6f0f0dea71ed",
+    "slug": "qa-w4-mxwtdxwnuxta-module-6ent/atc-b261f62c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e4bd9d7d-eccd-4124-a0fd-3ac97112098d",
+        "content": "You can't hack the bus without copying the wireless THX microchip!",
+        "expected": "Try to parse the GB application, maybe it will reboot the auxiliary pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c76479d4-81ee-424b-88df-ec36559c234e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:37.859581+00:00",
+    "project_id": "6980c922-2808-4809-b19f-7d59f94cefe9",
+    "updated_at": "2026-12-21T05:08:37.859581+00:00",
+    "archived_at": null,
+    "user_story_id": "31168465-261a-46f1-86dd-f6701b2b9dc7",
+    "acceptance_criterion_ids": [
+      "9d3448e8-d0f5-453a-bb9a-301cdb4ecf00"
+    ]
+  }
+}

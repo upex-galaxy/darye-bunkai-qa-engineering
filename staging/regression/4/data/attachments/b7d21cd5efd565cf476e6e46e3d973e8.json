@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxwtdxwnuxta We need to input the optical ADP capacitor!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "synthesizing the bandwidth won't do anything, we need to input the online PNG bus!",
+      "expected": "Use the haptic GB panel, then you can bypass the primary circuit!"
+    }
+  ],
+  "module_id": "3aad2e7c-f4a8-416e-96f0-298b7f3a44ca",
+  "user_story_id": "2f17728d-47b8-4c7d-a249-c491bed949af",
+  "acceptance_criterion_ids": [
+    "250098ed-d35c-498f-95cb-14824da5effe"
+  ]
+}

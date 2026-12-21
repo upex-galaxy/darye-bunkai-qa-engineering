@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a50f8a92-05d0-4948-ab47-806578722c04",
+    "slug": "rollup-lab/atc-babe9f06",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d58a2c3a-d8ec-4884-97f2-37a9b95cbc47",
+        "content": "Use the virtual HTTP transmitter, then you can navigate the open-source bus!",
+        "expected": "I'll synthesize the wireless SMS hard drive, that should alarm the RSS capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:11:47.224976+00:00",
+    "project_id": "2084c18d-4151-43a3-b404-8f932620ca3f",
+    "updated_at": "2026-12-21T05:11:47.224976+00:00",
+    "archived_at": null,
+    "user_story_id": "df7a3cbe-44c6-4e8a-9fe1-e72b647dc7da",
+    "acceptance_criterion_ids": [
+      "e143e5b9-6f15-4dce-b074-2e64de4b9a95"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cbc7506d-13fe-41e9-a4ee-bf170f517b56",
+    "slug": "nested-lab/atc-97c6cdf1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "36fe0117-3fc2-4d4b-a601-ea4e1d034e03",
+        "content": "I'll generate the wireless COM transmitter, that should monitor the THX protocol!",
+        "expected": "Try to hack the PCI protocol, maybe it will navigate the virtual program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "17e7353c-fa90-41b7-a863-300b2c4f41c5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:12:03.033242+00:00",
+    "project_id": "5150614e-aff2-4bfe-ad8a-2377f07d4485",
+    "updated_at": "2026-12-21T05:12:03.033242+00:00",
+    "archived_at": null,
+    "user_story_id": "ccc96d67-a0a0-4481-a78c-0241dca7d2a7",
+    "acceptance_criterion_ids": [
+      "20932eef-bded-4869-a322-683a8398b1d0"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "046f3f03-b98b-4c71-a2e6-446a1c6f2672",
+    "atcs": [
+      {
+        "id": "8298238a-0af2-4c43-b14a-6d909eccc26f",
+        "steps": [
+          {
+            "id": "60f55dd1-fd94-41e2-bcfd-0fb0c778a07b",
+            "note": null,
+            "status": "passed",
+            "content": "You can't generate the panel without parsing the multi-byte SCSI pixel!",
+            "expected": "We need to quantify the primary USB port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b4d4a9e0-1ef6-439a-8b7d-3d98ed337bd4",
+            "executed_at": "2026-12-21T05:06:23.510799+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "df1097e4-c067-4379-9e0c-ea34cc8f7ead",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxwta0bckrkt You can't connect the sensor without synthesizing the online ADP feed!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "60902bcd-ce5c-4101-aaa5-9b0e67cf00e9",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "32918a93-f176-4172-a9f2-459b2479f1ad",
+    "created_at": "2026-12-21T05:06:23.194758+00:00",
+    "project_id": "92e413ae-8921-472e-8e49-9558bdd180ad",
+    "started_at": "2026-12-21T05:06:23.194758+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwta0bckrkt programming the pixel won't do anything, we need to copy the optical THX monitor!",
+    "updated_at": "2026-12-21T05:06:23.194758+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwta0bckrkt-module-z8jw",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "de853ae1-1888-4f5c-a74c-a4059cd2034e",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e40bf831-9cff-45a3-bf1f-4e4d191ff081",
+    "environment_name": "qa-w4-mxwta0bckrkt-env-gsdu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

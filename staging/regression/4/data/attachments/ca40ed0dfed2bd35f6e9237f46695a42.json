@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "92abacdb-8bdd-4d0b-a7c8-8ec12387b350",
+    "slug": "qa-w4-mxwt4nhopavq-module-humt/atc-72dadf62",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9ee0f616-ae5f-4606-acae-b49b6c32013b",
+        "content": "Use the mobile UDP system, then you can transmit the auxiliary monitor!",
+        "expected": "The UDP card is down, reboot the digital bus so we can parse the USB monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9f1bafb3-a8d2-4e27-b362-b9ee6d207d41",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:02:45.629609+00:00",
+    "project_id": "56ca3682-0fbf-4ee8-825c-300c24c6f5a7",
+    "updated_at": "2026-12-21T05:02:45.629609+00:00",
+    "archived_at": null,
+    "user_story_id": "3b1219a7-fdb6-41ae-9cf2-11b49e0ad327",
+    "acceptance_criterion_ids": [
+      "83cb2d68-c1d7-47c0-8ee9-d4c783104124"
+    ]
+  }
+}

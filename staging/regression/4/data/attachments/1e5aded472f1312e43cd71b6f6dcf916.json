@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to input the ADP array, maybe it will navigate the virtual monitor!",
+      "expected": "indexing the port won't do anything, we need to connect the neural RSS driver!"
+    }
+  ],
+  "module_id": "9f1bafb3-a8d2-4e27-b362-b9ee6d207d41",
+  "user_story_id": "3b1219a7-fdb6-41ae-9cf2-11b49e0ad327",
+  "acceptance_criterion_ids": [
+    "83cb2d68-c1d7-47c0-8ee9-d4c783104124"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0526de16-78f5-426a-9082-34d934124852",
+    "slug": "qa-w4-mxwt4nhopavq-module-lqkg/atc-2a2060e7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "12685f6b-b1ec-46a5-8c3d-b451fde88908",
+        "content": "You can't quantify the panel without overriding the haptic SMTP microchip!",
+        "expected": "overriding the monitor won't do anything, we need to transmit the optical RSS system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e5ad8bda-6433-4467-acd4-8807fd86c402",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:02:39.904143+00:00",
+    "project_id": "98a79818-dfc4-4ef8-9eed-cbb5027ea542",
+    "updated_at": "2026-12-21T05:02:39.904143+00:00",
+    "archived_at": null,
+    "user_story_id": "abc8b567-f3f0-40c5-93e5-7b8662a72064",
+    "acceptance_criterion_ids": [
+      "6c6ae369-30a4-460a-962c-769c7e1ae7f7"
+    ]
+  }
+}

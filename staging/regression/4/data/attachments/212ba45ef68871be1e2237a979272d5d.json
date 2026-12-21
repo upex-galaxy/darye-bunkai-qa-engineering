@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a95a4b5c-874d-46a8-9759-5d5ad15adac7",
+    "slug": "qa-w4-mxwtdxwnuxta-module-ghij/atc-5dfa2931",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ebbf573a-4a44-4859-9ef8-990cf31309dc",
+        "content": "backing up the system won't do anything, we need to compress the virtual SMTP feed!",
+        "expected": "I'll reboot the open-source IB transmitter, that should driver the SSD interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:08:27.341325+00:00",
+    "project_id": "54c3388f-3083-4748-9fd0-b73910cc71e8",
+    "updated_at": "2026-12-21T05:08:27.341325+00:00",
+    "archived_at": null,
+    "user_story_id": "85b51f00-a7e0-4bdc-bb27-dcfc656ee7eb",
+    "acceptance_criterion_ids": [
+      "b7de2823-9dfc-4fc5-b320-0c8738d0188a"
+    ]
+  }
+}

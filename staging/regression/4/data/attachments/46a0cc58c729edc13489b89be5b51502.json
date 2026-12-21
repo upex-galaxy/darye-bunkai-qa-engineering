@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "id": "0eced187-7c93-47b2-9f93-bc951959a2bf",
+      "title": "qa-w4-mxwt4nhopavq bug 1",
+      "module": {
+        "id": "3d0e6ec7-31ec-4541-a2d6-21c03da02fd0",
+        "name": "qa-w4-mxwt4nhopavq-module-f6jd",
+        "path": "qa-w4-mxwt4nhopavq-module-f6jd"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-21T05:03:57.75742+00:00",
+      "project_id": "e4e716d5-b93d-4280-820b-d9b6b62fc35e",
+      "project_name": "qa-w4-mxwt4nhopavq-project-3ewh",
+      "project_slug": "qa-w4-mxwt4nhopavq-project-3ewh",
+      "workspace_id": "ff222c2a-ff5a-40be-93e3-b9b4ef50a154",
+      "assignee_user_id": null,
+      "assignee": null
+    }
+  ],
+  "aggregates": {
+    "by_status": {
+      "open": 51,
+      "closed": 0,
+      "resolved": 0,
+      "in_progress": 0
+    },
+    "by_severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 51,
+      "P4": 0
+    }
+  },
+  "next_cursor": null,
+  "workspace_bug_count": 51
+}

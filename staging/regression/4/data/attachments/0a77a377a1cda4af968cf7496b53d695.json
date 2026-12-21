@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "backing up the system won't do anything, we need to compress the virtual SMTP feed!",
+      "expected": "I'll reboot the open-source IB transmitter, that should driver the SSD interface!"
+    }
+  ],
+  "module_id": "e5a7ac7e-2dc0-4735-9f86-c4ad24ffd072",
+  "user_story_id": "85b51f00-a7e0-4bdc-bb27-dcfc656ee7eb",
+  "acceptance_criterion_ids": [
+    "b7de2823-9dfc-4fc5-b320-0c8738d0188a"
+  ]
+}

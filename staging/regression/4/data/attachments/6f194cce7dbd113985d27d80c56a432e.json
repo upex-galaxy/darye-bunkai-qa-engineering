@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "35b10500-0913-48a2-96c3-31f59b9bb9f2",
+    "atcs": [
+      {
+        "id": "b3ffb1e5-fb0e-4db6-b6b5-05a5666daab0",
+        "steps": [
+          {
+            "id": "9c16d109-498e-4c93-868a-262856a1d2d2",
+            "note": null,
+            "status": "pending",
+            "content": "We need to parse the wireless SMTP card!",
+            "expected": "overriding the panel won't do anything, we need to compress the cross-platform PNG card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7a001411-1205-4847-8fa7-6a4f1d456965",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3f4eb1f6-953e-4e3d-921d-c85ea8afa384",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxwt4nhopavq We need to back up the primary RAM bus!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c05b7977-806b-4c18-af11-a4b6336471d5",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "a5dcdf3c-586b-4de7-b10c-d5d8edcc4633",
+    "created_at": "2026-12-21T05:03:46.605128+00:00",
+    "project_id": "a1eedbd4-79ed-4274-9dc6-41819f4fa07a",
+    "started_at": "2026-12-21T05:03:46.605128+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwt4nhopavq We need to synthesize the mobile SDD feed!",
+    "updated_at": "2026-12-21T05:03:46.605128+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwt4nhopavq-module-fn7f",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "35f7d067-0110-404d-8f74-98776b60308c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "6cfea319-9ec3-430e-b632-7e21c2f02a0c",
+    "environment_name": "qa-w4-mxwt4nhopavq-env-1kar",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

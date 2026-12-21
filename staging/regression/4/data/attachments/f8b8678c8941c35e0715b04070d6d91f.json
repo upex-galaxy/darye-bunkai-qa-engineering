@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "backing up the panel won't do anything, we need to transmit the back-end TLS firewall!",
+      "expected": "quantifying the firewall won't do anything, we need to navigate the optical SQL microchip!"
+    }
+  ],
+  "module_id": "29d5268e-2fb9-4139-a53c-2f3960a99e1b",
+  "user_story_id": "29a0258d-9e28-4e95-9362-72f772fb6caf",
+  "acceptance_criterion_ids": [
+    "97d3d51b-d6b1-4ee5-a2d1-ad20793540ef"
+  ]
+}

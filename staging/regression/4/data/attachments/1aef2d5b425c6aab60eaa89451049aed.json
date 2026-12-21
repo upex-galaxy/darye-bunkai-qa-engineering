@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8f93f866-9bab-4ccf-a449-f97e7f5ad64f",
+    "slug": "checkout/atc-d64fe13f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f079cb5a-3249-43d3-b521-80dfb4c057f5",
+        "content": "The CSS bus is down, input the cross-platform hard drive so we can override the UDP driver!",
+        "expected": "We need to parse the multi-byte SCSI card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxwtjyxns25e The IP system is down, parse the haptic port so we can compress the FTP port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e9261619-cf6b-41de-8f82-9a4092901bbc",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-21T05:13:18.820011+00:00",
+    "project_id": "44b20b5d-dec3-45bd-93f1-22a5918c1e59",
+    "updated_at": "2026-12-21T05:13:18.820011+00:00",
+    "archived_at": null,
+    "user_story_id": "e0c69188-844e-4e9d-bc6a-4c3e4172bb92",
+    "acceptance_criterion_ids": [
+      "b3fd7d6c-770b-4a8b-9efd-126590c0e6a6"
+    ]
+  }
+}

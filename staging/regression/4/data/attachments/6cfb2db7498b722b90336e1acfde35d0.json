@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "70815871-e363-4404-b053-2f0d04804709",
+    "atcs": [
+      {
+        "id": "a3d89f9b-4685-4ef7-b226-a28c182bd060",
+        "steps": [
+          {
+            "id": "39d9ecf2-5deb-47d3-8b11-87e5b399fff3",
+            "note": null,
+            "status": "failed",
+            "content": "Use the 1080p DRAM interface, then you can parse the cross-platform panel!",
+            "expected": "copying the microchip won't do anything, we need to override the multi-byte SMTP array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c0b81e3e-a352-4be1-803e-f72540b7ed5f",
+            "executed_at": "2026-12-21T05:09:00.990452+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a1da8ad8-e1fc-4f2e-95d8-96285e6b3c0a",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a4d62aa5-87ac-45a5-9eb8-c0846f01fb2d",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "00f0ed44-875e-43d7-9e3f-b1c6cde20926",
+    "created_at": "2026-12-21T05:09:00.694775+00:00",
+    "project_id": "f727843c-ac8d-4f9f-b916-e56a04b9afe3",
+    "started_at": "2026-12-21T05:09:00.694775+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxwtdxwnuxta I'll synthesize the multi-byte SSD port, that should hard drive the XML feed!",
+    "updated_at": "2026-12-21T05:09:00.694775+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxwtdxwnuxta-module-g6zb",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "c1ff3787-4961-4909-b87b-3c5bf1638309",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "90740361-641e-4e53-a102-35601bda1a4f",
+    "environment_name": "qa-w4-mxwtdxwnuxta-env-ubqz",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

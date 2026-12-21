@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxwtizqpln4l bypassing the alarm won't do anything, we need to program the online OCR transmitter!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the digital USB program!",
+      "expected": "We need to hack the open-source USB system!"
+    }
+  ],
+  "module_id": "70883497-ba77-43de-8929-c7b634e3b085",
+  "user_story_id": "e31223a3-6364-4369-a92a-5ca93f7a5c03",
+  "acceptance_criterion_ids": [
+    "66d26b97-5690-47f4-b130-02a7b0475eed"
+  ]
+}

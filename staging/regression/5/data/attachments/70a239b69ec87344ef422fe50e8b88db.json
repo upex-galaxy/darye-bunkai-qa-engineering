@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f4f42b05-ad96-4e86-bbf3-4bc15adc22d1",
+    "slug": "qa-w4-mxybp55psipn-module-stns/atc-75b7f81f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "67b6aff6-4db7-414d-a7fc-ba1aa2637c50",
+        "content": "overriding the capacitor won't do anything, we need to calculate the digital ADP firewall!",
+        "expected": "We need to copy the multi-byte CLI firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybp55psipn The API hard drive is down, override the neural circuit so we can synthesize the ADP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "21f86b69-b4da-4463-9f88-38981185ad87",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:28:56.885763+00:00",
+    "project_id": "899218ea-d8af-44c4-b9dd-5b893c82ffed",
+    "updated_at": "2026-12-22T06:28:56.885763+00:00",
+    "archived_at": null,
+    "user_story_id": "7deee379-3c67-4d0b-bb8f-4d294d72d125",
+    "acceptance_criterion_ids": [
+      "6ad088e5-72e2-412c-8878-2f46275aa261"
+    ]
+  }
+}

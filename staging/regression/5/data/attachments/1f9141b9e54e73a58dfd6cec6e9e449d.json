@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "62e145cf-0594-4807-92df-f53cfe035e9e",
+    "slug": "checkout/atc-a421451c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e9563054-ff8f-40d2-98d0-75c384b35c39",
+        "content": "indexing the bandwidth won't do anything, we need to copy the redundant TLS bus!",
+        "expected": "synthesizing the feed won't do anything, we need to program the back-end IP pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk Use the 1080p UTF8 sensor, then you can synthesize the cross-platform transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d9904b42-1b74-4de9-be7b-1c30c792dbf4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:42.752509+00:00",
+    "project_id": "074aa1bf-7770-4803-9bb8-c2931675b0ab",
+    "updated_at": "2026-12-22T06:33:42.752509+00:00",
+    "archived_at": null,
+    "user_story_id": "f5f376a0-4959-4639-9bcf-e783d96fb2ef",
+    "acceptance_criterion_ids": [
+      "e7cf4445-4ed0-4062-9e49-91b96c14f06a"
+    ]
+  }
+}

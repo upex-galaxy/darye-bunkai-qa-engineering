@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "21543829-469b-447a-bc7a-9cdcd6e81902",
+    "atcs": [
+      {
+        "id": "0db0dae0-9228-46a5-a335-ee40e4c26113",
+        "steps": [
+          {
+            "id": "d0cd5a40-2ad8-4897-afd4-ce6245eda5b9",
+            "note": null,
+            "status": "pending",
+            "content": "I'll transmit the virtual SMS program, that should system the XSS transmitter!",
+            "expected": "The VGA firewall is down, override the mobile protocol so we can reboot the HTTP monitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d3cd808b-65c4-4237-9913-72a0b0bb3400",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a3027f36-f8de-49da-9c4e-db7477e426c2",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxyblqyfrmqy backing up the application won't do anything, we need to connect the mobile SMTP driver!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "286ed486-20d5-47f6-b441-8ab622aff1ae",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "eb91b1d3-3c56-4d48-8d39-22c40d20a26d",
+    "created_at": "2026-12-22T06:26:21.428455+00:00",
+    "project_id": "cccfad7c-5b82-459c-88a9-caae4cb5ff10",
+    "started_at": "2026-12-22T06:26:21.428455+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxyblqyfrmqy You can't copy the sensor without navigating the auxiliary AI card!",
+    "updated_at": "2026-12-22T06:26:21.428455+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxyblqyfrmqy-module-9tth",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8a686826-3ece-4ac6-9f45-58fa59e95c3f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "764f3b56-8763-47c3-be32-f6c30ab1834e",
+    "environment_name": "qa-w4-mxyblqyfrmqy-env-kqlb",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "8d466a51-c800-4585-9a3e-651da0f51257",
+    "atcs": [
+      {
+        "id": "a1e8429f-02de-4738-b910-025bf7c4c592",
+        "steps": [
+          {
+            "id": "07177abc-2144-4d57-a1bb-861cc64210e8",
+            "note": null,
+            "status": "passed",
+            "content": "Try to input the TLS monitor, maybe it will input the cross-platform transmitter!",
+            "expected": "The TLS system is down, reboot the wireless hard drive so we can override the THX card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5f533d4d-0ba9-4b7a-8a6f-7d69a38ec33b",
+            "executed_at": "2026-12-22T06:23:59.853893+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "bb8974b7-7a19-421a-b10e-b8d908ab4805",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxybeoubbxvr The CSS panel is down, back up the auxiliary hard drive so we can synthesize the ASCII transmitter!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ab06a1a7-5fd3-473e-ac05-0a3cde59a02e",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "c3162d8e-0f4f-47dc-a77d-05a7198ac48c",
+    "created_at": "2026-12-22T06:23:59.538328+00:00",
+    "project_id": "666ce1af-4db3-48c1-ba89-e18728999631",
+    "started_at": "2026-12-22T06:23:59.538328+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybeoubbxvr The SCSI pixel is down, quantify the solid state microchip so we can navigate the JSON sensor!",
+    "updated_at": "2026-12-22T06:23:59.538328+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxybeoubbxvr-module-rkhj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a08a4138-0399-4f25-b451-65eed7c8a972",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "8878f711-f55e-4f6c-b547-ed03715da189",
+    "environment_name": "qa-w4-mxybeoubbxvr-env-hiht",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

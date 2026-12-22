@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aa7cebf7-8a0f-47f8-a9cc-fea46bca8f53",
+    "slug": "qa-w4-mxybpof5bcyk-module-5ysl/atc-2d53f317",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "34f8f1b3-93e4-4f9c-bfaa-4789633e9e7a",
+        "content": "The SQL matrix is down, compress the haptic monitor so we can reboot the SCSI bus!",
+        "expected": "overriding the protocol won't do anything, we need to calculate the wireless ADP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f4c9a77b-8051-4088-9839-db9a9d277b6c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:35.449976+00:00",
+    "project_id": "70777d3c-fe22-449a-afa3-2e0a885f13fd",
+    "updated_at": "2026-12-22T06:29:35.449976+00:00",
+    "archived_at": null,
+    "user_story_id": "abc32295-e82c-4b5b-9eda-fca3b6a4020b",
+    "acceptance_criterion_ids": [
+      "399194e8-3db8-444c-836b-95a07325c5d4"
+    ]
+  }
+}

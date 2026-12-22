@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0d32c39c-04da-46bc-b790-fb008d40fe01",
+    "slug": "qa-w4-mxybeoubbxvr-module-ikfd/atc-6b1d5170",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3dda2b2e-3f34-4444-b595-8a331ecf2a83",
+        "content": "Try to navigate the SAS transmitter, maybe it will compress the primary array!",
+        "expected": "We need to index the optical EXE port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c403481c-3078-455e-846f-fae8bc886434",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:22:20.427509+00:00",
+    "project_id": "25cfb8dc-c430-4e74-b854-d63c1f4bd74c",
+    "updated_at": "2026-12-22T06:22:20.427509+00:00",
+    "archived_at": null,
+    "user_story_id": "4c8f977a-d47d-4ba9-bcc7-d8c4dd56d224",
+    "acceptance_criterion_ids": [
+      "7d0b7224-698d-4779-afd0-50e60dc8b603"
+    ]
+  }
+}

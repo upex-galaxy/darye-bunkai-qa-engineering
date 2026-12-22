@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2fa5a52e-05b1-4942-adb2-3dd26334937d",
+    "slug": "qa-w4-mxybo6aygxxp-module-fzqd/atc-fadc4c57",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8828987f-45aa-4f0e-8735-a8d5a57da5cb",
+        "content": "I'll connect the cross-platform AGP protocol, that should panel the IP capacitor!",
+        "expected": "I'll generate the solid state TLS card, that should port the JBOD pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybo6aygxxp I'll quantify the redundant HTTP matrix, that should protocol the UTF8 driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e8554e1d-4e35-4e54-8c0e-50dab723beff",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:28:25.117969+00:00",
+    "project_id": "c3529c53-cd0c-4506-bcb2-ab8dd00d148e",
+    "updated_at": "2026-12-22T06:28:25.117969+00:00",
+    "archived_at": null,
+    "user_story_id": "96c44275-2088-42ff-8a6f-6832178748bc",
+    "acceptance_criterion_ids": [
+      "93ee4ad3-54e8-4188-a941-2d98d66dcda3"
+    ]
+  }
+}

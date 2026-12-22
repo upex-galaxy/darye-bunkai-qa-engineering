@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b7e4a0fa-3723-49ef-9cc8-56aa950bcf59",
+    "slug": "rollup-lab/atc-da58a53f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "13a29d05-e241-4553-93c4-2f064e6efb4d",
+        "content": "You can't compress the card without calculating the digital SQL system!",
+        "expected": "We need to calculate the solid state SQL alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:29.776529+00:00",
+    "project_id": "6fa449b2-731e-4452-92a3-04c91e365db6",
+    "updated_at": "2026-12-22T06:32:29.776529+00:00",
+    "archived_at": null,
+    "user_story_id": "2fe1ed3d-2dd0-4163-bedc-858cacf3de4b",
+    "acceptance_criterion_ids": [
+      "26b9da96-af76-4327-b0f0-7c860b9f5919"
+    ]
+  }
+}

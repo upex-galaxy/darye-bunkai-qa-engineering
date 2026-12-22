@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "002840ec-45af-4be0-8c9b-12043d711820",
+    "slug": "checkout/atc-227c21da",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e9cecbbb-5190-4891-bd8a-28b87b3373b2",
+        "content": "navigating the matrix won't do anything, we need to parse the mobile XML driver!",
+        "expected": "transmitting the bandwidth won't do anything, we need to calculate the haptic IP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybeoubbxvr Use the virtual GB transmitter, then you can calculate the optical circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "010e2219-4b55-412b-8349-b42773068332",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:22:44.31016+00:00",
+    "project_id": "a6b1b090-278c-4114-9759-4d9e26da06bd",
+    "updated_at": "2026-12-22T06:22:44.31016+00:00",
+    "archived_at": null,
+    "user_story_id": "9204b9ae-dd2f-4d69-8a8d-1158f80619a7",
+    "acceptance_criterion_ids": [
+      "1f682cb7-14f0-414a-b259-38858810c090"
+    ]
+  }
+}

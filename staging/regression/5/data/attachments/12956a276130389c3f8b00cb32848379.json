@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "e1deb9ef-417f-4cb3-8a4c-f31a019db97f",
+    "atcs": [
+      {
+        "id": "2c87ee63-18d1-4015-8dd3-d0779324fde0",
+        "steps": [
+          {
+            "id": "a83f8a96-fbb9-45e3-b448-32c768b67660",
+            "note": null,
+            "status": "failed",
+            "content": "I'll back up the solid state ADP driver, that should monitor the SAS matrix!",
+            "expected": "Use the primary SQL sensor, then you can bypass the neural matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e3457816-d006-4e89-add7-f9532701df8a",
+            "executed_at": "2026-12-22T06:32:44.584878+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "dc4822ec-af28-4892-b6b6-c2e489f6b88c",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      },
+      {
+        "id": "3dd195aa-a1fa-4d0a-9d0e-57637b163bff",
+        "steps": [
+          {
+            "id": "d4977476-f627-42c7-93c5-483381c64541",
+            "note": null,
+            "status": "failed",
+            "content": "You can't program the microchip without indexing the digital JSON capacitor!",
+            "expected": "I'll reboot the solid state SSL bandwidth, that should system the DRAM port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5892527f-18eb-4e63-aa9b-ded5ff9f552c",
+            "executed_at": "2026-12-22T06:32:44.777617+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2ecb9b78-bd85-464d-8061-98bc13ba85c0",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Archived probe in euros"
+      },
+      {
+        "id": "8c18eb45-499b-4ab5-8d3d-4d3e50dd4bf6",
+        "steps": [
+          {
+            "id": "129d8d44-ac50-4232-a8a9-bcfbf81ee58d",
+            "note": null,
+            "status": "failed",
+            "content": "bypassing the port won't do anything, we need to reboot the online THX bus!",
+            "expected": "Use the haptic OCR circuit, then you can calculate the mobile array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "19efd89e-2f2b-4dba-9c4d-0b73763e0be0",
+            "executed_at": "2026-12-22T06:32:45.008505+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0dc88c7c-b559-4fed-bb1a-e5d79a46990c",
+        "status": "failed",
+        "position": 3,
+        "atc_title": "Archived-only probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "7a7516c1-10c0-429f-ae07-576558bf1135",
+    "version": 2,
+    "atc_count": 3,
+    "module_id": "fc86d36e-5ef3-4692-a4a7-ad5e2b71a2d0",
+    "created_at": "2026-12-22T06:32:44.372564+00:00",
+    "project_id": "7d7bd066-593b-4cd6-972f-3f158364352b",
+    "started_at": "2026-12-22T06:32:44.372564+00:00",
+    "step_count": 3,
+    "test_title": "qa-w4-mxybpof5bcyk I'll reboot the haptic API array, that should protocol the THX pixel!",
+    "updated_at": "2026-12-22T06:32:45.197583+00:00",
+    "finished_at": "2026-12-22T06:32:45.197583+00:00",
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "af794f09-1bfa-4155-adcc-5874a7ce63f7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "f845b540-9d6d-4cc1-920f-7d51320587ad",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-lh9x",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

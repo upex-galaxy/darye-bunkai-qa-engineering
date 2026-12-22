@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxybpof5bcyk We need to quantify the virtual SDD pixel!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the haptic API interface, then you can connect the virtual program!",
+      "expected": "Try to override the SDD capacitor, maybe it will reboot the haptic driver!"
+    }
+  ],
+  "module_id": "d9904b42-1b74-4de9-be7b-1c30c792dbf4",
+  "user_story_id": "82469240-1bda-4577-a0de-64283495b122",
+  "acceptance_criterion_ids": [
+    "6dbe64b7-4ee9-43a1-b217-33d487f76e30"
+  ]
+}

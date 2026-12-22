@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxybp55psipn Try to copy the THX port, maybe it will copy the open-source circuit!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the redundant HEX bandwidth, then you can bypass the optical panel!",
+      "expected": "We need to override the online JSON monitor!"
+    }
+  ],
+  "module_id": "5a2c66a6-1fda-4f82-8c24-efe8d198be12",
+  "user_story_id": "b1f61453-71a8-4111-931a-34ddbaac63c4",
+  "acceptance_criterion_ids": [
+    "5952c5a0-7ad2-4496-9755-d16a392a680a"
+  ]
+}

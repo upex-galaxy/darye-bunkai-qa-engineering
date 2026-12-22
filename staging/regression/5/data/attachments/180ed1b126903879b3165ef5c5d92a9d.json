@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e1c6e051-1a38-4321-9b86-c8b051ad2734",
+    "atcs": [
+      {
+        "id": "9383f0b9-5161-4d8d-a78e-02c5d18f27db",
+        "steps": [
+          {
+            "id": "14508def-fd92-451e-8a8d-05476b363624",
+            "note": null,
+            "status": "passed",
+            "content": "The AI sensor is down, reboot the multi-byte array so we can back up the VGA firewall!",
+            "expected": "We need to reboot the solid state AI bus!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9dca3497-6c29-4b73-b61e-75dfc48396f3",
+            "executed_at": "2026-12-22T06:33:57.579569+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "eaf420b9-9940-4920-aaab-f15a474c92b0",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxybpof5bcyk I'll bypass the 1080p OCR microchip, that should panel the SAS capacitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "858665de-6e50-4298-b70b-9e64301a36d0",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "fc9f2d16-e429-431b-81e0-572a6f8a86b8",
+    "created_at": "2026-12-22T06:33:57.330157+00:00",
+    "project_id": "70e8467f-7d95-4b56-98f4-09002476bfe1",
+    "started_at": "2026-12-22T06:33:57.330157+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk Weekly digests test",
+    "updated_at": "2026-12-22T06:33:57.70938+00:00",
+    "finished_at": "2026-12-22T06:33:57.70938+00:00",
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0c183299-234f-42b1-8fcc-8c3b3d94063f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "52d3a1e1-36a8-4a84-86b1-f61ddd05ca73",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-eyrq",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "c417b828-11e3-45b9-bcd7-2fb0cf082189",
+    "steps": [
+      {
+        "atc_id": "2fdd8f71-60ed-4547-926f-3cbc319eadd8",
+        "position": 1
+      }
+    ],
+    "title": "Login happy path",
+    "created_at": "2026-12-22T06:28:49.187965+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "6c1d5b75-8332-40db-bc53-95ad635875ab"
+  }
+}

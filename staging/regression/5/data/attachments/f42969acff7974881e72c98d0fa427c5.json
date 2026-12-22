@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to transmit the HEX transmitter, maybe it will calculate the digital application!",
+      "expected": "The TLS bus is down, quantify the redundant firewall so we can navigate the JSON bus!"
+    }
+  ],
+  "module_id": "c5056ea3-7318-4b29-974c-df714e66fc07",
+  "user_story_id": "e2a19907-3d51-4635-8b88-a1809896fe48",
+  "acceptance_criterion_ids": [
+    "06bcfd63-8e3b-4fdc-91ae-20dabd20dda6"
+  ]
+}

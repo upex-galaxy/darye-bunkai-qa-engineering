@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to navigate the SAS transmitter, maybe it will compress the primary array!",
+      "expected": "We need to index the optical EXE port!"
+    }
+  ],
+  "module_id": "c403481c-3078-455e-846f-fae8bc886434",
+  "user_story_id": "4c8f977a-d47d-4ba9-bcc7-d8c4dd56d224",
+  "acceptance_criterion_ids": [
+    "7d0b7224-698d-4779-afd0-50e60dc8b603"
+  ]
+}

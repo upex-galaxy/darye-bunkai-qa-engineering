@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to synthesize the solid state DNS capacitor!",
+      "expected": "Try to connect the SSD transmitter, maybe it will hack the online card!"
+    }
+  ],
+  "module_id": "df8792ea-3759-43f0-8022-fe0410d1bf9f",
+  "user_story_id": "61fb1269-4383-415f-abdf-8840c0edc98f",
+  "acceptance_criterion_ids": [
+    "87ad73f3-2e2e-4c9b-aa28-86e31af4a3c5"
+  ]
+}

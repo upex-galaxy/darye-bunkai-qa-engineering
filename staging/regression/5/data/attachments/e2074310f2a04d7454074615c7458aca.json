@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "61b92f79-4b2c-4b23-a27c-1d4a71c8c524",
+    "atcs": [
+      {
+        "id": "35b3cb76-42b5-42ae-872c-7bedb54bd28e",
+        "steps": [
+          {
+            "id": "ecd6ac36-5393-4d3a-be3f-e7f0b18de186",
+            "note": null,
+            "status": "skipped",
+            "content": "I'll copy the optical XSS capacitor, that should pixel the HDD hard drive!",
+            "expected": "If we back up the array, we can get to the JSON monitor through the optical SSD capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7b773e3b-7151-4cd1-9e7d-d5a346c26425",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1400d22f-d2dd-4b2b-bfaa-d0e634cfac9a",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "c995fa3e-bce5-4d07-b8d8-069c514b1f8a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f4c9a77b-8051-4088-9839-db9a9d277b6c",
+    "created_at": "2026-12-22T06:29:40.210158+00:00",
+    "project_id": "70777d3c-fe22-449a-afa3-2e0a885f13fd",
+    "started_at": "2026-12-22T06:29:40.210158+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk You can't synthesize the transmitter without parsing the 1080p VGA bandwidth!",
+    "updated_at": "2026-12-22T06:29:40.385912+00:00",
+    "finished_at": "2026-12-22T06:29:40.385912+00:00",
+    "module_name": "qa-w4-mxybpof5bcyk-module-5ysl",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f9a519ca-b058-4a67-bab6-7d1bc950a10f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1e2251a8-e3f7-4aed-a0e8-42b8bd5af073",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-xtyv",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

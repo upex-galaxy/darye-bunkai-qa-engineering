@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The IB matrix is down, override the open-source system so we can copy the HTTP application!",
+      "expected": "We need to reboot the digital UDP capacitor!"
+    }
+  ],
+  "module_id": "ff241b41-49df-479e-9309-57aeb9f68824",
+  "user_story_id": "1d9c20c9-635c-4fe1-b9b0-c2529cd0ebbf",
+  "acceptance_criterion_ids": [
+    "756b0c8f-5f8b-4753-ab2b-b30fc32470ca"
+  ]
+}

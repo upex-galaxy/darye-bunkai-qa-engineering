@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8b7ecf2d-3e8a-4b73-bf0c-c8c2985c28ce",
+    "slug": "qa-w4-mxybos5qubks-module-dnmr/atc-7e52619b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b6557a14-0e63-4296-8a99-c8777d4fb7bf",
+        "content": "We need to bypass the neural THX transmitter!",
+        "expected": "synthesizing the application won't do anything, we need to parse the open-source SMTP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybos5qubks You can't parse the application without hacking the open-source HDD transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ba49069b-8e19-4fde-ae19-63f0344e68a5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:28:31.511534+00:00",
+    "project_id": "a3a00dc7-fb63-4aad-91f3-15bd8044d9de",
+    "updated_at": "2026-12-22T06:28:31.511534+00:00",
+    "archived_at": null,
+    "user_story_id": "25cc139a-1250-4da2-8fa0-11af1992f5b3",
+    "acceptance_criterion_ids": [
+      "1702407a-ff6f-4aa4-9336-ffb9ef1319e6"
+    ]
+  }
+}

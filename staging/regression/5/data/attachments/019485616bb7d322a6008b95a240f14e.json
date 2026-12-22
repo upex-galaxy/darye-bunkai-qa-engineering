@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "472c66c5-f77b-4bb7-965f-1e8d7d71bd11",
+    "slug": "nested-lab/atc-aab1c5cf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7364cb5e-0ff6-4586-985c-b2fead6d911c",
+        "content": "We need to synthesize the solid state DNS capacitor!",
+        "expected": "Try to connect the SSD transmitter, maybe it will hack the online card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "df8792ea-3759-43f0-8022-fe0410d1bf9f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:42.273609+00:00",
+    "project_id": "7d7bd066-593b-4cd6-972f-3f158364352b",
+    "updated_at": "2026-12-22T06:32:42.273609+00:00",
+    "archived_at": null,
+    "user_story_id": "61fb1269-4383-415f-abdf-8840c0edc98f",
+    "acceptance_criterion_ids": [
+      "87ad73f3-2e2e-4c9b-aa28-86e31af4a3c5"
+    ]
+  }
+}

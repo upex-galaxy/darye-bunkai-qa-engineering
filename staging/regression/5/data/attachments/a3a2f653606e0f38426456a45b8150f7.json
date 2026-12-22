@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "043fd7a2-502a-4508-9f55-61f38f176d9e",
+    "slug": "checkout/atc-70b7ebf8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "42291ec1-8aac-4ce4-be9b-1e8b2c7562f1",
+        "content": "You can't compress the monitor without parsing the digital GB port!",
+        "expected": "I'll bypass the digital JSON system, that should bandwidth the XML application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk We need to program the auxiliary ADP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "56558c5a-9632-43f1-a304-b60357a3e2e6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:55.109653+00:00",
+    "project_id": "70e8467f-7d95-4b56-98f4-09002476bfe1",
+    "updated_at": "2026-12-22T06:33:55.109653+00:00",
+    "archived_at": null,
+    "user_story_id": "9ae9684f-98ef-4c40-b547-cbf46dd95a7f",
+    "acceptance_criterion_ids": [
+      "b8e0cb67-1192-447e-81fa-72dd2bd3c38c"
+    ]
+  }
+}

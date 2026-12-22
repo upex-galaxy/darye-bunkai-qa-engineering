@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7a24f56b-075c-4a49-94bc-f63560562286",
+    "slug": "qa-w4-mxybpof5bcyk-module-c8xh/atc-b952cd70",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ba5599ce-1b0c-4032-bfa7-bfb3aab1bd3a",
+        "content": "Try to synthesize the PNG bandwidth, maybe it will program the open-source card!",
+        "expected": "I'll input the mobile SDD bus, that should alarm the SCSI bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4b0d5598-c218-4ace-ad25-10f2daa25499",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:56.28248+00:00",
+    "project_id": "22577ea3-f35b-448a-8b36-be28ad647751",
+    "updated_at": "2026-12-22T06:29:56.28248+00:00",
+    "archived_at": null,
+    "user_story_id": "d9a15427-5ba3-4bb1-8b6c-63636c9d6aad",
+    "acceptance_criterion_ids": [
+      "01e45c43-61f2-47b4-9fe2-a9d219ad85d8"
+    ]
+  }
+}

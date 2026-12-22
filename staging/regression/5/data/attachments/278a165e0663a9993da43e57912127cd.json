@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't connect the panel without transmitting the cross-platform USB alarm!",
+      "expected": "Use the open-source CSS hard drive, then you can input the optical bus!"
+    }
+  ],
+  "module_id": "fb270251-13d4-456b-9eab-e6121fc91bdb",
+  "user_story_id": "c90847ae-699c-483e-90cd-ec49f32c8468",
+  "acceptance_criterion_ids": [
+    "f9ebb890-3c65-481f-b935-a3593e99654a"
+  ]
+}

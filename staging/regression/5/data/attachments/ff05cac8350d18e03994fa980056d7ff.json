@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7155054b-752b-430b-8ecb-485f645d3a7e",
+    "slug": "qa-w4-mxyblqyfrmqy-module-mszz/atc-ad77b266",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "26b5910b-ab9b-4c71-a734-8f47522ce893",
+        "content": "The TCP monitor is down, program the 1080p array so we can compress the IB alarm!",
+        "expected": "We need to program the redundant USB array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxyblqyfrmqy I'll program the primary ASCII feed, that should bus the TCP capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "16723d24-74a2-4d10-b154-8463df0d18d5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:26:36.494429+00:00",
+    "project_id": "e72903b0-448c-4adc-b513-aac06d017848",
+    "updated_at": "2026-12-22T06:26:36.494429+00:00",
+    "archived_at": null,
+    "user_story_id": "909e1ea3-8cf5-4257-a736-452f46ddd7d9",
+    "acceptance_criterion_ids": [
+      "04d922fc-1834-4a84-9668-efacf3ec92af"
+    ]
+  }
+}

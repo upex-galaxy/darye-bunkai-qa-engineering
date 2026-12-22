@@ -1,0 +1,15 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/4bde73bd-090b-44e4-b2c6-d16bd576f61c/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/6dffb0b9-8fcf-449b-8da8-70976b024109/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/6dffb0b9-8fcf-449b-8da8-70976b024109/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/7c63c21a-46d7-4fdd-b77b-b919d61e9d55/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/0e91bceb-7451-4d24-ad64-e2ab956a284a/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/75b70f0b-14b4-42c3-81b0-bd7fdf858476/steps/d6ed2837-108b-431b-aa32-bc00199a2162/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/75b70f0b-14b4-42c3-81b0-bd7fdf858476/finish
+✅ [BK-3015] readsFailForAtcRepeated501Times - PASS (3817ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/4bde73bd-090b-44e4-b2c6-d16bd576f61c/chat/entities/resolve
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/4bde73bd-090b-44e4-b2c6-d16bd576f61c

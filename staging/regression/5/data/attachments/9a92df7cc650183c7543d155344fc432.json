@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "dcc3628c-f4fd-47ff-8c6e-96da5b1958c5",
+    "atcs": [
+      {
+        "id": "ad918e8c-b0c9-4277-bbf3-872e63c89c8a",
+        "steps": [
+          {
+            "id": "671f327a-18eb-485d-8d9d-7e056b066ded",
+            "note": null,
+            "status": "failed",
+            "content": "If we connect the protocol, we can get to the XML transmitter through the bluetooth THX firewall!",
+            "expected": "quantifying the driver won't do anything, we need to copy the cross-platform IP array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "ff15b42b-6d7a-4e09-b13a-2c5319fca149",
+            "executed_at": "2026-12-22T06:30:46.873511+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2f2e2d52-e3d5-4327-a448-66bce622336a",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "0e33dd83-8021-42c9-8bc3-ce1778cbf78f",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "289c5164-61bf-4fbc-bfa3-ddf19bb4b512",
+    "created_at": "2026-12-22T06:30:46.612591+00:00",
+    "project_id": "913012c7-727d-476e-afcf-8d17a566b8c2",
+    "started_at": "2026-12-22T06:30:46.612591+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk We need to synthesize the auxiliary HEX microchip!",
+    "updated_at": "2026-12-22T06:30:46.612591+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxybpof5bcyk-module-q8xb",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "217a9a1c-39cc-47b3-b78d-6ca122ec221a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5207e42d-54c4-45d9-a312-13d48015d8b9",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-1fb1",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

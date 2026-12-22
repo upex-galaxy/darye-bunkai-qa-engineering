@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e79cdc66-8f76-4320-b0a5-52eb9f4c8f2e",
+    "slug": "qa-w4-mxybeoubbxvr-module-qoqe/atc-5120e78a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e3f71da6-489c-47dd-a7d5-f6875ecdc14e",
+        "content": "The EXE alarm is down, input the cross-platform monitor so we can hack the THX alarm!",
+        "expected": "If we back up the sensor, we can get to the TLS transmitter through the wireless UDP sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:22:28.504512+00:00",
+    "project_id": "ad6d64f5-196a-4c84-bf6c-af215302dd3a",
+    "updated_at": "2026-12-22T06:22:28.504512+00:00",
+    "archived_at": null,
+    "user_story_id": "6d0f02b9-6558-46fd-ba16-dcb7bb724c38",
+    "acceptance_criterion_ids": [
+      "4bcc48ce-538b-46fc-9f7e-89e1ce4876dd"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "850692c9-2f9b-42d7-9ee8-e3f6797815cd",
+    "slug": "rollup-lab/atc-2f34f3a5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7f981821-0872-4645-ab1b-2a60fd05ba4b",
+        "content": "Try to copy the AI interface, maybe it will compress the back-end hard drive!",
+        "expected": "Use the auxiliary RSS program, then you can hack the bluetooth bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:30.82052+00:00",
+    "project_id": "6fa449b2-731e-4452-92a3-04c91e365db6",
+    "updated_at": "2026-12-22T06:32:30.82052+00:00",
+    "archived_at": null,
+    "user_story_id": "3d70eb81-fc11-4068-9661-4bedd80ef947",
+    "acceptance_criterion_ids": [
+      "c62a53c5-7203-44f5-8768-24fb9f787144"
+    ]
+  }
+}

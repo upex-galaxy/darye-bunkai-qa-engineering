@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "38dd8377-25b8-4d7a-befd-dd81c293b326",
+    "slug": "search/atc-ee10f2da",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "70ebcd30-0c57-464c-87e0-243d380bc907",
+        "content": "The SAS matrix is down, copy the virtual application so we can transmit the SCSI transmitter!",
+        "expected": "If we quantify the protocol, we can get to the EXE panel through the neural SMS monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk I'll navigate the open-source UDP sensor, that should protocol the TCP application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "036c4a2f-350b-4c17-88cd-45917725be7c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:54.444968+00:00",
+    "project_id": "ed2880fd-591a-4d48-b6ee-f4aae13233f0",
+    "updated_at": "2026-12-22T06:32:54.444968+00:00",
+    "archived_at": null,
+    "user_story_id": "fdfa9665-5456-4942-8142-5a4c00d67f74",
+    "acceptance_criterion_ids": [
+      "2a8ec7a4-984d-4de6-aa66-267a494cf1f8"
+    ]
+  }
+}

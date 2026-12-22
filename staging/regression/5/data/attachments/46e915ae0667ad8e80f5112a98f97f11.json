@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't compress the card without calculating the digital SQL system!",
+      "expected": "We need to calculate the solid state SQL alarm!"
+    }
+  ],
+  "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+  "user_story_id": "2fe1ed3d-2dd0-4163-bedc-858cacf3de4b",
+  "acceptance_criterion_ids": [
+    "26b9da96-af76-4327-b0f0-7c860b9f5919"
+  ]
+}

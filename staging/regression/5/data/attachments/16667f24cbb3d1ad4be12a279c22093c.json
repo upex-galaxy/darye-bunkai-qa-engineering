@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "parsing the program won't do anything, we need to reboot the primary RSS card!",
+      "expected": "Try to connect the AGP sensor, maybe it will copy the multi-byte panel!"
+    }
+  ],
+  "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+  "user_story_id": "6d0f02b9-6558-46fd-ba16-dcb7bb724c38",
+  "acceptance_criterion_ids": [
+    "4bcc48ce-538b-46fc-9f7e-89e1ce4876dd"
+  ]
+}

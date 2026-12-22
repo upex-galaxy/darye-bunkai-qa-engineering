@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8c9adb14-5962-4a1b-b0a3-e6a5e742216b",
+    "slug": "qa-w4-mxybpof5bcyk-module-hike/atc-0ee3b738",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "976189a6-ff55-4cdb-addc-c32b859d5240",
+        "content": "If we bypass the bandwidth, we can get to the UTF8 application through the neural IB system!",
+        "expected": "bypassing the firewall won't do anything, we need to input the open-source THX system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7b14a6f5-110f-4af1-8d21-62014a841fa9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:30:05.902005+00:00",
+    "project_id": "94c3b832-859c-4f74-893a-267fcc0d1d83",
+    "updated_at": "2026-12-22T06:30:05.902005+00:00",
+    "archived_at": null,
+    "user_story_id": "5ebbe92d-bb6c-4b4b-890f-373ed743253b",
+    "acceptance_criterion_ids": [
+      "8197c800-92bc-452f-acc4-5180562f0eeb"
+    ]
+  }
+}

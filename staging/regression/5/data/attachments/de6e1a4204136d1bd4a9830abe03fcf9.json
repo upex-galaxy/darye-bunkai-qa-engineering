@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "2c063779-5c1f-4551-bbd5-96b9858b1465",
+    "atcs": [
+      {
+        "id": "5d53983b-c78e-487c-8177-aad21e34824f",
+        "steps": [
+          {
+            "id": "a4b01568-fbb3-4fa3-bca3-09f0e58e0d6e",
+            "note": null,
+            "status": "blocked",
+            "content": "The EXE alarm is down, input the cross-platform monitor so we can hack the THX alarm!",
+            "expected": "If we back up the sensor, we can get to the TLS transmitter through the wireless UDP sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e3f71da6-489c-47dd-a7d5-f6875ecdc14e",
+            "executed_at": "2026-12-22T06:22:31.587178+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e79cdc66-8f76-4320-b0a5-52eb9f4c8f2e",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "a6fefc3a-e6bc-4fbe-af34-1612ecf2903a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+    "created_at": "2026-12-22T06:22:31.217081+00:00",
+    "project_id": "ad6d64f5-196a-4c84-bf6c-af215302dd3a",
+    "started_at": "2026-12-22T06:22:31.217081+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybeoubbxvr You can't hack the alarm without overriding the bluetooth HEX card!",
+    "updated_at": "2026-12-22T06:22:31.85459+00:00",
+    "finished_at": "2026-12-22T06:22:31.85459+00:00",
+    "module_name": "qa-w4-mxybeoubbxvr-module-qoqe",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5b65f2b7-28fe-4538-be13-ed477f6c26cb",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "bf755974-d2f0-492f-8254-d73ec5766c8a",
+    "environment_name": "qa-w4-mxybeoubbxvr-env-wrrj",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

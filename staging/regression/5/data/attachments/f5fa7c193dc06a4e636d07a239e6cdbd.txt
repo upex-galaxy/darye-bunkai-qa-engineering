@@ -1,0 +1,15 @@
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/auth/signin
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/auth/signin
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/b39a3ba6-6aae-4029-87e2-77ed6051bf2f
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/95993a01-90a5-406a-a96a-44b8e52f2f37
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/d5e29244-91a0-42b2-bf9e-00c0bdab8f53
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/auth/sign-out
+✅ [BK-2608] signOutRevokingEndsEverySession - PASS (440ms)
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API NOK: 400 - https://fmbpikzpkafptqximhxn.supabase.co/auth/v1/token

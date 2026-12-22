@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the optical SSL panel, then you can copy the optical bandwidth!",
+      "expected": "Use the redundant PNG capacitor, then you can program the mobile array!"
+    }
+  ],
+  "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+  "user_story_id": "7ea45a1c-9f43-443e-bbda-fe49d649eaa5",
+  "acceptance_criterion_ids": [
+    "94e94a7e-d5a0-44ac-b64f-4d9f59801470"
+  ]
+}

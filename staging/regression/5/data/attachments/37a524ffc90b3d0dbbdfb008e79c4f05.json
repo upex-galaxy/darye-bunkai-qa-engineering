@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code over the cart limit",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The EXE alarm is down, input the cross-platform monitor so we can hack the THX alarm!",
+      "expected": "If we back up the sensor, we can get to the TLS transmitter through the wireless UDP sensor!"
+    }
+  ],
+  "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+  "user_story_id": "6d0f02b9-6558-46fd-ba16-dcb7bb724c38",
+  "acceptance_criterion_ids": [
+    "4bcc48ce-538b-46fc-9f7e-89e1ce4876dd"
+  ]
+}

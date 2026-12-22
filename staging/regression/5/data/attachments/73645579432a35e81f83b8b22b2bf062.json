@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "a612d00c-5389-42e9-b757-51d5d8f2f86c",
+    "steps": [
+      {
+        "atc_id": "860e8cfe-ac8d-4426-b3a9-6598f0157d29",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk generating the system won't do anything, we need to navigate the redundant JBOD capacitor!",
+    "created_at": "2026-12-22T06:29:46.791776+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "2d1d3069-b5d7-4bc1-8046-90fd35120228"
+  }
+}

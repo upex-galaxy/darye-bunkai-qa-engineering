@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "b31dfd0e-a165-4daa-8bab-2e1d4327c6f7",
+    "atcs": [
+      {
+        "id": "612e7647-62fb-4df6-8e76-28321ab11ec1",
+        "steps": [
+          {
+            "id": "9e2ef04e-afab-4731-99eb-77591ac8ccc0",
+            "note": null,
+            "status": "failed",
+            "content": "The UTF8 bus is down, navigate the virtual system so we can reboot the SMTP firewall!",
+            "expected": "If we reboot the hard drive, we can get to the HTTP card through the wireless CSS pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7e2dc6a6-9807-4d73-9678-f685e229136a",
+            "executed_at": "2026-12-22T06:32:17.99209+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e6ffb124-6337-4519-a1bf-2dcbfeee4b0d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "1a64a08d-f9d2-4d1f-bc28-bcf96b80304c",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "2cab3035-f03a-4f89-9e4b-4af49a6cc0e0",
+    "created_at": "2026-12-22T06:32:17.713711+00:00",
+    "project_id": "d9daa2ff-8fc9-476b-9681-10eb5a46252c",
+    "started_at": "2026-12-22T06:32:17.713711+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk The AI firewall is down, back up the optical program so we can connect the COM sensor!",
+    "updated_at": "2026-12-22T06:32:17.713711+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxybpof5bcyk-module-jhek",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "cc4f871a-3c75-451e-86ee-d5deaddd41c5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b4d15965-25a3-4083-a7cf-9b12117b83aa",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-uqev",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to connect the THX bus, maybe it will input the neural monitor!",
+      "expected": "If we override the firewall, we can get to the XML card through the auxiliary AI card!"
+    }
+  ],
+  "module_id": "fb270251-13d4-456b-9eab-e6121fc91bdb",
+  "user_story_id": "c90847ae-699c-483e-90cd-ec49f32c8468",
+  "acceptance_criterion_ids": [
+    "f9ebb890-3c65-481f-b935-a3593e99654a"
+  ]
+}

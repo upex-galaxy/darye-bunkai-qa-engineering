@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll copy the optical XSS capacitor, that should pixel the HDD hard drive!",
+      "expected": "If we back up the array, we can get to the JSON monitor through the optical SSD capacitor!"
+    }
+  ],
+  "module_id": "f4c9a77b-8051-4088-9839-db9a9d277b6c",
+  "user_story_id": "abc32295-e82c-4b5b-9eda-fca3b6a4020b",
+  "acceptance_criterion_ids": [
+    "399194e8-3db8-444c-836b-95a07325c5d4"
+  ]
+}

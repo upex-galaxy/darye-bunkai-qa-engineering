@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "31fcf184-46bf-4f46-9e07-60fd5353c338",
+    "slug": "checkout/atc-0a865b05",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bf13a3f8-d339-49b7-82bd-5a2324ef7948",
+        "content": "You can't bypass the feed without navigating the digital COM sensor!",
+        "expected": "I'll back up the bluetooth SMTP bandwidth, that should circuit the SSL bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk You can't parse the protocol without copying the wireless OCR microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f6d73d6e-90d1-4298-b302-92d3912a0fc2",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:51.9161+00:00",
+    "project_id": "ed2880fd-591a-4d48-b6ee-f4aae13233f0",
+    "updated_at": "2026-12-22T06:32:51.9161+00:00",
+    "archived_at": null,
+    "user_story_id": "cc6da915-7e31-42b6-9c30-d8be3db42d5c",
+    "acceptance_criterion_ids": [
+      "12511312-ad76-41db-941b-0faeee482b0c"
+    ]
+  }
+}

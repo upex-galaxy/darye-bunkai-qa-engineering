@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1e9b97be-f002-4ae1-b860-9e471b190637",
+    "slug": "qa-w4-mxybpof5bcyk-module-prvf/atc-d4f1ffdc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ac3c8d94-4501-43a9-913f-936fecda4b2d",
+        "content": "If we quantify the firewall, we can get to the SMTP bus through the 1080p OCR circuit!",
+        "expected": "Use the neural UTF8 application, then you can program the wireless microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fb270251-13d4-456b-9eab-e6121fc91bdb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:14.47126+00:00",
+    "project_id": "37ab4bc9-0c73-425f-9841-4b2560d1537f",
+    "updated_at": "2026-12-22T06:29:14.47126+00:00",
+    "archived_at": null,
+    "user_story_id": "c90847ae-699c-483e-90cd-ec49f32c8468",
+    "acceptance_criterion_ids": [
+      "f9ebb890-3c65-481f-b935-a3593e99654a"
+    ]
+  }
+}

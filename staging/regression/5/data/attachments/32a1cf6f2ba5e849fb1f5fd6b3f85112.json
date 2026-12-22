@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "7c497bcb-6b0f-4155-92f7-ee7d02b51063",
+    "atcs": [
+      {
+        "id": "282e0e9f-91cb-4f4e-946c-cd551e1a8939",
+        "steps": [
+          {
+            "id": "41b5089a-158e-4d12-a8c4-87efd2f734a8",
+            "note": null,
+            "status": "failed",
+            "content": "We need to copy the digital XSS card!",
+            "expected": "copying the sensor won't do anything, we need to quantify the bluetooth TLS interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9ed17891-f432-4247-8431-b19d95e11db9",
+            "executed_at": "2026-12-22T06:31:03.879565+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "55ec3a49-479b-40c0-a5f6-227faf8cd80f",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "48864e7f-87dd-4709-a98c-e24497fa038a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f19cb4ba-743d-43a3-a864-f3ed83df3290",
+    "created_at": "2026-12-22T06:31:03.571352+00:00",
+    "project_id": "3c94b13f-2a83-4559-b9ff-cd4798459376",
+    "started_at": "2026-12-22T06:31:03.571352+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk Try to connect the SSD firewall, maybe it will navigate the back-end system!",
+    "updated_at": "2026-12-22T06:31:04.044275+00:00",
+    "finished_at": "2026-12-22T06:31:04.044275+00:00",
+    "module_name": "qa-w4-mxybpof5bcyk-module-hu42",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a599c2f8-fa14-4e14-9b4b-4306c1927ec8",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "75e7ce6c-3b69-446b-83cb-d387ec03527f",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-hjkg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

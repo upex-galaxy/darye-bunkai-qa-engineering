@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ffe9e40a-f7b6-48fd-8b5e-8be0bc96b56a",
+    "slug": "rollup-lab/atc-08de6bc6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4cdeaabe-2511-459d-b6f4-d9372d749986",
+        "content": "I'll compress the haptic THX firewall, that should array the RAM pixel!",
+        "expected": "I'll compress the open-source SSD system, that should application the PCI matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:30.606295+00:00",
+    "project_id": "6fa449b2-731e-4452-92a3-04c91e365db6",
+    "updated_at": "2026-12-22T06:32:30.606295+00:00",
+    "archived_at": null,
+    "user_story_id": "3d70eb81-fc11-4068-9661-4bedd80ef947",
+    "acceptance_criterion_ids": [
+      "c62a53c5-7203-44f5-8768-24fb9f787144"
+    ]
+  }
+}

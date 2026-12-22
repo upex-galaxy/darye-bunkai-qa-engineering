@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to copy the digital XSS card!",
+      "expected": "copying the sensor won't do anything, we need to quantify the bluetooth TLS interface!"
+    }
+  ],
+  "module_id": "f19cb4ba-743d-43a3-a864-f3ed83df3290",
+  "user_story_id": "85ecf8ab-6370-46e3-80db-8b4326ca6f28",
+  "acceptance_criterion_ids": [
+    "d7056ea7-d527-40d5-bad9-fa70225a0071"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't override the microchip without navigating the virtual JSON pixel!",
+      "expected": "We need to index the primary AGP array!"
+    }
+  ],
+  "module_id": "6bc749a5-da72-44b7-8161-14517dad6d1c",
+  "user_story_id": "1384fa57-f8a6-47c9-a9d9-31b094e44843",
+  "acceptance_criterion_ids": [
+    "fec7db03-da0a-4dc8-9a1e-15c95247b480"
+  ]
+}

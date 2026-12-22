@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bf7e163c-9866-4017-9a2f-050789cb4b6b",
+    "slug": "rollup-lab/atc-eb15a122",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "11542cb8-598b-4b75-974b-bda55dfc11b9",
+        "content": "Try to navigate the HTTP feed, maybe it will parse the back-end microchip!",
+        "expected": "I'll synthesize the auxiliary SMTP system, that should application the HEX interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:27.075558+00:00",
+    "project_id": "6fa449b2-731e-4452-92a3-04c91e365db6",
+    "updated_at": "2026-12-22T06:32:27.075558+00:00",
+    "archived_at": null,
+    "user_story_id": "7ea45a1c-9f43-443e-bbda-fe49d649eaa5",
+    "acceptance_criterion_ids": [
+      "94e94a7e-d5a0-44ac-b64f-4d9f59801470"
+    ]
+  }
+}

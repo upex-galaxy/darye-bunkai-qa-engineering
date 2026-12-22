@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b53d9bdc-c085-44ae-b861-6c5cd2968c4e",
+    "slug": "checkout/atc-7bd2430c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b3f38d3e-c398-4f25-ab5d-5064934de4a5",
+        "content": "I'll parse the primary SSL program, that should capacitor the XML bandwidth!",
+        "expected": "If we index the alarm, we can get to the GB bus through the cross-platform GB system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk The UDP microchip is down, reboot the solid state card so we can reboot the HDD protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6e8862bc-7dec-4108-a991-62db0528b984",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:25.585867+00:00",
+    "project_id": "cc72cf9e-bc2b-4c30-893e-1c12fa373d0b",
+    "updated_at": "2026-12-22T06:33:25.585867+00:00",
+    "archived_at": null,
+    "user_story_id": "69cf00d4-45fe-47a3-8638-ae21619b7da2",
+    "acceptance_criterion_ids": [
+      "bf276072-6e52-40cd-adfa-d3218a833c01"
+    ]
+  }
+}

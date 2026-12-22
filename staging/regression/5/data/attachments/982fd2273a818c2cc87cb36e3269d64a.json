@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e5ea2a54-5299-450f-98c8-61a0fda08fa5",
+    "slug": "qa-w4-mxybpof5bcyk-module-oj78/atc-4007d535",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d43446e2-aede-4769-8e35-ba2add159f6a",
+        "content": "The JBOD firewall is down, override the virtual alarm so we can input the IB system!",
+        "expected": "You can't override the program without parsing the multi-byte EXE array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ff132e58-82d5-40c1-8428-4961a076162e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:30:24.912248+00:00",
+    "project_id": "65dce5e5-2d7d-47a6-ac00-4c3d8005d28b",
+    "updated_at": "2026-12-22T06:30:24.912248+00:00",
+    "archived_at": null,
+    "user_story_id": "dc0c9413-a896-45ca-b66f-cf40306147a6",
+    "acceptance_criterion_ids": [
+      "ab05640f-0a08-4e3b-a8c2-c39ec2ccf332"
+    ]
+  }
+}

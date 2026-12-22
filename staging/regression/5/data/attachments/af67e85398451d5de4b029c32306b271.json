@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "511205c9-5a01-4463-b1cf-b0fb30df4f9b",
+    "slug": "rollup-lab/atc-f487895c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1a78dbb4-0e4a-4cb6-b510-104b9d65a151",
+        "content": "We need to bypass the mobile USB transmitter!",
+        "expected": "synthesizing the card won't do anything, we need to copy the multi-byte SCSI transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:26.168356+00:00",
+    "project_id": "6fa449b2-731e-4452-92a3-04c91e365db6",
+    "updated_at": "2026-12-22T06:32:26.168356+00:00",
+    "archived_at": null,
+    "user_story_id": "dc5392b3-1c65-44b1-9269-a304cdf0109f",
+    "acceptance_criterion_ids": [
+      "09b80fe3-ddc4-4f19-b5e9-db42dfa163d6"
+    ]
+  }
+}

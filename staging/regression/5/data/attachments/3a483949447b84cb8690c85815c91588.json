@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "1b8b99c3-75d2-4ab1-bb0f-70258c9ae738",
+    "atcs": [
+      {
+        "id": "e915900a-9f4e-4fce-9f19-f9188b07a907",
+        "steps": [
+          {
+            "id": "01470ef7-0d5a-406a-b6cf-7aaf59109be8",
+            "note": null,
+            "status": "passed",
+            "content": "We need to synthesize the neural HEX alarm!",
+            "expected": "Try to calculate the AI alarm, maybe it will input the back-end hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fc161f00-2103-46db-9229-c6185aee5836",
+            "executed_at": "2026-12-22T06:27:57.747132+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0967344e-2113-4fe4-beff-1abd0440e24c",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxybnt6ppzdm The SAS microchip is down, parse the online bus so we can bypass the VGA feed!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "45627c3d-5a56-4982-9f13-9f7366ba780b",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "22d90deb-d1ea-4411-b949-d9adf4ca634b",
+    "created_at": "2026-12-22T06:27:57.463693+00:00",
+    "project_id": "846d3401-c66d-4d92-b5a6-5b1f4b822cb0",
+    "started_at": "2026-12-22T06:27:57.463693+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybnt6ppzdm connecting the circuit won't do anything, we need to compress the haptic FTP pixel!",
+    "updated_at": "2026-12-22T06:27:57.903056+00:00",
+    "finished_at": "2026-12-22T06:27:57.903056+00:00",
+    "module_name": "qa-w4-mxybnt6ppzdm-module-5yyj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "4ca3c328-fc17-4224-b5d4-3112e172a025",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "f6a3e84e-d63f-417b-8a89-adfb05147044",
+    "environment_name": "qa-w4-mxybnt6ppzdm-env-oorm",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

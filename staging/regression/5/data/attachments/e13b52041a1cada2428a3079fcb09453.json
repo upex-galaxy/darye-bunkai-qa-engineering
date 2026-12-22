@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "bypassing the port won't do anything, we need to reboot the online THX bus!",
+      "expected": "Use the haptic OCR circuit, then you can calculate the mobile array!"
+    }
+  ],
+  "module_id": "4083d09b-3b41-44ac-b8ee-4e81dc8d03fa",
+  "user_story_id": "3c0dfbc7-8beb-4c06-b867-22b744266198",
+  "acceptance_criterion_ids": [
+    "2f430bb9-4964-4cf7-8c66-6b3951fedba6"
+  ]
+}

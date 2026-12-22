@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "ecd65215-cf58-4580-8317-c613a1c5e6c6",
+    "atcs": [
+      {
+        "id": "a573ec5b-f37d-4d36-be96-f609cef6faac",
+        "steps": [
+          {
+            "id": "13ffb41a-f4b0-4e3c-95e7-123ecaed60bb",
+            "note": null,
+            "status": "passed",
+            "content": "We need to synthesize the solid state DNS capacitor!",
+            "expected": "Try to connect the SSD transmitter, maybe it will hack the online card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7364cb5e-0ff6-4586-985c-b2fead6d911c",
+            "executed_at": "2026-12-22T06:32:43.71635+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "472c66c5-f77b-4bb7-965f-1e8d7d71bd11",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "de77c014-7a59-4339-a8a3-265f87f9238a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "df8792ea-3759-43f0-8022-fe0410d1bf9f",
+    "created_at": "2026-12-22T06:32:43.509763+00:00",
+    "project_id": "7d7bd066-593b-4cd6-972f-3f158364352b",
+    "started_at": "2026-12-22T06:32:43.509763+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk The API program is down, override the digital firewall so we can hack the AI card!",
+    "updated_at": "2026-12-22T06:32:43.867554+00:00",
+    "finished_at": "2026-12-22T06:32:43.867554+00:00",
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "af794f09-1bfa-4155-adcc-5874a7ce63f7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "f845b540-9d6d-4cc1-920f-7d51320587ad",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-lh9x",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

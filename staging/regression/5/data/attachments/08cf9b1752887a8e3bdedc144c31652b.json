@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "00abd116-e298-42b6-81d9-4283090c4c7b",
+    "slug": "qa-w4-mxybpof5bcyk-module-byp1/atc-4918dd9b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "44642830-dbe9-4ad1-8588-3a47afd7dd2e",
+        "content": "Try to calculate the XSS program, maybe it will quantify the 1080p application!",
+        "expected": "calculating the bandwidth won't do anything, we need to override the virtual AGP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ff241b41-49df-479e-9309-57aeb9f68824",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:25.665402+00:00",
+    "project_id": "2a28f3b2-513d-4377-937f-49304cd6e430",
+    "updated_at": "2026-12-22T06:29:25.665402+00:00",
+    "archived_at": null,
+    "user_story_id": "1d9c20c9-635c-4fe1-b9b0-c2529cd0ebbf",
+    "acceptance_criterion_ids": [
+      "756b0c8f-5f8b-4753-ab2b-b30fc32470ca"
+    ]
+  }
+}

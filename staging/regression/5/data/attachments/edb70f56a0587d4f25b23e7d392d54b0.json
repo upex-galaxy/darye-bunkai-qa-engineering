@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't synthesize the capacitor without generating the virtual HEX circuit!",
+      "expected": "Use the back-end AI system, then you can calculate the primary system!"
+    }
+  ],
+  "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+  "user_story_id": "6d0f02b9-6558-46fd-ba16-dcb7bb724c38",
+  "acceptance_criterion_ids": [
+    "4bcc48ce-538b-46fc-9f7e-89e1ce4876dd"
+  ]
+}

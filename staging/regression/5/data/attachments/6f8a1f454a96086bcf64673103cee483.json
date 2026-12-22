@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8e503932-f0b1-4239-b393-ede0cc0b5a0a",
+    "slug": "checkout/atc-99919a20",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "01303c20-3d73-4b6e-ad96-1a6288f1f727",
+        "content": "If we copy the pixel, we can get to the THX driver through the back-end HDD bus!",
+        "expected": "Use the bluetooth CSS feed, then you can program the online bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk I'll generate the neural DRAM alarm, that should capacitor the JBOD monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6b51ebee-fe53-4f7a-a24c-e6358d6a71eb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:03.834031+00:00",
+    "project_id": "28579c04-4b63-49ad-aec7-bea36138d47d",
+    "updated_at": "2026-12-22T06:33:03.834031+00:00",
+    "archived_at": null,
+    "user_story_id": "0f0a527d-3341-47b5-b788-feeda1e954f2",
+    "acceptance_criterion_ids": [
+      "08ecaf9d-a5a5-4561-85cf-24d764427987"
+    ]
+  }
+}

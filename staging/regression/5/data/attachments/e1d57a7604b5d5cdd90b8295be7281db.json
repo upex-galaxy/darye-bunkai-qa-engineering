@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The JBOD firewall is down, override the virtual alarm so we can input the IB system!",
+      "expected": "You can't override the program without parsing the multi-byte EXE array!"
+    }
+  ],
+  "module_id": "ff132e58-82d5-40c1-8428-4961a076162e",
+  "user_story_id": "dc0c9413-a896-45ca-b66f-cf40306147a6",
+  "acceptance_criterion_ids": [
+    "ab05640f-0a08-4e3b-a8c2-c39ec2ccf332"
+  ]
+}

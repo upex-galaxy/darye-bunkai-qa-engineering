@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c2bbd41d-55fe-479e-b514-4a57cd73cc1a",
+    "slug": "search/atc-b26dfcb0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2ad503ab-b680-46ce-a95c-be51ad0a5e39",
+        "content": "bypassing the protocol won't do anything, we need to index the primary UDP program!",
+        "expected": "The DNS port is down, bypass the wireless pixel so we can bypass the TCP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk Use the neural TLS driver, then you can override the virtual interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ab65440e-0d38-40a1-ab04-1369924b9e5e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:06.113627+00:00",
+    "project_id": "28579c04-4b63-49ad-aec7-bea36138d47d",
+    "updated_at": "2026-12-22T06:33:06.113627+00:00",
+    "archived_at": null,
+    "user_story_id": "f0137081-9ff7-4410-82b3-c56d67430ae5",
+    "acceptance_criterion_ids": [
+      "bfeffd2d-4e7f-42a7-ab75-8bf40aa0b684"
+    ]
+  }
+}

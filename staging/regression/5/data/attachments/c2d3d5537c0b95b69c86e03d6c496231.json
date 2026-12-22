@@ -1,0 +1,30 @@
+{
+  "bug": {
+    "id": "c8b048e9-b1d0-47a0-888c-c969d4ac9c15",
+    "title": "qa-w4-mxybeoubbxvr bug 47",
+    "atc_id": null,
+    "module": {
+      "id": "2fa5eb13-c457-4080-a2a9-c76385974196",
+      "name": "qa-w4-mxybeoubbxvr-module-s4ax",
+      "path": "qa-w4-mxybeoubbxvr-module-s4ax",
+      "archived_at": null
+    },
+    "origin": null,
+    "run_id": null,
+    "status": "open",
+    "severity": "P3",
+    "module_id": "2fa5eb13-c457-4080-a2a9-c76385974196",
+    "created_at": "2026-12-22T06:24:43.12742+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "project_id": "475d3e01-c17c-45df-916e-fd338ed0ffdf",
+    "updated_at": "2026-12-22T06:24:43.395509+00:00",
+    "description": null,
+    "run_step_id": null,
+    "workspace_id": "19654a1a-23a6-4e53-b494-c0e37328f6cb",
+    "evidence_urls": [],
+    "content_version": 1,
+    "assignee_user_id": "80b9520a-20df-459c-88e1-d8ccb661d3fe",
+    "steps_to_reproduce": "",
+    "evidence_attachments": []
+  }
+}

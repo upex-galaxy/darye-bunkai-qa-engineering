@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "04813666-59ac-4323-a31a-cfa8c6194708",
+    "slug": "qa-w4-mxybeoubbxvr-module-rkhj/atc-ed6292b4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d1f34b28-1489-48f9-80ae-f22990c93f2c",
+        "content": "We need to override the wireless TLS pixel!",
+        "expected": "You can't generate the port without parsing the 1080p SDD panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybeoubbxvr We need to hack the haptic SDD hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c3162d8e-0f4f-47dc-a77d-05a7198ac48c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:24:00.923224+00:00",
+    "project_id": "666ce1af-4db3-48c1-ba89-e18728999631",
+    "updated_at": "2026-12-22T06:24:00.923224+00:00",
+    "archived_at": null,
+    "user_story_id": "8d5e2d40-bb32-40ad-80fa-78220d13043c",
+    "acceptance_criterion_ids": [
+      "7be4424a-cf62-45aa-b8b1-a475908ead09"
+    ]
+  }
+}

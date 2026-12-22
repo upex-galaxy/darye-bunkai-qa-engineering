@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "5bbee5be-40c2-403f-83b6-e2d598f40a87",
+    "atcs": [
+      {
+        "id": "c7be2337-8fc3-497c-abc6-9a57977be097",
+        "steps": [
+          {
+            "id": "4f18872d-ed09-4a89-84d7-22dac63f6613",
+            "note": null,
+            "status": "passed",
+            "content": "The TCP monitor is down, program the 1080p array so we can compress the IB alarm!",
+            "expected": "We need to program the redundant USB array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "26b5910b-ab9b-4c71-a734-8f47522ce893",
+            "executed_at": "2026-12-22T06:26:37.259613+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7155054b-752b-430b-8ecb-485f645d3a7e",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxyblqyfrmqy I'll program the primary ASCII feed, that should bus the TCP capacitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "bd5f0a41-c7f1-4d55-b519-dee7e535d891",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "16723d24-74a2-4d10-b154-8463df0d18d5",
+    "created_at": "2026-12-22T06:26:37.011983+00:00",
+    "project_id": "e72903b0-448c-4adc-b513-aac06d017848",
+    "started_at": "2026-12-22T06:26:37.011983+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxyblqyfrmqy I'll synthesize the solid state SSD driver, that should card the OCR alarm!",
+    "updated_at": "2026-12-22T06:26:37.407598+00:00",
+    "finished_at": "2026-12-22T06:26:37.407598+00:00",
+    "module_name": "qa-w4-mxyblqyfrmqy-module-mszz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "809d59c7-17af-40e0-a2a3-ae6e9add0538",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "37ec8d12-4f8e-4981-a902-3f9ae1b8dff4",
+    "environment_name": "qa-w4-mxyblqyfrmqy-env-hm3m",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

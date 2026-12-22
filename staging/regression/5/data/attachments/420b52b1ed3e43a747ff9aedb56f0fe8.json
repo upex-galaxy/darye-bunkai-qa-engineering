@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "c1930dff-b595-4122-8e30-7bef9d1b4618",
+    "atcs": [
+      {
+        "id": "5cde9db2-621b-4d5c-947d-213bd2424a1a",
+        "steps": [
+          {
+            "id": "1445d9b5-acec-496b-b1ea-8fa5e0a21802",
+            "note": null,
+            "status": "blocked",
+            "content": "The SQL matrix is down, compress the haptic monitor so we can reboot the SCSI bus!",
+            "expected": "overriding the protocol won't do anything, we need to calculate the wireless ADP alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "34f8f1b3-93e4-4f9c-bfaa-4789633e9e7a",
+            "executed_at": "2026-12-22T06:29:39.448179+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "aa7cebf7-8a0f-47f8-a9cc-fea46bca8f53",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "d8ecdc78-62dd-4c93-b970-fdd60c9d9f0d",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "f4c9a77b-8051-4088-9839-db9a9d277b6c",
+    "created_at": "2026-12-22T06:29:39.1892+00:00",
+    "project_id": "70777d3c-fe22-449a-afa3-2e0a885f13fd",
+    "started_at": "2026-12-22T06:29:39.1892+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybpof5bcyk The VGA capacitor is down, compress the back-end firewall so we can transmit the GB system!",
+    "updated_at": "2026-12-22T06:29:39.1892+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxybpof5bcyk-module-5ysl",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f9a519ca-b058-4a67-bab6-7d1bc950a10f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1e2251a8-e3f7-4aed-a0e8-42b8bd5af073",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-xtyv",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

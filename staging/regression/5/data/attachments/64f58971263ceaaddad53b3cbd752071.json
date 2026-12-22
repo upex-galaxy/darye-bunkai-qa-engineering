@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e1dead45-08bb-4172-a90b-4e896d3f02f5",
+    "atcs": [
+      {
+        "id": "2fc1d78a-d5d2-4514-93fd-af5050ae127b",
+        "steps": [
+          {
+            "id": "18af17b5-e882-43f3-b2db-d5490b3c438e",
+            "note": null,
+            "status": "failed",
+            "content": "You can't synthesize the capacitor without generating the virtual HEX circuit!",
+            "expected": "Use the back-end AI system, then you can calculate the primary system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e1f60c1c-5e5f-4127-a626-1527eb797a93",
+            "executed_at": "2026-12-22T06:22:30.527445+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3495a8e0-c5a1-48db-8f40-5e552ad4fc2c",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ac2c592b-389d-484d-9f46-a6ec0224fcff",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+    "created_at": "2026-12-22T06:22:30.149364+00:00",
+    "project_id": "ad6d64f5-196a-4c84-bf6c-af215302dd3a",
+    "started_at": "2026-12-22T06:22:30.149364+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybeoubbxvr We need to navigate the digital PNG card!",
+    "updated_at": "2026-12-22T06:22:30.149364+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxybeoubbxvr-module-qoqe",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5b65f2b7-28fe-4538-be13-ed477f6c26cb",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "bf755974-d2f0-492f-8254-d73ec5766c8a",
+    "environment_name": "qa-w4-mxybeoubbxvr-env-wrrj",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

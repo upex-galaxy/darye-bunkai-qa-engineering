@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bb8974b7-7a19-421a-b10e-b8d908ab4805",
+    "slug": "qa-w4-mxybeoubbxvr-module-rkhj/atc-5df6e7cf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5f533d4d-0ba9-4b7a-8a6f-7d69a38ec33b",
+        "content": "Try to input the TLS monitor, maybe it will input the cross-platform transmitter!",
+        "expected": "The TLS system is down, reboot the wireless hard drive so we can override the THX card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybeoubbxvr The CSS panel is down, back up the auxiliary hard drive so we can synthesize the ASCII transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c3162d8e-0f4f-47dc-a77d-05a7198ac48c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:23:58.802211+00:00",
+    "project_id": "666ce1af-4db3-48c1-ba89-e18728999631",
+    "updated_at": "2026-12-22T06:23:58.802211+00:00",
+    "archived_at": null,
+    "user_story_id": "8d5e2d40-bb32-40ad-80fa-78220d13043c",
+    "acceptance_criterion_ids": [
+      "7be4424a-cf62-45aa-b8b1-a475908ead09"
+    ]
+  }
+}

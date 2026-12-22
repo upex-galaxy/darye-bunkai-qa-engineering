@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "74de8e68-811e-4f60-8cb0-f87dcd7e3491",
+    "slug": "qa-w4-mxybpof5bcyk-module-5ysl/atc-4e7c365a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2e47f722-5100-48a2-a3c9-a1abb055eae8",
+        "content": "You can't compress the alarm without calculating the multi-byte XML protocol!",
+        "expected": "If we index the system, we can get to the XSS bandwidth through the wireless HTTP card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f4c9a77b-8051-4088-9839-db9a9d277b6c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:35.984184+00:00",
+    "project_id": "70777d3c-fe22-449a-afa3-2e0a885f13fd",
+    "updated_at": "2026-12-22T06:29:35.984184+00:00",
+    "archived_at": null,
+    "user_story_id": "abc32295-e82c-4b5b-9eda-fca3b6a4020b",
+    "acceptance_criterion_ids": [
+      "399194e8-3db8-444c-836b-95a07325c5d4"
+    ]
+  }
+}

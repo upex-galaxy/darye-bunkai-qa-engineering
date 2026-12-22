@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to bypass the mobile USB transmitter!",
+      "expected": "synthesizing the card won't do anything, we need to copy the multi-byte SCSI transmitter!"
+    }
+  ],
+  "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+  "user_story_id": "dc5392b3-1c65-44b1-9269-a304cdf0109f",
+  "acceptance_criterion_ids": [
+    "09b80fe3-ddc4-4f19-b5e9-db42dfa163d6"
+  ]
+}

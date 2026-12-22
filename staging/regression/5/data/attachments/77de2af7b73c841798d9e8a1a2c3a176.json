@@ -1,0 +1,59 @@
+{
+  "test": {
+    "id": "5fd548de-107e-4b71-80f6-9534f5a59408",
+    "atcs": [
+      {
+        "id": "904cb939-1a89-4943-bcd7-e0c45f3822dd",
+        "slug": "qa-w4-mxybndw9usqe-module-flej/atc-17cf1125",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "3c8f0460-11e3-471b-a5ba-31758bab65e0",
+            "content": "I'll bypass the back-end AI port, that should card the JSON circuit!",
+            "expected": "The HTTP program is down, reboot the wireless microchip so we can navigate the ADP driver!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxybndw9usqe We need to connect the mobile SSL transmitter!",
+        "status": "pass",
+        "step_id": "4bfd9142-7055-4d48-8825-d475c19f2530",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "i01",
+      "i02",
+      "i03",
+      "i04",
+      "i05",
+      "i06",
+      "i07",
+      "i08",
+      "i09",
+      "i10",
+      "i11",
+      "i12",
+      "i13",
+      "i14",
+      "i15",
+      "i16",
+      "i17",
+      "i18",
+      "i19",
+      "i20"
+    ],
+    "plans": [],
+    "title": "Invoice export",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-22T06:27:28.762994+00:00",
+    "updated_at": "2026-12-22T06:27:28.954023+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "1e32b6d2-c1ae-49af-a5a0-9b971f985c66"
+  }
+}

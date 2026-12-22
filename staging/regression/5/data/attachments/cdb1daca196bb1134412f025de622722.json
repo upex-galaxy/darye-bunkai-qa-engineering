@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the online TLS pixel, then you can input the digital feed!",
+      "expected": "The DNS system is down, parse the mobile pixel so we can override the JSON alarm!"
+    }
+  ],
+  "module_id": "ff241b41-49df-479e-9309-57aeb9f68824",
+  "user_story_id": "1d9c20c9-635c-4fe1-b9b0-c2529cd0ebbf",
+  "acceptance_criterion_ids": [
+    "756b0c8f-5f8b-4753-ab2b-b30fc32470ca"
+  ]
+}

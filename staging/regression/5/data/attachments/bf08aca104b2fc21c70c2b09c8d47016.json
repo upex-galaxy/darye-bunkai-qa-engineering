@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll connect the auxiliary VGA firewall, that should capacitor the OCR panel!",
+      "expected": "Use the multi-byte RAM port, then you can override the primary system!"
+    }
+  ],
+  "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+  "user_story_id": "61debc05-26a2-4174-9148-ed7b73fa07b2",
+  "acceptance_criterion_ids": [
+    "fae64298-2a1a-47c0-9a34-f6ee750e72be"
+  ]
+}

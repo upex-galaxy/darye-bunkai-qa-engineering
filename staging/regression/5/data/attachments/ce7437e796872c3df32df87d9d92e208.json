@@ -1,0 +1,12 @@
+{
+  "acceptance_criterion": {
+    "id": "2a8ec7a4-984d-4de6-aa66-267a494cf1f8",
+    "title": "Card number is stored masked",
+    "position": 1,
+    "created_at": "2026-12-22T06:32:54.245385+00:00",
+    "archived_at": null,
+    "description": null,
+    "user_story_id": "fdfa9665-5456-4942-8142-5a4c00d67f74",
+    "archive_batch_id": null
+  }
+}

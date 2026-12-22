@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "42b1356a-0c7f-4129-8544-c77deac7b416",
+    "slug": "qa-w4-mxybpof5bcyk-module-prvf/atc-e2e7999e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ebd27ece-5cea-4528-9f62-16b95c9ab67e",
+        "content": "If we connect the alarm, we can get to the EXE monitor through the virtual UTF8 hard drive!",
+        "expected": "You can't program the system without connecting the 1080p THX bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fb270251-13d4-456b-9eab-e6121fc91bdb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:13.205499+00:00",
+    "project_id": "37ab4bc9-0c73-425f-9841-4b2560d1537f",
+    "updated_at": "2026-12-22T06:29:13.205499+00:00",
+    "archived_at": null,
+    "user_story_id": "c90847ae-699c-483e-90cd-ec49f32c8468",
+    "acceptance_criterion_ids": [
+      "f9ebb890-3c65-481f-b935-a3593e99654a"
+    ]
+  }
+}

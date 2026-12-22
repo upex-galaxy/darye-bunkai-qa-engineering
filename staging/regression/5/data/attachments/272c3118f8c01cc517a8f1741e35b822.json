@@ -1,0 +1,58 @@
+{
+  "data": [
+    {
+      "id": "b54e8eb7-e6a3-4b06-8947-0f78cef61f0c",
+      "title": "qa-w4-mxybeoubbxvr bug 2",
+      "module": {
+        "id": "94a31a4a-a43c-451f-b955-b64f410e8e25",
+        "name": "qa-w4-mxybeoubbxvr-module-c18f",
+        "path": "qa-w4-mxybeoubbxvr-module-c18f"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-22T06:24:08.633273+00:00",
+      "project_id": "5beccaac-31ce-44e6-bd41-504b9e20f62f",
+      "project_name": "qa-w4-mxybeoubbxvr-project-jm79",
+      "project_slug": "qa-w4-mxybeoubbxvr-project-jm79",
+      "workspace_id": "b290abaa-2021-4e90-8732-9cc611e84522",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "6948eb85-1eaf-4e50-93a4-9b768f038728",
+      "title": "qa-w4-mxybeoubbxvr bug 1",
+      "module": {
+        "id": "94a31a4a-a43c-451f-b955-b64f410e8e25",
+        "name": "qa-w4-mxybeoubbxvr-module-c18f",
+        "path": "qa-w4-mxybeoubbxvr-module-c18f"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-22T06:24:07.922378+00:00",
+      "project_id": "5beccaac-31ce-44e6-bd41-504b9e20f62f",
+      "project_name": "qa-w4-mxybeoubbxvr-project-jm79",
+      "project_slug": "qa-w4-mxybeoubbxvr-project-jm79",
+      "workspace_id": "b290abaa-2021-4e90-8732-9cc611e84522",
+      "assignee_user_id": null,
+      "assignee": null
+    }
+  ],
+  "aggregates": {
+    "by_status": {
+      "open": 2,
+      "closed": 0,
+      "resolved": 0,
+      "in_progress": 0
+    },
+    "by_severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 2,
+      "P4": 0
+    }
+  },
+  "next_cursor": null,
+  "workspace_bug_count": 2
+}

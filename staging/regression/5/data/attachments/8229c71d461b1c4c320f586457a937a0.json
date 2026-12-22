@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dc4822ec-af28-4892-b6b6-c2e489f6b88c",
+    "slug": "nested-lab-promo-codes/atc-4c621d40",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e3457816-d006-4e89-add7-f9532701df8a",
+        "content": "I'll back up the solid state ADP driver, that should monitor the SAS matrix!",
+        "expected": "Use the primary SQL sensor, then you can bypass the neural matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fc86d36e-5ef3-4692-a4a7-ad5e2b71a2d0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:32:42.531098+00:00",
+    "project_id": "7d7bd066-593b-4cd6-972f-3f158364352b",
+    "updated_at": "2026-12-22T06:32:42.531098+00:00",
+    "archived_at": null,
+    "user_story_id": "c775bafa-9711-42f4-800f-452c7121e251",
+    "acceptance_criterion_ids": [
+      "b9b5db98-0a63-4f40-bc05-015e5ef27fe7"
+    ]
+  }
+}

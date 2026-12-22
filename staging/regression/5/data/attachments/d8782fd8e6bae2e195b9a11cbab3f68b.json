@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d816227d-5520-46c5-9a88-0dc861bb5abc",
+    "slug": "qa-w4-mxybpof5bcyk-module-byp1/atc-f4517d49",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f46df66e-6ac5-4fc5-8a61-1139b9f59ccf",
+        "content": "The IB matrix is down, override the open-source system so we can copy the HTTP application!",
+        "expected": "We need to reboot the digital UDP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ff241b41-49df-479e-9309-57aeb9f68824",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:24.806689+00:00",
+    "project_id": "2a28f3b2-513d-4377-937f-49304cd6e430",
+    "updated_at": "2026-12-22T06:29:24.806689+00:00",
+    "archived_at": null,
+    "user_story_id": "1d9c20c9-635c-4fe1-b9b0-c2529cd0ebbf",
+    "acceptance_criterion_ids": [
+      "756b0c8f-5f8b-4753-ab2b-b30fc32470ca"
+    ]
+  }
+}

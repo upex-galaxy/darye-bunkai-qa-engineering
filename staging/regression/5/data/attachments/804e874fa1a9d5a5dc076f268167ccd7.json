@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9eb9c7ca-362d-48f1-bf78-53d8e474b67a",
+    "slug": "checkout/atc-6e3e4721",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e17922a3-e00e-4f4d-8c4e-61ae03363e9d",
+        "content": "You can't copy the application without parsing the primary HDD circuit!",
+        "expected": "Use the solid state ASCII card, then you can connect the 1080p alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk calculating the alarm won't do anything, we need to transmit the bluetooth HEX array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "56558c5a-9632-43f1-a304-b60357a3e2e6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:54.714791+00:00",
+    "project_id": "70e8467f-7d95-4b56-98f4-09002476bfe1",
+    "updated_at": "2026-12-22T06:33:54.714791+00:00",
+    "archived_at": null,
+    "user_story_id": "9ae9684f-98ef-4c40-b547-cbf46dd95a7f",
+    "acceptance_criterion_ids": [
+      "9ef57a6d-e3f5-4cc6-8b59-88d22335b676"
+    ]
+  }
+}

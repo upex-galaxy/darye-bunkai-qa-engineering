@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "55ab3441-a701-4ebf-90cc-d500363ba35f",
+    "slug": "checkout/atc-e8fca720",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a321883f-d231-470c-afbb-584fecccd36e",
+        "content": "We need to back up the neural CLI port!",
+        "expected": "overriding the bandwidth won't do anything, we need to transmit the redundant IB bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybeoubbxvr Try to copy the TCP circuit, maybe it will synthesize the digital feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "010e2219-4b55-412b-8349-b42773068332",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:22:44.977293+00:00",
+    "project_id": "a6b1b090-278c-4114-9759-4d9e26da06bd",
+    "updated_at": "2026-12-22T06:22:44.977293+00:00",
+    "archived_at": null,
+    "user_story_id": "9204b9ae-dd2f-4d69-8a8d-1158f80619a7",
+    "acceptance_criterion_ids": [
+      "f558af84-5787-4a01-b534-8cc1395fd9a3"
+    ]
+  }
+}

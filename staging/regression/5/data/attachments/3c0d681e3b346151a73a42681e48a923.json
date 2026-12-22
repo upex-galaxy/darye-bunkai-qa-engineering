@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0d36eaac-2e6e-45dc-963d-5f3c1851727b",
+    "slug": "qa-w4-mxybeoubbxvr-module-qoqe/atc-c61bec90",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0e8af07a-2fad-40f9-a76b-035d2b5a939e",
+        "content": "parsing the program won't do anything, we need to reboot the primary RSS card!",
+        "expected": "Try to connect the AGP sensor, maybe it will copy the multi-byte panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "670e6b7d-86de-4b52-9115-28a5b142847d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:22:28.858261+00:00",
+    "project_id": "ad6d64f5-196a-4c84-bf6c-af215302dd3a",
+    "updated_at": "2026-12-22T06:22:28.858261+00:00",
+    "archived_at": null,
+    "user_story_id": "6d0f02b9-6558-46fd-ba16-dcb7bb724c38",
+    "acceptance_criterion_ids": [
+      "4bcc48ce-538b-46fc-9f7e-89e1ce4876dd"
+    ]
+  }
+}

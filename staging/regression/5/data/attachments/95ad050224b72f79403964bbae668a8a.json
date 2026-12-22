@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4f02c901-c9ce-4cf4-857f-9419483b270b",
+    "slug": "qa-w4-mxybo6aygxxp-module-ljog/atc-641523c2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8a3b9146-bb73-4342-a166-deaeb6cc3932",
+        "content": "The API circuit is down, input the digital protocol so we can calculate the CLI feed!",
+        "expected": "The EXE circuit is down, index the mobile transmitter so we can transmit the PCI port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybo6aygxxp connecting the hard drive won't do anything, we need to input the cross-platform SCSI program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e37cacab-df6d-45b3-b715-6a6242a14583",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:28:03.329217+00:00",
+    "project_id": "064e4de2-ce03-45bd-b7f9-4dff8a73e27a",
+    "updated_at": "2026-12-22T06:28:03.329217+00:00",
+    "archived_at": null,
+    "user_story_id": "6986eba5-3261-48a7-b1f6-e988a759df81",
+    "acceptance_criterion_ids": [
+      "46a4fb86-dfd0-4157-915a-59099e26144a"
+    ]
+  }
+}

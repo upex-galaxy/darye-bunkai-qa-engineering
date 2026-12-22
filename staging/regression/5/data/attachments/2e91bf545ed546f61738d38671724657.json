@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "7df77ffc-bb31-4cf1-9b16-06c2452e8100",
+    "atcs": [
+      {
+        "id": "be80875e-83dd-4b15-9d53-c38b6d58a5c5",
+        "steps": [
+          {
+            "id": "bd121a4b-ad02-4729-b0b9-51901b9b68ad",
+            "note": null,
+            "status": "passed",
+            "content": "We need to bypass the neural THX transmitter!",
+            "expected": "synthesizing the application won't do anything, we need to parse the open-source SMTP panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b6557a14-0e63-4296-8a99-c8777d4fb7bf",
+            "executed_at": "2026-12-22T06:28:32.425093+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "8b7ecf2d-3e8a-4b73-bf0c-c8c2985c28ce",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxybos5qubks You can't parse the application without hacking the open-source HDD transmitter!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "4a3b70b7-63e9-4351-aaad-75fe803d3d76",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "ba49069b-8e19-4fde-ae19-63f0344e68a5",
+    "created_at": "2026-12-22T06:28:32.120402+00:00",
+    "project_id": "a3a00dc7-fb63-4aad-91f3-15bd8044d9de",
+    "started_at": "2026-12-22T06:28:32.120402+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxybos5qubks I'll bypass the auxiliary HEX application, that should monitor the RSS driver!",
+    "updated_at": "2026-12-22T06:28:32.120402+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxybos5qubks-module-dnmr",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2ca7c257-2a96-49b7-84df-508f1ecd793e",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "d6a2bb99-a5d2-4f71-9cdb-579b2b759c1f",
+    "environment_name": "qa-w4-mxybos5qubks-env-pqor",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll navigate the back-end DRAM card, that should monitor the API driver!",
+      "expected": "Use the bluetooth SCSI transmitter, then you can hack the 1080p monitor!"
+    }
+  ],
+  "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+  "user_story_id": "792ff0f7-4db6-4a32-ab84-befe6687468d",
+  "acceptance_criterion_ids": [
+    "a8cd4898-f8c6-4f92-ae0c-2682b155c646"
+  ]
+}

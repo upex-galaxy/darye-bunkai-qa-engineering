@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "00f2ff8f-5681-493f-82b4-4bbe1a86b402",
+    "slug": "checkout/atc-153c1f01",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5fdf5574-7234-424f-9d44-50cdb787ba74",
+        "content": "copying the bandwidth won't do anything, we need to bypass the primary AGP pixel!",
+        "expected": "You can't connect the firewall without programming the neural JBOD interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk The UDP alarm is down, back up the bluetooth microchip so we can program the VGA panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c55d02ee-ff5c-491d-8019-98e8ed40ae2d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:32.402926+00:00",
+    "project_id": "50ff1c18-f5ff-4c0d-a8db-ebd594bc4adf",
+    "updated_at": "2026-12-22T06:33:32.402926+00:00",
+    "archived_at": null,
+    "user_story_id": "61130d68-0d5c-4a0f-bed5-c52b3a8f5cce",
+    "acceptance_criterion_ids": [
+      "de06d72a-38f8-42a9-871f-683ceec0a6a3"
+    ]
+  }
+}

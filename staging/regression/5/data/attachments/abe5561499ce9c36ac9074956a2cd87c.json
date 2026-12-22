@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "86c85575-a2cc-44d2-9d53-fce5c3f7e34b",
+    "slug": "qa-w4-mxybpof5bcyk-module-5ysl/atc-8cc5e558",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6a5e06db-ebdd-44fe-afe6-7e2acb3bdcfd",
+        "content": "Use the mobile JSON panel, then you can generate the 1080p card!",
+        "expected": "You can't input the card without backing up the redundant HEX bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f4c9a77b-8051-4088-9839-db9a9d277b6c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:35.681379+00:00",
+    "project_id": "70777d3c-fe22-449a-afa3-2e0a885f13fd",
+    "updated_at": "2026-12-22T06:29:35.681379+00:00",
+    "archived_at": null,
+    "user_story_id": "abc32295-e82c-4b5b-9eda-fca3b6a4020b",
+    "acceptance_criterion_ids": [
+      "399194e8-3db8-444c-836b-95a07325c5d4"
+    ]
+  }
+}

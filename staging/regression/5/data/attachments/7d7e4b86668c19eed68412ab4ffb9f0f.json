@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ffa3ebe4-19ae-4742-8b13-938703e0451e",
+    "slug": "qa-w4-mxybpof5bcyk-module-q4bl/atc-0e324748",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c33e562e-5b04-4a8b-9ba5-cd0a6990e9db",
+        "content": "The XML capacitor is down, transmit the primary card so we can program the HDD feed!",
+        "expected": "We need to override the mobile AI system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7c63c21a-46d7-4fdd-b77b-b919d61e9d55",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:30:37.287638+00:00",
+    "project_id": "6dffb0b9-8fcf-449b-8da8-70976b024109",
+    "updated_at": "2026-12-22T06:30:37.287638+00:00",
+    "archived_at": null,
+    "user_story_id": "0e91bceb-7451-4d24-ad64-e2ab956a284a",
+    "acceptance_criterion_ids": [
+      "8bbf12a9-2b45-4c86-a7d8-21a04eafa5dc"
+    ]
+  }
+}

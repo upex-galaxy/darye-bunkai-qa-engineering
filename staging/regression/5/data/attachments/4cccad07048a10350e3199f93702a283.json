@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "9204b9ae-dd2f-4d69-8a8d-1158f80619a7",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "1f682cb7-14f0-414a-b259-38858810c090",
+      "atcs": [
+        {
+          "id": "002840ec-45af-4be0-8c9b-12043d711820",
+          "slug": "checkout/atc-227c21da",
+          "test": {
+            "id": "cd86dab3-11b5-4845-be3d-1116db44f902",
+            "title": "qa-w4-mxybeoubbxvr Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxybeoubbxvr Use the virtual GB transmitter, then you can calculate the optical circuit!",
+          "module": {
+            "id": "010e2219-4b55-412b-8349-b42773068332",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "3f964abc-d841-466e-80dc-6427a4bc1d38",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-22T06:22:45.784931+00:00",
+            "finished_at": "2026-12-22T06:22:46.797231+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "f558af84-5787-4a01-b534-8cc1395fd9a3",
+      "atcs": [
+        {
+          "id": "55ab3441-a701-4ebf-90cc-d500363ba35f",
+          "slug": "checkout/atc-e8fca720",
+          "test": {
+            "id": "cd86dab3-11b5-4845-be3d-1116db44f902",
+            "title": "qa-w4-mxybeoubbxvr Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxybeoubbxvr Try to copy the TCP circuit, maybe it will synthesize the digital feed!",
+          "module": {
+            "id": "010e2219-4b55-412b-8349-b42773068332",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "3f964abc-d841-466e-80dc-6427a4bc1d38",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-22T06:22:45.784931+00:00",
+            "finished_at": "2026-12-22T06:22:46.797231+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

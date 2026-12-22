@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a QR code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The UTF8 bus is down, navigate the virtual system so we can reboot the SMTP firewall!",
+      "expected": "If we reboot the hard drive, we can get to the HTTP card through the wireless CSS pixel!"
+    }
+  ],
+  "module_id": "2cab3035-f03a-4f89-9e4b-4af49a6cc0e0",
+  "user_story_id": "c0e1039e-a78e-46e7-86ef-e09cd4f83d11",
+  "acceptance_criterion_ids": [
+    "3e1759ef-6553-4d2e-9166-17e68ef0b8a2"
+  ]
+}

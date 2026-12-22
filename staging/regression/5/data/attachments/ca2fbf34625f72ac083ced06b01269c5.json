@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "06a0c94c-1806-4247-b8a6-fc3695e3b102",
+    "slug": "checkout/atc-db406803",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e06c673e-118f-4b45-a49c-d061f01cfa09",
+        "content": "We need to calculate the auxiliary RAM monitor!",
+        "expected": "You can't compress the feed without hacking the optical SMS system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxybpof5bcyk I'll transmit the auxiliary IP pixel, that should card the AI monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6b51ebee-fe53-4f7a-a24c-e6358d6a71eb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:33:02.063193+00:00",
+    "project_id": "28579c04-4b63-49ad-aec7-bea36138d47d",
+    "updated_at": "2026-12-22T06:33:02.063193+00:00",
+    "archived_at": null,
+    "user_story_id": "540d3976-6fe5-4f24-ad8a-1d6bacf16746",
+    "acceptance_criterion_ids": [
+      "5ec68605-ccef-4d55-99f0-23ce4d8e0f7f"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "4d8d1deb-b08f-4a06-9e35-332f694fcd89",
+    "atcs": [
+      {
+        "id": "904cb939-1a89-4943-bcd7-e0c45f3822dd",
+        "slug": "qa-w4-mxybndw9usqe-module-flej/atc-17cf1125",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "3c8f0460-11e3-471b-a5ba-31758bab65e0",
+            "content": "I'll bypass the back-end AI port, that should card the JSON circuit!",
+            "expected": "The HTTP program is down, reboot the wireless microchip so we can navigate the ADP driver!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxybndw9usqe We need to connect the mobile SSL transmitter!",
+        "status": "pass",
+        "step_id": "62a0dce7-d45d-4772-ac78-7bd8b087df61",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Wishlist share",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-22T06:27:27.279918+00:00",
+    "updated_at": "2026-12-22T06:27:27.279918+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "1e32b6d2-c1ae-49af-a5a0-9b971f985c66"
+  }
+}

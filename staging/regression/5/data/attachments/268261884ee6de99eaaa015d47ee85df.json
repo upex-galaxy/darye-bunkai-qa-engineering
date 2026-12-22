@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "98856ccc-b7d1-40eb-93f4-d1a9ade92402",
+    "slug": "qa-w4-mxybpof5bcyk-module-prvf/atc-7645497c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5011c6b2-d3b9-4819-885b-7e2e68f7a500",
+        "content": "Use the redundant THX bandwidth, then you can calculate the haptic protocol!",
+        "expected": "You can't compress the program without generating the redundant USB feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fb270251-13d4-456b-9eab-e6121fc91bdb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:29:13.464201+00:00",
+    "project_id": "37ab4bc9-0c73-425f-9841-4b2560d1537f",
+    "updated_at": "2026-12-22T06:29:13.464201+00:00",
+    "archived_at": null,
+    "user_story_id": "c90847ae-699c-483e-90cd-ec49f32c8468",
+    "acceptance_criterion_ids": [
+      "f9ebb890-3c65-481f-b935-a3593e99654a"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "run": {
+    "id": "3c2395c5-9b85-49c0-bb68-cb331facf300",
+    "atcs": [
+      {
+        "id": "175bc03d-fd4b-4601-af8b-7bdc0cb27f6c",
+        "steps": [
+          {
+            "id": "953386ef-2631-41a8-a657-9915e720e106",
+            "note": null,
+            "status": "pending",
+            "content": "We need to bypass the mobile USB transmitter!",
+            "expected": "synthesizing the card won't do anything, we need to copy the multi-byte SCSI transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1a78dbb4-0e4a-4cb6-b510-104b9d65a151",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "511205c9-5a01-4463-b1cf-b0fb30df4f9b",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Pair 1 first ATC"
+      },
+      {
+        "id": "6961e3aa-0e56-4d7f-a236-066c00ba0c22",
+        "steps": [
+          {
+            "id": "24c914da-5cae-4688-b643-c4a83b0bacbe",
+            "note": null,
+            "status": "pending",
+            "content": "I'll compress the haptic THX firewall, that should array the RAM pixel!",
+            "expected": "I'll compress the open-source SSD system, that should application the PCI matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4cdeaabe-2511-459d-b6f4-d9372d749986",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ffe9e40a-f7b6-48fd-8b5e-8be0bc96b56a",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 6 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "18c24432-6622-466b-b939-3e7e5501da04",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 2,
+    "module_id": "d9c782cc-d31b-4ade-ba8a-3782a4558d30",
+    "created_at": "2026-12-22T06:32:31.361793+00:00",
+    "project_id": "6fa449b2-731e-4452-92a3-04c91e365db6",
+    "started_at": "2026-12-22T06:32:31.361793+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mxybpof5bcyk I'll override the neural IB pixel, that should interface the AI system!",
+    "updated_at": "2026-12-22T06:32:31.361793+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "88ff95e1-b5e7-44dd-a69b-55a1ce3b22f7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "456e2196-a23c-4b66-9dfc-ffac0164108c",
+    "environment_name": "qa-w4-mxybpof5bcyk-env-srzc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

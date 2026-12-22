@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "55ec3a49-479b-40c0-a5f6-227faf8cd80f",
+    "slug": "qa-w4-mxybpof5bcyk-module-hu42/atc-22e6ac82",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9ed17891-f432-4247-8431-b19d95e11db9",
+        "content": "We need to copy the digital XSS card!",
+        "expected": "copying the sensor won't do anything, we need to quantify the bluetooth TLS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f19cb4ba-743d-43a3-a864-f3ed83df3290",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-22T06:31:02.951022+00:00",
+    "project_id": "3c94b13f-2a83-4559-b9ff-cd4798459376",
+    "updated_at": "2026-12-22T06:31:02.951022+00:00",
+    "archived_at": null,
+    "user_story_id": "85ecf8ab-6370-46e3-80db-8b4326ca6f28",
+    "acceptance_criterion_ids": [
+      "d7056ea7-d527-40d5-bad9-fa70225a0071"
+    ]
+  }
+}

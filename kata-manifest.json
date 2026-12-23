@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T01:50:03.664Z",
+  "generatedAt": "2026-12-23T16:40:18.173Z",
   "components": {
     "api": [
       {
@@ -266,7 +266,18 @@
         "name": "AccountMenu",
         "file": "AccountMenu.ts",
         "relativePath": "tests/components/ui/AccountMenu.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-3320",
+            "method": "signOutThisBrowserOnly",
+            "line": 63
+          },
+          {
+            "id": "BK-3322",
+            "method": "signOutEverywhereConfirmed",
+            "line": 86
+          }
+        ]
       },
       {
         "name": "AtcLibraryPage",
@@ -579,6 +590,7 @@
       "methods": [
         "agedPat",
         "bare",
+        "browserSession",
         "dispose",
         "freshSession",
         "keepOnlyActive",
@@ -587,7 +599,8 @@
         "revokedPat",
         "sandboxWorkspaces",
         "saveSession",
-        "savedSession"
+        "savedSession",
+        "sharedWorkspace"
       ]
     },
     {
@@ -606,7 +619,7 @@
   ],
   "summary": {
     "totalComponents": 17,
-    "totalATCs": 78,
+    "totalATCs": 80,
     "apiComponents": 11,
     "uiComponents": 6,
     "stepsModules": 6

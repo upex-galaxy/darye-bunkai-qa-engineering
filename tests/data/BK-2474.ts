@@ -1,4 +1,4 @@
-import type { SandboxWorkspace, SeededProject } from '@data/types';
+import type { SandboxWorkspace, SeededProject, TestSeed } from '@data/types';
 
 export const TITLES = {
   login: 'Login happy path',
@@ -11,11 +11,6 @@ export const TITLES = {
   profilePhoto: 'Profile photo upload',
   orderHistory: 'Order history paging',
 } as const;
-
-export interface TestSeed {
-  title: string
-  tags?: string[]
-}
 
 export interface SeededTest {
   id: string

@@ -1,5 +1,5 @@
-import type { BulkWorld, SeededTest, TestSeed } from '@data/BK-2474';
-import type { SeededProject } from '@data/types';
+import type { BulkWorld, SeededTest } from '@data/BK-2474';
+import type { SeededProject, TestSeed } from '@data/types';
 import type { AsRole, InvitableRole } from '@steps/SeedSteps';
 import type { TestContextOptions } from '@TestContext';
 

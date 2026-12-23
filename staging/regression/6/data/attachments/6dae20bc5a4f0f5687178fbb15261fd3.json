@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "1e321f7a-4cc8-4957-9bad-f9f0900396f2",
+    "atcs": [
+      {
+        "id": "c9d00eef-0166-41ae-8c86-b180d319ad85",
+        "steps": [
+          {
+            "id": "78e63b79-bf84-4846-8b10-5cdc2c2b30f1",
+            "note": null,
+            "status": "skipped",
+            "content": "Try to program the DNS firewall, maybe it will navigate the back-end driver!",
+            "expected": "I'll index the redundant DRAM sensor, that should capacitor the SDD matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "19668b91-5312-4d0b-a265-fd3d0b8c6a16",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "53bb6258-9c6c-480a-b9f6-21f8dfab9c85",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "2c767c7e-4b1d-4a62-868f-f31000803c6a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f84bc6ea-3b42-4f7a-a921-46d7aa0f8e2e",
+    "created_at": "2026-12-23T05:50:26.743094+00:00",
+    "project_id": "eaf3c8e7-c6fb-4bc4-aa54-4322beb18f00",
+    "started_at": "2026-12-23T05:50:26.743094+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri If we synthesize the hard drive, we can get to the OCR driver through the auxiliary SSL program!",
+    "updated_at": "2026-12-23T05:50:27.040961+00:00",
+    "finished_at": "2026-12-23T05:50:27.040961+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-mfjs",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "45c0044b-f193-4d1f-aa35-0a61eef00dd5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b2cedfe5-b8d8-4951-adfd-55c9975fda95",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-owg0",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

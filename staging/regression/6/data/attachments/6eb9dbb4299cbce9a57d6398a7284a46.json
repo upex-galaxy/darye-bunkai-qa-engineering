@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "86a7fee6-3261-43c2-bddd-5b1b72e3e7b6",
+    "slug": "qa-w4-mxzpq4x6qlsh-module-exfa/atc-5664f403",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f3cbc60b-2e03-4855-80f0-44e7774a695e",
+        "content": "I'll bypass the 1080p HEX bus, that should card the TLS application!",
+        "expected": "You can't compress the monitor without copying the multi-byte TCP matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpq4x6qlsh transmitting the application won't do anything, we need to reboot the optical TCP array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "69890bbd-826f-4a4f-aa2b-0197c3d22aed",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:49:17.150368+00:00",
+    "project_id": "611c419b-5161-4304-a3f3-62b83c4bbb76",
+    "updated_at": "2026-12-23T05:49:17.150368+00:00",
+    "archived_at": null,
+    "user_story_id": "5da4e4c0-61f4-4def-a6e4-50aaf511404f",
+    "acceptance_criterion_ids": [
+      "0a4e289b-91b8-40c8-b87d-8966f6824bc4"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "eff22ae9-4663-4bd7-9a86-7e7cf40fc753",
+    "atcs": [
+      {
+        "id": "c8921f50-eeda-4696-bb74-ba4a41e0d863",
+        "steps": [
+          {
+            "id": "f5e5f25b-fd33-4ba9-99f0-b255f93af39c",
+            "note": null,
+            "status": "failed",
+            "content": "I'll navigate the neural RAM capacitor, that should capacitor the SSD alarm!",
+            "expected": "overriding the port won't do anything, we need to program the solid state IP system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b86bdbaa-f189-4512-b66b-4ac3cce09687",
+            "executed_at": "2026-12-23T05:42:35.818663+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "14e5b393-275f-4c65-a222-a92e640fa197",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "16760b38-05d6-46bd-9e93-d4bc2ef1162e",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "8e944c12-9ed8-4f6c-b8b7-634f08246513",
+    "created_at": "2026-12-23T05:42:35.424968+00:00",
+    "project_id": "6d67c347-1b5c-4d86-9e88-1c83689111eb",
+    "started_at": "2026-12-23T05:42:35.424968+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpf7v8cvwf Try to override the JBOD firewall, maybe it will synthesize the digital bus!",
+    "updated_at": "2026-12-23T05:42:36.079999+00:00",
+    "finished_at": "2026-12-23T05:42:36.079999+00:00",
+    "module_name": "qa-w4-mxzpf7v8cvwf-module-67nj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "225e8e2a-70b8-4d84-9da2-2db85781b6ec",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "eedd3d59-ba13-4db1-bac8-663e18dc414a",
+    "environment_name": "qa-w4-mxzpf7v8cvwf-env-xnhc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

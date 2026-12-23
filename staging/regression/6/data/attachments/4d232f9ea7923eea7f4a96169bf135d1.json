@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "c957480b-73e2-4c63-a244-761439846643",
+    "atcs": [
+      {
+        "id": "2db15fa6-6883-4feb-95b0-b04103dac261",
+        "slug": "qa-w4-mxzpoox5bdzv-module-t8dm/atc-b1788f75",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "998f76a5-16df-42a8-8711-8daa49027569",
+            "content": "We need to quantify the multi-byte IB driver!",
+            "expected": "We need to hack the wireless IP panel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxzpoox5bdzv Use the neural API bus, then you can copy the digital protocol!",
+        "status": "pass",
+        "step_id": "64bbef2c-0f17-4885-9a7a-3ce5133382b9",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Wishlist share",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-23T05:48:10.735449+00:00",
+    "updated_at": "2026-12-23T05:48:10.735449+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "36d93035-e71d-410a-976f-a36cc8a2768b"
+  }
+}

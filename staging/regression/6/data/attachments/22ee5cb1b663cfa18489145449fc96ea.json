@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a041b040-025b-47e2-92ac-50039847a3a1",
+    "slug": "qa-w4-mxzpf7v8cvwf-module-byac/atc-0415d354",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0faf0f9c-dde7-43eb-83f6-c29cf8d103a1",
+        "content": "I'll calculate the redundant FTP microchip, that should array the SDD panel!",
+        "expected": "bypassing the array won't do anything, we need to connect the optical XML feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpf7v8cvwf Use the multi-byte PCI matrix, then you can compress the redundant alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7001e6cd-e840-46cd-b0ce-c5f3fd6f419e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:44:04.673951+00:00",
+    "project_id": "8f76ae4a-9fa2-4503-b27b-24aced015bf1",
+    "updated_at": "2026-12-23T05:44:04.673951+00:00",
+    "archived_at": null,
+    "user_story_id": "37658ada-225b-473e-814e-7fcc94f4f2df",
+    "acceptance_criterion_ids": [
+      "56a129d1-8209-400f-bdea-cc45c06fd2af"
+    ]
+  }
+}

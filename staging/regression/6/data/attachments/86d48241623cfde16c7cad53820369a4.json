@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "054db39d-5a36-412e-b8da-f4eff6385c89",
+    "slug": "qa-w4-mxzpridbz6ri-module-neai/atc-f6fc77c4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ea648f72-1e60-4046-9849-47ab6a87a070",
+        "content": "We need to copy the 1080p USB panel!",
+        "expected": "The ADP monitor is down, override the mobile array so we can generate the DNS panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:34.336173+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "updated_at": "2026-12-23T05:50:34.336173+00:00",
+    "archived_at": null,
+    "user_story_id": "2a4be653-a2fe-4e50-8ef9-85fddf809b50",
+    "acceptance_criterion_ids": [
+      "1e9779a2-5373-4ba1-86a2-64a2729b950e"
+    ]
+  }
+}

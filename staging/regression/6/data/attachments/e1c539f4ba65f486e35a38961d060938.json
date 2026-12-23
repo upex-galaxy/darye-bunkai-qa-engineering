@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6dacfb77-f58e-446d-842c-5fe7c9a7e25d",
+    "slug": "checkout/atc-23662318",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a4b374d1-8640-4c89-b613-b01088466640",
+        "content": "The SQL application is down, transmit the redundant sensor so we can input the SSL driver!",
+        "expected": "Try to program the JBOD system, maybe it will override the virtual protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri compressing the matrix won't do anything, we need to reboot the optical DRAM matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "89ffeb5f-1fff-49c8-9c97-149c334685a3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:47.622772+00:00",
+    "project_id": "11683ad2-8d55-41b7-a0b2-c0b7ff209cbc",
+    "updated_at": "2026-12-23T05:55:47.622772+00:00",
+    "archived_at": null,
+    "user_story_id": "04d330db-ffc5-46c4-ad20-17e446fc0d16",
+    "acceptance_criterion_ids": [
+      "475e92eb-69a6-4e2d-9939-27450e5997c6"
+    ]
+  }
+}

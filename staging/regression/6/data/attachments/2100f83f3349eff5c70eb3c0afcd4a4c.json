@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "aa6ff245-f9c0-43df-9350-a878646c5f33",
+    "atcs": [
+      {
+        "id": "bfa9fd4a-fd2d-4a46-afde-01e9fbf1e179",
+        "steps": [
+          {
+            "id": "f2882c9e-597f-4e48-9ff0-3e4aa4b6ed4c",
+            "note": null,
+            "status": "failed",
+            "content": "I'll index the redundant PNG array, that should program the THX array!",
+            "expected": "If we bypass the interface, we can get to the FTP microchip through the cross-platform ADP system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "70fdcd64-d821-4123-96a6-0813011eb50a",
+            "executed_at": "2026-12-23T05:42:27.433008+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9c3454e1-e588-479a-89b6-912e50db3b1a",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "93f89481-a738-492f-af62-88f77cd4e642",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "0dc36621-f3ee-4664-893d-59438b3741f5",
+    "created_at": "2026-12-23T05:42:27.019222+00:00",
+    "project_id": "390d4434-00e1-48f5-a809-cccd46ae6572",
+    "started_at": "2026-12-23T05:42:27.019222+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpf7v8cvwf We need to calculate the primary SAS system!",
+    "updated_at": "2026-12-23T05:42:27.727359+00:00",
+    "finished_at": "2026-12-23T05:42:27.727359+00:00",
+    "module_name": "qa-w4-mxzpf7v8cvwf-module-boqx",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0b29d0d3-ae9e-4ddb-a21b-6175d6fc6711",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "cfdec513-3e7b-4d7b-ad63-e074ad02e154",
+    "environment_name": "qa-w4-mxzpf7v8cvwf-env-raf3",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

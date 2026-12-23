@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "173fc88a-1d39-413b-9971-b5146ccab5d7",
+    "slug": "qa-w4-mxzpridbz6ri-module-mfjs/atc-c146c445",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6d6fbd3c-396c-474c-a6e9-a51992379a38",
+        "content": "The USB driver is down, override the virtual protocol so we can override the CLI monitor!",
+        "expected": "If we copy the protocol, we can get to the JBOD protocol through the multi-byte XSS application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f84bc6ea-3b42-4f7a-a921-46d7aa0f8e2e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:20.84757+00:00",
+    "project_id": "eaf3c8e7-c6fb-4bc4-aa54-4322beb18f00",
+    "updated_at": "2026-12-23T05:50:20.84757+00:00",
+    "archived_at": null,
+    "user_story_id": "c3ae4a97-20f5-48f4-80e7-0185e17135ea",
+    "acceptance_criterion_ids": [
+      "31b7d91d-055c-4c6c-ad47-b5fd240d07da"
+    ]
+  }
+}

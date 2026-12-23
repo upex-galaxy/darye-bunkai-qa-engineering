@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "5b72556d-6043-4846-b788-c2c35746ce71",
+    "atcs": [
+      {
+        "id": "b26dd2cf-4238-46eb-a58d-5bee021be551",
+        "steps": [
+          {
+            "id": "d7bc4ae2-316c-481b-b052-0147fa38f1e6",
+            "note": null,
+            "status": "blocked",
+            "content": "I'll connect the bluetooth OCR firewall, that should interface the CLI array!",
+            "expected": "We need to override the bluetooth CSS card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b223d84d-a006-4de0-832f-acadfb1953ea",
+            "executed_at": "2026-12-23T05:50:25.773958+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a409ea8d-c17f-4c67-b9ef-4901b7f5767a",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "7b2537ec-531f-4611-8eff-ee1b22390609",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f84bc6ea-3b42-4f7a-a921-46d7aa0f8e2e",
+    "created_at": "2026-12-23T05:50:25.451337+00:00",
+    "project_id": "eaf3c8e7-c6fb-4bc4-aa54-4322beb18f00",
+    "started_at": "2026-12-23T05:50:25.451337+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri Use the haptic USB alarm, then you can synthesize the optical panel!",
+    "updated_at": "2026-12-23T05:50:26.041784+00:00",
+    "finished_at": "2026-12-23T05:50:26.041784+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-mfjs",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "45c0044b-f193-4d1f-aa35-0a61eef00dd5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b2cedfe5-b8d8-4951-adfd-55c9975fda95",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-owg0",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f061dc2f-d299-4e95-9a29-78e5f03acc7c",
+    "slug": "rollup-lab/atc-62c8c30e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "682bede0-d714-43f1-b1bf-2c632e276cd8",
+        "content": "The UDP monitor is down, reboot the online transmitter so we can navigate the IP alarm!",
+        "expected": "We need to navigate the optical VGA capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:03.814052+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:03.814052+00:00",
+    "archived_at": null,
+    "user_story_id": "c2064f6e-bc67-41e9-be1f-db78f4dd83ee",
+    "acceptance_criterion_ids": [
+      "08f30c37-3225-4ff4-afc4-25a9bab98be0"
+    ]
+  }
+}

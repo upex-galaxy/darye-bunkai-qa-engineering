@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4b74526a-122c-41f5-8e97-f3ec81cab3a9",
+    "slug": "qa-w4-mxzpridbz6ri-module-neai/atc-727ceaa4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "118be6f7-9783-45a3-9929-e5ada785a079",
+        "content": "We need to generate the cross-platform JSON interface!",
+        "expected": "The IB driver is down, quantify the multi-byte feed so we can navigate the JBOD hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:34.990844+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "updated_at": "2026-12-23T05:50:34.990844+00:00",
+    "archived_at": null,
+    "user_story_id": "2a4be653-a2fe-4e50-8ef9-85fddf809b50",
+    "acceptance_criterion_ids": [
+      "1e9779a2-5373-4ba1-86a2-64a2729b950e"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxzpridbz6ri You can't back up the sensor without generating the 1080p PNG pixel!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll hack the online RSS port, that should alarm the XML card!",
+      "expected": "We need to reboot the back-end JBOD monitor!"
+    }
+  ],
+  "module_id": "89ffeb5f-1fff-49c8-9c97-149c334685a3",
+  "user_story_id": "4785b0c1-a820-42cc-82f0-6ed1cb76b829",
+  "acceptance_criterion_ids": [
+    "36e1b2bc-88b6-42a1-9967-2f8b8c1db51b"
+  ]
+}

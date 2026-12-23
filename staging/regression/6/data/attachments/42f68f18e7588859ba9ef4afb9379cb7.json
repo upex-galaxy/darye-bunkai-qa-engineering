@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cf3c0ac1-d550-447d-9a7b-246118f73f92",
+    "slug": "qa-w4-mxzpridbz6ri-module-8rmy/atc-c76221f0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9e87ebb0-5d33-46b4-8234-e7c5952a11a3",
+        "content": "You can't index the sensor without indexing the auxiliary TCP program!",
+        "expected": "You can't hack the capacitor without quantifying the virtual GB microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cbccbbd1-e592-4d3d-9f62-31780b9cf915",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:51:11.910701+00:00",
+    "project_id": "02122237-87e0-4474-887a-47caeff322f4",
+    "updated_at": "2026-12-23T05:51:11.910701+00:00",
+    "archived_at": null,
+    "user_story_id": "2769bccb-d1fd-451e-b5a6-c5de4c2e53a7",
+    "acceptance_criterion_ids": [
+      "5acc23de-ebf4-4828-bfbc-19324e163570"
+    ]
+  }
+}

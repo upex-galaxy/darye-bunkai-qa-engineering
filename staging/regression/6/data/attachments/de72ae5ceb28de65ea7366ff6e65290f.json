@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to back up the USB alarm, maybe it will input the back-end sensor!",
+      "expected": "Try to program the TLS pixel, maybe it will copy the open-source pixel!"
+    }
+  ],
+  "module_id": "a7cff23f-3195-44a4-bc3e-35ff35d3c8de",
+  "user_story_id": "2b1feabc-4011-4692-9552-ba5e783f1f15",
+  "acceptance_criterion_ids": [
+    "7fc59a51-472b-449b-90d8-798418109b8f"
+  ]
+}

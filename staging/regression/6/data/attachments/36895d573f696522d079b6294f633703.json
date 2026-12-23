@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "53bb6258-9c6c-480a-b9f6-21f8dfab9c85",
+    "slug": "qa-w4-mxzpridbz6ri-module-mfjs/atc-a1da688d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "19668b91-5312-4d0b-a265-fd3d0b8c6a16",
+        "content": "Try to program the DNS firewall, maybe it will navigate the back-end driver!",
+        "expected": "I'll index the redundant DRAM sensor, that should capacitor the SDD matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f84bc6ea-3b42-4f7a-a921-46d7aa0f8e2e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:21.528494+00:00",
+    "project_id": "eaf3c8e7-c6fb-4bc4-aa54-4322beb18f00",
+    "updated_at": "2026-12-23T05:50:21.528494+00:00",
+    "archived_at": null,
+    "user_story_id": "c3ae4a97-20f5-48f4-80e7-0185e17135ea",
+    "acceptance_criterion_ids": [
+      "31b7d91d-055c-4c6c-ad47-b5fd240d07da"
+    ]
+  }
+}

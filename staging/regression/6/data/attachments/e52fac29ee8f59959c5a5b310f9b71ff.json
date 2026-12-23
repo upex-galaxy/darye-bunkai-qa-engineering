@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "84af2907-a490-436c-a0a6-f45e6bbda90e",
+    "slug": "qa-w4-mxzpridbz6ri-module-rjtn/atc-8108d582",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b1e60be4-619a-47a0-94b6-ee08605da5c1",
+        "content": "Try to back up the USB alarm, maybe it will input the back-end sensor!",
+        "expected": "Try to program the TLS pixel, maybe it will copy the open-source pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a7cff23f-3195-44a4-bc3e-35ff35d3c8de",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:51:00.657467+00:00",
+    "project_id": "d3a9973d-a6b1-44db-9a3d-328b2be1c9a2",
+    "updated_at": "2026-12-23T05:51:00.657467+00:00",
+    "archived_at": null,
+    "user_story_id": "2b1feabc-4011-4692-9552-ba5e783f1f15",
+    "acceptance_criterion_ids": [
+      "7fc59a51-472b-449b-90d8-798418109b8f"
+    ]
+  }
+}

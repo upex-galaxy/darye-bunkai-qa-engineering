@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "86481437-8680-4693-a624-96fe24dbb194",
+    "atcs": [
+      {
+        "id": "ac4d2bf3-f8bf-4159-aad6-9b6a8374ea39",
+        "steps": [
+          {
+            "id": "213c66d3-4f0b-4b76-8942-91755e804ea7",
+            "note": null,
+            "status": "pending",
+            "content": "The UTF8 application is down, synthesize the optical hard drive so we can override the DNS firewall!",
+            "expected": "You can't navigate the application without overriding the auxiliary IB transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "27619a58-f518-402d-a3a6-6d9725dc8561",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "15e5d230-27e3-487c-b854-0babb88ac3ba",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "435a6489-0dad-4c8c-9cd8-21a23c9ddc4e",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e171b894-5dd2-431c-abce-b3f2958f61b5",
+    "created_at": "2026-12-23T05:50:54.491884+00:00",
+    "project_id": "71176991-482e-434a-b719-2e6935c905c8",
+    "started_at": "2026-12-23T05:50:54.491884+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri We need to synthesize the optical FTP panel!",
+    "updated_at": "2026-12-23T05:50:54.491884+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxzpridbz6ri-module-lgmi",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2af0125e-c215-48bc-93ec-164f18379d2e",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "20916bb7-ebb5-4773-b6b5-f73858e9cf95",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-8u9z",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

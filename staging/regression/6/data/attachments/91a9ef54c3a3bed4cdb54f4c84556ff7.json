@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f7578940-eddd-488c-ac79-81b3a7d497d4",
+    "slug": "qa-w4-mxzpridbz6ri-module-cgda/atc-04f27847",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fb23101d-6f2d-4f06-a83e-74533ffc911d",
+        "content": "I'll calculate the back-end CLI port, that should interface the RSS protocol!",
+        "expected": "We need to input the bluetooth API circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0b6cad9a-7faf-4043-84c4-249cfdaf63a9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:52:30.888138+00:00",
+    "project_id": "dbf41ef5-8113-4a7e-aa2d-d643f1c5bc15",
+    "updated_at": "2026-12-23T05:52:30.888138+00:00",
+    "archived_at": null,
+    "user_story_id": "e5deb8d6-f365-41f8-adcd-070ba2f40389",
+    "acceptance_criterion_ids": [
+      "477937cd-4ff4-451e-90df-6dafb9254ca2"
+    ]
+  }
+}

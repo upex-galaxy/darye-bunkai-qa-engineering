@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the virtual JBOD circuit!",
+      "expected": "parsing the bus won't do anything, we need to index the neural THX capacitor!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "963baf7e-95e6-418b-9a59-703ae6d38294",
+  "acceptance_criterion_ids": [
+    "be5b7711-6d6b-4611-8696-328c2665dace"
+  ]
+}

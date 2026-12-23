@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9a37237-c2c1-43ec-8eb5-c95696ee0169",
+    "slug": "checkout/atc-47f4607d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9b313e30-7111-4316-8227-898a988ca782",
+        "content": "We need to hack the solid state SSD program!",
+        "expected": "Use the primary IP transmitter, then you can copy the optical driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri The JBOD feed is down, connect the back-end bandwidth so we can compress the HEX sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "89ffeb5f-1fff-49c8-9c97-149c334685a3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:47.032948+00:00",
+    "project_id": "11683ad2-8d55-41b7-a0b2-c0b7ff209cbc",
+    "updated_at": "2026-12-23T05:55:47.032948+00:00",
+    "archived_at": null,
+    "user_story_id": "04d330db-ffc5-46c4-ad20-17e446fc0d16",
+    "acceptance_criterion_ids": [
+      "f4e055d2-fc17-42c0-b890-b95c8496b717"
+    ]
+  }
+}

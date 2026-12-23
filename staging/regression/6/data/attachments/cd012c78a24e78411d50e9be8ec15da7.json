@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "41227f31-4d94-435d-8e16-f0c046a950fd",
+    "slug": "qa-w4-mxzpridbz6ri-module-mfjs/atc-bff67e6e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d9c24ce2-9c3e-4736-a820-937e67c32492",
+        "content": "I'll parse the open-source RSS firewall, that should port the SSL hard drive!",
+        "expected": "copying the panel won't do anything, we need to calculate the mobile USB card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f84bc6ea-3b42-4f7a-a921-46d7aa0f8e2e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:21.911254+00:00",
+    "project_id": "eaf3c8e7-c6fb-4bc4-aa54-4322beb18f00",
+    "updated_at": "2026-12-23T05:50:21.911254+00:00",
+    "archived_at": null,
+    "user_story_id": "c3ae4a97-20f5-48f4-80e7-0185e17135ea",
+    "acceptance_criterion_ids": [
+      "31b7d91d-055c-4c6c-ad47-b5fd240d07da"
+    ]
+  }
+}

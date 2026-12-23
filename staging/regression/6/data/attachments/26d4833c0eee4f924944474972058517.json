@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxzpmqvcpxhd Try to reboot the HEX port, maybe it will connect the primary circuit!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "indexing the matrix won't do anything, we need to connect the online SMTP matrix!",
+      "expected": "Try to program the FTP bus, maybe it will hack the cross-platform application!"
+    }
+  ],
+  "module_id": "f483c218-8b3e-4391-ba9e-cc9e9bd5f084",
+  "user_story_id": "2215e3c4-4c50-4657-bc75-9f2f4df5a5a3",
+  "acceptance_criterion_ids": [
+    "06d06ddd-8207-440a-b044-38e66a67cb74"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "0898a41f-8fa6-4704-ad3f-2eebbfc441db",
+    "atcs": [
+      {
+        "id": "2899e80d-7ec4-4fa0-89a0-65a5d7766eb6",
+        "steps": [
+          {
+            "id": "d59450db-295b-4714-801a-9e5ce67117d3",
+            "note": null,
+            "status": "failed",
+            "content": "I'll copy the bluetooth OCR circuit, that should port the TLS hard drive!",
+            "expected": "The UTF8 system is down, index the back-end bus so we can calculate the RSS microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "83c9d681-8019-4573-8d62-46685c5a08b2",
+            "executed_at": "2026-12-23T05:50:37.678768+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "dd1e8c51-a423-4da9-9cc0-f4a042826780",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "f6183e3a-aff1-4716-bb86-9163f694367d",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "created_at": "2026-12-23T05:50:37.379745+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "started_at": "2026-12-23T05:50:37.379745+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri The XML monitor is down, reboot the solid state pixel so we can compress the SSL matrix!",
+    "updated_at": "2026-12-23T05:50:37.924247+00:00",
+    "finished_at": "2026-12-23T05:50:37.924247+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-neai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2f6d43ec-06b8-41c8-9ea4-9469212bc4a3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "44bde3ae-6236-4f91-905b-1b19a3f8b5cd",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-cn6w",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "overriding the panel won't do anything, we need to calculate the primary SMS system!",
+      "expected": "You can't quantify the array without programming the wireless SCSI system!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "1729aa13-81a6-46b7-a965-77de544cbb67",
+  "acceptance_criterion_ids": [
+    "8ffd62ca-60f3-4a66-a535-6ed6d0d2e6ce"
+  ]
+}

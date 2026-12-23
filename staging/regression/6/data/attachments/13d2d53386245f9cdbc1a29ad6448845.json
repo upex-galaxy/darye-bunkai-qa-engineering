@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "69aa6699-855b-475f-82f1-1a4c23c33062",
+    "atcs": [
+      {
+        "id": "8180f5d7-43b7-4b34-b507-b81433aa9c08",
+        "steps": [
+          {
+            "id": "0905200b-562f-4db4-853c-d04370f05305",
+            "note": null,
+            "status": "pending",
+            "content": "navigating the capacitor won't do anything, we need to bypass the online SQL bus!",
+            "expected": "programming the microchip won't do anything, we need to reboot the auxiliary DNS feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7b91065c-0f95-4ce1-b02c-1f8306ad04f4",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "907e5222-6e88-4179-ab52-37f6aeac0b3a",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mxzpf7v8cvwf If we reboot the capacitor, we can get to the GB bandwidth through the redundant JSON bus!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ebfbcc22-c6d3-4c22-a2e9-3a56ac2d7041",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "7001e6cd-e840-46cd-b0ce-c5f3fd6f419e",
+    "created_at": "2026-12-23T05:44:03.398471+00:00",
+    "project_id": "8f76ae4a-9fa2-4503-b27b-24aced015bf1",
+    "started_at": "2026-12-23T05:44:03.398471+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpf7v8cvwf We need to connect the online CSS pixel!",
+    "updated_at": "2026-12-23T05:44:03.398471+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxzpf7v8cvwf-module-byac",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f39a0e93-1e1f-46aa-b9a2-934609208e38",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "9dfb9c0e-5f50-4d96-9f26-0ce8448ae3d5",
+    "environment_name": "qa-w4-mxzpf7v8cvwf-env-ipyp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

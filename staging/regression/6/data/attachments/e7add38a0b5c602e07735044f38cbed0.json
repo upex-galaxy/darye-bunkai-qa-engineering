@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d2594a65-38fc-404a-95fd-622739a5c2b5",
+    "slug": "qa-w4-mxzpmqvcpxhd-module-pp5k/atc-ef7d24c5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4c3c2a5c-e020-488a-8534-eb57e5e8c3ff",
+        "content": "navigating the capacitor won't do anything, we need to back up the redundant DNS panel!",
+        "expected": "The XML card is down, hack the wireless pixel so we can back up the THX panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpmqvcpxhd The SMTP capacitor is down, compress the cross-platform microchip so we can compress the AGP panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d1e6c677-e209-4d42-a338-c64b570946eb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:47:48.10606+00:00",
+    "project_id": "bcba6db6-dcc2-4ea1-98de-334d82ada744",
+    "updated_at": "2026-12-23T05:47:48.10606+00:00",
+    "archived_at": null,
+    "user_story_id": "3f37c256-ddad-4bdf-b821-b3ecbbc2b788",
+    "acceptance_criterion_ids": [
+      "6407f765-0411-4572-94eb-fcce434e0cf5"
+    ]
+  }
+}

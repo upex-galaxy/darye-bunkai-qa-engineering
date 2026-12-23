@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ccf89146-ff5a-466f-a8e0-2033fde74a8d",
+    "slug": "rollup-lab/atc-fa399c71",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d8ac55d7-03db-4c27-9900-69d0c2d8c024",
+        "content": "If we synthesize the system, we can get to the THX program through the neural TCP card!",
+        "expected": "We need to hack the bluetooth EXE interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:02.549478+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:02.549478+00:00",
+    "archived_at": null,
+    "user_story_id": "963baf7e-95e6-418b-9a59-703ae6d38294",
+    "acceptance_criterion_ids": [
+      "be5b7711-6d6b-4611-8696-328c2665dace"
+    ]
+  }
+}

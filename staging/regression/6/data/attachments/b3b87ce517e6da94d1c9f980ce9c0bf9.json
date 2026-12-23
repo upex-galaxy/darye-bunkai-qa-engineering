@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c9495569-8e04-4c79-b946-476dd438d782",
+    "slug": "qa-w4-mxzpridbz6ri-module-neai/atc-849e1d78",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ce74ca36-4a65-47de-b0e2-ecb9771ccb54",
+        "content": "We need to copy the cross-platform RSS sensor!",
+        "expected": "Use the back-end COM card, then you can copy the mobile port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:34.66034+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "updated_at": "2026-12-23T05:50:34.66034+00:00",
+    "archived_at": null,
+    "user_story_id": "2a4be653-a2fe-4e50-8ef9-85fddf809b50",
+    "acceptance_criterion_ids": [
+      "1e9779a2-5373-4ba1-86a2-64a2729b950e"
+    ]
+  }
+}

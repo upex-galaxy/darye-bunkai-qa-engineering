@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4da593d6-9578-4d02-82c0-f75410cc353e",
+    "slug": "qa-w4-mxzpmqvcpxhd-module-cqua/atc-6ca6c1ee",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6f0fe0d4-0eb3-480b-91ba-326729bccd83",
+        "content": "We need to quantify the cross-platform DNS capacitor!",
+        "expected": "calculating the panel won't do anything, we need to reboot the bluetooth TLS program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpmqvcpxhd Use the open-source SMTP firewall, then you can transmit the digital capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "948c143b-90e8-4add-9ff7-2c67264f1ada",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:47:00.284647+00:00",
+    "project_id": "cba7dc6d-03bd-4c19-8f13-717d963a5c84",
+    "updated_at": "2026-12-23T05:47:00.284647+00:00",
+    "archived_at": null,
+    "user_story_id": "371a5b49-f9f8-4453-afcb-1714c5a93d1a",
+    "acceptance_criterion_ids": [
+      "2253599c-d89f-4080-841e-a3db2eb99733"
+    ]
+  }
+}

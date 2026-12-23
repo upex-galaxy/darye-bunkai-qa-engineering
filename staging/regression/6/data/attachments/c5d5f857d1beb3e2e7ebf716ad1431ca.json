@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d1c8e7f6-d3d7-4007-85b3-e4f4eeee11b6",
+    "slug": "qa-w4-mxzpf7v8cvwf-module-0jwh/atc-907faf99",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "36b3bc8f-e6a9-4489-a4ac-34218b7d2b1b",
+        "content": "If we calculate the firewall, we can get to the SAS feed through the virtual GB pixel!",
+        "expected": "We need to back up the digital VGA capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b9ccdf52-c6cb-40f8-9377-7c0686441196",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:42:31.756532+00:00",
+    "project_id": "e12b9cbb-aa11-467e-87cb-18040e06a2a1",
+    "updated_at": "2026-12-23T05:42:31.756532+00:00",
+    "archived_at": null,
+    "user_story_id": "c337fce5-da30-40a3-a43f-23cb7bcb1a4a",
+    "acceptance_criterion_ids": [
+      "eab33f23-43ab-4f00-aec6-e46dfee45a28"
+    ]
+  }
+}

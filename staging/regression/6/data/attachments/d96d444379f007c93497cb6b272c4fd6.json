@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "302a2c39-0b8e-4657-b985-a83328ca1b1d",
+    "atcs": [
+      {
+        "id": "294eaf3e-7554-4f6f-a554-a5f3db48c141",
+        "steps": [
+          {
+            "id": "ca9e0491-a45e-4464-8efd-4530edfab657",
+            "note": null,
+            "status": "passed",
+            "content": "I'll calculate the back-end CLI port, that should interface the RSS protocol!",
+            "expected": "We need to input the bluetooth API circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fb23101d-6f2d-4f06-a83e-74533ffc911d",
+            "executed_at": "2026-12-23T05:53:38.354146+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f7578940-eddd-488c-ac79-81b3a7d497d4",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "47b90459-e21a-45a3-ab71-4ec7fcc71fef",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "0b6cad9a-7faf-4043-84c4-249cfdaf63a9",
+    "created_at": "2026-12-23T05:53:38.354146+00:00",
+    "project_id": "dbf41ef5-8113-4a7e-aa2d-d643f1c5bc15",
+    "started_at": "2026-12-23T05:52:38.354146+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri If we quantify the application, we can get to the CSS capacitor through the neural HTTP interface!",
+    "updated_at": "2026-12-23T05:53:38.354146+00:00",
+    "finished_at": "2026-12-23T05:53:38.354146+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-cgda",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7394d5bd-f446-4c19-b5b6-f8fbb5b16221",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-mxzpridbz6ri-ci",
+    "pipeline_name": null,
+    "environment_id": "3a40967e-bc7e-4178-beb3-dc940cd0a813",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-pinx",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

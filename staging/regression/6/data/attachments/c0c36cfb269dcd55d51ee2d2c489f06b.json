@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "1a5fdbfd-bbd8-4bee-b450-b98479fa7436",
+    "atcs": [
+      {
+        "id": "cd8b15af-69fa-42ea-a37b-521814e57946",
+        "steps": [
+          {
+            "id": "f720f209-47e1-4f54-9b9a-9b88263b6a95",
+            "note": null,
+            "status": "passed",
+            "content": "We need to reboot the haptic OCR system!",
+            "expected": "Use the cross-platform CLI panel, then you can program the solid state application!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "efb1142d-a921-4dac-a9be-f03e8de32e4b",
+            "executed_at": "2026-12-23T05:48:58.784482+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "38d52144-d786-4f54-92c5-f90d536346be",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mxzpp98ofjai If we bypass the firewall, we can get to the SMTP transmitter through the back-end TLS protocol!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "3b6afbc5-d48e-486e-af23-ec4e1a1a4584",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e92cc8bd-ff6d-4121-9d94-f6d627484ee9",
+    "created_at": "2026-12-23T05:48:58.45645+00:00",
+    "project_id": "5e915b6a-cb9c-4ef3-96c8-819ecdae9fc8",
+    "started_at": "2026-12-23T05:48:58.45645+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpp98ofjai The FTP bandwidth is down, hack the optical array so we can hack the JSON capacitor!",
+    "updated_at": "2026-12-23T05:48:59.063852+00:00",
+    "finished_at": "2026-12-23T05:48:59.063852+00:00",
+    "module_name": "qa-w4-mxzpp98ofjai-module-x3tk",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f1a763ba-8254-44db-8ce3-a0ed88d515e4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7ef713e9-382c-4676-9541-2366529c0271",
+    "environment_name": "qa-w4-mxzpp98ofjai-env-qlme",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

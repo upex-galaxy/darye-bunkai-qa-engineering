@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we synthesize the system, we can get to the THX program through the neural TCP card!",
+      "expected": "We need to hack the bluetooth EXE interface!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "963baf7e-95e6-418b-9a59-703ae6d38294",
+  "acceptance_criterion_ids": [
+    "be5b7711-6d6b-4611-8696-328c2665dace"
+  ]
+}

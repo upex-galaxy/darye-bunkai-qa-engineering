@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "286106ed-b0b1-42fe-a8f9-29a89ccb1cc4",
+    "steps": [
+      {
+        "atc_id": "a5b5d0b1-8225-482b-913f-d4554b5bb071",
+        "position": 1
+      },
+      {
+        "atc_id": "2d986618-7595-4b1d-a7fd-78e95ec63db9",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri I'll bypass the mobile SAS panel, that should panel the SQL interface!",
+    "created_at": "2026-12-23T05:54:10.77508+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "f66a7a64-d4ab-44d5-bd72-cacc9f2831d1"
+  }
+}

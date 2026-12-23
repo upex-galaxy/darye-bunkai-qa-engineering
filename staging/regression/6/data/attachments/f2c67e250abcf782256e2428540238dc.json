@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll calculate the back-end CLI port, that should interface the RSS protocol!",
+      "expected": "We need to input the bluetooth API circuit!"
+    }
+  ],
+  "module_id": "0b6cad9a-7faf-4043-84c4-249cfdaf63a9",
+  "user_story_id": "e5deb8d6-f365-41f8-adcd-070ba2f40389",
+  "acceptance_criterion_ids": [
+    "477937cd-4ff4-451e-90df-6dafb9254ca2"
+  ]
+}

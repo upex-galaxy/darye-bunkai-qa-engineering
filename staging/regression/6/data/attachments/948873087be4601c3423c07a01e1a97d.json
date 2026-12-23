@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "9cb181ee-03a0-4e68-906c-9f9415d8f1db",
+    "atcs": [
+      {
+        "id": "2db15fa6-6883-4feb-95b0-b04103dac261",
+        "slug": "qa-w4-mxzpoox5bdzv-module-t8dm/atc-b1788f75",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "998f76a5-16df-42a8-8711-8daa49027569",
+            "content": "We need to quantify the multi-byte IB driver!",
+            "expected": "We need to hack the wireless IP panel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxzpoox5bdzv Use the neural API bus, then you can copy the digital protocol!",
+        "status": "pass",
+        "step_id": "2d375637-85bb-4e30-83b9-301f91c56f15",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-23T05:48:11.692905+00:00",
+    "updated_at": "2026-12-23T05:48:12.00266+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "36d93035-e71d-410a-976f-a36cc8a2768b"
+  }
+}

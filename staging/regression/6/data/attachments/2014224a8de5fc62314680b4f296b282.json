@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a13dc851-69ee-4095-beba-ce44d876093a",
+    "slug": "qa-w4-mxzpmqvcpxhd-module-wr3d/atc-4d51e575",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "81cbc34d-d0af-4abc-a728-fb37a9073a80",
+        "content": "indexing the matrix won't do anything, we need to connect the online SMTP matrix!",
+        "expected": "Try to program the FTP bus, maybe it will hack the cross-platform application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpmqvcpxhd Try to reboot the HEX port, maybe it will connect the primary circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f483c218-8b3e-4391-ba9e-cc9e9bd5f084",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:46:48.445694+00:00",
+    "project_id": "52557932-e6d9-4132-ab6a-607114232690",
+    "updated_at": "2026-12-23T05:46:48.445694+00:00",
+    "archived_at": null,
+    "user_story_id": "2215e3c4-4c50-4657-bc75-9f2f4df5a5a3",
+    "acceptance_criterion_ids": [
+      "06d06ddd-8207-440a-b044-38e66a67cb74"
+    ]
+  }
+}

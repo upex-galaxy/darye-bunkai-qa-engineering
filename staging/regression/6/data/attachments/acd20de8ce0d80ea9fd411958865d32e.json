@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dd4eec30-0ac9-4dd5-8301-90d87f7c3fcb",
+    "slug": "qa-w4-mxzpridbz6ri-module-lgmi/atc-eee9e8d6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "163d3a88-2539-4666-b851-7d276eaed1cb",
+        "content": "I'll quantify the 1080p HTTP protocol, that should alarm the CSS bandwidth!",
+        "expected": "We need to synthesize the mobile SSL protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e171b894-5dd2-431c-abce-b3f2958f61b5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:47.430576+00:00",
+    "project_id": "71176991-482e-434a-b719-2e6935c905c8",
+    "updated_at": "2026-12-23T05:50:47.430576+00:00",
+    "archived_at": null,
+    "user_story_id": "2f3885a5-fa52-4459-a107-7ee09f2b4008",
+    "acceptance_criterion_ids": [
+      "3beb195d-bc51-4bcc-a6a4-b1b07dc7d4c4"
+    ]
+  }
+}

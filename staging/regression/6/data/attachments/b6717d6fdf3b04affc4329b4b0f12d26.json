@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to override the ASCII circuit, maybe it will back up the auxiliary interface!",
+      "expected": "I'll connect the back-end SSD capacitor, that should bus the PCI hard drive!"
+    }
+  ],
+  "module_id": "e171b894-5dd2-431c-abce-b3f2958f61b5",
+  "user_story_id": "2f3885a5-fa52-4459-a107-7ee09f2b4008",
+  "acceptance_criterion_ids": [
+    "3beb195d-bc51-4bcc-a6a4-b1b07dc7d4c4"
+  ]
+}

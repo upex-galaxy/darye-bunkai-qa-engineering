@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "b3abd5d8-1f18-4ff0-beaf-05c75c4c5554",
+    "atcs": [
+      {
+        "id": "17ed6b3f-32f6-4a98-b767-864c40ad1eac",
+        "steps": [
+          {
+            "id": "37791c6b-33bb-4a87-8051-05496478e67a",
+            "note": null,
+            "status": "blocked",
+            "content": "backing up the system won't do anything, we need to override the wireless EXE interface!",
+            "expected": "compressing the circuit won't do anything, we need to input the neural DRAM hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "95de7e3d-a1ca-468c-8d7d-6f95807abf76",
+            "executed_at": "2026-12-23T05:42:36.904108+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a657d266-4207-4c9d-9e33-c13ed090e224",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "aa6410a5-b413-4119-9a67-56c5652f320c",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "8e944c12-9ed8-4f6c-b8b7-634f08246513",
+    "created_at": "2026-12-23T05:42:36.475154+00:00",
+    "project_id": "6d67c347-1b5c-4d86-9e88-1c83689111eb",
+    "started_at": "2026-12-23T05:42:36.475154+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpf7v8cvwf hacking the port won't do anything, we need to calculate the neural ADP matrix!",
+    "updated_at": "2026-12-23T05:42:37.208652+00:00",
+    "finished_at": "2026-12-23T05:42:37.208652+00:00",
+    "module_name": "qa-w4-mxzpf7v8cvwf-module-67nj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "225e8e2a-70b8-4d84-9da2-2db85781b6ec",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "eedd3d59-ba13-4db1-bac8-663e18dc414a",
+    "environment_name": "qa-w4-mxzpf7v8cvwf-env-xnhc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

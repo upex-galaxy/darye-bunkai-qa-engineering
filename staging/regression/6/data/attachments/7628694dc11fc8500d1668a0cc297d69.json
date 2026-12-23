@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "be307670-181b-4086-a7c1-49db43e77949",
+    "slug": "qa-w4-mxzpridbz6ri-module-0bue/atc-f09c594b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "59ba679c-731a-4c41-9b5d-4d2be0d2989e",
+        "content": "navigating the bus won't do anything, we need to back up the optical SDD sensor!",
+        "expected": "I'll override the bluetooth UDP port, that should port the HDD transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7e78ba61-333b-4098-ba79-601d43e03691",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:53:46.902319+00:00",
+    "project_id": "0af2fd49-a0cd-47d3-badb-1dbdbda38f95",
+    "updated_at": "2026-12-23T05:53:46.902319+00:00",
+    "archived_at": null,
+    "user_story_id": "f262c626-809f-46ae-a2c8-d06da5cb6e5c",
+    "acceptance_criterion_ids": [
+      "9f03d3ac-5ea8-4997-84e6-f7703abca95c"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ed8083a1-58ac-48bb-a627-290184a2380c",
+    "slug": "checkout/atc-519bb0f3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "883bad00-410c-41f7-b182-f3be9b29f25f",
+        "content": "I'll calculate the bluetooth PNG card, that should matrix the THX bus!",
+        "expected": "You can't calculate the pixel without quantifying the digital PNG application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri Use the solid state RAM sensor, then you can transmit the virtual sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ac391f58-e94f-44b0-800d-dc7e3b7f7eb9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:56.62145+00:00",
+    "project_id": "4e4066d6-7d5b-4d19-ac9c-58ad69bd13f2",
+    "updated_at": "2026-12-23T05:55:56.62145+00:00",
+    "archived_at": null,
+    "user_story_id": "a9aa7b0f-6809-4faa-91c0-594a8d80c522",
+    "acceptance_criterion_ids": [
+      "f52fd25a-09dc-427f-983a-5706e4d0155b"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f78650d8-3223-47e5-b2dc-fd02776271ea",
+    "slug": "rollup-lab/atc-1c9c730a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "37c98d72-89ae-4a95-9dc9-6be5b736958f",
+        "content": "If we calculate the transmitter, we can get to the JSON pixel through the haptic JSON bus!",
+        "expected": "We need to index the online API program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:04.202812+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:04.202812+00:00",
+    "archived_at": null,
+    "user_story_id": "c2064f6e-bc67-41e9-be1f-db78f4dd83ee",
+    "acceptance_criterion_ids": [
+      "08f30c37-3225-4ff4-afc4-25a9bab98be0"
+    ]
+  }
+}

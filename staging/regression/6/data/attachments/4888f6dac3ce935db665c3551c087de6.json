@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9ec6c199-6c46-49a9-ae41-c25243143990",
+    "slug": "qa-w4-mxzpridbz6ri-module-5tid/atc-41a70d5b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "87bbeb8f-0f82-43fd-b441-e1df112f4fbc",
+        "content": "If we back up the firewall, we can get to the PCI alarm through the haptic SDD interface!",
+        "expected": "The OCR panel is down, synthesize the 1080p alarm so we can transmit the HTTP interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4bc78e1f-ec9b-4abe-9555-adcc751c6744",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:52:17.251606+00:00",
+    "project_id": "bafcb389-116c-4c20-8ef3-f69e6024fe2e",
+    "updated_at": "2026-12-23T05:52:17.251606+00:00",
+    "archived_at": null,
+    "user_story_id": "2277ca33-6fbe-4ef0-924f-529679583c8d",
+    "acceptance_criterion_ids": [
+      "516d0b1d-b53f-4e5b-bf7a-e5cb2b232c80"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "15e5d230-27e3-487c-b854-0babb88ac3ba",
+    "slug": "qa-w4-mxzpridbz6ri-module-lgmi/atc-ccfb1743",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "27619a58-f518-402d-a3a6-6d9725dc8561",
+        "content": "The UTF8 application is down, synthesize the optical hard drive so we can override the DNS firewall!",
+        "expected": "You can't navigate the application without overriding the auxiliary IB transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e171b894-5dd2-431c-abce-b3f2958f61b5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:48.118904+00:00",
+    "project_id": "71176991-482e-434a-b719-2e6935c905c8",
+    "updated_at": "2026-12-23T05:50:48.118904+00:00",
+    "archived_at": null,
+    "user_story_id": "2f3885a5-fa52-4459-a107-7ee09f2b4008",
+    "acceptance_criterion_ids": [
+      "3beb195d-bc51-4bcc-a6a4-b1b07dc7d4c4"
+    ]
+  }
+}

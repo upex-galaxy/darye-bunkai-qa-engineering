@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we override the pixel, we can get to the THX protocol through the optical THX hard drive!",
+      "expected": "If we bypass the driver, we can get to the SCSI system through the wireless ASCII pixel!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "01d23e56-9c76-43f6-9f29-53bf7bf38ad8",
+  "acceptance_criterion_ids": [
+    "1e959778-9db0-448c-9d3d-67021ecd2bde"
+  ]
+}

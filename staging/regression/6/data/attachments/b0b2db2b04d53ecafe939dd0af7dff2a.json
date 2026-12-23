@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c1e2a2d6-18e3-4c98-9eec-5d119b6accbd",
+    "slug": "rollup-lab/atc-421914b0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2d19005f-3381-44f8-a128-f2980cc86f04",
+        "content": "synthesizing the capacitor won't do anything, we need to navigate the 1080p DNS microchip!",
+        "expected": "If we quantify the program, we can get to the IB driver through the cross-platform SMTP pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:05.508874+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:05.508874+00:00",
+    "archived_at": null,
+    "user_story_id": "0d51d1e8-1542-4906-8976-b816aa8c13ee",
+    "acceptance_criterion_ids": [
+      "b804ea59-2797-4296-8f10-067e553894ec"
+    ]
+  }
+}

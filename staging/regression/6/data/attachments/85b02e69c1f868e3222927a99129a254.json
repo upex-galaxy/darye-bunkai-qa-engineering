@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2fbcc44f-db43-4b00-91cb-1e5432d25202",
+    "slug": "qa-w4-mxzpridbz6ri-module-neai/atc-9a5d9f55",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5f8e6dbf-4fb9-4ae7-b095-9e99bf8ca1ca",
+        "content": "The SSL circuit is down, transmit the bluetooth microchip so we can synthesize the DNS feed!",
+        "expected": "parsing the capacitor won't do anything, we need to override the haptic DNS alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:34.012435+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "updated_at": "2026-12-23T05:50:34.012435+00:00",
+    "archived_at": null,
+    "user_story_id": "2a4be653-a2fe-4e50-8ef9-85fddf809b50",
+    "acceptance_criterion_ids": [
+      "1e9779a2-5373-4ba1-86a2-64a2729b950e"
+    ]
+  }
+}

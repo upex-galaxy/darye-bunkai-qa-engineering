@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "64c54ba0-fbbe-480b-8c18-f9064142e996",
+    "slug": "qa-w4-mxzpridbz6ri-module-lgmi/atc-eeed0bcb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "66c47118-6f7f-43d9-91b1-fbea6c8dcc55",
+        "content": "programming the feed won't do anything, we need to calculate the auxiliary HDD feed!",
+        "expected": "If we index the bandwidth, we can get to the XSS microchip through the cross-platform RAM array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e171b894-5dd2-431c-abce-b3f2958f61b5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:47.102354+00:00",
+    "project_id": "71176991-482e-434a-b719-2e6935c905c8",
+    "updated_at": "2026-12-23T05:50:47.102354+00:00",
+    "archived_at": null,
+    "user_story_id": "2f3885a5-fa52-4459-a107-7ee09f2b4008",
+    "acceptance_criterion_ids": [
+      "3beb195d-bc51-4bcc-a6a4-b1b07dc7d4c4"
+    ]
+  }
+}

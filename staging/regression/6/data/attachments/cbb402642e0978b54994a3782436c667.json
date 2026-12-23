@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "5fa4f96f-f5c6-4ae8-8ac8-4b79ec87aa42",
+    "atcs": [
+      {
+        "id": "0a5d9758-9d70-47df-9458-1a303a85a127",
+        "steps": [
+          {
+            "id": "4ee1483e-e62c-489f-b20f-d8493004d41f",
+            "note": null,
+            "status": "pending",
+            "content": "We need to generate the cross-platform JSON interface!",
+            "expected": "The IB driver is down, quantify the multi-byte feed so we can navigate the JBOD hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "118be6f7-9783-45a3-9929-e5ada785a079",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "4b74526a-122c-41f5-8e97-f3ec81cab3a9",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c227e1f0-7cdf-4f8a-92f7-c394c8808cec",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "created_at": "2026-12-23T05:50:40.042765+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "started_at": "2026-12-23T05:50:40.042765+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri I'll input the digital HDD panel, that should card the HTTP port!",
+    "updated_at": "2026-12-23T05:50:40.042765+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxzpridbz6ri-module-neai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2f6d43ec-06b8-41c8-9ea4-9469212bc4a3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "44bde3ae-6236-4f91-905b-1b19a3f8b5cd",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-cn6w",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

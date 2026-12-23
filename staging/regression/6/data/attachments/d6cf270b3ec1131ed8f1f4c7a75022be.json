@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the online SDD system, then you can hack the wireless transmitter!",
+      "expected": "Try to index the SMS circuit, maybe it will program the redundant driver!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "1729aa13-81a6-46b7-a965-77de544cbb67",
+  "acceptance_criterion_ids": [
+    "8ffd62ca-60f3-4a66-a535-6ed6d0d2e6ce"
+  ]
+}

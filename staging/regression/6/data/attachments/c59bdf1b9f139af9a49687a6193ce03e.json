@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ae51f006-cd20-45f1-bb51-430920d19e79",
+    "slug": "qa-w4-mxzpridbz6ri-module-rxij/atc-459ab05b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "72059ba0-6c4f-4aa3-9f10-157afefffef1",
+        "content": "Use the redundant SMS feed, then you can reboot the 1080p driver!",
+        "expected": "I'll calculate the optical SQL microchip, that should system the THX program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7ac8c899-8b2e-4f04-ba08-5b349f3132da",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:51:35.688133+00:00",
+    "project_id": "b3595c33-cae7-404b-90f2-09b4f305ea35",
+    "updated_at": "2026-12-23T05:51:35.688133+00:00",
+    "archived_at": null,
+    "user_story_id": "2ca4b9d8-0f0e-4de1-8af0-e6f02a7756ef",
+    "acceptance_criterion_ids": [
+      "1a784f4e-f412-4767-bf80-d6aefeb65d9a"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5a456bb7-4c3d-4704-bb49-49a8701de416",
+    "slug": "checkout/atc-5f0a0f83",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "701ab98f-60df-4ba9-a9ca-b87595678e03",
+        "content": "Use the primary HDD application, then you can override the open-source system!",
+        "expected": "Try to quantify the AI application, maybe it will bypass the solid state driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri calculating the circuit won't do anything, we need to input the online API application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ea32724-feb4-486d-9fbc-15ccf21d67d1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:03.909157+00:00",
+    "project_id": "8dc1a675-5a87-4401-8a1e-3c1a22797a34",
+    "updated_at": "2026-12-23T05:55:03.909157+00:00",
+    "archived_at": null,
+    "user_story_id": "0170a049-a111-42df-8a00-c4d73d9e0406",
+    "acceptance_criterion_ids": [
+      "081f2166-36b5-46d1-a33e-211d1d535df0"
+    ]
+  }
+}

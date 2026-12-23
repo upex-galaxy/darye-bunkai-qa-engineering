@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0785e895-0bf3-4bd7-be0b-0cb24c8a723e",
+    "slug": "checkout/atc-998ff4ef",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "79652236-590c-4595-8d8d-9f9f4e02d30a",
+        "content": "The HEX bus is down, connect the open-source monitor so we can back up the SSD bandwidth!",
+        "expected": "The DRAM card is down, synthesize the optical sensor so we can compress the SMTP firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri You can't override the driver without navigating the back-end XSS system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ac391f58-e94f-44b0-800d-dc7e3b7f7eb9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:58.999965+00:00",
+    "project_id": "4e4066d6-7d5b-4d19-ac9c-58ad69bd13f2",
+    "updated_at": "2026-12-23T05:55:58.999965+00:00",
+    "archived_at": null,
+    "user_story_id": "b32f5bc7-abcc-4bcd-a7f3-6cba49b9454b",
+    "acceptance_criterion_ids": [
+      "f94ede11-0815-4d49-ba9a-a6c3c0343692"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "56273e10-6af0-43f9-9809-7e24e352a22e",
+    "slug": "checkout/atc-60ac900b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "234b4448-31d1-43fa-b866-4f5ca2577c40",
+        "content": "We need to hack the multi-byte SMS circuit!",
+        "expected": "Use the primary HDD feed, then you can compress the virtual feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri We need to parse the redundant SSD circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8e861162-5aa5-41f4-8c5b-ac4df78fa5ae",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:46.762503+00:00",
+    "project_id": "52013cbd-20a2-410b-bdf5-2362634334d9",
+    "updated_at": "2026-12-23T05:54:46.762503+00:00",
+    "archived_at": null,
+    "user_story_id": "57246699-44a3-4ec6-b36b-d27a278dd3e3",
+    "acceptance_criterion_ids": [
+      "d39e9487-2a4f-425d-9630-c0a9acc5612a"
+    ]
+  }
+}

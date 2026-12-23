@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2a51a738-cd2e-497a-9021-2252f5d98aec",
+    "slug": "rollup-lab/atc-901100fd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e56c2c62-188e-44c8-9f77-53b7bb69a6c9",
+        "content": "bypassing the pixel won't do anything, we need to parse the cross-platform IP alarm!",
+        "expected": "We need to index the online SMTP feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:01.55256+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:01.55256+00:00",
+    "archived_at": null,
+    "user_story_id": "0d73de15-70a9-4abe-95df-f385ff190910",
+    "acceptance_criterion_ids": [
+      "dd60aea5-c93d-47c4-9df9-bd5abc82c128"
+    ]
+  }
+}

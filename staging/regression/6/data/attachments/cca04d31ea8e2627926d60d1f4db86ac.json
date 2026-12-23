@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "d48f7e57-d74a-4d81-acd7-9d34db38adc4",
+    "atcs": [
+      {
+        "id": "a70d525f-a79e-437a-acbd-1c1f7c4e6361",
+        "slug": "qa-w4-mxzpp98ofjai-module-2ebm/atc-e8cf72b5",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "ccc0d3b4-4139-4621-8b9b-bfa7d634aaad",
+            "content": "If we index the transmitter, we can get to the JBOD program through the multi-byte SDD monitor!",
+            "expected": "If we generate the system, we can get to the JSON panel through the 1080p CLI system!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxzpp98ofjai I'll back up the redundant PCI port, that should hard drive the DNS panel!",
+        "status": "pass",
+        "step_id": "b4bb28c6-6ace-4dd8-b3c7-6586ea9ca51e",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-23T05:48:52.44056+00:00",
+    "updated_at": "2026-12-23T05:48:52.44056+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "9cb8a646-0b42-41ae-b23b-51d568eb1ecd"
+  }
+}

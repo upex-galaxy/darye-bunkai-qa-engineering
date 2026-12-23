@@ -1,0 +1,16 @@
+{
+  "title": "Apply a loyalty code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we back up the firewall, we can get to the PCI alarm through the haptic SDD interface!",
+      "expected": "The OCR panel is down, synthesize the 1080p alarm so we can transmit the HTTP interface!"
+    }
+  ],
+  "module_id": "4bc78e1f-ec9b-4abe-9555-adcc751c6744",
+  "user_story_id": "2277ca33-6fbe-4ef0-924f-529679583c8d",
+  "acceptance_criterion_ids": [
+    "516d0b1d-b53f-4e5b-bf7a-e5cb2b232c80"
+  ]
+}

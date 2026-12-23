@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fb3236af-87b1-405a-8f86-0d4a815bc720",
+    "slug": "qa-w4-mxzpridbz6ri-module-ucyb/atc-17282457",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4194fac7-d575-4c08-8a82-9ae89cf6e003",
+        "content": "The AI monitor is down, override the haptic monitor so we can reboot the HTTP array!",
+        "expected": "We need to navigate the mobile OCR program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "46200293-3b94-402b-a38d-724d1d1efafd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:51:23.582334+00:00",
+    "project_id": "3681bb6b-04c6-4d0e-a238-873edfe54d31",
+    "updated_at": "2026-12-23T05:51:23.582334+00:00",
+    "archived_at": null,
+    "user_story_id": "d65e8095-c5d5-447c-8e52-e0e030271b97",
+    "acceptance_criterion_ids": [
+      "45dd726e-2261-43ce-bed9-bce311e4e292"
+    ]
+  }
+}

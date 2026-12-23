@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The UDP monitor is down, reboot the online transmitter so we can navigate the IP alarm!",
+      "expected": "We need to navigate the optical VGA capacitor!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "c2064f6e-bc67-41e9-be1f-db78f4dd83ee",
+  "acceptance_criterion_ids": [
+    "08f30c37-3225-4ff4-afc4-25a9bab98be0"
+  ]
+}

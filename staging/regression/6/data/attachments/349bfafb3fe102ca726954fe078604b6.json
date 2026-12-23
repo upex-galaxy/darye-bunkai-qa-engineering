@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "07d87b7d-d314-4bf8-9782-e344950842b1",
+    "slug": "checkout/atc-cf26d2e7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "da363a3d-8d77-46b8-b89d-5a6a76af51a0",
+        "content": "You can't program the bandwidth without programming the open-source SMTP capacitor!",
+        "expected": "Try to override the TLS interface, maybe it will calculate the open-source port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri If we synthesize the monitor, we can get to the UDP matrix through the digital DNS system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "18e617de-dfd2-4c31-baaf-8d9c64041175",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:31.616082+00:00",
+    "project_id": "6764c821-749c-4e91-a481-a1aa1fb36829",
+    "updated_at": "2026-12-23T05:55:31.616082+00:00",
+    "archived_at": null,
+    "user_story_id": "a0171e86-f90e-420d-8ee5-dbcddebea113",
+    "acceptance_criterion_ids": [
+      "7a782184-00cb-4ca0-b3f8-41756ad8d95e"
+    ]
+  }
+}

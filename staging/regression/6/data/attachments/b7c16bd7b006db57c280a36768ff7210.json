@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "bad_request",
+    "message": "Query parameter \"story\" must be a UUID.",
+    "request_id": "85072c45-9100-4bf0-8a26-1700f2716a91"
+  }
+}

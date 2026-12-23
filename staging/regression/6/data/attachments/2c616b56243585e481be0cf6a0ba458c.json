@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "313e1cf7-724a-4232-b53a-aaf8394230ea",
+    "slug": "qa-w4-mxzpmqvcpxhd-module-2xil/atc-180e9bfd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f02ad3ed-417a-4df0-8543-54f9c94d94cd",
+        "content": "We need to parse the bluetooth VGA transmitter!",
+        "expected": "Use the primary SMS program, then you can back up the cross-platform port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpmqvcpxhd You can't program the firewall without generating the back-end UDP hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a9823350-68e2-47e7-8e2e-40b79f571c1a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:47:11.669483+00:00",
+    "project_id": "8b51a55a-476e-4f7a-abbc-251759d3ef36",
+    "updated_at": "2026-12-23T05:47:11.669483+00:00",
+    "archived_at": null,
+    "user_story_id": "cddfbcbc-499c-49ad-9786-9ddd929d0efa",
+    "acceptance_criterion_ids": [
+      "6d0d3606-2fb7-4b32-9763-447e7783a74e"
+    ]
+  }
+}

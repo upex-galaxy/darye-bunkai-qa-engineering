@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f01f4b77-c234-40d5-bb53-6cb6bc0ffe89",
+    "slug": "checkout/atc-06620ea8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1dc1779-dae1-449f-97f4-a9d416d0ef86",
+        "content": "We need to input the solid state AI pixel!",
+        "expected": "copying the panel won't do anything, we need to generate the digital SSD microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri The HDD driver is down, back up the 1080p protocol so we can program the SAS firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ea32724-feb4-486d-9fbc-15ccf21d67d1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:03.169302+00:00",
+    "project_id": "8dc1a675-5a87-4401-8a1e-3c1a22797a34",
+    "updated_at": "2026-12-23T05:55:03.169302+00:00",
+    "archived_at": null,
+    "user_story_id": "0170a049-a111-42df-8a00-c4d73d9e0406",
+    "acceptance_criterion_ids": [
+      "7f04a5cd-cef2-4c96-9224-6677bf6c5b9c"
+    ]
+  }
+}

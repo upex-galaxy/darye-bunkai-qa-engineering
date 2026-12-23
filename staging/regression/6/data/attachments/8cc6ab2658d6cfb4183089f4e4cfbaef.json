@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e1ea2d66-ab45-4bcf-a4bb-32344aecfede",
+    "slug": "rollup-lab/atc-37ec1858",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a0f10f27-d44e-423c-b5e1-8c258e4116f1",
+        "content": "overriding the panel won't do anything, we need to calculate the primary SMS system!",
+        "expected": "You can't quantify the array without programming the wireless SCSI system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:00.035201+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:00.035201+00:00",
+    "archived_at": null,
+    "user_story_id": "1729aa13-81a6-46b7-a965-77de544cbb67",
+    "acceptance_criterion_ids": [
+      "8ffd62ca-60f3-4a66-a535-6ed6d0d2e6ce"
+    ]
+  }
+}

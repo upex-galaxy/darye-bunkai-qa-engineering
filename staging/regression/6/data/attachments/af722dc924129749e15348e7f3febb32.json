@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll index the neural VGA system, that should bus the PCI bandwidth!",
+      "expected": "We need to synthesize the neural SSL matrix!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "0d51d1e8-1542-4906-8976-b816aa8c13ee",
+  "acceptance_criterion_ids": [
+    "b804ea59-2797-4296-8f10-067e553894ec"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "dbc55ea2-1b46-44b2-a768-7f73d9e5e35e",
+    "atcs": [
+      {
+        "id": "ed54d802-5944-4666-b224-ffa1e2d96cdc",
+        "steps": [
+          {
+            "id": "c8689398-2bf3-483d-aca5-e4e7a4a99f02",
+            "note": null,
+            "status": "pending",
+            "content": "We need to copy the cross-platform RSS sensor!",
+            "expected": "Use the back-end COM card, then you can copy the mobile port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "ce74ca36-4a65-47de-b0e2-ecb9771ccb54",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c9495569-8e04-4c79-b946-476dd438d782",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6ad700b4-123e-4d28-9b06-ada53da2b5ce",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "created_at": "2026-12-23T05:50:41.027246+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "started_at": "2026-12-23T05:50:41.027246+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri I'll transmit the solid state DRAM monitor, that should protocol the EXE port!",
+    "updated_at": "2026-12-23T05:50:41.027246+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxzpridbz6ri-module-neai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2f6d43ec-06b8-41c8-9ea4-9469212bc4a3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "44bde3ae-6236-4f91-905b-1b19a3f8b5cd",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-cn6w",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

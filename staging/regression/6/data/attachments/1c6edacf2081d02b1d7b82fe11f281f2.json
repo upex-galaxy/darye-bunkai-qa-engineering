@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "89e84eb1-a059-4ade-ba22-8b3677daa2a0",
+    "atcs": [
+      {
+        "id": "a85a256f-c5a5-4dfc-8acf-15cba3019fd6",
+        "steps": [
+          {
+            "id": "f3e49031-15fb-423d-9258-f0f195bc5870",
+            "note": null,
+            "status": "pending",
+            "content": "Try to connect the SCSI microchip, maybe it will connect the back-end bandwidth!",
+            "expected": "You can't transmit the array without synthesizing the 1080p AI matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "35979c6e-9158-4124-97c2-00f54f98d52d",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "80b78fe6-21d9-4ee6-a8a4-bacd703d0196",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "574a9fd4-9ff1-4362-9263-414a6b096a74",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "created_at": "2026-12-23T05:50:36.07061+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "started_at": "2026-12-23T05:50:36.07061+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri We need to quantify the online USB microchip!",
+    "updated_at": "2026-12-23T05:50:36.07061+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxzpridbz6ri-module-neai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2f6d43ec-06b8-41c8-9ea4-9469212bc4a3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "44bde3ae-6236-4f91-905b-1b19a3f8b5cd",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-cn6w",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

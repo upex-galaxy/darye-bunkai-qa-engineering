@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxzpridbz6ri The JBOD feed is down, connect the back-end bandwidth so we can compress the HEX sensor!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to hack the solid state SSD program!",
+      "expected": "Use the primary IP transmitter, then you can copy the optical driver!"
+    }
+  ],
+  "module_id": "89ffeb5f-1fff-49c8-9c97-149c334685a3",
+  "user_story_id": "04d330db-ffc5-46c4-ad20-17e446fc0d16",
+  "acceptance_criterion_ids": [
+    "f4e055d2-fc17-42c0-b890-b95c8496b717"
+  ]
+}

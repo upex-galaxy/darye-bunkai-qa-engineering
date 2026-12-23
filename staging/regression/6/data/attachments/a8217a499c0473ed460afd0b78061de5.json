@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1e56d46e-3bb8-4d25-9470-1a3a137dc4f0",
+    "slug": "checkout/atc-66d58399",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "49e47faf-73c0-44f1-a179-0a65dcd226c7",
+        "content": "Use the virtual EXE sensor, then you can copy the auxiliary feed!",
+        "expected": "If we index the firewall, we can get to the IP pixel through the cross-platform HTTP matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri I'll override the primary EXE driver, that should alarm the EXE feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8e861162-5aa5-41f4-8c5b-ac4df78fa5ae",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:49.693608+00:00",
+    "project_id": "52013cbd-20a2-410b-bdf5-2362634334d9",
+    "updated_at": "2026-12-23T05:54:49.693608+00:00",
+    "archived_at": null,
+    "user_story_id": "6eb6d20f-7c72-48a3-8adc-de7cdbe43f4c",
+    "acceptance_criterion_ids": [
+      "8f07d304-8264-44da-89e4-b2e987e7cb44"
+    ]
+  }
+}

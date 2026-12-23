@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e0d0cc42-5c96-4137-96f3-6120b59c9a8a",
+    "slug": "qa-w4-mxzpqw7p28mh-module-0sua/atc-1c973c54",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3604dc0a-e54b-4479-b7c9-8f007d6d3d49",
+        "content": "We need to transmit the 1080p SSL card!",
+        "expected": "We need to back up the bluetooth ASCII capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpqw7p28mh You can't back up the interface without synthesizing the auxiliary DRAM hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1ca67312-ffc6-4204-924d-d5ebef05e57d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:49:51.343546+00:00",
+    "project_id": "9c14f630-e41f-4dbb-a9bc-eff83ddcb532",
+    "updated_at": "2026-12-23T05:49:51.343546+00:00",
+    "archived_at": null,
+    "user_story_id": "438069b3-3c2b-4232-9914-9780c596c297",
+    "acceptance_criterion_ids": [
+      "ab823a5f-24a9-47cf-86cd-56a9feb8df53"
+    ]
+  }
+}

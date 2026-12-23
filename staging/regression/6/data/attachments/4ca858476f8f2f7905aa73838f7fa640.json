@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "74c17fad-0f5f-49d4-b8fa-20b60df570d1",
+    "atcs": [
+      {
+        "id": "1ecea4d3-717b-44e4-909b-a273c811482c",
+        "steps": [
+          {
+            "id": "e571cc17-d557-4c61-9070-d7cc08f70423",
+            "note": null,
+            "status": "passed",
+            "content": "The AI monitor is down, override the haptic monitor so we can reboot the HTTP array!",
+            "expected": "We need to navigate the mobile OCR program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4194fac7-d575-4c08-8a82-9ae89cf6e003",
+            "executed_at": "2026-12-23T05:51:24.616909+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "fb3236af-87b1-405a-8f86-0d4a815bc720",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "fe810deb-bf19-4864-9035-672bb75ef2c7",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "46200293-3b94-402b-a38d-724d1d1efafd",
+    "created_at": "2026-12-23T05:51:24.292143+00:00",
+    "project_id": "3681bb6b-04c6-4d0e-a238-873edfe54d31",
+    "started_at": "2026-12-23T05:51:24.292143+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri quantifying the bandwidth won't do anything, we need to override the virtual RAM monitor!",
+    "updated_at": "2026-12-23T05:51:24.982401+00:00",
+    "finished_at": "2026-12-23T05:51:24.982401+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-ucyb",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2e151c11-5090-4b00-ae3f-6a19c5d6209c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "19792696-8fbf-493e-899a-e896831af1a4",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-7ixg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

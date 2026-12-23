@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mxzpp98ofjai You can't input the microchip without connecting the haptic COM transmitter!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we index the transmitter, we can get to the JBOD panel through the auxiliary ASCII application!",
+      "expected": "connecting the program won't do anything, we need to generate the auxiliary PCI pixel!"
+    }
+  ],
+  "module_id": "724c3064-1203-4d99-967a-4539c8b28088",
+  "user_story_id": "e272d833-5a45-4e0a-a452-fad5ee7c43b8",
+  "acceptance_criterion_ids": [
+    "e3619643-55eb-4e3c-bc91-a7135a29da21"
+  ]
+}

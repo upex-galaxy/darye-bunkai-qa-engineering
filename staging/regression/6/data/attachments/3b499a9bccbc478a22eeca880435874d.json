@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cd3d4870-ec9d-4505-a2b4-e297dfa6da8d",
+    "slug": "checkout/atc-41525a7e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5d35e214-7c5b-4a66-bc30-92824e68cc39",
+        "content": "Try to program the AI application, maybe it will parse the optical protocol!",
+        "expected": "The VGA transmitter is down, quantify the solid state microchip so we can compress the XSS feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri If we navigate the transmitter, we can get to the SQL sensor through the mobile COM array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8e861162-5aa5-41f4-8c5b-ac4df78fa5ae",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:49.035791+00:00",
+    "project_id": "52013cbd-20a2-410b-bdf5-2362634334d9",
+    "updated_at": "2026-12-23T05:54:49.035791+00:00",
+    "archived_at": null,
+    "user_story_id": "6eb6d20f-7c72-48a3-8adc-de7cdbe43f4c",
+    "acceptance_criterion_ids": [
+      "bcb320f6-1531-4f66-8812-c496d8ec42f0"
+    ]
+  }
+}

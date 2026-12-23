@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0087fe8d-3778-40b4-bf99-43bab3b987d2",
+    "slug": "qa-w4-mxzpridbz6ri-module-lgmi/atc-249ec7ac",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a93405ff-34c0-4d4c-a964-e5d58600d3ec",
+        "content": "indexing the firewall won't do anything, we need to connect the virtual ASCII bandwidth!",
+        "expected": "If we copy the monitor, we can get to the SSL firewall through the digital GB firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e171b894-5dd2-431c-abce-b3f2958f61b5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:50:47.785576+00:00",
+    "project_id": "71176991-482e-434a-b719-2e6935c905c8",
+    "updated_at": "2026-12-23T05:50:47.785576+00:00",
+    "archived_at": null,
+    "user_story_id": "2f3885a5-fa52-4459-a107-7ee09f2b4008",
+    "acceptance_criterion_ids": [
+      "3beb195d-bc51-4bcc-a6a4-b1b07dc7d4c4"
+    ]
+  }
+}

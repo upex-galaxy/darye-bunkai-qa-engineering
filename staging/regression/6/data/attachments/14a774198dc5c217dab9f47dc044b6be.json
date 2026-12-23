@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "512d449a-0403-49a1-b49e-086a77bf69ce",
+    "slug": "rollup-lab/atc-0b0bc200",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ca04402f-62d2-4be9-8c9a-bfbee64f23dc",
+        "content": "We need to parse the virtual JBOD circuit!",
+        "expected": "parsing the bus won't do anything, we need to index the neural THX capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:02.893968+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:54:02.893968+00:00",
+    "archived_at": null,
+    "user_story_id": "963baf7e-95e6-418b-9a59-703ae6d38294",
+    "acceptance_criterion_ids": [
+      "be5b7711-6d6b-4611-8696-328c2665dace"
+    ]
+  }
+}

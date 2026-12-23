@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "91fcea61-259a-4767-8f54-7c6276aa1f57",
+    "slug": "checkout/atc-dedd2d15",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4f79683a-0051-4fdc-87a9-2f21462d9db4",
+        "content": "We need to compress the neural RAM interface!",
+        "expected": "If we reboot the port, we can get to the SMS bandwidth through the haptic DRAM system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri We need to program the back-end SCSI bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "18e617de-dfd2-4c31-baaf-8d9c64041175",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:32.205297+00:00",
+    "project_id": "6764c821-749c-4e91-a481-a1aa1fb36829",
+    "updated_at": "2026-12-23T05:55:32.205297+00:00",
+    "archived_at": null,
+    "user_story_id": "a0171e86-f90e-420d-8ee5-dbcddebea113",
+    "acceptance_criterion_ids": [
+      "099d0743-8a60-4468-a034-fb2a919971eb"
+    ]
+  }
+}

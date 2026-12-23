@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6e7e730b-2a40-4765-a24a-bfbb85974bed",
+    "slug": "nested-lab-promo-codes/atc-16a25840",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b9443a2a-9d3e-4665-b378-e0b8cbff2ec0",
+        "content": "Use the bluetooth SSD interface, then you can parse the open-source circuit!",
+        "expected": "Use the virtual OCR application, then you can transmit the multi-byte driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "705d0653-fb08-4926-b2c0-014b838909a1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:21.798088+00:00",
+    "project_id": "55285e86-0fcf-4605-8b34-aa9a817a5ff8",
+    "updated_at": "2026-12-23T05:54:21.798088+00:00",
+    "archived_at": null,
+    "user_story_id": "0aa10eae-6943-49ff-abc5-daf839b5dff9",
+    "acceptance_criterion_ids": [
+      "44fcbc72-d3fb-4c31-a185-5548cceb859c"
+    ]
+  }
+}

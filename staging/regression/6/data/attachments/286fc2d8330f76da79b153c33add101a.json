@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "b5e4e4a7-6b3b-437f-a1bf-19dfe2ad3487",
+    "atcs": [
+      {
+        "id": "d2594a65-38fc-404a-95fd-622739a5c2b5",
+        "slug": "qa-w4-mxzpmqvcpxhd-module-pp5k/atc-ef7d24c5",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "4c3c2a5c-e020-488a-8534-eb57e5e8c3ff",
+            "content": "navigating the capacitor won't do anything, we need to back up the redundant DNS panel!",
+            "expected": "The XML card is down, hack the wireless pixel so we can back up the THX panel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxzpmqvcpxhd The SMTP capacitor is down, compress the cross-platform microchip so we can compress the AGP panel!",
+        "status": "pass",
+        "step_id": "95f044e4-356c-4533-8d9f-f5413ca50dab",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-23T05:47:50.580664+00:00",
+    "updated_at": "2026-12-23T05:47:50.917608+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "efb6660f-8ffb-4c46-bbde-70b4ba007c82"
+  }
+}

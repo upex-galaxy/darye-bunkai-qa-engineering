@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "db7915a5-b1b9-48a9-9c6a-f4e0280d1482",
+    "atcs": [
+      {
+        "id": "70836079-d26f-4106-8fc1-ac0c171f7b8c",
+        "steps": [
+          {
+            "id": "afeb1f84-e493-488e-9746-fbe2476a4ab0",
+            "note": null,
+            "status": "failed",
+            "content": "Try to program the SMTP transmitter, maybe it will generate the primary capacitor!",
+            "expected": "calculating the bus won't do anything, we need to parse the auxiliary API pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "8e17bded-66ee-43ae-b238-1e1141f55c46",
+            "executed_at": "2026-12-23T05:52:12.371157+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f95e9cda-b59d-44bd-87a5-3c43aeb03847",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "3ddd9a1b-6acb-4f88-af4a-1a2ddb3d2355",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "318c51b0-eb6b-4d66-9f95-591204ab8296",
+    "created_at": "2026-12-23T05:52:12.027796+00:00",
+    "project_id": "3f7d97d4-4d73-4b5e-86b4-cddf8165f3b2",
+    "started_at": "2026-12-23T05:52:12.027796+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri If we calculate the driver, we can get to the API matrix through the 1080p ASCII firewall!",
+    "updated_at": "2026-12-23T05:52:12.634099+00:00",
+    "finished_at": "2026-12-23T05:52:12.634099+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-eyn1",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0ca3e5b6-c03c-4abf-a161-56d946ffe7d5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "08ddcb06-77ce-4991-b1d8-cfcb67a36f07",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-xlj0",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

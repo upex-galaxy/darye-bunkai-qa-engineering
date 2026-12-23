@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "ad50542c-8fff-4a85-a22c-9224fc839cb3",
+    "atcs": [
+      {
+        "id": "6235a43d-eb4d-42ac-abaa-39441522e9c0",
+        "steps": [
+          {
+            "id": "0572bcc7-72e9-4ce2-a4a5-40f93640fbef",
+            "note": null,
+            "status": "pending",
+            "content": "Try to index the XSS application, maybe it will synthesize the back-end application!",
+            "expected": "We need to hack the online IB program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "186fb0b7-0672-4ee6-8801-335815b007bb",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "93d6d157-92a5-4fe3-a104-8092f9a297b8",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "55d27a5d-4f2d-4210-9f2c-44214cd3a2a4",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "04940629-282d-408c-818b-015a45cce7df",
+    "created_at": "2026-12-23T05:51:48.364783+00:00",
+    "project_id": "32184ff6-a49a-4a91-abe5-a88752cc97b9",
+    "started_at": "2026-12-23T05:51:48.364783+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri I'll hack the online JBOD microchip, that should bus the AI interface!",
+    "updated_at": "2026-12-23T05:51:48.364783+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mxzpridbz6ri-module-hhjy",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e4b85a71-7f4c-4c71-8617-ae0583adf246",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "039510ed-e11a-4678-8e49-f2569d13341d",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-nltm",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

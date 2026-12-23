@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a657d266-4207-4c9d-9e33-c13ed090e224",
+    "slug": "qa-w4-mxzpf7v8cvwf-module-67nj/atc-ef4235b9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "95de7e3d-a1ca-468c-8d7d-6f95807abf76",
+        "content": "backing up the system won't do anything, we need to override the wireless EXE interface!",
+        "expected": "compressing the circuit won't do anything, we need to input the neural DRAM hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8e944c12-9ed8-4f6c-b8b7-634f08246513",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:42:34.011025+00:00",
+    "project_id": "6d67c347-1b5c-4d86-9e88-1c83689111eb",
+    "updated_at": "2026-12-23T05:42:34.011025+00:00",
+    "archived_at": null,
+    "user_story_id": "cfbe0fd9-9103-4580-b877-e8371119fc09",
+    "acceptance_criterion_ids": [
+      "107e49f7-b3c3-453d-8bf9-8846112418b5"
+    ]
+  }
+}

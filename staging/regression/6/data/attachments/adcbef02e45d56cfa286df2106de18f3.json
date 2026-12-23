@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "93d6d157-92a5-4fe3-a104-8092f9a297b8",
+    "slug": "qa-w4-mxzpridbz6ri-module-hhjy/atc-e5054afb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "186fb0b7-0672-4ee6-8801-335815b007bb",
+        "content": "Try to index the XSS application, maybe it will synthesize the back-end application!",
+        "expected": "We need to hack the online IB program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "04940629-282d-408c-818b-015a45cce7df",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:51:47.613927+00:00",
+    "project_id": "32184ff6-a49a-4a91-abe5-a88752cc97b9",
+    "updated_at": "2026-12-23T05:51:47.613927+00:00",
+    "archived_at": null,
+    "user_story_id": "012e79c1-76b9-493f-b44b-8b1129443cea",
+    "acceptance_criterion_ids": [
+      "b1d42036-0de0-4bc3-ae26-c892cb93ef2a"
+    ]
+  }
+}

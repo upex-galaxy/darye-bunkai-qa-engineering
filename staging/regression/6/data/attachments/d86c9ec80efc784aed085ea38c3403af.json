@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The AI monitor is down, override the haptic monitor so we can reboot the HTTP array!",
+      "expected": "We need to navigate the mobile OCR program!"
+    }
+  ],
+  "module_id": "46200293-3b94-402b-a38d-724d1d1efafd",
+  "user_story_id": "d65e8095-c5d5-447c-8e52-e0e030271b97",
+  "acceptance_criterion_ids": [
+    "45dd726e-2261-43ce-bed9-bce311e4e292"
+  ]
+}

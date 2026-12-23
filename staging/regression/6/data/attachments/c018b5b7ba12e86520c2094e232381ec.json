@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to index the XSS application, maybe it will synthesize the back-end application!",
+      "expected": "We need to hack the online IB program!"
+    }
+  ],
+  "module_id": "04940629-282d-408c-818b-015a45cce7df",
+  "user_story_id": "012e79c1-76b9-493f-b44b-8b1129443cea",
+  "acceptance_criterion_ids": [
+    "b1d42036-0de0-4bc3-ae26-c892cb93ef2a"
+  ]
+}

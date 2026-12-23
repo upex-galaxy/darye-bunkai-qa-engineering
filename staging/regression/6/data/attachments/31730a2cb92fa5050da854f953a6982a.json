@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d8f2020d-d53e-4261-baa3-1e8fcabe024d",
+    "slug": "checkout/atc-0e670c8c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "86dc9f36-35c8-423d-a9eb-ab7eae187720",
+        "content": "The EXE bandwidth is down, quantify the cross-platform application so we can bypass the XML matrix!",
+        "expected": "I'll copy the mobile RAM capacitor, that should interface the AGP card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri If we index the card, we can get to the SCSI sensor through the multi-byte SQL driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "555b5fa7-9d3d-4462-be28-8f4c2c64be1d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:34.648788+00:00",
+    "project_id": "fc2682c7-7822-48f6-a02b-6e8991635097",
+    "updated_at": "2026-12-23T05:54:34.648788+00:00",
+    "archived_at": null,
+    "user_story_id": "f18568ba-0c9e-4516-92ba-8024323b30eb",
+    "acceptance_criterion_ids": [
+      "0152300e-bf49-47d6-bc6a-7bb8e3fc98ef"
+    ]
+  }
+}

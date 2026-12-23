@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "b74c679f-f0aa-4eac-99b9-a26864e9cd55",
+    "atcs": [
+      {
+        "id": "a13dc851-69ee-4095-beba-ce44d876093a",
+        "slug": "qa-w4-mxzpmqvcpxhd-module-wr3d/atc-4d51e575",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "81cbc34d-d0af-4abc-a728-fb37a9073a80",
+            "content": "indexing the matrix won't do anything, we need to connect the online SMTP matrix!",
+            "expected": "Try to program the FTP bus, maybe it will hack the cross-platform application!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mxzpmqvcpxhd Try to reboot the HEX port, maybe it will connect the primary circuit!",
+        "status": "pass",
+        "step_id": "9a070f01-b405-4d9f-9858-b9bc9b413b72",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-23T05:46:50.860686+00:00",
+    "updated_at": "2026-12-23T05:46:51.248432+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "4bb847e6-af15-4687-8ad3-49d180324786"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "84dd1d17-f777-47b8-b40c-318622406cdf",
+    "slug": "search/atc-f971fc0c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "301e7656-3a2f-4966-9b2d-d8ba3b7da3df",
+        "content": "We need to reboot the back-end HDD port!",
+        "expected": "hacking the sensor won't do anything, we need to transmit the digital SDD feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri Use the cross-platform XML firewall, then you can reboot the haptic driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d98902bc-e825-41fd-99a1-2959d72054a5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:38.17302+00:00",
+    "project_id": "fc2682c7-7822-48f6-a02b-6e8991635097",
+    "updated_at": "2026-12-23T05:54:38.17302+00:00",
+    "archived_at": null,
+    "user_story_id": "1463f528-c97a-4d1d-9fd9-f26648e0c55f",
+    "acceptance_criterion_ids": [
+      "f1835962-6802-4bb8-866a-fe956b843eb4"
+    ]
+  }
+}

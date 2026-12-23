@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b4e3ec3a-8d59-47eb-a492-2afbd6396bfb",
+    "slug": "empty-lab/atc-4100b357",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f8bdffce-ace9-4e64-920c-868e8f9910a9",
+        "content": "If we synthesize the panel, we can get to the HTTP panel through the 1080p EXE bandwidth!",
+        "expected": "Use the multi-byte SMTP interface, then you can quantify the digital application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived-only probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e0f3ef1c-2785-4708-a51f-6271a9390727",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:22.470514+00:00",
+    "project_id": "55285e86-0fcf-4605-8b34-aa9a817a5ff8",
+    "updated_at": "2026-12-23T05:54:22.470514+00:00",
+    "archived_at": null,
+    "user_story_id": "f20bb3d7-98b9-4c4c-997d-31e323c4b0bd",
+    "acceptance_criterion_ids": [
+      "64d9241e-d09c-46c3-b4dd-e15e25c99037"
+    ]
+  }
+}

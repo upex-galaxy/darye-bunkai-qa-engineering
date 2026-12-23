@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "026fb7e4-fc22-4a7b-a157-2dbe5424a604",
+    "slug": "checkout/atc-765780d4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "177aac02-a7f1-47bf-aef7-022b348275cf",
+        "content": "If we bypass the transmitter, we can get to the HTTP hard drive through the bluetooth SSL alarm!",
+        "expected": "Try to generate the JBOD card, maybe it will calculate the redundant monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri If we bypass the protocol, we can get to the FTP feed through the virtual HDD circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6feda990-fb63-48e9-a8e6-695b64b09a93",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:55:22.112547+00:00",
+    "project_id": "add0394d-8462-4d32-8269-ec61b8f26876",
+    "updated_at": "2026-12-23T05:55:22.112547+00:00",
+    "archived_at": null,
+    "user_story_id": "b17b825f-ebf0-48db-b319-d640b8db1de8",
+    "acceptance_criterion_ids": [
+      "582d5133-c049-43ab-9f7f-c1ca81e91360"
+    ]
+  }
+}

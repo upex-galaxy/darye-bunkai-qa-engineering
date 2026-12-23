@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "6cd90871-d5dc-4111-93d1-980d9d0fbe78",
+    "atcs": [
+      {
+        "id": "cbdcbee3-0806-4cc8-b62d-90cd3dd1772f",
+        "steps": [
+          {
+            "id": "d934acd3-ca8d-43f5-ba46-d87169570069",
+            "note": null,
+            "status": "blocked",
+            "content": "The SSL circuit is down, transmit the bluetooth microchip so we can synthesize the DNS feed!",
+            "expected": "parsing the capacitor won't do anything, we need to override the haptic DNS alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5f8e6dbf-4fb9-4ae7-b095-9e99bf8ca1ca",
+            "executed_at": "2026-12-23T05:50:39.049131+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2fbcc44f-db43-4b00-91cb-1e5432d25202",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "2e743f16-1f65-4e16-bb3b-14ccdaea7a53",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+    "created_at": "2026-12-23T05:50:38.674689+00:00",
+    "project_id": "68208424-0729-4434-91e4-2a4a390c440c",
+    "started_at": "2026-12-23T05:50:38.674689+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mxzpridbz6ri You can't reboot the alarm without quantifying the multi-byte SDD system!",
+    "updated_at": "2026-12-23T05:50:39.307113+00:00",
+    "finished_at": "2026-12-23T05:50:39.307113+00:00",
+    "module_name": "qa-w4-mxzpridbz6ri-module-neai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2f6d43ec-06b8-41c8-9ea4-9469212bc4a3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "44bde3ae-6236-4f91-905b-1b19a3f8b5cd",
+    "environment_name": "qa-w4-mxzpridbz6ri-env-cn6w",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

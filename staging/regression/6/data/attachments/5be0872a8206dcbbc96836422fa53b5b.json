@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "ada492a5-5c2b-4a62-a3bc-0bce4aa052ff",
+    "steps": [
+      {
+        "atc_id": "9ec6c199-6c46-49a9-ae41-c25243143990",
+        "position": 1
+      },
+      {
+        "atc_id": "c681c4e4-555e-4b4c-8569-078340b16895",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri Use the optical RSS port, then you can reboot the solid state card!",
+    "created_at": "2026-12-23T05:52:18.040396+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "c7c0e4e3-9264-474c-87ca-08281c16e274"
+  }
+}

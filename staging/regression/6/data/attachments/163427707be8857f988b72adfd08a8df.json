@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2d986618-7595-4b1d-a7fd-78e95ec63db9",
+    "slug": "rollup-lab/atc-93f2aceb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "24e11d41-9fa2-47c5-8925-77aff2617592",
+        "content": "Use the online SDD system, then you can hack the wireless transmitter!",
+        "expected": "Try to index the SMS circuit, maybe it will program the redundant driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:53:59.69617+00:00",
+    "project_id": "b2f97c2a-b2ed-4e64-974d-f41af6bbd126",
+    "updated_at": "2026-12-23T05:53:59.69617+00:00",
+    "archived_at": null,
+    "user_story_id": "1729aa13-81a6-46b7-a965-77de544cbb67",
+    "acceptance_criterion_ids": [
+      "8ffd62ca-60f3-4a66-a535-6ed6d0d2e6ce"
+    ]
+  }
+}

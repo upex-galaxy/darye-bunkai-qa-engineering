@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "414bd983-2215-4f79-942f-84cfa4b1ff5e",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "c577f558-a836-4fca-824a-97c4a005c5ed",
+      "atcs": [
+        {
+          "id": "57b6f0eb-f674-4481-b4f9-e48f53ab55f0",
+          "slug": "checkout/atc-be1c78ad",
+          "test": {
+            "id": "ae27df33-0715-4b67-856a-1d75d060d23e",
+            "title": "qa-w4-mxzpf7v8cvwf Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxzpf7v8cvwf Use the optical SCSI hard drive, then you can program the optical driver!",
+          "module": {
+            "id": "e160c2a4-b749-4edc-8759-83e0cf88d087",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "89877e99-0266-4863-985e-f34a90f26851",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-23T05:42:50.853398+00:00",
+            "finished_at": "2026-12-23T05:42:51.832284+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "8a7f2a51-c5f8-4e3c-848a-15a7f9bbfb12",
+      "atcs": [
+        {
+          "id": "57b3af16-d099-45f3-9c4f-99fa0133e982",
+          "slug": "checkout/atc-cb742381",
+          "test": {
+            "id": "ae27df33-0715-4b67-856a-1d75d060d23e",
+            "title": "qa-w4-mxzpf7v8cvwf Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mxzpf7v8cvwf I'll index the 1080p UTF8 firewall, that should bus the ASCII array!",
+          "module": {
+            "id": "e160c2a4-b749-4edc-8759-83e0cf88d087",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "89877e99-0266-4863-985e-f34a90f26851",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-23T05:42:50.853398+00:00",
+            "finished_at": "2026-12-23T05:42:51.832284+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

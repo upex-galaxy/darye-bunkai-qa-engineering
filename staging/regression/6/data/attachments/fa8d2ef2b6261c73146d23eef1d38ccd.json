@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the redundant SMS feed, then you can reboot the 1080p driver!",
+      "expected": "I'll calculate the optical SQL microchip, that should system the THX program!"
+    }
+  ],
+  "module_id": "7ac8c899-8b2e-4f04-ba08-5b349f3132da",
+  "user_story_id": "2ca4b9d8-0f0e-4de1-8af0-e6f02a7756ef",
+  "acceptance_criterion_ids": [
+    "1a784f4e-f412-4767-bf80-d6aefeb65d9a"
+  ]
+}

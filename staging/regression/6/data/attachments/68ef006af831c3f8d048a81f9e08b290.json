@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b4acefe1-6ebb-439b-b701-be8a1068c3e7",
+    "slug": "qa-w4-mxzpf7v8cvwf-module-67nj/atc-cfe63867",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "75a85517-e841-4f03-857d-e048bd52f153",
+        "content": "Use the redundant UTF8 hard drive, then you can connect the digital program!",
+        "expected": "You can't override the monitor without backing up the solid state XSS capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8e944c12-9ed8-4f6c-b8b7-634f08246513",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:42:34.336757+00:00",
+    "project_id": "6d67c347-1b5c-4d86-9e88-1c83689111eb",
+    "updated_at": "2026-12-23T05:42:34.336757+00:00",
+    "archived_at": null,
+    "user_story_id": "cfbe0fd9-9103-4580-b877-e8371119fc09",
+    "acceptance_criterion_ids": [
+      "107e49f7-b3c3-453d-8bf9-8846112418b5"
+    ]
+  }
+}

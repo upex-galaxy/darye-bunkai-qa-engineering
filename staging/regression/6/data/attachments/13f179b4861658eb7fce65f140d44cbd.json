@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f95e9cda-b59d-44bd-87a5-3c43aeb03847",
+    "slug": "qa-w4-mxzpridbz6ri-module-eyn1/atc-aa1915f5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8e17bded-66ee-43ae-b238-1e1141f55c46",
+        "content": "Try to program the SMTP transmitter, maybe it will generate the primary capacitor!",
+        "expected": "calculating the bus won't do anything, we need to parse the auxiliary API pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "318c51b0-eb6b-4d66-9f95-591204ab8296",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:52:11.238849+00:00",
+    "project_id": "3f7d97d4-4d73-4b5e-86b4-cddf8165f3b2",
+    "updated_at": "2026-12-23T05:52:11.238849+00:00",
+    "archived_at": null,
+    "user_story_id": "9e97631c-ffcf-4a88-9fcc-859401b858b4",
+    "acceptance_criterion_ids": [
+      "540a509d-84e5-4929-8e8a-11b51bf8c56e"
+    ]
+  }
+}

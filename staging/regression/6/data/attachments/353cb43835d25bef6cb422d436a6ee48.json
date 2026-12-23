@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b8665dd9-6c82-4380-95b2-7925c77ed035",
+    "slug": "search/atc-edb3864c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "cd39cbea-5790-42ba-8f6d-098366668c1b",
+        "content": "The USB pixel is down, index the optical panel so we can input the PNG matrix!",
+        "expected": "I'll bypass the virtual THX firewall, that should protocol the THX bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpridbz6ri You can't compress the interface without calculating the back-end XSS program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "975afb9c-19bd-4548-99d9-bfee6e58a05f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:54:52.490116+00:00",
+    "project_id": "52013cbd-20a2-410b-bdf5-2362634334d9",
+    "updated_at": "2026-12-23T05:54:52.490116+00:00",
+    "archived_at": null,
+    "user_story_id": "3a86a824-b963-42c9-9dc3-e888f46f718c",
+    "acceptance_criterion_ids": [
+      "cf45ed38-c55a-496d-954d-51b461f80f8d"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "bypassing the pixel won't do anything, we need to parse the cross-platform IP alarm!",
+      "expected": "We need to index the online SMTP feed!"
+    }
+  ],
+  "module_id": "fd940da4-eb29-4321-938d-d7f78f410bde",
+  "user_story_id": "0d73de15-70a9-4abe-95df-f385ff190910",
+  "acceptance_criterion_ids": [
+    "dd60aea5-c93d-47c4-9df9-bd5abc82c128"
+  ]
+}

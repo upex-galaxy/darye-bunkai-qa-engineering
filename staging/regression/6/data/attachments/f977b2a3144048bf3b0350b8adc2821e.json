@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7d418066-a922-426f-832c-17f8abba9ad0",
+    "slug": "qa-w4-mxzpq4x6qlsh-module-zce1/atc-c3d40f6f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "03d3b9e5-16b4-4987-9179-35218112c057",
+        "content": "connecting the protocol won't do anything, we need to override the online TLS hard drive!",
+        "expected": "If we calculate the driver, we can get to the OCR protocol through the open-source RSS matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mxzpq4x6qlsh The HTTP matrix is down, transmit the back-end monitor so we can quantify the FTP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bd3f3a1d-a364-4493-9990-ddd728ef311e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-23T05:49:33.847205+00:00",
+    "project_id": "75e1a1ec-bce3-4039-9347-81eb2445426a",
+    "updated_at": "2026-12-23T05:49:33.847205+00:00",
+    "archived_at": null,
+    "user_story_id": "7661044d-8f83-448f-a85b-d30071862256",
+    "acceptance_criterion_ids": [
+      "515a35cd-fc82-4a48-bfad-12bcf655c401"
+    ]
+  }
+}

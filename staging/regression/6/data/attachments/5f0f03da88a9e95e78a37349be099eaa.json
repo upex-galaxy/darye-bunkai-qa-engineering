@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to generate the cross-platform JSON interface!",
+      "expected": "The IB driver is down, quantify the multi-byte feed so we can navigate the JBOD hard drive!"
+    }
+  ],
+  "module_id": "3bc26425-3b45-497d-b9ef-edfc32f42e2b",
+  "user_story_id": "2a4be653-a2fe-4e50-8ef9-85fddf809b50",
+  "acceptance_criterion_ids": [
+    "1e9779a2-5373-4ba1-86a2-64a2729b950e"
+  ]
+}

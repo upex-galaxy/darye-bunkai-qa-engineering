@@ -1,6 +1,6 @@
 import type { SigninResponse } from '@api/AuthApi';
 import type { CreateTokenPayload, MintedPat } from '@api/TokensApi';
-import type { APIRequestContext, PlaywrightWorkerArgs } from '@playwright/test';
+import type { APIRequestContext, Browser, BrowserContext, PlaywrightWorkerArgs } from '@playwright/test';
 import type { TestContextOptions } from '@TestContext';
 import type { SignOutSlot } from '@variables';
 
@@ -10,6 +10,7 @@ import { ApiFixture } from '@ApiFixture';
 import { patName, patPayload, SIGN_IN_PACING_MS } from '@data/BK-2447';
 import { test } from '@playwright/test';
 import { TestContext } from '@TestContext';
+import { UiFixture } from '@UiFixture';
 
 export type StorageState = Awaited<ReturnType<APIRequestContext['storageState']>>;
 
@@ -24,6 +25,11 @@ export interface FreshSession extends SignOutSession {
   signin: SigninResponse
 }
 
+export interface BrowserSession extends FreshSession {
+  context: BrowserContext
+  ui: UiFixture
+}
+
 export interface AgedPat extends MintedPat {
   expiresAt: string
   matured: boolean
@@ -33,6 +39,8 @@ export class SignOutSteps extends TestContext {
   private readonly playwright: PlaywrightWorkerArgs['playwright'];
 
   private readonly contexts: APIRequestContext[] = [];
+
+  private readonly browserContexts: BrowserContext[] = [];
 
   constructor(playwright: PlaywrightWorkerArgs['playwright'], options: TestContextOptions = {}) {
     super(options);
@@ -48,15 +56,15 @@ export class SignOutSteps extends TestContext {
 
   async freshSession(slot: SignOutSlot, label: string): Promise<FreshSession> {
     const request = await this.newContext();
-    const api = new ApiFixture({ request });
-    await this.waitForSignInBudget();
-    try {
-      const [, signin] = await api.auth.openSession(this.config.signOutUser(slot), patName(`so${slot}-${label}`));
-      return { api, request, userId: signin.user.id, signin };
-    }
-    finally {
-      this.recordSignIn();
-    }
+    return this.pacedSignIn(request, { slot, label });
+  }
+
+  async browserSession(browser: Browser, args: { slot: SignOutSlot, label: string }): Promise<BrowserSession> {
+    const context = await browser.newContext({ baseURL: this.config.baseUrl });
+    this.browserContexts.push(context);
+    const session = await this.pacedSignIn(context.request, args);
+    const page = await context.newPage();
+    return { ...session, context, ui: new UiFixture({ page, request: context.request }) };
   }
 
   async savedSession(slot: SignOutSlot): Promise<SignOutSession> {
@@ -135,11 +143,37 @@ export class SignOutSteps extends TestContext {
     return ids;
   }
 
+  async sharedWorkspace(owner: FreshSession, member: FreshSession): Promise<string> {
+    const [, created] = await owner.api.workspaces.createWorkspace(this.data.createWorkspace());
+    const [, invite] = await owner.api.members.inviteMember(created.workspace.id, {
+      email: member.signin.user.email ?? '',
+      role: 'member',
+    });
+    await member.api.members.acceptInvite(invite.token);
+    return created.workspace.id;
+  }
+
   async dispose(): Promise<void> {
+    for (const context of this.browserContexts) {
+      await context.close();
+    }
+    this.browserContexts.length = 0;
     for (const context of this.contexts) {
       await context.dispose();
     }
     this.contexts.length = 0;
+  }
+
+  private async pacedSignIn(request: APIRequestContext, args: { slot: SignOutSlot, label: string }): Promise<FreshSession> {
+    const api = new ApiFixture({ request });
+    await this.waitForSignInBudget();
+    try {
+      const [, signin] = await api.auth.openSession(this.config.signOutUser(args.slot), patName(`so${args.slot}-${args.label}`));
+      return { api, request, userId: signin.user.id, signin };
+    }
+    finally {
+      this.recordSignIn();
+    }
   }
 
   private async newContext(storageState?: string | StorageState): Promise<APIRequestContext> {

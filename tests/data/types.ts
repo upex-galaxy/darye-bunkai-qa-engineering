@@ -45,6 +45,11 @@ export interface SandboxWorkspace {
   members: SandboxMember[]
 }
 
+export interface TestSeed {
+  title: string
+  tags?: string[]
+}
+
 export interface SeededProject {
   workspaceId: string
   projectId: string

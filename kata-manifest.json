@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-17T01:50:03.664Z",
+  "generatedAt": "2026-12-19T21:19:21.928Z",
   "components": {
     "api": [
       {
@@ -240,7 +240,18 @@
         "name": "TestsApi",
         "file": "TestsApi.ts",
         "relativePath": "tests/components/api/TestsApi.ts",
-        "atcs": []
+        "atcs": [
+          {
+            "id": "BK-2498",
+            "method": "addTagReportingChangedAndUnchanged",
+            "line": 68
+          },
+          {
+            "id": "BK-2506",
+            "method": "removeTagFromHoldersOnly",
+            "line": 104
+          }
+        ]
       },
       {
         "name": "TokensApi",
@@ -606,7 +617,7 @@
   ],
   "summary": {
     "totalComponents": 17,
-    "totalATCs": 78,
+    "totalATCs": 80,
     "apiComponents": 11,
     "uiComponents": 6,
     "stepsModules": 6

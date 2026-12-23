@@ -83,6 +83,8 @@ env:
   STAGING_SO1_EMAIL: ${{ secrets.STAGING_SO1_EMAIL }}
   STAGING_SO2_EMAIL: ${{ secrets.STAGING_SO2_EMAIL }}
   STAGING_SO3_EMAIL: ${{ secrets.STAGING_SO3_EMAIL }}
+  STAGING_SO4_EMAIL: ${{ secrets.STAGING_SO4_EMAIL }}
+  STAGING_SO5_EMAIL: ${{ secrets.STAGING_SO5_EMAIL }}
   # TMS Configuration (for Xray sync)
   # TMS modality. Only 'xray' has Test Executions to import into — a jira-native
   # project writes a per-Test status field instead, so the XrayImport job below

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't back up the port without generating the mobile SSD program!",
+      "expected": "I'll generate the primary SDD hard drive, that should interface the RSS array!"
+    }
+  ],
+  "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+  "user_story_id": "6bfa0c8a-bf92-4beb-9cb1-1f2f49a9a70e",
+  "acceptance_criterion_ids": [
+    "6955c9fe-fee4-4a63-bb3f-c917116a5a1e"
+  ]
+}

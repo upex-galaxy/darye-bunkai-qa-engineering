@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "176f20db-9bb8-4cb3-9512-649febb20804",
+    "slug": "checkout/atc-54e60c33",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "79d87fff-dff0-427f-b58e-ca071a67b72a",
+        "content": "Try to reboot the SAS feed, maybe it will parse the open-source bandwidth!",
+        "expected": "You can't generate the hard drive without synthesizing the digital HDD panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt The ASCII bus is down, override the neural alarm so we can compress the TLS transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8caa4ec1-d3cf-4ace-828d-84d8a5c62290",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:26.450182+00:00",
+    "project_id": "420c6775-c0df-4666-be91-f129c198d44f",
+    "updated_at": "2026-12-24T05:54:26.450182+00:00",
+    "archived_at": null,
+    "user_story_id": "6f217f62-5e6e-4697-b187-bf285e438d9c",
+    "acceptance_criterion_ids": [
+      "b6d4270f-5030-49af-85cb-461e5eea3328"
+    ]
+  }
+}

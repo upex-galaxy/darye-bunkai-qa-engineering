@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ae0de62e-aa8b-4fac-b414-da30222034ff",
+    "slug": "rollup-lab/atc-68a8d9f4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ed23c79d-08c6-4e61-b447-2db0c3aedb12",
+        "content": "I'll parse the optical JSON system, that should feed the VGA bus!",
+        "expected": "Try to copy the UTF8 capacitor, maybe it will input the open-source microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:43.208772+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:43.208772+00:00",
+    "archived_at": null,
+    "user_story_id": "5a33badd-b1c5-40da-9601-9f6971794917",
+    "acceptance_criterion_ids": [
+      "24f3221a-bf7a-416f-9ae7-d7dd636a3bf5"
+    ]
+  }
+}

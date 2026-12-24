@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e1ec273b-187c-4c8a-b67f-9b43e25f707a",
+    "atcs": [
+      {
+        "id": "938d868c-987b-4e16-b968-54de71c68e86",
+        "steps": [
+          {
+            "id": "2b6ab39e-6bae-43d0-bab1-31642ef6456c",
+            "note": null,
+            "status": "failed",
+            "content": "I'll back up the redundant PCI microchip, that should microchip the XML capacitor!",
+            "expected": "Use the redundant IB microchip, then you can navigate the primary bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "70dfddd0-c58d-411f-9364-03617d7f13ff",
+            "executed_at": "2026-12-24T05:52:18.144491+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "867a3adb-b289-4e1b-8502-641c292e2f75",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "1678adfc-a1b0-4977-9725-5804a746dc5c",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "68a01a49-65fd-46c5-8746-792dc715cd2b",
+    "created_at": "2026-12-24T05:52:17.92305+00:00",
+    "project_id": "550b3aea-2485-4d87-a0da-ea0e3b892097",
+    "started_at": "2026-12-24T05:52:17.92305+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla We need to reboot the multi-byte TCP protocol!",
+    "updated_at": "2026-12-24T05:52:17.92305+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-rze0",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "297e9176-c88b-4430-aae4-a1ff5ee271bb",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b9860a04-82dd-45a1-a308-5b3d1e5a56ca",
+    "environment_name": "qa-w4-my157w099nla-env-4pby",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

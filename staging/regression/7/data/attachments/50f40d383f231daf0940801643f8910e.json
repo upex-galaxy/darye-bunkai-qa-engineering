@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "065ef2eb-5e22-4da2-a5ec-d386d8965f43",
+    "slug": "search/atc-af0ea2e1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "806d70c5-c08c-4a7a-80c8-c7e7e9772606",
+        "content": "Try to index the JBOD monitor, maybe it will transmit the primary program!",
+        "expected": "If we transmit the interface, we can get to the HEX protocol through the back-end DRAM driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt connecting the system won't do anything, we need to program the back-end HDD monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4f1eee3a-5e0a-4c18-82f7-684bf89b430b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:19.170342+00:00",
+    "project_id": "4b8b32ba-608a-4be1-b0d1-52285341d273",
+    "updated_at": "2026-12-24T05:54:19.170342+00:00",
+    "archived_at": null,
+    "user_story_id": "19e5fbaf-ffe4-4029-930f-70076c98e5cc",
+    "acceptance_criterion_ids": [
+      "a60c1d9e-2891-4af5-948a-0d5c200a8cbf"
+    ]
+  }
+}

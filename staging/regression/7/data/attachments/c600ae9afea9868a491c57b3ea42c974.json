@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my15ceyhzjyt connecting the system won't do anything, we need to program the back-end HDD monitor!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to index the JBOD monitor, maybe it will transmit the primary program!",
+      "expected": "If we transmit the interface, we can get to the HEX protocol through the back-end DRAM driver!"
+    }
+  ],
+  "module_id": "4f1eee3a-5e0a-4c18-82f7-684bf89b430b",
+  "user_story_id": "19e5fbaf-ffe4-4029-930f-70076c98e5cc",
+  "acceptance_criterion_ids": [
+    "a60c1d9e-2891-4af5-948a-0d5c200a8cbf"
+  ]
+}

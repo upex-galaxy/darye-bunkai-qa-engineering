@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c6b1ed9d-e4af-462b-ab86-d7862723c4d1",
+    "slug": "qa-w4-my1568ytayov-module-bns5/atc-61590aa1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a0b487ab-1ccf-4fe6-8ff7-d0f7ac9e064f",
+        "content": "If we input the matrix, we can get to the GB alarm through the open-source SMTP application!",
+        "expected": "If we calculate the feed, we can get to the IB bandwidth through the 1080p ASCII pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my1568ytayov You can't calculate the capacitor without quantifying the cross-platform RSS pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "858fea53-0ff7-4a5c-a2d0-55e11dc31216",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:49:27.986188+00:00",
+    "project_id": "26ade078-ea8f-48ce-9625-e19203176ce3",
+    "updated_at": "2026-12-24T05:49:27.986188+00:00",
+    "archived_at": null,
+    "user_story_id": "3e3368ce-5e29-41f0-8c6f-a54ca82004b6",
+    "acceptance_criterion_ids": [
+      "2bf260fd-8d0d-42e1-a3da-f0fef7d9c5e3"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "4640ca38-2e70-4db7-991b-b86958df2384",
+    "atcs": [
+      {
+        "id": "b23e635b-59b0-499e-86a4-d7b28c9759c4",
+        "slug": "qa-w4-my154bxhdlqi-module-ejok/atc-c581c699",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "fcb5cb77-8bd5-4698-8d27-e8e12ad4a192",
+            "content": "Use the 1080p FTP interface, then you can generate the virtual monitor!",
+            "expected": "backing up the port won't do anything, we need to calculate the open-source USB sensor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my154bxhdlqi Use the haptic COM sensor, then you can reboot the wireless microchip!",
+        "status": "pass",
+        "step_id": "8608d53c-0641-42c9-96c4-75bbe967d1aa",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "regression",
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-24T05:48:12.749126+00:00",
+    "updated_at": "2026-12-24T05:48:12.948563+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "20856eec-158a-45e6-91a6-f43188d89fb3"
+  }
+}

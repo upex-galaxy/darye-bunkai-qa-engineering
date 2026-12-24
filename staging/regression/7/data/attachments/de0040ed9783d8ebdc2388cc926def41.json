@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "23ae0fc4-22e1-416a-8a97-c3e7cf4d0eca",
+    "slug": "qa-w4-my157w099nla-module-ubgq/atc-1c2dc93f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "60c4e4cf-2cb5-48dc-bad7-d27cfe8fade3",
+        "content": "We need to connect the virtual SMS bus!",
+        "expected": "calculating the monitor won't do anything, we need to bypass the mobile RSS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fce740ae-8108-4d04-9c27-097f7155ade3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:50:53.201291+00:00",
+    "project_id": "3e7a9222-6186-4955-878d-2f712d893ce2",
+    "updated_at": "2026-12-24T05:50:53.201291+00:00",
+    "archived_at": null,
+    "user_story_id": "61433228-5614-478d-a8f4-92efe1f0e478",
+    "acceptance_criterion_ids": [
+      "5ae5f0b2-8830-4cd9-8530-1056847f689b"
+    ]
+  }
+}

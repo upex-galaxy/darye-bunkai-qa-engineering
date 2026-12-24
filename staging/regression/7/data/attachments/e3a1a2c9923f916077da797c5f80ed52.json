@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "867a3adb-b289-4e1b-8502-641c292e2f75",
+    "slug": "qa-w4-my157w099nla-module-rze0/atc-07e713e0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "70dfddd0-c58d-411f-9364-03617d7f13ff",
+        "content": "I'll back up the redundant PCI microchip, that should microchip the XML capacitor!",
+        "expected": "Use the redundant IB microchip, then you can navigate the primary bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "68a01a49-65fd-46c5-8746-792dc715cd2b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:52:17.393919+00:00",
+    "project_id": "550b3aea-2485-4d87-a0da-ea0e3b892097",
+    "updated_at": "2026-12-24T05:52:17.393919+00:00",
+    "archived_at": null,
+    "user_story_id": "76255895-0c54-4d4a-88e9-97aa74449c55",
+    "acceptance_criterion_ids": [
+      "8de00113-07e5-47da-9ee7-a91759d068ce"
+    ]
+  }
+}

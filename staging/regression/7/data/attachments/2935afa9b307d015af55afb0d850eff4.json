@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "95cda450-87f6-4438-9f79-10e54df53e77",
+    "slug": "checkout/atc-e97853d3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ba6edea4-b6c7-4993-b4db-4cc94b9ec72b",
+        "content": "Try to connect the COM capacitor, maybe it will input the online protocol!",
+        "expected": "overriding the array won't do anything, we need to quantify the neural HDD port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt You can't parse the matrix without hacking the haptic DRAM port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4951caf6-e1cf-40d5-be5a-4e81f19da18e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:54.906374+00:00",
+    "project_id": "e0bffbc4-72e6-443f-be3e-706adcfc0e6d",
+    "updated_at": "2026-12-24T05:54:54.906374+00:00",
+    "archived_at": null,
+    "user_story_id": "09b09db7-a3ae-45d1-a941-082ead869499",
+    "acceptance_criterion_ids": [
+      "7786135b-6bc6-469d-9a54-0281fae2db9c"
+    ]
+  }
+}

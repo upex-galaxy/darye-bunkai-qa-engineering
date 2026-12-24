@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e3d6a29b-ba48-41fc-b692-4bb4496b7cb8",
+    "slug": "rollup-lab/atc-06f3dffa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8546f266-79b5-4d87-b149-687c0740253a",
+        "content": "You can't quantify the transmitter without transmitting the cross-platform SSL driver!",
+        "expected": "If we transmit the capacitor, we can get to the DRAM interface through the digital API alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:45.188294+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:45.188294+00:00",
+    "archived_at": null,
+    "user_story_id": "443512ba-ec5e-4545-acef-6717d5431057",
+    "acceptance_criterion_ids": [
+      "f99c4b11-9711-4bcb-a1d7-6136192bf25f"
+    ]
+  }
+}

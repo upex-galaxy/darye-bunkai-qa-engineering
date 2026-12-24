@@ -1,0 +1,19 @@
+{
+  "cards": {
+    "atc:53f88e89-e75b-46e7-a5ce-acdb440c766e": {
+      "state": "ok",
+      "type": "atc",
+      "id": "53f88e89-e75b-46e7-a5ce-acdb440c766e",
+      "code": "ATC-53F88E89",
+      "title": "Apply a promo code to a long cart",
+      "status": {
+        "value": "fail",
+        "label": "Fail",
+        "tone": "fail"
+      },
+      "project_name": "Latest Results Matrix",
+      "detail": "API layer",
+      "href": "/projects/latest-results-matrix/atcs/53f88e89-e75b-46e7-a5ce-acdb440c766e"
+    }
+  }
+}

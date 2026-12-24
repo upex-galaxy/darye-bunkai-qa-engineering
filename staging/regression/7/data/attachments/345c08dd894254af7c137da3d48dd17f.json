@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "05d9db6e-cde8-43c4-8a70-290812fc0b6d",
+    "atcs": [
+      {
+        "id": "63e54d99-f6e5-4a82-8aa5-e2486271831f",
+        "steps": [
+          {
+            "id": "db2ea29a-d085-4abb-975f-1f74941d1506",
+            "note": null,
+            "status": "pending",
+            "content": "You can't override the capacitor without backing up the auxiliary API program!",
+            "expected": "transmitting the bandwidth won't do anything, we need to input the virtual AI sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2e082603-d5d4-41f5-8736-7088f11318f6",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "110735fd-bcae-4c55-9cb4-de90127f0aed",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "937b0f65-f7f8-4e6b-9571-ce0fdc9969eb",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "fce740ae-8108-4d04-9c27-097f7155ade3",
+    "created_at": "2026-12-24T05:50:54.168921+00:00",
+    "project_id": "3e7a9222-6186-4955-878d-2f712d893ce2",
+    "started_at": "2026-12-24T05:50:54.168921+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla You can't calculate the matrix without compressing the neural CLI port!",
+    "updated_at": "2026-12-24T05:50:54.168921+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-ubgq",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6e95fcbb-664a-4e6d-8e35-6dac9a8d6ede",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1c50a207-bb9e-45b2-9f26-60655336eb3d",
+    "environment_name": "qa-w4-my157w099nla-env-dlya",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

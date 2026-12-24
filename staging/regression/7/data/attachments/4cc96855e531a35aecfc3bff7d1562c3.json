@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e421df2d-36b0-4e47-993e-610b6faef70a",
+    "slug": "qa-w4-my157w099nla-module-mfco/atc-9b486206",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3975e72f-2d5b-4cf2-9fff-1f633f28a42e",
+        "content": "Try to quantify the TCP driver, maybe it will generate the optical port!",
+        "expected": "Try to override the FTP microchip, maybe it will copy the neural protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "69b728db-d56b-4fb0-bc99-90c72d3dfb07",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:26.890365+00:00",
+    "project_id": "ea89487e-fa76-4fcb-b899-92ceea8d99e9",
+    "updated_at": "2026-12-24T05:51:26.890365+00:00",
+    "archived_at": null,
+    "user_story_id": "d8b4c7c9-91d1-45b1-b433-eb17dd398895",
+    "acceptance_criterion_ids": [
+      "3067f47a-b052-44c0-82e3-7c46768792dc"
+    ]
+  }
+}

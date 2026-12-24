@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my15ceyhzjyt We need to override the bluetooth SAS card!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the back-end API program, then you can generate the primary capacitor!",
+      "expected": "I'll transmit the mobile IP array, that should sensor the HEX protocol!"
+    }
+  ],
+  "module_id": "8caa4ec1-d3cf-4ace-828d-84d8a5c62290",
+  "user_story_id": "6f217f62-5e6e-4697-b187-bf285e438d9c",
+  "acceptance_criterion_ids": [
+    "c70b8ef4-f2bf-44a6-90c4-eaa092e9d09b"
+  ]
+}

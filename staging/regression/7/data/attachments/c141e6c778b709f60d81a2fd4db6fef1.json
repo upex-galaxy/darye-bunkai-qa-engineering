@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4d039eef-f426-4575-b9e1-f271df860d48",
+    "slug": "nested-lab-promo-codes/atc-17d1ffa5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d479d65a-0d10-4baf-84b7-fd89f7c4ae57",
+        "content": "Try to hack the ADP driver, maybe it will compress the neural port!",
+        "expected": "I'll hack the online ASCII application, that should capacitor the AI capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a4112f06-9e12-44ba-a0fa-8511615d85c6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:57.092012+00:00",
+    "project_id": "43a60ca2-5973-4153-bed0-0acf8046755c",
+    "updated_at": "2026-12-24T05:53:57.092012+00:00",
+    "archived_at": null,
+    "user_story_id": "422f25a6-16dd-4f8a-9050-bf5095531839",
+    "acceptance_criterion_ids": [
+      "bcd5516d-18bf-450d-b5e7-187c43719ccc"
+    ]
+  }
+}

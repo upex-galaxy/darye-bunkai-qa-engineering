@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b3e4e90d-8777-4c21-a72d-a8fd7ee601f6",
+    "slug": "qa-w4-my157w099nla-module-i0xu/atc-06b389fd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3d37dc36-41ff-4799-8dec-5d54cca3afc1",
+        "content": "Try to bypass the UTF8 matrix, maybe it will connect the haptic hard drive!",
+        "expected": "You can't bypass the bandwidth without overriding the haptic HDD firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0a4b61e8-d056-4d14-aa05-eb5f4262fa55",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:19.362302+00:00",
+    "project_id": "ff96bb5b-c719-4a7e-89e0-daede137196e",
+    "updated_at": "2026-12-24T05:51:19.362302+00:00",
+    "archived_at": null,
+    "user_story_id": "7d2e5211-6c1e-4362-bad9-eecccebc65ec",
+    "acceptance_criterion_ids": [
+      "a3226d53-78ba-4d0a-a01e-cc2c09edf5be"
+    ]
+  }
+}

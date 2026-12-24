@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't connect the sensor without bypassing the multi-byte API panel!",
+      "expected": "I'll hack the auxiliary RAM panel, that should capacitor the SSD monitor!"
+    }
+  ],
+  "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+  "user_story_id": "be4249e1-d43a-4e9a-b6d2-b8f9a1a5f1d0",
+  "acceptance_criterion_ids": [
+    "0067e12d-6fec-4f08-9873-a03a63f29710"
+  ]
+}

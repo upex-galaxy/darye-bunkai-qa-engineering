@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "eddd6e38-72de-4637-b7f3-403ba70d412b",
+    "atcs": [
+      {
+        "id": "9e2fc56b-fe05-4662-a163-3276ef332edd",
+        "slug": "qa-w4-my14zilrdz4e-module-ilkq/atc-8c4d91f6",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "9b6cfb82-54b3-485c-b50e-5e33208156e3",
+            "content": "I'll bypass the online GB panel, that should panel the AI transmitter!",
+            "expected": "You can't connect the pixel without bypassing the back-end CSS array!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "Apply a stackable promo code",
+        "status": "fail",
+        "step_id": "e299cf63-64dc-4998-a0ed-600b609ca6a1",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "qa-w4-my14zilrdz4e Use the auxiliary HTTP matrix, then you can bypass the virtual panel!",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 1,
+    "created_at": "2026-12-24T05:45:35.258674+00:00",
+    "updated_at": "2026-12-24T05:45:35.258674+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "61c0929d-e570-4aea-abe3-94d8332f6c91"
+  }
+}

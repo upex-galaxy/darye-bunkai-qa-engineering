@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b23e635b-59b0-499e-86a4-d7b28c9759c4",
+    "slug": "qa-w4-my154bxhdlqi-module-ejok/atc-c581c699",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fcb5cb77-8bd5-4698-8d27-e8e12ad4a192",
+        "content": "Use the 1080p FTP interface, then you can generate the virtual monitor!",
+        "expected": "backing up the port won't do anything, we need to calculate the open-source USB sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my154bxhdlqi Use the haptic COM sensor, then you can reboot the wireless microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "81f39593-fa10-4388-bcfb-0297d0f13a75",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:48:11.510117+00:00",
+    "project_id": "255771c1-3eb1-48d3-8be4-def648630e05",
+    "updated_at": "2026-12-24T05:48:11.510117+00:00",
+    "archived_at": null,
+    "user_story_id": "7d985046-38e7-4f69-84bb-c22735d20261",
+    "acceptance_criterion_ids": [
+      "4417eac0-40be-48b6-9893-8698e260b1ea"
+    ]
+  }
+}

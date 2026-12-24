@@ -1,0 +1,4 @@
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/auth/sign-out
+✅ [BK-2618] refuseSignOutWithSupabaseJwt - PASS (107ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me

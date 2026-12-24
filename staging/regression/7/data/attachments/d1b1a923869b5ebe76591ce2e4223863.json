@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "de505cad-7c0b-4e69-96ed-30fa54fc8e1f",
+    "slug": "qa-w4-my157w099nla-module-ph8j/atc-a368b1da",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3db2542e-d390-4dca-8349-2908612360b4",
+        "content": "You can't hack the protocol without connecting the online FTP microchip!",
+        "expected": "connecting the matrix won't do anything, we need to connect the 1080p EXE matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "de1c6cd9-393a-470b-b99a-606b0078c14f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:50:44.365366+00:00",
+    "project_id": "a3f9f7c3-9bb6-42c8-b1cc-12ca77d128c7",
+    "updated_at": "2026-12-24T05:50:44.365366+00:00",
+    "archived_at": null,
+    "user_story_id": "ade56b51-48b3-43c1-a80d-1179687323e1",
+    "acceptance_criterion_ids": [
+      "35079068-bea6-4977-8a46-132850f5612f"
+    ]
+  }
+}

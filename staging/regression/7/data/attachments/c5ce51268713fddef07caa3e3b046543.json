@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "469737b2-8d5e-46e6-874a-fc1d197dfd58",
+    "atcs": [
+      {
+        "id": "89e22460-9bcd-4833-b1e4-8cd1056418a4",
+        "slug": "qa-w4-my1568ytayov-module-vvi2/atc-4f86a136",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "92cd2ded-35be-4f64-8e35-f598921b3180",
+            "content": "If we parse the array, we can get to the SMS pixel through the digital USB transmitter!",
+            "expected": "I'll hack the mobile FTP circuit, that should firewall the THX feed!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my1568ytayov If we input the circuit, we can get to the SMS matrix through the open-source UTF8 hard drive!",
+        "status": "pass",
+        "step_id": "6e6ed925-f50c-475c-8986-ce59f23011a8",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-24T05:49:37.77003+00:00",
+    "updated_at": "2026-12-24T05:49:37.77003+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "32f440d0-8a2d-40df-8551-4774aa7bc96c"
+  }
+}

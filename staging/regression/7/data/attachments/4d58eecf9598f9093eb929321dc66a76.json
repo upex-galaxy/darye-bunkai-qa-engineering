@@ -1,0 +1,12 @@
+{
+  "id": "e7244554-225f-4e61-90ef-b234ff7729d1",
+  "token": "***",
+  "name": "qa-w4-my14zilrdz4e-admin-target",
+  "scopes": [
+    "workspace:admin"
+  ],
+  "workspace_id": "0e07b7d8-fbac-4988-a0c0-958c69612bda",
+  "expires_at": "2026-12-25T05:47:05.175+00:00",
+  "created_at": "2026-12-24T05:47:05.183012+00:00",
+  "warning": "Store this token now — it cannot be retrieved later."
+}

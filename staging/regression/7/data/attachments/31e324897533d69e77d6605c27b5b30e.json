@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "80e04d20-5877-4aad-8b7c-71348f8d65e3",
+    "slug": "qa-w4-my14zilrdz4e-module-6phz/atc-001644b9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ed417034-11a3-4c6b-a2b9-561383aa583c",
+        "content": "Use the auxiliary CSS bus, then you can program the 1080p circuit!",
+        "expected": "compressing the interface won't do anything, we need to copy the optical PCI card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a703fbf5-86c6-45be-a727-319ec4915485",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:45:38.71058+00:00",
+    "project_id": "83358fb3-87d2-43df-926a-7c98686d5a86",
+    "updated_at": "2026-12-24T05:45:38.71058+00:00",
+    "archived_at": null,
+    "user_story_id": "23576dd1-42d6-4f35-9b23-a890b9d3ec5c",
+    "acceptance_criterion_ids": [
+      "1113fe03-2821-430f-9db8-5fb5aca2f6d7"
+    ]
+  }
+}

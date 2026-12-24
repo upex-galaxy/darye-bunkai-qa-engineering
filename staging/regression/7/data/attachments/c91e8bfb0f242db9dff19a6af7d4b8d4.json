@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "98fd065d-8847-4e3d-89e6-a56385a1b398",
+    "slug": "checkout/atc-a05a021c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "742cb1d6-a1c0-4257-9d66-84038066f5e9",
+        "content": "programming the circuit won't do anything, we need to synthesize the open-source RSS bandwidth!",
+        "expected": "hacking the firewall won't do anything, we need to input the back-end AI feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt calculating the panel won't do anything, we need to back up the online XSS interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4951caf6-e1cf-40d5-be5a-4e81f19da18e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:53.254403+00:00",
+    "project_id": "e0bffbc4-72e6-443f-be3e-706adcfc0e6d",
+    "updated_at": "2026-12-24T05:54:53.254403+00:00",
+    "archived_at": null,
+    "user_story_id": "39155c0b-9f80-426c-b686-9091384d6461",
+    "acceptance_criterion_ids": [
+      "60f0407d-0352-48c5-b1cb-f63e187c9595"
+    ]
+  }
+}

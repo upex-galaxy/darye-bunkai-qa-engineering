@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "60372e27-eff3-474e-89f9-c8bba0550aad",
+    "slug": "qa-w4-my14zilrdz4e-module-xxkh/atc-3a2498b4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0b99a2c2-4860-496a-8124-fa5b142e8fde",
+        "content": "The XML port is down, navigate the solid state capacitor so we can reboot the JSON capacitor!",
+        "expected": "Use the cross-platform SMTP alarm, then you can copy the multi-byte bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4ece154c-5d6f-4ddc-9305-515203568241",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:45:40.139931+00:00",
+    "project_id": "2cd2abd9-87e3-4fca-8522-21646b3b3ab0",
+    "updated_at": "2026-12-24T05:45:40.139931+00:00",
+    "archived_at": null,
+    "user_story_id": "61d665d1-d0d3-4cd5-b0ef-a5e739f021e3",
+    "acceptance_criterion_ids": [
+      "a3bff6de-81ac-4bd4-a472-16b4f914c3c0"
+    ]
+  }
+}

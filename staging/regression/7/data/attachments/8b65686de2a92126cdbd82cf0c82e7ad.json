@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "b12814fd-edd3-49d7-b162-0df156a40e61",
+    "atcs": [
+      {
+        "id": "05a9e174-aa0e-4b7e-872f-b882d8a853d0",
+        "steps": [
+          {
+            "id": "91ee5684-64a2-4c3d-850f-d3c1383438e9",
+            "note": null,
+            "status": "failed",
+            "content": "The RSS bandwidth is down, reboot the wireless panel so we can reboot the DRAM transmitter!",
+            "expected": "Use the solid state UTF8 array, then you can generate the 1080p feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9449bdba-5524-4800-ba4f-a2780360c0e6",
+            "executed_at": "2026-12-24T05:51:04.310366+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0da6e52c-40ad-4a59-93a1-c011e302ba4d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "d9030ec6-8e78-482c-b0e7-279743c145a4",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+    "created_at": "2026-12-24T05:51:04.144096+00:00",
+    "project_id": "4b93125d-0cce-4f73-8438-420a0f10a32d",
+    "started_at": "2026-12-24T05:51:04.144096+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla calculating the pixel won't do anything, we need to compress the auxiliary IB application!",
+    "updated_at": "2026-12-24T05:51:04.429006+00:00",
+    "finished_at": "2026-12-24T05:51:04.429006+00:00",
+    "module_name": "qa-w4-my157w099nla-module-0uoj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8f69fa16-56df-435b-9ab6-f8f0cf3adca2",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "784313e9-274d-46d5-a0c7-fdc6ad106406",
+    "environment_name": "qa-w4-my157w099nla-env-osi7",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

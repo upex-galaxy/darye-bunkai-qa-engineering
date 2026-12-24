@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my15ceyhzjyt The RSS port is down, synthesize the 1080p firewall so we can program the JBOD transmitter!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to hack the USB firewall, maybe it will parse the primary driver!",
+      "expected": "The SQL matrix is down, reboot the redundant firewall so we can hack the DNS monitor!"
+    }
+  ],
+  "module_id": "bd69671a-d298-4bbd-9764-7701dcc49b0b",
+  "user_story_id": "8a3e4594-af83-4d22-96e6-015de2fcfdeb",
+  "acceptance_criterion_ids": [
+    "3d3314c5-b541-4812-90cd-c1180b5c98f9"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "24c14c78-0f55-4b92-998b-1d279c7c423f",
+    "slug": "search/atc-543e8ce8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2eab403f-1b71-4a77-9b8a-3d9779d3c26f",
+        "content": "If we index the system, we can get to the GB pixel through the virtual CLI driver!",
+        "expected": "Try to back up the CSS card, maybe it will reboot the redundant matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt Try to compress the ASCII panel, maybe it will quantify the cross-platform matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b891b128-fd40-435b-8d6e-d27ed9c5f50b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:55:05.442093+00:00",
+    "project_id": "584067e0-399c-4064-b320-337f073ec89f",
+    "updated_at": "2026-12-24T05:55:05.442093+00:00",
+    "archived_at": null,
+    "user_story_id": "3d475986-a44c-4b9c-ae6a-1927ca2a0755",
+    "acceptance_criterion_ids": [
+      "f01965c5-1aa2-4bbd-90a2-f9f864802f38"
+    ]
+  }
+}

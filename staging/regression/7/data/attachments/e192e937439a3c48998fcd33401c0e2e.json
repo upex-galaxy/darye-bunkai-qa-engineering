@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dfc9c3f7-0f59-4b82-a8b3-4962aeb28f59",
+    "slug": "rollup-lab/atc-252b023d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "816993f0-a283-4f02-9057-e65d7e9c4a01",
+        "content": "If we synthesize the sensor, we can get to the UTF8 port through the bluetooth PNG interface!",
+        "expected": "I'll quantify the redundant SCSI microchip, that should feed the SMS card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:42.298885+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:42.298885+00:00",
+    "archived_at": null,
+    "user_story_id": "f1464264-eaa3-47c8-93d9-69e237a62048",
+    "acceptance_criterion_ids": [
+      "292b475a-11b6-404a-b496-b9c6cf1fbbff"
+    ]
+  }
+}

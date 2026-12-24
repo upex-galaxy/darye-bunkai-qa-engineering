@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3ade6115-dc33-450a-ac7f-b2c7a2bf455d",
+    "slug": "empty-lab/atc-08491438",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8c28a225-ee19-4859-97f5-51fc9ec2f76b",
+        "content": "The SMTP driver is down, transmit the multi-byte bandwidth so we can quantify the DNS matrix!",
+        "expected": "You can't calculate the feed without backing up the primary CLI monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived-only probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b265907d-07a2-4ee7-a2dd-140e6b661544",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:57.476292+00:00",
+    "project_id": "43a60ca2-5973-4153-bed0-0acf8046755c",
+    "updated_at": "2026-12-24T05:53:57.476292+00:00",
+    "archived_at": null,
+    "user_story_id": "ab812182-61d8-4f1c-a7f0-36308c2135dc",
+    "acceptance_criterion_ids": [
+      "010a95e0-fe6a-4fae-8d41-971002f0a52a"
+    ]
+  }
+}

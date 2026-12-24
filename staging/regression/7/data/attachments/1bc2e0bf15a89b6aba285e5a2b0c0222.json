@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "49e5d591-da37-4c80-8dd3-51cb24f1ba6a",
+    "slug": "qa-w4-my1568ytayov-module-wt7k/atc-ca868134",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "faff143d-f3e1-47fa-b8d8-42d7033b693c",
+        "content": "I'll hack the digital SQL capacitor, that should driver the AI transmitter!",
+        "expected": "I'll quantify the virtual JSON sensor, that should transmitter the FTP feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my1568ytayov Try to input the VGA panel, maybe it will reboot the digital circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "09c83e5a-c959-442d-b1ae-0b47110ba610",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:49:42.128803+00:00",
+    "project_id": "94f5698e-9bf8-4250-a0ed-e84337d65ea2",
+    "updated_at": "2026-12-24T05:49:42.128803+00:00",
+    "archived_at": null,
+    "user_story_id": "4d2fcdce-c36f-4537-ac01-d4bab9b15153",
+    "acceptance_criterion_ids": [
+      "4477e638-abd6-455f-a078-e53ec6c8eb84"
+    ]
+  }
+}

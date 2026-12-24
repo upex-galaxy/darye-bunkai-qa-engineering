@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a7d274c4-fe57-49d9-8225-a9cca50866ff",
+    "slug": "checkout/atc-a79aaee2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1cddbd3e-521a-4bd9-9ca1-6de85c49b5ef",
+        "content": "We need to calculate the cross-platform RAM driver!",
+        "expected": "You can't connect the bus without backing up the optical JBOD circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my157w099nla I'll bypass the haptic SQL card, that should panel the AI transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "238ac42d-f8c1-4c1b-8950-cc49faf3c0ca",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:06.909786+00:00",
+    "project_id": "b63a67ea-8288-481d-b008-86c3691f701e",
+    "updated_at": "2026-12-24T05:54:06.909786+00:00",
+    "archived_at": null,
+    "user_story_id": "d8baccf0-ea6b-4488-9373-0e632341ac3d",
+    "acceptance_criterion_ids": [
+      "5a264000-373b-45f5-b6bd-091461eddc92"
+    ]
+  }
+}

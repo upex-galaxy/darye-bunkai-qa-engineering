@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b52002ea-9079-4cbf-90c1-f58ae4e26797",
+    "slug": "qa-w4-my157w099nla-module-puxw/atc-c0507808",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5214ad52-601c-457f-93c1-7eed015dd4c3",
+        "content": "Try to back up the AI bus, maybe it will quantify the back-end matrix!",
+        "expected": "We need to reboot the digital JBOD array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f61f52fb-cfe7-45b8-9181-d7c92f977586",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:44.145097+00:00",
+    "project_id": "c0c86b8d-ff8d-43fe-8c26-0cebc0e8f595",
+    "updated_at": "2026-12-24T05:51:44.145097+00:00",
+    "archived_at": null,
+    "user_story_id": "60087ffa-feec-42ae-a733-359634b6e25c",
+    "acceptance_criterion_ids": [
+      "32c710b7-cd02-43ad-b45c-a6d544cd2594"
+    ]
+  }
+}

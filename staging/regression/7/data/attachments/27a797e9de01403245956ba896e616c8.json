@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9dd56451-e16d-465e-9e9e-4d2ac7620a75",
+    "slug": "qa-w4-my1568ytayov-module-45mn/atc-a312e1a6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9f442efe-def6-4cbe-8526-dbc4aa14cde7",
+        "content": "You can't index the panel without programming the back-end SAS interface!",
+        "expected": "We need to reboot the primary AGP hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my1568ytayov You can't hack the array without compressing the digital ASCII matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7f5f5892-4c64-498d-94d1-9b193174fa7f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:49:48.919569+00:00",
+    "project_id": "0941917d-2a54-449d-81cc-2b9b9b03ef32",
+    "updated_at": "2026-12-24T05:49:48.919569+00:00",
+    "archived_at": null,
+    "user_story_id": "f3153082-9473-468a-987e-7c83a1b01c46",
+    "acceptance_criterion_ids": [
+      "f57df042-97df-4504-961a-44ee03037cb8"
+    ]
+  }
+}

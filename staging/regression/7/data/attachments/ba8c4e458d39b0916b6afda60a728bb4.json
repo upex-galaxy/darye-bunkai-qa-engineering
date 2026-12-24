@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "375180c1-b1fd-4bd2-9362-3a1991bb59e1",
+    "atcs": [
+      {
+        "id": "d7909a2d-ea99-4865-9cda-87c4d6920f32",
+        "steps": [
+          {
+            "id": "8dde9d3f-0231-4151-b74b-4ee06c06a8fd",
+            "note": null,
+            "status": "passed",
+            "content": "I'll parse the mobile CLI application, that should alarm the GB circuit!",
+            "expected": "Use the back-end SMS interface, then you can bypass the auxiliary system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "f7c711bc-fe0f-4e4c-8f4e-2a0713b78c36",
+            "executed_at": "2026-12-24T05:53:58.344762+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "03998a1d-ca1e-446f-9342-4f008e02cb2b",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "e1fc11f9-6132-4d79-ac73-a881d1c832ac",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "8da406d4-1d97-4a7a-a01b-b065b847e917",
+    "created_at": "2026-12-24T05:53:58.078686+00:00",
+    "project_id": "43a60ca2-5973-4153-bed0-0acf8046755c",
+    "started_at": "2026-12-24T05:53:58.078686+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla Try to hack the AI sensor, maybe it will copy the digital pixel!",
+    "updated_at": "2026-12-24T05:53:58.518234+00:00",
+    "finished_at": "2026-12-24T05:53:58.518234+00:00",
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "59313d58-c01a-48d1-a5dd-7dcf113885e4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a831a408-6dde-4a3c-aeaa-e76eee6e7a92",
+    "environment_name": "qa-w4-my157w099nla-env-ya4d",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

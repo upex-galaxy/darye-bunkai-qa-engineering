@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c1b93303-e721-440d-a649-916ae3aad0ff",
+    "slug": "checkout/atc-becbee2a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "09f29c60-d239-4700-80f3-1fda571fc8c3",
+        "content": "The COM card is down, program the primary program so we can compress the SMS transmitter!",
+        "expected": "The EXE hard drive is down, index the optical microchip so we can index the SMTP array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my14zilrdz4e You can't transmit the matrix without backing up the primary XSS microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7ed303a7-6cbf-483a-8cb7-abc751f59ce6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:45:49.972713+00:00",
+    "project_id": "7832e265-d255-4f2f-84aa-a84cec614f94",
+    "updated_at": "2026-12-24T05:45:49.972713+00:00",
+    "archived_at": null,
+    "user_story_id": "1709ad2b-bf19-4596-82a5-6d3a082880a5",
+    "acceptance_criterion_ids": [
+      "088efa07-ebcd-4532-8db4-7d6461276bb9"
+    ]
+  }
+}

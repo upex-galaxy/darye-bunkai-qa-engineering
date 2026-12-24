@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9d893943-d752-424a-a6a3-0988b2e1b7d1",
+    "slug": "qa-w4-my157w099nla-module-ph8j/atc-778a3753",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c6ac1854-98a2-48c2-a519-7c545fc975e1",
+        "content": "The TLS driver is down, override the solid state card so we can navigate the CSS sensor!",
+        "expected": "compressing the microchip won't do anything, we need to calculate the digital RAM hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "de1c6cd9-393a-470b-b99a-606b0078c14f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:50:44.54217+00:00",
+    "project_id": "a3f9f7c3-9bb6-42c8-b1cc-12ca77d128c7",
+    "updated_at": "2026-12-24T05:50:44.54217+00:00",
+    "archived_at": null,
+    "user_story_id": "ade56b51-48b3-43c1-a80d-1179687323e1",
+    "acceptance_criterion_ids": [
+      "35079068-bea6-4977-8a46-132850f5612f"
+    ]
+  }
+}

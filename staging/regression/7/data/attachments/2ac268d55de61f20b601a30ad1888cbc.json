@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "1709ad2b-bf19-4596-82a5-6d3a082880a5",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "e26c933e-8293-4d11-a228-5bb5f440853d",
+      "atcs": [
+        {
+          "id": "9bf7e8fb-1eec-4569-b43d-e45c43dd9ae5",
+          "slug": "checkout/atc-5708b8eb",
+          "test": {
+            "id": "f00edf30-3476-4c30-8e45-c6272b4abb20",
+            "title": "qa-w4-my14zilrdz4e Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my14zilrdz4e Use the redundant SMTP bandwidth, then you can hack the open-source capacitor!",
+          "module": {
+            "id": "7ed303a7-6cbf-483a-8cb7-abc751f59ce6",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "e763292c-ad40-4723-9020-bc16e4dcf58c",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-24T05:45:50.518705+00:00",
+            "finished_at": "2026-12-24T05:45:51.152108+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "088efa07-ebcd-4532-8db4-7d6461276bb9",
+      "atcs": [
+        {
+          "id": "c1b93303-e721-440d-a649-916ae3aad0ff",
+          "slug": "checkout/atc-becbee2a",
+          "test": {
+            "id": "f00edf30-3476-4c30-8e45-c6272b4abb20",
+            "title": "qa-w4-my14zilrdz4e Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my14zilrdz4e You can't transmit the matrix without backing up the primary XSS microchip!",
+          "module": {
+            "id": "7ed303a7-6cbf-483a-8cb7-abc751f59ce6",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "e763292c-ad40-4723-9020-bc16e4dcf58c",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-24T05:45:50.518705+00:00",
+            "finished_at": "2026-12-24T05:45:51.152108+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7026878e-42e3-4163-a0fb-0d0642f85d00",
+    "slug": "rollup-lab/atc-748bca79",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "eebb6f6d-147b-4954-b3bb-b46cfada0d04",
+        "content": "You can't back up the port without generating the mobile SSD program!",
+        "expected": "I'll generate the primary SDD hard drive, that should interface the RSS array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:40.766527+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:40.766527+00:00",
+    "archived_at": null,
+    "user_story_id": "6bfa0c8a-bf92-4beb-9cb1-1f2f49a9a70e",
+    "acceptance_criterion_ids": [
+      "6955c9fe-fee4-4a63-bb3f-c917116a5a1e"
+    ]
+  }
+}

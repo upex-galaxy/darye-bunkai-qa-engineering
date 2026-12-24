@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "de59d528-bc98-405c-b8e5-7e9fafdf66fd",
+    "slug": "qa-w4-my157w099nla-module-3inp/atc-31c35a96",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "095f13b7-c0e4-4063-b6b0-dbd757cbc034",
+        "content": "You can't program the panel without bypassing the open-source PNG monitor!",
+        "expected": "The CLI feed is down, generate the wireless microchip so we can index the CLI microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cff8bafe-ddcf-440d-9e9c-2e80e2c32833",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:52:06.780224+00:00",
+    "project_id": "35008e9a-e75f-48fb-a1b8-7b45e1ecbd9e",
+    "updated_at": "2026-12-24T05:52:06.780224+00:00",
+    "archived_at": null,
+    "user_story_id": "b1c92167-1600-4ea4-918c-e0d80fad040a",
+    "acceptance_criterion_ids": [
+      "ca91131a-a8d3-4ff5-816e-b50f049fac6c"
+    ]
+  }
+}

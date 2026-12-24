@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "c1ae179a-a16b-4537-aaff-ebe31ae91e44",
+    "atcs": [
+      {
+        "id": "c4c03371-17a1-4471-b1e9-901ae73fdade",
+        "steps": [
+          {
+            "id": "aba37c9f-5ba6-43cb-8667-919f50cc1cbb",
+            "note": null,
+            "status": "failed",
+            "content": "The VGA pixel is down, input the open-source protocol so we can hack the XSS card!",
+            "expected": "You can't calculate the feed without hacking the primary THX port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1828604a-d1c1-4a02-9729-f1db3be8b785",
+            "executed_at": "2026-12-24T05:50:55.182325+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "cb359028-6fd0-4479-a1b2-eb13f6750a32",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "62d9faed-5a80-438b-8ae0-3b43137bba32",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "fce740ae-8108-4d04-9c27-097f7155ade3",
+    "created_at": "2026-12-24T05:50:54.885431+00:00",
+    "project_id": "3e7a9222-6186-4955-878d-2f712d893ce2",
+    "started_at": "2026-12-24T05:50:54.885431+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla The UDP protocol is down, index the haptic system so we can calculate the HEX bus!",
+    "updated_at": "2026-12-24T05:50:54.885431+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-ubgq",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6e95fcbb-664a-4e6d-8e35-6dac9a8d6ede",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1c50a207-bb9e-45b2-9f26-60655336eb3d",
+    "environment_name": "qa-w4-my157w099nla-env-dlya",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

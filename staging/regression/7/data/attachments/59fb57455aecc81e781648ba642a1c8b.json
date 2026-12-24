@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "89e22460-9bcd-4833-b1e4-8cd1056418a4",
+    "slug": "qa-w4-my1568ytayov-module-vvi2/atc-4f86a136",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "92cd2ded-35be-4f64-8e35-f598921b3180",
+        "content": "If we parse the array, we can get to the SMS pixel through the digital USB transmitter!",
+        "expected": "I'll hack the mobile FTP circuit, that should firewall the THX feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my1568ytayov If we input the circuit, we can get to the SMS matrix through the open-source UTF8 hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "be001998-4cd1-4fe9-8112-9c6d5577f0e4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:49:36.815526+00:00",
+    "project_id": "2dff1c31-4aba-45dc-a4e9-aa9e719dca24",
+    "updated_at": "2026-12-24T05:49:36.815526+00:00",
+    "archived_at": null,
+    "user_story_id": "d843b12c-dd21-4dfc-a1de-628498481fb2",
+    "acceptance_criterion_ids": [
+      "30cab749-1a56-4735-b2b5-ed91ae7cf9a7"
+    ]
+  }
+}

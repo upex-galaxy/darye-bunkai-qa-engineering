@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to back up the AI bus, maybe it will quantify the back-end matrix!",
+      "expected": "We need to reboot the digital JBOD array!"
+    }
+  ],
+  "module_id": "f61f52fb-cfe7-45b8-9181-d7c92f977586",
+  "user_story_id": "60087ffa-feec-42ae-a733-359634b6e25c",
+  "acceptance_criterion_ids": [
+    "32c710b7-cd02-43ad-b45c-a6d544cd2594"
+  ]
+}

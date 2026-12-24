@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll parse the mobile CLI application, that should alarm the GB circuit!",
+      "expected": "Use the back-end SMS interface, then you can bypass the auxiliary system!"
+    }
+  ],
+  "module_id": "8da406d4-1d97-4a7a-a01b-b065b847e917",
+  "user_story_id": "e8c322df-24de-41cf-a48d-94fcbdd6cb6b",
+  "acceptance_criterion_ids": [
+    "0c995ef1-355b-451d-9e6d-2b869609e7fb"
+  ]
+}

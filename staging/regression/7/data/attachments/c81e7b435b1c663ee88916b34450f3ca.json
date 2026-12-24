@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bec97ea1-643a-4ec9-b520-0ce954a75f4e",
+    "slug": "checkout/atc-507065d5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d9b6969c-594e-474f-adba-2a04ad170396",
+        "content": "Try to compress the RSS interface, maybe it will quantify the solid state application!",
+        "expected": "We need to override the neural SSL monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt The IB sensor is down, calculate the bluetooth port so we can calculate the GB hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8810b31f-77e0-443e-ab28-0216cd04b5d4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:37.55407+00:00",
+    "project_id": "09d58225-b41d-4a53-bfd7-a25b37347c37",
+    "updated_at": "2026-12-24T05:54:37.55407+00:00",
+    "archived_at": null,
+    "user_story_id": "ed93c927-c2b7-4b2d-b54f-6d92ac544ab6",
+    "acceptance_criterion_ids": [
+      "f292f515-6e7b-4fb8-b2c2-8ebac30b9676"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my14zilrdz4e Try to bypass the SCSI alarm, maybe it will override the solid state alarm!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The ADP microchip is down, reboot the wireless pixel so we can navigate the COM application!",
+      "expected": "Use the wireless SCSI program, then you can generate the open-source protocol!"
+    }
+  ],
+  "module_id": "f8907916-5909-4501-946d-47055fc289b9",
+  "user_story_id": "5580d6bc-ef8a-4bd1-a001-e1fadba27647",
+  "acceptance_criterion_ids": [
+    "5a8b8aa0-4546-45d1-a3d8-e71e944d4196"
+  ]
+}

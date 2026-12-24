@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6ed4bcd6-f741-4bd1-bb99-e5dc87ced865",
+    "slug": "qa-w4-my157w099nla-module-0uoj/atc-772b2b64",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "824d75ac-a16a-43fa-8993-b5fa32f6fd62",
+        "content": "navigating the sensor won't do anything, we need to back up the digital JBOD transmitter!",
+        "expected": "The RAM hard drive is down, quantify the cross-platform matrix so we can back up the VGA card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:02.38845+00:00",
+    "project_id": "4b93125d-0cce-4f73-8438-420a0f10a32d",
+    "updated_at": "2026-12-24T05:51:02.38845+00:00",
+    "archived_at": null,
+    "user_story_id": "8e78c176-743e-47fd-aba9-10100864586e",
+    "acceptance_criterion_ids": [
+      "31b5f2e5-ef9f-4ac9-b2cd-cdb6674bd58f"
+    ]
+  }
+}

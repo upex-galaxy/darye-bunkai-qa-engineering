@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "05aba553-990a-4152-97cb-a7eab6252af2",
+    "atcs": [
+      {
+        "id": "4b63c09e-bd92-4066-9a77-274c52a2bc03",
+        "steps": [
+          {
+            "id": "03a3651d-5be9-489e-b558-e2894b347e45",
+            "note": null,
+            "status": "blocked",
+            "content": "I'll navigate the wireless ADP port, that should sensor the SAS bandwidth!",
+            "expected": "We need to reboot the haptic CLI program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "06a1b929-3961-417a-bc5b-2a9a1c4882ba",
+            "executed_at": "2026-12-24T05:50:47.148996+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1327feb4-656e-4753-b292-395e7287d1c6",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b225e852-9f8b-422a-b169-4b9e9725f600",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "de1c6cd9-393a-470b-b99a-606b0078c14f",
+    "created_at": "2026-12-24T05:50:46.926489+00:00",
+    "project_id": "a3f9f7c3-9bb6-42c8-b1cc-12ca77d128c7",
+    "started_at": "2026-12-24T05:50:46.926489+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla You can't calculate the application without compressing the virtual HEX driver!",
+    "updated_at": "2026-12-24T05:50:46.926489+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-ph8j",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "844548c8-469e-4686-a4f5-91362fdd8092",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c68dfb85-5cf8-4811-a777-9e7c0c2a7597",
+    "environment_name": "qa-w4-my157w099nla-env-z7wd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

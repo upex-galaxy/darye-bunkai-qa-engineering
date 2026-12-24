@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "36d03855-dc89-4bfc-a61f-5351e07207d6",
+    "slug": "qa-w4-my157w099nla-module-0uoj/atc-0ed381b0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "be2dae8f-466f-4097-9729-dd72f26437be",
+        "content": "If we copy the hard drive, we can get to the DNS panel through the mobile OCR system!",
+        "expected": "If we override the card, we can get to the SDD hard drive through the wireless THX firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:02.601967+00:00",
+    "project_id": "4b93125d-0cce-4f73-8438-420a0f10a32d",
+    "updated_at": "2026-12-24T05:51:02.601967+00:00",
+    "archived_at": null,
+    "user_story_id": "8e78c176-743e-47fd-aba9-10100864586e",
+    "acceptance_criterion_ids": [
+      "31b5f2e5-ef9f-4ac9-b2cd-cdb6674bd58f"
+    ]
+  }
+}

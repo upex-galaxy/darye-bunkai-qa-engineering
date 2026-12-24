@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "03998a1d-ca1e-446f-9342-4f008e02cb2b",
+    "slug": "nested-lab/atc-0c8b5892",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f7c711bc-fe0f-4e4c-8f4e-2a0713b78c36",
+        "content": "I'll parse the mobile CLI application, that should alarm the GB circuit!",
+        "expected": "Use the back-end SMS interface, then you can bypass the auxiliary system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8da406d4-1d97-4a7a-a01b-b065b847e917",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:56.88251+00:00",
+    "project_id": "43a60ca2-5973-4153-bed0-0acf8046755c",
+    "updated_at": "2026-12-24T05:53:56.88251+00:00",
+    "archived_at": null,
+    "user_story_id": "e8c322df-24de-41cf-a48d-94fcbdd6cb6b",
+    "acceptance_criterion_ids": [
+      "0c995ef1-355b-451d-9e6d-2b869609e7fb"
+    ]
+  }
+}

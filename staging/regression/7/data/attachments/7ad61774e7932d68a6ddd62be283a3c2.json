@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "28511b48-0eba-4268-ab94-0dc5c948822d",
+    "atcs": [
+      {
+        "id": "2d6bcf0d-81e8-413f-bf8c-de7136079d97",
+        "slug": "qa-w4-my155u1dfkvg-module-qpya/atc-07273360",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "66c3487a-febb-47c8-bf61-3a9302a2bfdb",
+            "content": "If we calculate the sensor, we can get to the THX transmitter through the neural JSON microchip!",
+            "expected": "I'll copy the wireless API system, that should driver the HEX card!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my155u1dfkvg Use the mobile RAM driver, then you can input the solid state protocol!",
+        "status": "pass",
+        "step_id": "55e1e6c2-75b0-4dd1-bb21-696abb86e349",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Wishlist share",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-24T05:49:09.151542+00:00",
+    "updated_at": "2026-12-24T05:49:09.151542+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "06201e07-8257-45e5-9b23-e5ddaa0a4b6f"
+  }
+}

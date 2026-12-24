@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "59e8ce9c-a179-4a27-9b32-8c4a6c0d19bc",
+    "atcs": [
+      {
+        "id": "c6b1ed9d-e4af-462b-ab86-d7862723c4d1",
+        "slug": "qa-w4-my1568ytayov-module-bns5/atc-61590aa1",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "a0b487ab-1ccf-4fe6-8ff7-d0f7ac9e064f",
+            "content": "If we input the matrix, we can get to the GB alarm through the open-source SMTP application!",
+            "expected": "If we calculate the feed, we can get to the IB bandwidth through the 1080p ASCII pixel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my1568ytayov You can't calculate the capacitor without quantifying the cross-platform RSS pixel!",
+        "status": "pass",
+        "step_id": "bd355af6-5ffe-43eb-bb75-889fd4f63e69",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-24T05:49:28.904638+00:00",
+    "updated_at": "2026-12-24T05:49:28.904638+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "a6c15b35-3b4e-4e56-a2a4-48ee8f95d8b2"
+  }
+}

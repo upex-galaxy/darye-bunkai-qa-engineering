@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "95fed110-8a2c-4aa2-b579-c29f3835f623",
+    "atcs": [
+      {
+        "id": "dcc679a9-bae8-45ac-8155-2e4dd33e51bb",
+        "steps": [
+          {
+            "id": "faed1d0c-a12f-4e00-b893-7e22c88828bd",
+            "note": null,
+            "status": "failed",
+            "content": "I'll program the redundant HEX hard drive, that should transmitter the DRAM interface!",
+            "expected": "I'll transmit the solid state CLI interface, that should firewall the OCR array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b43763b6-37c7-4fe6-9876-8015a30841da",
+            "executed_at": "2026-12-24T05:50:46.349825+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d31e981a-9d0e-4641-a1e1-bb11cf79124f",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "316b9852-bdff-4955-87a9-32bf8ac0cfb3",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "de1c6cd9-393a-470b-b99a-606b0078c14f",
+    "created_at": "2026-12-24T05:50:46.011708+00:00",
+    "project_id": "a3f9f7c3-9bb6-42c8-b1cc-12ca77d128c7",
+    "started_at": "2026-12-24T05:50:46.011708+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla We need to navigate the mobile HTTP card!",
+    "updated_at": "2026-12-24T05:50:46.46977+00:00",
+    "finished_at": "2026-12-24T05:50:46.46977+00:00",
+    "module_name": "qa-w4-my157w099nla-module-ph8j",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "844548c8-469e-4686-a4f5-91362fdd8092",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c68dfb85-5cf8-4811-a777-9e7c0c2a7597",
+    "environment_name": "qa-w4-my157w099nla-env-z7wd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

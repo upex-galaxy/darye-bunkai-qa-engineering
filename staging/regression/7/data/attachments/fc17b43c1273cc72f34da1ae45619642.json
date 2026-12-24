@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9819d8b4-cd37-449d-a392-b4d24c9602f0",
+    "slug": "qa-w4-my154bxhdlqi-module-wohx/atc-2e53f4d9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "64e409b6-2ff7-44d2-a7d2-73ca9501e9ae",
+        "content": "If we quantify the bandwidth, we can get to the SSL program through the cross-platform RAM array!",
+        "expected": "indexing the microchip won't do anything, we need to override the neural SMS program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my154bxhdlqi If we copy the program, we can get to the AGP program through the multi-byte RAM hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "95220bc1-6046-4333-95b1-b473352d3fc0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:48:50.700251+00:00",
+    "project_id": "8da0dd56-1b4d-4f3b-a161-55b15fbdddb1",
+    "updated_at": "2026-12-24T05:48:50.700251+00:00",
+    "archived_at": null,
+    "user_story_id": "73bb7dc8-a25d-495d-a71f-8de06f93f6c1",
+    "acceptance_criterion_ids": [
+      "ff69b0b6-3110-4d50-ba32-effad239b97b"
+    ]
+  }
+}

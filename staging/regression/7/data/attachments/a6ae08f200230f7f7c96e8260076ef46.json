@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a QR code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to hack the cross-platform SQL microchip!",
+      "expected": "I'll input the auxiliary IB microchip, that should bandwidth the IP transmitter!"
+    }
+  ],
+  "module_id": "c6deab82-6f74-4d9b-8e0c-7aa7ac6546e2",
+  "user_story_id": "e126d4d5-3626-4415-b71d-db6ba7818f39",
+  "acceptance_criterion_ids": [
+    "59fb603a-d4b0-4346-b323-91d59f5616ea"
+  ]
+}

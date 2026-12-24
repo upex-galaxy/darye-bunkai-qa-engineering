@@ -1,0 +1,30 @@
+{
+  "bug": {
+    "id": "8211836e-6df6-4c31-bed5-85ec75372c14",
+    "title": "qa-w4-my14zilrdz4e bug 1",
+    "atc_id": null,
+    "module": {
+      "id": "8906aef7-9ad6-45f4-9011-abdc704923ed",
+      "name": "qa-w4-my14zilrdz4e-module-hxef",
+      "path": "qa-w4-my14zilrdz4e-module-hxef",
+      "archived_at": null
+    },
+    "origin": null,
+    "run_id": null,
+    "status": "open",
+    "severity": "P3",
+    "module_id": "8906aef7-9ad6-45f4-9011-abdc704923ed",
+    "created_at": "2026-12-24T05:46:38.813203+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "project_id": "3a50c3e3-40fd-4ed4-9e61-1b09811eff0d",
+    "updated_at": "2026-12-24T05:46:38.813203+00:00",
+    "description": null,
+    "run_step_id": null,
+    "workspace_id": "04da4853-b1f2-4cc2-ac5c-2630ad35116c",
+    "evidence_urls": [],
+    "content_version": 1,
+    "assignee_user_id": null,
+    "steps_to_reproduce": "",
+    "evidence_attachments": []
+  }
+}

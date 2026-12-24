@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "65594ffe-d307-409a-869e-12ac61423712",
+    "atcs": [
+      {
+        "id": "728e83e0-aaf5-43fe-ab6a-d53d3d8de408",
+        "steps": [
+          {
+            "id": "23b5e5e5-00d7-423f-aecf-24a55e743307",
+            "note": null,
+            "status": "pending",
+            "content": "We need to hack the cross-platform SQL microchip!",
+            "expected": "I'll input the auxiliary IB microchip, that should bandwidth the IP transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d325cb08-0df0-4b89-960b-09bcec3b2ae4",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9f508993-3d63-420e-94ea-3fa246796de7",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6596f5f5-b265-484b-bcc2-077a70da61f2",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "c6deab82-6f74-4d9b-8e0c-7aa7ac6546e2",
+    "created_at": "2026-12-24T05:53:32.7308+00:00",
+    "project_id": "02c123e4-f152-4653-87ae-c32cd7665505",
+    "started_at": "2026-12-24T05:53:32.7308+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla Use the multi-byte CSS application, then you can copy the online sensor!",
+    "updated_at": "2026-12-24T05:53:32.7308+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-znxe",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7334fa12-87d7-4021-9d6d-e0a6a84d1d2d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3a9668bb-f6c3-4651-b11c-1e8517a1ba52",
+    "environment_name": "qa-w4-my157w099nla-env-buvm",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

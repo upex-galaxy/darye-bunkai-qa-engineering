@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9b90b563-7999-461e-8ad3-3bc62a5cb321",
+    "slug": "checkout/atc-a3d750ad",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "219dc72b-8949-4dee-863f-b152686690ed",
+        "content": "You can't bypass the pixel without compressing the open-source VGA matrix!",
+        "expected": "The JSON hard drive is down, navigate the cross-platform sensor so we can index the API card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt If we parse the driver, we can get to the HEX bus through the multi-byte HTTP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4951caf6-e1cf-40d5-be5a-4e81f19da18e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:55.247061+00:00",
+    "project_id": "e0bffbc4-72e6-443f-be3e-706adcfc0e6d",
+    "updated_at": "2026-12-24T05:54:55.247061+00:00",
+    "archived_at": null,
+    "user_story_id": "09b09db7-a3ae-45d1-a941-082ead869499",
+    "acceptance_criterion_ids": [
+      "efc7e061-8a9f-49ef-a041-e575bcdfb707"
+    ]
+  }
+}

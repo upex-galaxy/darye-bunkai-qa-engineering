@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "f4dcca0e-260c-4574-bee5-e0cfe8efac0b",
+    "atcs": [
+      {
+        "id": "26cb6f2e-4992-4227-b05a-d8b283713b0c",
+        "slug": "qa-w4-my154bxhdlqi-module-c7c1/atc-7981277a",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "e956dc03-0ba4-409a-b827-2b45073d4413",
+            "content": "The SAS microchip is down, quantify the digital program so we can bypass the ASCII protocol!",
+            "expected": "Try to parse the UDP sensor, maybe it will transmit the neural transmitter!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my154bxhdlqi backing up the protocol won't do anything, we need to navigate the online VGA application!",
+        "status": "pass",
+        "step_id": "e173d2d7-5111-4f5f-ae8d-95e007ec98e6",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-24T05:48:05.103246+00:00",
+    "updated_at": "2026-12-24T05:48:07.986771+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "f9e87fa9-0b8c-47e8-b8a4-b1caa6e0c8bb"
+  }
+}

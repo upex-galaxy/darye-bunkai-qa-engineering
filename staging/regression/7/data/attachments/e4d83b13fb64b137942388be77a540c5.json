@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f90d5fb3-9ea8-492c-afd2-05c801dbe93e",
+    "slug": "qa-w4-my157w099nla-module-frzb/atc-2053ec44",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9d4829c3-dce4-443c-bf57-0bc82dae026c",
+        "content": "I'll program the bluetooth THX monitor, that should microchip the OCR firewall!",
+        "expected": "If we override the hard drive, we can get to the PNG sensor through the back-end SCSI sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fba9520b-983a-4d8b-ba07-9ebd473ef832",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:35.544612+00:00",
+    "project_id": "f142a6b1-6e0a-43e6-9e1b-e2476da85025",
+    "updated_at": "2026-12-24T05:51:35.544612+00:00",
+    "archived_at": null,
+    "user_story_id": "3cb7a721-ae15-4909-a37b-4c32adcdd0bd",
+    "acceptance_criterion_ids": [
+      "135e5267-1f63-42f8-af10-949f9f980fae"
+    ]
+  }
+}

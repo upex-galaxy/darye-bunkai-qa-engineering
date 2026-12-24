@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "f645457c-edc4-4973-a9c7-834a7e1ef805",
+    "atcs": [
+      {
+        "id": "0fd19c67-d170-475d-a598-6fe31989f7c9",
+        "steps": [
+          {
+            "id": "ff01df8b-c963-419a-9429-97926f89b544",
+            "note": null,
+            "status": "pending",
+            "content": "If we copy the hard drive, we can get to the DNS panel through the mobile OCR system!",
+            "expected": "If we override the card, we can get to the SDD hard drive through the wireless THX firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "be2dae8f-466f-4097-9729-dd72f26437be",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "36d03855-dc89-4bfc-a61f-5351e07207d6",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6e05a797-e5c1-4e74-8d87-2bbfab98cd06",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+    "created_at": "2026-12-24T05:51:06.04586+00:00",
+    "project_id": "4b93125d-0cce-4f73-8438-420a0f10a32d",
+    "started_at": "2026-12-24T05:51:06.04586+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla The PNG circuit is down, transmit the open-source alarm so we can reboot the TLS panel!",
+    "updated_at": "2026-12-24T05:51:06.04586+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-0uoj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8f69fa16-56df-435b-9ab6-f8f0cf3adca2",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "784313e9-274d-46d5-a0c7-fdc6ad106406",
+    "environment_name": "qa-w4-my157w099nla-env-osi7",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

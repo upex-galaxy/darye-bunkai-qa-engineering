@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we copy the hard drive, we can get to the DNS panel through the mobile OCR system!",
+      "expected": "If we override the card, we can get to the SDD hard drive through the wireless THX firewall!"
+    }
+  ],
+  "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+  "user_story_id": "8e78c176-743e-47fd-aba9-10100864586e",
+  "acceptance_criterion_ids": [
+    "31b5f2e5-ef9f-4ac9-b2cd-cdb6674bd58f"
+  ]
+}

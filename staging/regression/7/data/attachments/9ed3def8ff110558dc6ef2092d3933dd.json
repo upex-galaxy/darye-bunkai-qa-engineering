@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "037a9c6c-8cb5-4631-a4e5-dac03cda5902",
+    "slug": "checkout/atc-4d52d5b4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9f48386f-51b3-4c06-a3f2-6108060cbf9b",
+        "content": "Use the online HTTP application, then you can calculate the wireless monitor!",
+        "expected": "We need to reboot the solid state API feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt You can't reboot the firewall without hacking the haptic SMS array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bd69671a-d298-4bbd-9764-7701dcc49b0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:55:03.485813+00:00",
+    "project_id": "584067e0-399c-4064-b320-337f073ec89f",
+    "updated_at": "2026-12-24T05:55:03.485813+00:00",
+    "archived_at": null,
+    "user_story_id": "f9dd5394-7dd5-4ce5-856c-53dc788f7b45",
+    "acceptance_criterion_ids": [
+      "0db9a225-03d0-484d-a02b-900e0f89005e"
+    ]
+  }
+}

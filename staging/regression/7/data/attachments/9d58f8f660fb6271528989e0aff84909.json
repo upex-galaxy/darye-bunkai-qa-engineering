@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cc9797ff-78aa-43e4-b754-51bf5995c311",
+    "slug": "checkout/atc-430ffc9d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d85b2cea-ad5e-4d1f-90d9-0c719daa9a37",
+        "content": "Use the auxiliary RSS pixel, then you can copy the multi-byte bandwidth!",
+        "expected": "The JSON capacitor is down, back up the digital monitor so we can navigate the TLS hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt You can't generate the bandwidth without programming the cross-platform TLS monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bd69671a-d298-4bbd-9764-7701dcc49b0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:55:03.864443+00:00",
+    "project_id": "584067e0-399c-4064-b320-337f073ec89f",
+    "updated_at": "2026-12-24T05:55:03.864443+00:00",
+    "archived_at": null,
+    "user_story_id": "f9dd5394-7dd5-4ce5-856c-53dc788f7b45",
+    "acceptance_criterion_ids": [
+      "b03de66b-420f-4468-ba1b-e6049cbba422"
+    ]
+  }
+}

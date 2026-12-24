@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "72b27045-3019-48b9-ae37-6b052371e2ba",
+    "slug": "qa-w4-my157w099nla-module-0uoj/atc-d19a6f55",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "feade18a-4560-48a0-a0c0-108420d109bf",
+        "content": "I'll quantify the cross-platform RSS feed, that should program the GB alarm!",
+        "expected": "The FTP hard drive is down, transmit the back-end hard drive so we can parse the AI pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:02.968468+00:00",
+    "project_id": "4b93125d-0cce-4f73-8438-420a0f10a32d",
+    "updated_at": "2026-12-24T05:51:02.968468+00:00",
+    "archived_at": null,
+    "user_story_id": "8e78c176-743e-47fd-aba9-10100864586e",
+    "acceptance_criterion_ids": [
+      "31b5f2e5-ef9f-4ac9-b2cd-cdb6674bd58f"
+    ]
+  }
+}

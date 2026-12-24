@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aeb9bd7f-c582-4b74-a7af-0e9dca1ecd66",
+    "slug": "qa-w4-my14zilrdz4e-module-dof9/atc-3f8629cd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a27da468-9021-478a-bdaa-4807e1ed70c9",
+        "content": "The ADP microchip is down, reboot the wireless pixel so we can navigate the COM application!",
+        "expected": "Use the wireless SCSI program, then you can generate the open-source protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my14zilrdz4e Try to bypass the SCSI alarm, maybe it will override the solid state alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f8907916-5909-4501-946d-47055fc289b9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:46:33.464963+00:00",
+    "project_id": "f446262d-e8cb-44b1-b556-c092e2e78394",
+    "updated_at": "2026-12-24T05:46:33.464963+00:00",
+    "archived_at": null,
+    "user_story_id": "5580d6bc-ef8a-4bd1-a001-e1fadba27647",
+    "acceptance_criterion_ids": [
+      "5a8b8aa0-4546-45d1-a3d8-e71e944d4196"
+    ]
+  }
+}

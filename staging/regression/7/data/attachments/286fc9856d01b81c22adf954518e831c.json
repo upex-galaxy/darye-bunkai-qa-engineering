@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ed002856-d3f3-4731-8c79-26aeac61c8aa",
+    "slug": "rollup-lab/atc-984a5dd5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "965ef826-a6a0-4f09-9bfa-51f3f0aed69d",
+        "content": "programming the protocol won't do anything, we need to transmit the 1080p UTF8 firewall!",
+        "expected": "Use the wireless SMS transmitter, then you can program the 1080p capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:44.943394+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:44.943394+00:00",
+    "archived_at": null,
+    "user_story_id": "443512ba-ec5e-4545-acef-6717d5431057",
+    "acceptance_criterion_ids": [
+      "f99c4b11-9711-4bcb-a1d7-6136192bf25f"
+    ]
+  }
+}

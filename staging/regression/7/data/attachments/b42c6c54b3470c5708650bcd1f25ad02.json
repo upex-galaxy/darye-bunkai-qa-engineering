@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "70022fa4-d761-44cb-8de8-cb01a64f4cbf",
+    "atcs": [
+      {
+        "id": "ae6c4383-256f-44b8-b99c-5e5f6edca47a",
+        "steps": [
+          {
+            "id": "19295279-1788-41de-9605-c8182e314a8f",
+            "note": null,
+            "status": "failed",
+            "content": "I'll bypass the online GB panel, that should panel the AI transmitter!",
+            "expected": "You can't connect the pixel without bypassing the back-end CSS array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9b6cfb82-54b3-485c-b50e-5e33208156e3",
+            "executed_at": "2026-12-24T05:45:36.023273+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9e2fc56b-fe05-4662-a163-3276ef332edd",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "eddd6e38-72de-4637-b7f3-403ba70d412b",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "a04ba643-f082-4725-88e3-8014e12a651e",
+    "created_at": "2026-12-24T05:45:35.678454+00:00",
+    "project_id": "607a7bcd-ad6d-4a4a-a4a4-f925f4a92d3f",
+    "started_at": "2026-12-24T05:45:35.678454+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my14zilrdz4e Use the auxiliary HTTP matrix, then you can bypass the virtual panel!",
+    "updated_at": "2026-12-24T05:45:36.196647+00:00",
+    "finished_at": "2026-12-24T05:45:36.196647+00:00",
+    "module_name": "qa-w4-my14zilrdz4e-module-ilkq",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "61c0929d-e570-4aea-abe3-94d8332f6c91",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5de0230e-a7f5-4479-bcd7-4afaea1add1d",
+    "environment_name": "qa-w4-my14zilrdz4e-env-3aq5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

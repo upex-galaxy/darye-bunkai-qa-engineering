@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ea7b4911-7508-4ca0-92e0-560d7336241c",
+    "slug": "rollup-lab/atc-3e51e8aa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "75a6a968-ed98-4d60-b2d7-231d333d79f4",
+        "content": "Try to parse the THX sensor, maybe it will bypass the optical capacitor!",
+        "expected": "parsing the capacitor won't do anything, we need to synthesize the wireless SSD capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:44.09624+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:44.09624+00:00",
+    "archived_at": null,
+    "user_story_id": "be4249e1-d43a-4e9a-b6d2-b8f9a1a5f1d0",
+    "acceptance_criterion_ids": [
+      "0067e12d-6fec-4f08-9873-a03a63f29710"
+    ]
+  }
+}

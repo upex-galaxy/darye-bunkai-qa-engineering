@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll back up the redundant PCI microchip, that should microchip the XML capacitor!",
+      "expected": "Use the redundant IB microchip, then you can navigate the primary bandwidth!"
+    }
+  ],
+  "module_id": "68a01a49-65fd-46c5-8746-792dc715cd2b",
+  "user_story_id": "76255895-0c54-4d4a-88e9-97aa74449c55",
+  "acceptance_criterion_ids": [
+    "8de00113-07e5-47da-9ee7-a91759d068ce"
+  ]
+}

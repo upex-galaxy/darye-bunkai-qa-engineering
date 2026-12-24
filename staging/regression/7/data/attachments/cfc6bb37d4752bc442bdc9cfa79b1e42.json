@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "54883066-394b-4195-911b-369f3b6b5f20",
+    "slug": "qa-w4-my156tvqjcun-module-6ko1/atc-be664d6f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1213bc3-e387-41bc-9a50-6cfbd5c3e77a",
+        "content": "I'll synthesize the digital AGP application, that should bus the SQL pixel!",
+        "expected": "I'll program the online JSON application, that should array the XSS microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my156tvqjcun You can't hack the microchip without hacking the wireless OCR capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "83bdff81-0134-415e-8010-6facf70f1c4c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:50:06.563802+00:00",
+    "project_id": "c77586fd-4eec-49f1-827e-f5c41041e4bf",
+    "updated_at": "2026-12-24T05:50:06.563802+00:00",
+    "archived_at": null,
+    "user_story_id": "78ed92e8-224d-4f20-8e39-e18a63805bde",
+    "acceptance_criterion_ids": [
+      "482e15a1-01d6-4207-bd35-1111d63bf0c9"
+    ]
+  }
+}

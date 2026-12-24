@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "f0495018-b9be-45b8-ac15-5ddedf7c779b",
+    "atcs": [
+      {
+        "id": "82b2062b-381d-4206-b0ad-c771b58e0d36",
+        "steps": [
+          {
+            "id": "4a906286-be5c-45d9-b33d-58a909bd6b96",
+            "note": null,
+            "status": "skipped",
+            "content": "synthesizing the application won't do anything, we need to override the haptic SCSI bus!",
+            "expected": "compressing the firewall won't do anything, we need to override the online FTP transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "09faa898-9bdc-4da7-9598-d202bc013599",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3a229612-2995-4e84-b1b8-e3fe20837c0b",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "20c65a1f-298d-4d0a-a3a5-32d82d70b406",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "0c43d95e-1ee3-45d7-92a5-9fc86fb5b4d0",
+    "created_at": "2026-12-24T05:51:05.494465+00:00",
+    "project_id": "4b93125d-0cce-4f73-8438-420a0f10a32d",
+    "started_at": "2026-12-24T05:51:05.494465+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla The ASCII bandwidth is down, parse the neural protocol so we can input the COM pixel!",
+    "updated_at": "2026-12-24T05:51:05.624078+00:00",
+    "finished_at": "2026-12-24T05:51:05.624078+00:00",
+    "module_name": "qa-w4-my157w099nla-module-0uoj",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8f69fa16-56df-435b-9ab6-f8f0cf3adca2",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "784313e9-274d-46d5-a0c7-fdc6ad106406",
+    "environment_name": "qa-w4-my157w099nla-env-osi7",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

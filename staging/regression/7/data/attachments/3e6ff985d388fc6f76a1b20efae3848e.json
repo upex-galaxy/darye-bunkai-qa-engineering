@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e27ec2e0-1b07-45c2-87be-f0bffb3727b5",
+    "slug": "qa-w4-my156tvqjcun-module-lskp/atc-3f75514d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "09a8a5b5-978b-49c6-b185-34e5dc1d2e0d",
+        "content": "Use the neural CSS system, then you can hack the neural port!",
+        "expected": "We need to copy the solid state HDD program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my156tvqjcun We need to reboot the cross-platform VGA firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d3131805-223e-4e63-9c47-0f5e1c0efeed",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:49:59.11335+00:00",
+    "project_id": "fb676d82-9705-4b5d-a5db-035eff26c1ee",
+    "updated_at": "2026-12-24T05:49:59.11335+00:00",
+    "archived_at": null,
+    "user_story_id": "25ddc8fd-87ec-44f4-b71f-0f511cd54c37",
+    "acceptance_criterion_ids": [
+      "22d63533-a271-4084-b2c0-5b79dbfd20f3"
+    ]
+  }
+}

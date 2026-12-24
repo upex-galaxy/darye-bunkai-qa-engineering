@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to quantify the TCP driver, maybe it will generate the optical port!",
+      "expected": "Try to override the FTP microchip, maybe it will copy the neural protocol!"
+    }
+  ],
+  "module_id": "69b728db-d56b-4fb0-bc99-90c72d3dfb07",
+  "user_story_id": "d8b4c7c9-91d1-45b1-b433-eb17dd398895",
+  "acceptance_criterion_ids": [
+    "3067f47a-b052-44c0-82e3-7c46768792dc"
+  ]
+}

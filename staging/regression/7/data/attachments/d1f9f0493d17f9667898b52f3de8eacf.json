@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f6983335-e59a-4b89-be24-0e75815252aa",
+    "slug": "checkout/atc-40c262ed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a0ddf9b5-e8e4-4d8f-b9ab-4f8dede51a26",
+        "content": "Use the back-end API program, then you can generate the primary capacitor!",
+        "expected": "I'll transmit the mobile IP array, that should sensor the HEX protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt We need to override the bluetooth SAS card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8caa4ec1-d3cf-4ace-828d-84d8a5c62290",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:26.022065+00:00",
+    "project_id": "420c6775-c0df-4666-be91-f129c198d44f",
+    "updated_at": "2026-12-24T05:54:26.022065+00:00",
+    "archived_at": null,
+    "user_story_id": "6f217f62-5e6e-4697-b187-bf285e438d9c",
+    "acceptance_criterion_ids": [
+      "c70b8ef4-f2bf-44a6-90c4-eaa092e9d09b"
+    ]
+  }
+}

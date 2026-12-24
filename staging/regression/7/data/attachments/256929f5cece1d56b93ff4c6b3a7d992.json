@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "53f88e89-e75b-46e7-a5ce-acdb440c766e",
+    "slug": "qa-w4-my157w099nla-module-fa0v/atc-38b65b02",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "709c0039-de96-4ad8-af86-2b103ec9b314",
+        "content": "Try to input the SMS program, maybe it will index the primary capacitor!",
+        "expected": "The JSON firewall is down, copy the optical protocol so we can parse the OCR capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2c4afd82-fafd-4134-8ecc-ecaee684ff19",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:54.376533+00:00",
+    "project_id": "8354b8f8-1d74-4eef-8907-91c63bec31f9",
+    "updated_at": "2026-12-24T05:51:54.376533+00:00",
+    "archived_at": null,
+    "user_story_id": "453ab179-8877-480c-840b-d4cdb3f55cd9",
+    "acceptance_criterion_ids": [
+      "59c4b193-a79e-4ec7-b2c1-94c34f7a77dc"
+    ]
+  }
+}

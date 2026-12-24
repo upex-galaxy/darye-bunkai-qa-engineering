@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "c170337e-7a9e-433e-93d8-3cce47386bd0",
+    "atcs": [
+      {
+        "id": "1838629c-945d-4326-bcc4-cc05c9ae886c",
+        "steps": [
+          {
+            "id": "95c88ee4-077f-4588-9250-0cd1ab0751fd",
+            "note": null,
+            "status": "passed",
+            "content": "Try to back up the AI bus, maybe it will quantify the back-end matrix!",
+            "expected": "We need to reboot the digital JBOD array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5214ad52-601c-457f-93c1-7eed015dd4c3",
+            "executed_at": "2026-12-24T05:51:44.987892+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b52002ea-9079-4cbf-90c1-f58ae4e26797",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "f4be0273-17f3-40ac-a7e1-762e561945e7",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f61f52fb-cfe7-45b8-9181-d7c92f977586",
+    "created_at": "2026-12-24T05:51:44.727695+00:00",
+    "project_id": "c0c86b8d-ff8d-43fe-8c26-0cebc0e8f595",
+    "started_at": "2026-12-24T05:51:44.727695+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla You can't connect the protocol without bypassing the neural IB system!",
+    "updated_at": "2026-12-24T05:51:45.151712+00:00",
+    "finished_at": "2026-12-24T05:51:45.151712+00:00",
+    "module_name": "qa-w4-my157w099nla-module-puxw",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "4ab90175-f866-46e1-9931-b8abda7ff8d3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b236c31f-bb8d-40ba-9951-786d838c074b",
+    "environment_name": "qa-w4-my157w099nla-env-daqr",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

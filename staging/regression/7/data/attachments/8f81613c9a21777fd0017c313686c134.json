@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SMTP driver is down, transmit the multi-byte bandwidth so we can quantify the DNS matrix!",
+      "expected": "You can't calculate the feed without backing up the primary CLI monitor!"
+    }
+  ],
+  "module_id": "b265907d-07a2-4ee7-a2dd-140e6b661544",
+  "user_story_id": "ab812182-61d8-4f1c-a7f0-36308c2135dc",
+  "acceptance_criterion_ids": [
+    "010a95e0-fe6a-4fae-8d41-971002f0a52a"
+  ]
+}

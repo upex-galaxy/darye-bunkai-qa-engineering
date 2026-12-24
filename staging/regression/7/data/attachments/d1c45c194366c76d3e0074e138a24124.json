@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "3304c641-f1bd-4d12-980f-be1f7b4eea5c",
+    "atcs": [
+      {
+        "id": "50a542be-6568-4ea7-8b7d-1fd9c080e2f0",
+        "steps": [
+          {
+            "id": "8ff845ee-c43a-4e7b-bb3e-eb779239a761",
+            "note": null,
+            "status": "blocked",
+            "content": "I'll override the 1080p EXE monitor, that should panel the HEX capacitor!",
+            "expected": "You can't copy the port without generating the multi-byte SMS bus!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "605b0391-9922-4c39-917b-1c9372730231",
+            "executed_at": "2026-12-24T05:53:48.456574+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "11bd31f0-7b6c-4cef-a2ab-915f6dcef644",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pair 4 second ATC"
+      },
+      {
+        "id": "81ae5d2f-0099-40d2-9c81-9a2d6e87ada1",
+        "steps": [
+          {
+            "id": "77fde012-1e89-4bee-8d4c-720e7e6d434f",
+            "note": null,
+            "status": "blocked",
+            "content": "Try to parse the THX sensor, maybe it will bypass the optical capacitor!",
+            "expected": "parsing the capacitor won't do anything, we need to synthesize the wireless SSD capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "75a6a968-ed98-4d60-b2d7-231d333d79f4",
+            "executed_at": "2026-12-24T05:53:48.673134+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ea7b4911-7508-4ca0-92e0-560d7336241c",
+        "status": "blocked",
+        "position": 2,
+        "atc_title": "Pair 5 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "afcb6a53-0a98-4bac-be57-189de8f0e731",
+    "version": 1,
+    "atc_count": 2,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "created_at": "2026-12-24T05:53:48.209915+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "started_at": "2026-12-24T05:53:48.209915+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-my157w099nla You can't input the matrix without synthesizing the digital UDP protocol!",
+    "updated_at": "2026-12-24T05:53:48.209915+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "690720fe-0792-4a5c-aaa0-494ed8e3d961",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e87bfe7e-59db-43f5-a564-9f137a6ba080",
+    "environment_name": "qa-w4-my157w099nla-env-prty",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

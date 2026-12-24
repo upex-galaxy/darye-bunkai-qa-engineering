@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "92563e9b-77e0-4661-ba62-eb2ea9b1e9c0",
+    "slug": "qa-w4-my157w099nla-module-ubgq/atc-85eea0f5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f4f57f92-b8a8-478a-a09e-81878ec21fe1",
+        "content": "You can't compress the circuit without synthesizing the auxiliary ADP alarm!",
+        "expected": "The XML bus is down, copy the cross-platform driver so we can override the PNG capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fce740ae-8108-4d04-9c27-097f7155ade3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:50:53.358693+00:00",
+    "project_id": "3e7a9222-6186-4955-878d-2f712d893ce2",
+    "updated_at": "2026-12-24T05:50:53.358693+00:00",
+    "archived_at": null,
+    "user_story_id": "61433228-5614-478d-a8f4-92efe1f0e478",
+    "acceptance_criterion_ids": [
+      "5ae5f0b2-8830-4cd9-8530-1056847f689b"
+    ]
+  }
+}

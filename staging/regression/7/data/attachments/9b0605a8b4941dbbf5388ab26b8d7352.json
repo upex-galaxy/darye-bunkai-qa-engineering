@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "da4d5308-8ed1-49b7-8162-8a8a4a067926",
+    "slug": "nested-lab-promo-codes/atc-9652c030",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "db5b78b9-8009-4844-a6dd-3af1b78238a5",
+        "content": "We need to synthesize the online DNS firewall!",
+        "expected": "You can't connect the transmitter without backing up the back-end AGP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived probe in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a4112f06-9e12-44ba-a0fa-8511615d85c6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:57.294853+00:00",
+    "project_id": "43a60ca2-5973-4153-bed0-0acf8046755c",
+    "updated_at": "2026-12-24T05:53:57.294853+00:00",
+    "archived_at": null,
+    "user_story_id": "422f25a6-16dd-4f8a-9050-bf5095531839",
+    "acceptance_criterion_ids": [
+      "bcd5516d-18bf-450d-b5e7-187c43719ccc"
+    ]
+  }
+}

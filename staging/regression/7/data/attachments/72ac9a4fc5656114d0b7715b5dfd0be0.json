@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "853ad82d-b161-42b3-89e5-3a060a01b1eb",
+    "atcs": [
+      {
+        "id": "1cd61ee4-5e5d-4c24-9c25-b2a3fd5d4f9f",
+        "steps": [
+          {
+            "id": "bedfe4cd-5997-4cba-97c2-46256b16e36f",
+            "note": null,
+            "status": "failed",
+            "content": "You can't input the array without hacking the 1080p ASCII monitor!",
+            "expected": "The PNG bus is down, hack the mobile bus so we can synthesize the CSS matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1878d5d8-818e-4b3a-a105-029ec9eb4adf",
+            "executed_at": "2026-12-24T05:45:41.461807+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5fe590c3-0c18-4a07-b8fd-3593c8d77174",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "764873f7-55cc-4908-9e13-4b962de0b39a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "4ece154c-5d6f-4ddc-9305-515203568241",
+    "created_at": "2026-12-24T05:45:41.222085+00:00",
+    "project_id": "2cd2abd9-87e3-4fca-8522-21646b3b3ab0",
+    "started_at": "2026-12-24T05:45:41.222085+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my14zilrdz4e We need to bypass the open-source CSS interface!",
+    "updated_at": "2026-12-24T05:45:41.615616+00:00",
+    "finished_at": "2026-12-24T05:45:41.615616+00:00",
+    "module_name": "qa-w4-my14zilrdz4e-module-xxkh",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "bdbe6bfd-16e4-4d87-a116-2325b1264e94",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e0ac818b-7953-461b-a512-cb21ad4617d2",
+    "environment_name": "qa-w4-my14zilrdz4e-env-29lb",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

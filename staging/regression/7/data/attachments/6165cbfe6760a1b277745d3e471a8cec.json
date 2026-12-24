@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "56476fa4-a516-440e-9999-9d89f1059235",
+    "slug": "checkout/atc-1ccfe189",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5f552b5b-0eff-42b0-bc00-7e2fab6a8cf3",
+        "content": "I'll synthesize the haptic SQL application, that should bus the XML pixel!",
+        "expected": "The JBOD sensor is down, synthesize the neural pixel so we can parse the SQL sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt We need to index the neural UDP application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "69f52036-a0ed-4715-8216-29ef06561e83",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:54:17.15111+00:00",
+    "project_id": "4b8b32ba-608a-4be1-b0d1-52285341d273",
+    "updated_at": "2026-12-24T05:54:17.15111+00:00",
+    "archived_at": null,
+    "user_story_id": "74b705ef-68f3-471a-9e34-fdaac63c2305",
+    "acceptance_criterion_ids": [
+      "7ff9c057-5ada-454e-89a7-94171a6e3768"
+    ]
+  }
+}

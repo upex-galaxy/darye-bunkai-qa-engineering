@@ -1,0 +1,37 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/3c2a9d0d-01d4-4664-8d15-51c3fa229f10/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/b63a67ea-8288-481d-b008-86c3691f701e/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/b63a67ea-8288-481d-b008-86c3691f701e/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/b63a67ea-8288-481d-b008-86c3691f701e/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/238ac42d-f8c1-4c1b-8950-cc49faf3c0ca/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/d8baccf0-ea6b-4488-9373-0e632341ac3d/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/005f9144-707b-4c55-86f2-bf7d0e4e08a2/steps/7e3aa91c-3ebb-4acf-bcdf-8740c377b2a4/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/005f9144-707b-4c55-86f2-bf7d0e4e08a2/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/238ac42d-f8c1-4c1b-8950-cc49faf3c0ca/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/51ebb252-8582-43cc-8cd2-2b48e6659022/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/238ac42d-f8c1-4c1b-8950-cc49faf3c0ca/user-stories
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/113b38bc-73ea-4ffc-8dc8-65fdf5fe7ae4
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/51ebb252-8582-43cc-8cd2-2b48e6659022/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/755dfc49-46f5-4db2-9c18-0ce96aa5042b/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/0af14a7c-b9a2-49e0-ae77-78601218940b/steps/625addbd-3bea-4d7d-8f8e-efe6821b615b/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/0af14a7c-b9a2-49e0-ae77-78601218940b/finish
+❌ [BK-2737] opensChainFromRecoveryCycleRowLink - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d')
+Expected: visible
+Error: strict mode violation: getByTestId('recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d') resolved to 2 elements:
+    1) <a class="group inline-flex items-center gap-1.5 rounded-1" data-testid="recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d" href="/projects/qa-w4-my157w099nla-project-5d4e/traceability?story=d8baccf0-ea6b-4488-9373-0e632341ac3d">…</a> aka getByTestId('metrics-page').getByTestId('recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d')
+    2) <a class="group inline-flex items-center gap-1.5 rounded-1" data-testid="recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d" href="/projects/qa-w4-my157w099nla-project-5d4e/traceability?story=d8baccf0-ea6b-4488-9373-0e632341ac3d">…</a> aka getByTestId('recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d') with timeout 10000ms
+  - waiting for getByTestId('recovery-cycle-link-d8baccf0-ea6b-4488-9373-0e632341ac3d')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/3c2a9d0d-01d4-4664-8d15-51c3fa229f10

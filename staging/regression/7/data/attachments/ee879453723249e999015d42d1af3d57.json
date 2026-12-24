@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "c57d5e72-0e0c-446a-9a0a-30812efd8a05",
+    "atcs": [
+      {
+        "id": "88dd5ee6-52a9-4ec8-b40c-43c476e45307",
+        "steps": [
+          {
+            "id": "cdf104ab-5525-4113-8170-648861ed53fe",
+            "note": null,
+            "status": "pending",
+            "content": "The TLS driver is down, override the solid state card so we can navigate the CSS sensor!",
+            "expected": "compressing the microchip won't do anything, we need to calculate the digital RAM hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c6ac1854-98a2-48c2-a519-7c545fc975e1",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9d893943-d752-424a-a6a3-0988b2e1b7d1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "0f063179-c1a6-453d-80d2-53b5a50c6f56",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "de1c6cd9-393a-470b-b99a-606b0078c14f",
+    "created_at": "2026-12-24T05:50:47.668772+00:00",
+    "project_id": "a3f9f7c3-9bb6-42c8-b1cc-12ca77d128c7",
+    "started_at": "2026-12-24T05:50:47.668772+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my157w099nla The VGA alarm is down, generate the redundant card so we can override the XSS transmitter!",
+    "updated_at": "2026-12-24T05:50:47.668772+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my157w099nla-module-ph8j",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "844548c8-469e-4686-a4f5-91362fdd8092",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c68dfb85-5cf8-4811-a777-9e7c0c2a7597",
+    "environment_name": "qa-w4-my157w099nla-env-z7wd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

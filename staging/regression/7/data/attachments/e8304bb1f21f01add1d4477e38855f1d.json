@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ecda9c87-7a90-4c33-bb09-6f44e4718682",
+    "slug": "qa-w4-my157w099nla-module-isku/atc-e5266b26",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f5551341-c8e4-4b17-8973-c9f5a0be53ae",
+        "content": "Use the mobile HDD monitor, then you can quantify the wireless program!",
+        "expected": "connecting the port won't do anything, we need to calculate the optical SQL circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "70e31cfb-67c1-4965-be90-d238a1bec005",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:51:10.66093+00:00",
+    "project_id": "846bb680-a109-480b-bd53-6b4ea6f2e4e4",
+    "updated_at": "2026-12-24T05:51:10.66093+00:00",
+    "archived_at": null,
+    "user_story_id": "86b49696-fdb8-4e4e-9dd2-d4f6c7289ab8",
+    "acceptance_criterion_ids": [
+      "ebdd7b62-aba7-4395-adb0-61eb21bbcb34"
+    ]
+  }
+}

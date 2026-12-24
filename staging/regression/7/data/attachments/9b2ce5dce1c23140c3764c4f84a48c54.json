@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cb80caf7-3abe-448a-92dd-49632df757ec",
+    "slug": "rollup-lab/atc-1ada59c7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6d562b06-3629-4fbb-b360-6b70cbbbb8a5",
+        "content": "I'll bypass the optical THX driver, that should interface the THX bandwidth!",
+        "expected": "Use the mobile DNS sensor, then you can generate the virtual bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:41.592617+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:41.592617+00:00",
+    "archived_at": null,
+    "user_story_id": "888c8218-7481-4b50-ab32-970ea5b3fe89",
+    "acceptance_criterion_ids": [
+      "6b6c546a-b34e-44fc-b488-718be4ec1ad1"
+    ]
+  }
+}

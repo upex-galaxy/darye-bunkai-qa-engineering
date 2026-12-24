@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9f508993-3d63-420e-94ea-3fa246796de7",
+    "slug": "qa-w4-my157w099nla-module-znxe/atc-0a210b26",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d325cb08-0df0-4b89-960b-09bcec3b2ae4",
+        "content": "We need to hack the cross-platform SQL microchip!",
+        "expected": "I'll input the auxiliary IB microchip, that should bandwidth the IP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c6deab82-6f74-4d9b-8e0c-7aa7ac6546e2",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:32.1413+00:00",
+    "project_id": "02c123e4-f152-4653-87ae-c32cd7665505",
+    "updated_at": "2026-12-24T05:53:32.1413+00:00",
+    "archived_at": null,
+    "user_story_id": "e126d4d5-3626-4415-b71d-db6ba7818f39",
+    "acceptance_criterion_ids": [
+      "59fb603a-d4b0-4346-b323-91d59f5616ea"
+    ]
+  }
+}

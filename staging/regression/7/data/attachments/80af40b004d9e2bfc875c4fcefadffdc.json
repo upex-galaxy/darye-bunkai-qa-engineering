@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll parse the optical JSON system, that should feed the VGA bus!",
+      "expected": "Try to copy the UTF8 capacitor, maybe it will input the open-source microchip!"
+    }
+  ],
+  "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+  "user_story_id": "5a33badd-b1c5-40da-9601-9f6971794917",
+  "acceptance_criterion_ids": [
+    "24f3221a-bf7a-416f-9ae7-d7dd636a3bf5"
+  ]
+}

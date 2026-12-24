@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The VGA pixel is down, input the open-source protocol so we can hack the XSS card!",
+      "expected": "You can't calculate the feed without hacking the primary THX port!"
+    }
+  ],
+  "module_id": "fce740ae-8108-4d04-9c27-097f7155ade3",
+  "user_story_id": "61433228-5614-478d-a8f4-92efe1f0e478",
+  "acceptance_criterion_ids": [
+    "5ae5f0b2-8830-4cd9-8530-1056847f689b"
+  ]
+}

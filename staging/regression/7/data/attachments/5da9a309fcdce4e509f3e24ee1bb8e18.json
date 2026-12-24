@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c8d704b5-8424-4d19-9a29-f11635a2aaad",
+    "slug": "rollup-lab/atc-4883abdb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2af99c74-2fc5-4b5a-aa04-4a4d8a6205df",
+        "content": "Try to compress the UTF8 port, maybe it will quantify the solid state program!",
+        "expected": "Try to transmit the SCSI microchip, maybe it will index the mobile bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:42.535487+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:42.535487+00:00",
+    "archived_at": null,
+    "user_story_id": "f1464264-eaa3-47c8-93d9-69e237a62048",
+    "acceptance_criterion_ids": [
+      "292b475a-11b6-404a-b496-b9c6cf1fbbff"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "not_found",
+    "message": "User story not found.",
+    "details": {
+      "reason": "not_found"
+    },
+    "request_id": "44c2931d-0a97-4bf9-ba0c-9241ac06d7dd"
+  }
+}

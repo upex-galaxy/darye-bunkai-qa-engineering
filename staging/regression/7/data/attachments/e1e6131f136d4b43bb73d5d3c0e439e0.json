@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a97eb573-a031-45b6-9a8e-4531bd5bdbee",
+    "slug": "qa-w4-my14zilrdz4e-module-xxkh/atc-5cd73cc9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "880671b1-35ae-4d4c-9110-9c8e357627e3",
+        "content": "Try to override the HDD card, maybe it will compress the auxiliary firewall!",
+        "expected": "If we compress the sensor, we can get to the SSL interface through the multi-byte CLI array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4ece154c-5d6f-4ddc-9305-515203568241",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:45:40.439696+00:00",
+    "project_id": "2cd2abd9-87e3-4fca-8522-21646b3b3ab0",
+    "updated_at": "2026-12-24T05:45:40.439696+00:00",
+    "archived_at": null,
+    "user_story_id": "61d665d1-d0d3-4cd5-b0ef-a5e739f021e3",
+    "acceptance_criterion_ids": [
+      "a3bff6de-81ac-4bd4-a472-16b4f914c3c0"
+    ]
+  }
+}

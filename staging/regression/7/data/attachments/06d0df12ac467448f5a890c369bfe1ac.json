@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4e109142-5fcc-488f-8068-d1933b894fc4",
+    "slug": "checkout/atc-a6d1451f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "334befbb-e451-42ab-b716-bb9c99b01b23",
+        "content": "Try to hack the USB firewall, maybe it will parse the primary driver!",
+        "expected": "The SQL matrix is down, reboot the redundant firewall so we can hack the DNS monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my15ceyhzjyt The RSS port is down, synthesize the 1080p firewall so we can program the JBOD transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bd69671a-d298-4bbd-9764-7701dcc49b0b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:55:01.973477+00:00",
+    "project_id": "584067e0-399c-4064-b320-337f073ec89f",
+    "updated_at": "2026-12-24T05:55:01.973477+00:00",
+    "archived_at": null,
+    "user_story_id": "8a3e4594-af83-4d22-96e6-015de2fcfdeb",
+    "acceptance_criterion_ids": [
+      "3d3314c5-b541-4812-90cd-c1180b5c98f9"
+    ]
+  }
+}

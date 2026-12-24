@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4370309e-1d24-40a3-8002-423e11425134",
+    "slug": "rollup-lab/atc-7d61e8df",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7d62e5c6-176d-4b1b-8f3f-346a7451e819",
+        "content": "We need to hack the auxiliary GB monitor!",
+        "expected": "Try to back up the HEX capacitor, maybe it will synthesize the digital bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eca57b96-f528-4c05-955b-ccbfdd2ad8dd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-24T05:53:41.358243+00:00",
+    "project_id": "a5cddccc-91a1-43ee-8914-2172a04aea6e",
+    "updated_at": "2026-12-24T05:53:41.358243+00:00",
+    "archived_at": null,
+    "user_story_id": "888c8218-7481-4b50-ab32-970ea5b3fe89",
+    "acceptance_criterion_ids": [
+      "6b6c546a-b34e-44fc-b488-718be4ec1ad1"
+    ]
+  }
+}

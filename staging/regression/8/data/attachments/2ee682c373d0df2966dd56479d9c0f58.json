@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "812bd6fb-421a-4b4c-a820-48b198568b80",
+    "slug": "checkout/atc-89e2bba6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ec101483-9cac-435f-8614-9e941bdd2d9c",
+        "content": "You can't navigate the matrix without synthesizing the multi-byte AGP protocol!",
+        "expected": "You can't hack the firewall without overriding the 1080p SMTP hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kesix199b The USB interface is down, hack the primary panel so we can bypass the OCR pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2ed704a1-2226-437f-843d-07840eefbeed",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:48.534416+00:00",
+    "project_id": "44e68e11-ec92-461f-941c-5f922596da45",
+    "updated_at": "2026-12-25T05:43:48.534416+00:00",
+    "archived_at": null,
+    "user_story_id": "505a33a2-db88-4802-9f7e-ae753e902e43",
+    "acceptance_criterion_ids": [
+      "51f5fb42-84a9-47c2-a07a-ab3a2dd30b33"
+    ]
+  }
+}

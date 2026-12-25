@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "abbe2382-368f-436d-a620-322e78421fc1",
+    "atcs": [
+      {
+        "id": "cc82579c-6d18-4470-971a-2319744577fc",
+        "slug": "qa-w4-my2k6yidd7h1-module-jyrg/atc-f031f317",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "a4c9ea95-9ab7-4712-9f88-eab5f3c1214f",
+            "content": "We need to navigate the cross-platform FTP system!",
+            "expected": "bypassing the array won't do anything, we need to parse the digital SDD firewall!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my2k6yidd7h1 We need to transmit the 1080p SSL firewall!",
+        "status": "pass",
+        "step_id": "d32d6c11-c74a-4d05-8e3d-6ebfb0cee0f9",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-25T05:38:29.872802+00:00",
+    "updated_at": "2026-12-25T05:38:30.066402+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "6b88c9dd-7296-430b-952f-8bf66c6a3529"
+  }
+}

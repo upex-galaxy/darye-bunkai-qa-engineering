@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "ed413d70-6f6c-4581-96f0-f18bc2ac3e2c",
+    "atcs": [
+      {
+        "id": "f797ec5d-cde5-4afb-9a84-e0d2d18c82c4",
+        "slug": "qa-w4-my2k8qs8cmqs-module-z8je/atc-dacec7a8",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "5f98085e-a007-472c-8188-b207d454ffbc",
+            "content": "Try to quantify the ASCII card, maybe it will quantify the auxiliary program!",
+            "expected": "Try to index the API pixel, maybe it will navigate the primary port!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my2k8qs8cmqs We need to quantify the haptic TCP interface!",
+        "status": "pass",
+        "step_id": "04725de4-4267-45bf-ab83-cd7f2350810f",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-25T05:39:15.478542+00:00",
+    "updated_at": "2026-12-25T05:39:15.478542+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "5c906eb7-b29e-4a04-b584-831bf1b21519"
+  }
+}

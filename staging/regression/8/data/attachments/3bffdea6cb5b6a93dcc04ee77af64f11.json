@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "48d58c93-3255-4865-b6b6-40fc1c59e8f8",
+    "slug": "rollup-lab/atc-9978cb0d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9577fe0a-66ee-4cb7-9cec-5f82058b8e94",
+        "content": "You can't quantify the program without indexing the mobile PNG hard drive!",
+        "expected": "The RSS port is down, reboot the digital capacitor so we can synthesize the FTP sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:19.233112+00:00",
+    "project_id": "46d44691-ac10-4336-9084-aa354cdc64b2",
+    "updated_at": "2026-12-25T05:43:19.233112+00:00",
+    "archived_at": null,
+    "user_story_id": "14aaa8d6-56d7-4e74-b9ba-1a290672f657",
+    "acceptance_criterion_ids": [
+      "95f02d4c-3a21-4960-8406-31636d2d05a2"
+    ]
+  }
+}

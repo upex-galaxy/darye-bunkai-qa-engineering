@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bfa91352-7b26-42f4-8894-27a64b52e8b9",
+    "slug": "qa-w4-my2kadqeienk-module-jj3y/atc-2398af3c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e704ef22-c8bc-4af9-a6f2-ae582b3b4a16",
+        "content": "If we hack the program, we can get to the GB pixel through the optical GB firewall!",
+        "expected": "The PCI monitor is down, compress the back-end system so we can input the SSL card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8f649b0a-3e18-44b5-8123-c0e55c4d78ee",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:41:42.597135+00:00",
+    "project_id": "68a7d7c0-d7a7-4e7d-b41f-04762348ed64",
+    "updated_at": "2026-12-25T05:41:42.597135+00:00",
+    "archived_at": null,
+    "user_story_id": "c1dfaa7c-b791-464a-8e88-87c5c2cb968b",
+    "acceptance_criterion_ids": [
+      "bb897adb-313f-4b8e-a84b-00c6b07ff5a1"
+    ]
+  }
+}

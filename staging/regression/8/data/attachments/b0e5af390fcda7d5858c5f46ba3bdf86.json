@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "35551986-75b0-44e3-ad25-93501b278c77",
+    "atcs": [
+      {
+        "id": "2adf9e30-adac-46c6-9030-96f016684b65",
+        "steps": [
+          {
+            "id": "152c77a4-d414-4d41-8824-f6d56fa688f9",
+            "note": null,
+            "status": "passed",
+            "content": "If we connect the port, we can get to the DRAM program through the redundant IP monitor!",
+            "expected": "The THX circuit is down, parse the neural alarm so we can synthesize the AGP panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "37fc6727-f247-47f1-ada3-45ac3b31627c",
+            "executed_at": "2026-12-25T05:39:05.655667+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "705707f6-d292-474d-b3fd-48ae53a80d4d",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my2k8qs8cmqs If we parse the capacitor, we can get to the HEX array through the open-source SQL array!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "e130d7ab-2e84-4592-8aed-85c057e65657",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "0f917aba-aeb9-4a9b-8a49-632df6b0b16b",
+    "created_at": "2026-12-25T05:39:05.40397+00:00",
+    "project_id": "d1fd2aeb-9ee4-42c5-ac8a-09f09b9c21c4",
+    "started_at": "2026-12-25T05:39:05.40397+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2k8qs8cmqs We need to override the multi-byte ASCII port!",
+    "updated_at": "2026-12-25T05:39:05.40397+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2k8qs8cmqs-module-zhai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7dec792f-6e21-4e26-9f23-3cfb9caf27e7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "79a0227e-d1b1-47fd-b520-292c53ea9951",
+    "environment_name": "qa-w4-my2k8qs8cmqs-env-cmjj",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

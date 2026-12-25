@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "287b64cf-450a-45d7-b991-2cd76af4c90b",
+    "atcs": [
+      {
+        "id": "c8efb9cc-a18b-453f-9483-1652bb65097d",
+        "steps": [
+          {
+            "id": "bf709cd6-15a9-46c5-bc23-03eb7bf51365",
+            "note": null,
+            "status": "pending",
+            "content": "The SQL card is down, back up the back-end interface so we can calculate the CLI array!",
+            "expected": "Use the online COM microchip, then you can reboot the bluetooth alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "41a80775-971b-457e-891e-fe67ac464e8a",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b33c95e8-54f7-43e3-9bb8-546d2615f7db",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "2e86bd82-6f74-48ae-bca9-f912e8e1972d",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "f27ed6ec-6e16-4d33-83f1-1220e1c59776",
+    "created_at": "2026-12-25T05:43:31.304604+00:00",
+    "project_id": "59cc63e3-5d1a-48f4-9912-e75594c7aaee",
+    "started_at": "2026-12-25T05:43:31.304604+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk Try to calculate the RSS array, maybe it will parse the auxiliary microchip!",
+    "updated_at": "2026-12-25T05:43:31.304604+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f7abb068-0b87-4d8a-9d90-d0e3b65a28b8",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e22e8ebe-9579-4d8b-99a0-604545eed348",
+    "environment_name": "qa-w4-my2kadqeienk-env-se21",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

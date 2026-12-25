@@ -1,0 +1,14 @@
+[
+  {
+    "attempt": "raise a teammate to admin",
+    "status": 403,
+    "rows": null,
+    "code": "42501"
+  },
+  {
+    "attempt": "raise own role to owner",
+    "status": 403,
+    "rows": null,
+    "code": "42501"
+  }
+]

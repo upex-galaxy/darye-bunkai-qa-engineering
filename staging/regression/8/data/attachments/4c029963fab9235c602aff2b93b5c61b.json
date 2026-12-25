@@ -1,0 +1,30 @@
+{
+  "bug": {
+    "id": "13b30143-cc80-487d-9cf4-79acda84e79e",
+    "title": "qa-w4-my2k1gbhlrv1 bug 37",
+    "atc_id": null,
+    "module": {
+      "id": "c55aa20c-1737-4f2b-b183-cada2ef75377",
+      "name": "qa-w4-my2k1gbhlrv1-module-oard",
+      "path": "qa-w4-my2k1gbhlrv1-module-oard",
+      "archived_at": null
+    },
+    "origin": null,
+    "run_id": null,
+    "status": "open",
+    "severity": "P3",
+    "module_id": "c55aa20c-1737-4f2b-b183-cada2ef75377",
+    "created_at": "2026-12-25T05:36:12.115471+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "project_id": "9df6c906-1ff5-4a11-8397-2d8bc5a46dea",
+    "updated_at": "2026-12-25T05:36:12.265623+00:00",
+    "description": null,
+    "run_step_id": null,
+    "workspace_id": "aa842c5c-bc94-40f7-b096-6e78e1d5e327",
+    "evidence_urls": [],
+    "content_version": 1,
+    "assignee_user_id": "80b9520a-20df-459c-88e1-d8ccb661d3fe",
+    "steps_to_reproduce": "",
+    "evidence_attachments": []
+  }
+}

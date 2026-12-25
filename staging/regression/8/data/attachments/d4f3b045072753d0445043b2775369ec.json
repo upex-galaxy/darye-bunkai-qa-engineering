@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "705707f6-d292-474d-b3fd-48ae53a80d4d",
+    "slug": "qa-w4-my2k8qs8cmqs-module-zhai/atc-cddeb2ed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "37fc6727-f247-47f1-ada3-45ac3b31627c",
+        "content": "If we connect the port, we can get to the DRAM program through the redundant IP monitor!",
+        "expected": "The THX circuit is down, parse the neural alarm so we can synthesize the AGP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k8qs8cmqs If we parse the capacitor, we can get to the HEX array through the open-source SQL array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0f917aba-aeb9-4a9b-8a49-632df6b0b16b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:39:04.817826+00:00",
+    "project_id": "d1fd2aeb-9ee4-42c5-ac8a-09f09b9c21c4",
+    "updated_at": "2026-12-25T05:39:04.817826+00:00",
+    "archived_at": null,
+    "user_story_id": "9d731f0a-d7e9-47f7-bcfa-e68959939128",
+    "acceptance_criterion_ids": [
+      "794d2ac5-8453-48de-91ef-ce2b03304f64"
+    ]
+  }
+}

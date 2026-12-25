@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1b923b75-246a-48f7-950f-81ece57567dc",
+    "slug": "qa-w4-my2kadqeienk-module-bkwu/atc-969dc3dd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fd4468ea-bbba-4175-960a-00794cbad245",
+        "content": "You can't reboot the feed without parsing the open-source SMS port!",
+        "expected": "We need to calculate the cross-platform PNG alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:21.378875+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "updated_at": "2026-12-25T05:40:21.378875+00:00",
+    "archived_at": null,
+    "user_story_id": "17f0101c-cd75-427d-86a1-ccd360e038b8",
+    "acceptance_criterion_ids": [
+      "e4ba0f42-9917-49c8-ae79-f2fa97c86873"
+    ]
+  }
+}

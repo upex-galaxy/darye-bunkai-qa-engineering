@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "9e625dbd-e9e3-4c97-87b9-0356018e1e3d",
+    "atcs": [
+      {
+        "id": "83ab1ca6-2f34-45a2-9735-5b169052b27a",
+        "steps": [
+          {
+            "id": "ef9bb609-93f8-4179-b689-af9eb61e8f58",
+            "note": null,
+            "status": "blocked",
+            "content": "If we input the firewall, we can get to the XML card through the virtual HDD array!",
+            "expected": "You can't transmit the card without quantifying the digital OCR sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "6ec4c4d6-f8ff-46b4-a639-20065a1bfe94",
+            "executed_at": "2026-12-25T05:34:52.803274+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "110892fd-71e5-4252-af4d-1a5962e36314",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b2c63874-a9d2-427f-85bc-f56118e466c0",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "9888baf1-bec5-4ecd-8be8-8ada5686baa1",
+    "created_at": "2026-12-25T05:34:52.572835+00:00",
+    "project_id": "c45fc4f3-43ef-481a-94bd-77d2acbedc0b",
+    "started_at": "2026-12-25T05:34:52.572835+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2k1gbhlrv1 You can't synthesize the transmitter without compressing the 1080p SSD panel!",
+    "updated_at": "2026-12-25T05:34:52.572835+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2k1gbhlrv1-module-nzm4",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "16cb9a7e-3cbf-439b-ab0b-47c61bfd0cd7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "114f7d7f-aace-4125-a6b4-01b3f4199ffc",
+    "environment_name": "qa-w4-my2k1gbhlrv1-env-t4uc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

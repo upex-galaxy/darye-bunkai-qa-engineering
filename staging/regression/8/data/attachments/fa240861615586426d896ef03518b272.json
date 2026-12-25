@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c449f0fa-bda1-44bb-a7c4-9157c6dc0853",
+    "slug": "qa-w4-my2kadqeienk-module-4umn/atc-3dc96943",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7e222aad-a16f-4444-b83d-7a40e5047c94",
+        "content": "We need to input the auxiliary PCI capacitor!",
+        "expected": "The RAM capacitor is down, connect the auxiliary capacitor so we can reboot the THX card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f70eaf76-88b5-4492-8558-3976ad0b58b0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:48.363085+00:00",
+    "project_id": "7761f1bb-5088-42f3-ba23-ce8daf017f15",
+    "updated_at": "2026-12-25T05:40:48.363085+00:00",
+    "archived_at": null,
+    "user_story_id": "dace6d9d-229d-409c-b47c-e26c35396b07",
+    "acceptance_criterion_ids": [
+      "5017a905-a7b6-4a48-b5c3-f9b112256a3e"
+    ]
+  }
+}

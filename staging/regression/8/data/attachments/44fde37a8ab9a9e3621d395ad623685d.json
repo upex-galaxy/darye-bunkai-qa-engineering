@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "4cddee17-bc71-46ea-a686-22a4ee139be3",
+    "atcs": [
+      {
+        "id": "17a2cc2e-e2e8-4e8b-9fac-3f1bbb8e1353",
+        "slug": "qa-w4-my2k6yidd7h1-module-moha/atc-3af688d9",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "f923e555-2092-4633-8887-00919071f336",
+            "content": "backing up the protocol won't do anything, we need to calculate the neural SAS monitor!",
+            "expected": "We need to transmit the optical USB matrix!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my2k6yidd7h1 copying the hard drive won't do anything, we need to transmit the digital FTP interface!",
+        "status": "pass",
+        "step_id": "da630df6-a6af-4849-88c4-602d6d7bf1de",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-25T05:37:49.946191+00:00",
+    "updated_at": "2026-12-25T05:37:52.639284+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "ad6e8155-c075-44d0-8e5b-758d121ca2d7"
+  }
+}

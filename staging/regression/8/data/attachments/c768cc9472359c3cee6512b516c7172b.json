@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b9180589-eb06-42a6-b708-3c3333fa16bd",
+    "slug": "qa-w4-my2k8qs8cmqs-module-qixa/atc-9a34dcec",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "44645c4b-36d4-4da3-8d4b-5f8b98bb2e3a",
+        "content": "Try to program the HTTP transmitter, maybe it will override the virtual bandwidth!",
+        "expected": "I'll input the open-source SDD panel, that should monitor the DRAM sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k8qs8cmqs Use the optical IP monitor, then you can back up the online capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "220d772e-9b13-4a1d-bbf5-80cca8479ddb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:39:19.527425+00:00",
+    "project_id": "909aa8da-a990-4929-9bc3-d9100c4a2a8c",
+    "updated_at": "2026-12-25T05:39:19.527425+00:00",
+    "archived_at": null,
+    "user_story_id": "2f21984d-40c6-404e-b190-4db15f65016e",
+    "acceptance_criterion_ids": [
+      "52beb28a-2140-4dcd-93af-d5af21936a62"
+    ]
+  }
+}

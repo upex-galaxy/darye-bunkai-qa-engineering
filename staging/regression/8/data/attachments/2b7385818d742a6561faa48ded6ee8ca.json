@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "forbidden",
+    "message": "You must be an admin or owner of this workspace to change a teammate's role.",
+    "details": {
+      "reason": "not_an_admin"
+    },
+    "request_id": "e02ec7f3-3971-4c9a-812b-9dc1fe666cc2"
+  }
+}

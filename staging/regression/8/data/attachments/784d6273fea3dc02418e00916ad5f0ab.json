@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4144b2ae-34f6-4433-9339-a62a56170107",
+    "slug": "checkout/atc-7a09bafb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "20ac56ee-042c-4c17-a6ce-8bad72253d6c",
+        "content": "The IB monitor is down, hack the bluetooth sensor so we can navigate the TLS hard drive!",
+        "expected": "Try to input the OCR matrix, maybe it will input the digital monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kesix199b Try to transmit the TCP panel, maybe it will connect the mobile firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2ed704a1-2226-437f-843d-07840eefbeed",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:46.240751+00:00",
+    "project_id": "44e68e11-ec92-461f-941c-5f922596da45",
+    "updated_at": "2026-12-25T05:43:46.240751+00:00",
+    "archived_at": null,
+    "user_story_id": "cb72b9eb-788d-4c7a-a098-d6a1ddb09285",
+    "acceptance_criterion_ids": [
+      "a15a6f3a-daec-4aa4-80ef-b512a118718a"
+    ]
+  }
+}

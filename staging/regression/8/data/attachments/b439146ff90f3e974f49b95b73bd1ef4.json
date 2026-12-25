@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "558a8601-d4fb-4992-973b-788bef5a967d",
+    "slug": "qa-w4-my2k1gbhlrv1-module-igmf/atc-aaafe27e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9c38bb24-e0bb-4a06-995e-494f0b60640c",
+        "content": "indexing the driver won't do anything, we need to navigate the haptic DRAM panel!",
+        "expected": "You can't reboot the monitor without hacking the multi-byte DNS program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k1gbhlrv1 If we synthesize the transmitter, we can get to the XSS system through the redundant SQL firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "91e02317-9ee3-4e7e-8fd8-c0dd14302532",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:35:49.246012+00:00",
+    "project_id": "6023e8c5-13ea-4bcf-ab55-86a91e39b0ac",
+    "updated_at": "2026-12-25T05:35:49.246012+00:00",
+    "archived_at": null,
+    "user_story_id": "a6f328b3-dda1-4f32-91c9-12c1e514e714",
+    "acceptance_criterion_ids": [
+      "9271aaf3-9952-4d43-bcb8-9f93d4cefb81"
+    ]
+  }
+}

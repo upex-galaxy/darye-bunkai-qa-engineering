@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "110892fd-71e5-4252-af4d-1a5962e36314",
+    "slug": "qa-w4-my2k1gbhlrv1-module-nzm4/atc-1a30c9df",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6ec4c4d6-f8ff-46b4-a639-20065a1bfe94",
+        "content": "If we input the firewall, we can get to the XML card through the virtual HDD array!",
+        "expected": "You can't transmit the card without quantifying the digital OCR sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9888baf1-bec5-4ecd-8be8-8ada5686baa1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:34:50.766338+00:00",
+    "project_id": "c45fc4f3-43ef-481a-94bd-77d2acbedc0b",
+    "updated_at": "2026-12-25T05:34:50.766338+00:00",
+    "archived_at": null,
+    "user_story_id": "a18dfba3-729e-419f-b2d0-afb48ed69ff6",
+    "acceptance_criterion_ids": [
+      "edcc0aaf-05e0-4725-8261-e5bd96df4d0d"
+    ]
+  }
+}

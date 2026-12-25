@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8dc0655e-1469-4b2b-9c61-f63cbd4db56c",
+    "slug": "qa-w4-my2kadqeienk-module-z8q7/atc-84e179df",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2653f3c9-51e7-476e-884c-6d17a7f22a97",
+        "content": "I'll program the digital DNS monitor, that should monitor the FTP application!",
+        "expected": "The UTF8 card is down, navigate the online sensor so we can calculate the JSON capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bfa30feb-c9ad-48a4-8b13-f5e6e756eb2a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:39.952778+00:00",
+    "project_id": "a071b710-629b-4068-9888-d7b2aba067cf",
+    "updated_at": "2026-12-25T05:40:39.952778+00:00",
+    "archived_at": null,
+    "user_story_id": "969e3d0c-498d-411d-b65f-e0c1b6527d1d",
+    "acceptance_criterion_ids": [
+      "435469bc-2dc0-4e30-8aac-da86de6b0f61"
+    ]
+  }
+}

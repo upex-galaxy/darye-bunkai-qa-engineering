@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "faea7c59-a977-4bbd-9bd4-fb13c78abd5b",
+    "slug": "checkout/atc-33b720e4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a395046f-1f65-477c-9387-e1f1bac76965",
+        "content": "Try to quantify the JSON hard drive, maybe it will back up the 1080p alarm!",
+        "expected": "Try to program the DNS sensor, maybe it will quantify the bluetooth application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kesix199b The THX transmitter is down, copy the digital program so we can transmit the SAS driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "13f53d4a-92f1-4bf8-9052-ee0f37606db6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:56.869621+00:00",
+    "project_id": "4425df62-7263-47cb-b9d7-3303ee6ae6a8",
+    "updated_at": "2026-12-25T05:43:56.869621+00:00",
+    "archived_at": null,
+    "user_story_id": "c30d0db4-43ec-4deb-9c1a-1f32ecb0eb9b",
+    "acceptance_criterion_ids": [
+      "26dea399-1355-4132-8686-2cc704304c30"
+    ]
+  }
+}

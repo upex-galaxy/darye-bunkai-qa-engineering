@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll parse the haptic API monitor, that should card the SCSI feed!",
+      "expected": "I'll connect the auxiliary UDP feed, that should bus the IB array!"
+    }
+  ],
+  "module_id": "37834fc2-a923-403c-a808-db650ad6fdf0",
+  "user_story_id": "96ddee3a-022b-4103-992c-3edaf6207785",
+  "acceptance_criterion_ids": [
+    "62e25f0d-45fe-490a-8c1d-1476cfacb81c"
+  ]
+}

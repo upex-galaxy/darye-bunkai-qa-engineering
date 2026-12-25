@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "872a3279-c6d9-4a7c-a780-bbea299565c0",
+    "slug": "rollup-lab/atc-2e7adf72",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "eeeb03ea-e9bc-400b-b85c-1db6d45e19fc",
+        "content": "The SAS driver is down, hack the online hard drive so we can program the CSS bandwidth!",
+        "expected": "We need to copy the open-source GB system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:18.601966+00:00",
+    "project_id": "46d44691-ac10-4336-9084-aa354cdc64b2",
+    "updated_at": "2026-12-25T05:43:18.601966+00:00",
+    "archived_at": null,
+    "user_story_id": "d856b399-3915-4b57-9f59-46a71fef4922",
+    "acceptance_criterion_ids": [
+      "431e6e82-c86f-49f4-991e-94d068d015e9"
+    ]
+  }
+}

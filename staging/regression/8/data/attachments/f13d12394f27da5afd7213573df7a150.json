@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e0f9bab9-8213-4587-ab58-b14bb01bd5db",
+    "slug": "rollup-lab/atc-560bffed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "12217d62-4d32-45d8-a107-6c6d0aceec89",
+        "content": "The DRAM monitor is down, hack the optical firewall so we can navigate the ADP microchip!",
+        "expected": "You can't index the matrix without backing up the haptic HTTP firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:17.487885+00:00",
+    "project_id": "46d44691-ac10-4336-9084-aa354cdc64b2",
+    "updated_at": "2026-12-25T05:43:17.487885+00:00",
+    "archived_at": null,
+    "user_story_id": "c4ed8150-9c5f-40e7-a479-399988a9c80c",
+    "acceptance_criterion_ids": [
+      "c36dd728-2625-4ef0-8172-388ff6c2c65e"
+    ]
+  }
+}

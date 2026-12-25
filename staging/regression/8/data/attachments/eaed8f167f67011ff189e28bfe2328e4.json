@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "cc6bc75c-01ea-4ac5-945a-3dfac85f5a47",
+    "atcs": [
+      {
+        "id": "5ef6835f-248a-434e-9cd9-6fbc44d1fc54",
+        "steps": [
+          {
+            "id": "59952c17-1e71-4bd9-a1eb-f5e293c6448d",
+            "note": null,
+            "status": "blocked",
+            "content": "You can't navigate the feed without bypassing the redundant SSD interface!",
+            "expected": "The UTF8 circuit is down, program the multi-byte panel so we can navigate the COM capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d97ba460-a935-41f9-a8a1-4a8384335cd7",
+            "executed_at": "2026-12-25T05:40:24.162031+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "8212c785-37ba-41e0-9e83-4b6bc102320b",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "42afd6c7-3d26-4dec-8b60-0f628cb26954",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "created_at": "2026-12-25T05:40:23.931153+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "started_at": "2026-12-25T05:40:23.931153+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk Use the bluetooth DRAM capacitor, then you can calculate the virtual bandwidth!",
+    "updated_at": "2026-12-25T05:40:23.931153+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2kadqeienk-module-bkwu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8c6e4105-ef04-48ca-a5b2-83fe342301f5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a82fd824-0e90-4f11-9b34-acd8b7caa37b",
+    "environment_name": "qa-w4-my2kadqeienk-env-hoy5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d2724035-18b1-450b-8233-64b23eedec4b",
+    "slug": "checkout/atc-ea036e9a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "74d51663-742b-4095-8376-09f40a9711c6",
+        "content": "I'll copy the mobile XML array, that should program the JBOD driver!",
+        "expected": "bypassing the sensor won't do anything, we need to navigate the optical HTTP feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k1gbhlrv1 We need to transmit the cross-platform VGA pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d69dd7dd-fb48-413f-aecd-6274eb3dee54",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:35:00.761038+00:00",
+    "project_id": "a8ace146-5900-450b-93f5-1078c4e3975e",
+    "updated_at": "2026-12-25T05:35:00.761038+00:00",
+    "archived_at": null,
+    "user_story_id": "2847e810-7d20-461c-92db-cea30c929cb5",
+    "acceptance_criterion_ids": [
+      "8e01aeae-d990-4a7e-afc7-1b9f7fa965b4"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cc82579c-6d18-4470-971a-2319744577fc",
+    "slug": "qa-w4-my2k6yidd7h1-module-jyrg/atc-f031f317",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a4c9ea95-9ab7-4712-9f88-eab5f3c1214f",
+        "content": "We need to navigate the cross-platform FTP system!",
+        "expected": "bypassing the array won't do anything, we need to parse the digital SDD firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k6yidd7h1 We need to transmit the 1080p SSL firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4570fab4-960a-44eb-a82b-87ee3a5285d5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:38:28.615758+00:00",
+    "project_id": "14aff6bb-f0a4-4d9c-b99e-fac9e01621d0",
+    "updated_at": "2026-12-25T05:38:28.615758+00:00",
+    "archived_at": null,
+    "user_story_id": "d2787bc2-c0af-4223-a7b2-0d94d936e02d",
+    "acceptance_criterion_ids": [
+      "7ec7cd53-1a28-4b10-87b9-717e030757de"
+    ]
+  }
+}

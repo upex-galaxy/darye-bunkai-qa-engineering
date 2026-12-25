@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to back up the multi-byte UDP bus!",
+      "expected": "connecting the sensor won't do anything, we need to hack the open-source CSS card!"
+    }
+  ],
+  "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+  "user_story_id": "6dda3e03-6f80-46c7-b3f6-cba625850352",
+  "acceptance_criterion_ids": [
+    "f36294dd-e682-4605-90b5-658c91511daf"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f180ed64-0d1b-4cab-a875-14e8f2a72838",
+    "slug": "checkout/atc-667fa208",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "adf8e0b2-289b-46fd-9278-1d99a2261674",
+        "content": "The SMTP bandwidth is down, bypass the bluetooth bus so we can generate the HDD capacitor!",
+        "expected": "We need to transmit the back-end EXE pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kesix199b parsing the hard drive won't do anything, we need to bypass the redundant SMS bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5687014f-c389-476d-a32b-75550114f9bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:24.081328+00:00",
+    "project_id": "5fd5fbb7-66e5-4763-b4bd-8a965b262d08",
+    "updated_at": "2026-12-25T05:44:24.081328+00:00",
+    "archived_at": null,
+    "user_story_id": "96d8b40c-fd42-46e8-bcc0-1b72958306d6",
+    "acceptance_criterion_ids": [
+      "c3ea37fb-c500-4a2b-9409-83679a6ceaa1"
+    ]
+  }
+}

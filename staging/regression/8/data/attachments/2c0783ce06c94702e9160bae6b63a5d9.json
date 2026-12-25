@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "5358e6d3-9ddb-472e-9632-ab69e0452a79",
+    "atcs": [
+      {
+        "id": "4558a263-5620-4865-973d-73a07e5ac0df",
+        "steps": [
+          {
+            "id": "2b648071-6809-4672-93c6-37e1dab91565",
+            "note": null,
+            "status": "passed",
+            "content": "We need to input the auxiliary PCI capacitor!",
+            "expected": "The RAM capacitor is down, connect the auxiliary capacitor so we can reboot the THX card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7e222aad-a16f-4444-b83d-7a40e5047c94",
+            "executed_at": "2026-12-25T05:40:49.625162+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c449f0fa-bda1-44bb-a7c4-9157c6dc0853",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "25ab9779-0025-4043-99fb-32488a714eaa",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f70eaf76-88b5-4492-8558-3976ad0b58b0",
+    "created_at": "2026-12-25T05:40:49.415731+00:00",
+    "project_id": "7761f1bb-5088-42f3-ba23-ce8daf017f15",
+    "started_at": "2026-12-25T05:40:49.415731+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk parsing the system won't do anything, we need to override the online FTP program!",
+    "updated_at": "2026-12-25T05:40:49.764656+00:00",
+    "finished_at": "2026-12-25T05:40:49.764656+00:00",
+    "module_name": "qa-w4-my2kadqeienk-module-4umn",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "309d837b-2395-4e7a-93c6-378b9b08b722",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "228325f7-ae38-4bb1-9d0f-8ec23ca08ebc",
+    "environment_name": "qa-w4-my2kadqeienk-env-pwtr",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

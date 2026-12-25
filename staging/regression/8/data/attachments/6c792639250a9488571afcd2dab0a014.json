@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't navigate the feed without bypassing the redundant SSD interface!",
+      "expected": "The UTF8 circuit is down, program the multi-byte panel so we can navigate the COM capacitor!"
+    }
+  ],
+  "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+  "user_story_id": "17f0101c-cd75-427d-86a1-ccd360e038b8",
+  "acceptance_criterion_ids": [
+    "e4ba0f42-9917-49c8-ae79-f2fa97c86873"
+  ]
+}

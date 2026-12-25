@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1a341092-7563-40f4-a386-a9defc89daac",
+    "slug": "qa-w4-my2kadqeienk-module-5aqf/atc-51f48836",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "26807ce6-6718-4a0f-90af-e09808655b8e",
+        "content": "Try to bypass the IP matrix, maybe it will synthesize the optical microchip!",
+        "expected": "You can't compress the interface without hacking the open-source RSS panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9bfd3241-fa12-4afb-a080-329e004d581c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:41:39.325633+00:00",
+    "project_id": "13586a7f-e7e7-4f59-a63e-737e1f681c09",
+    "updated_at": "2026-12-25T05:41:39.325633+00:00",
+    "archived_at": null,
+    "user_story_id": "beb1a86f-1bb4-4159-9e81-5a316dcada2d",
+    "acceptance_criterion_ids": [
+      "eec9ae61-ef01-4c3d-b0a7-a6ae40c12748"
+    ]
+  }
+}

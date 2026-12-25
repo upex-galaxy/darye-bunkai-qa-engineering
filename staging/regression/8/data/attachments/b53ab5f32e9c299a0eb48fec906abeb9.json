@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to transmit the optical SSL bus!",
+      "expected": "You can't parse the card without overriding the mobile SAS array!"
+    }
+  ],
+  "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+  "user_story_id": "56f205f2-cb81-4fdb-8a70-1dd78bbda3af",
+  "acceptance_criterion_ids": [
+    "a41b521f-2853-491c-b78c-a3625de29282"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d1506c57-fb13-4fd4-a788-a0f188f52cda",
+    "atcs": [
+      {
+        "id": "9c80bcd4-ffd5-41a9-b29f-a8d85b5f4189",
+        "steps": [
+          {
+            "id": "fcbd0b6e-5b3b-40d0-addd-6e800a985e9d",
+            "note": null,
+            "status": "failed",
+            "content": "The CSS driver is down, hack the 1080p application so we can copy the SCSI port!",
+            "expected": "I'll transmit the mobile FTP firewall, that should pixel the THX feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0c1c3866-823d-4dae-a1e5-40ac6cb3d3e6",
+            "executed_at": "2026-12-25T05:43:07.267478+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5ac763db-1764-4067-83ce-41fa3b0b83da",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "acaadeb3-8258-4686-9d82-e8a086a67d63",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "246aadfc-7122-4745-990b-d77e73704f26",
+    "created_at": "2026-12-25T05:43:06.944986+00:00",
+    "project_id": "94d30f5b-725d-46f3-bbd1-de30aa969c4a",
+    "started_at": "2026-12-25T05:43:06.944986+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk Use the 1080p HDD panel, then you can program the wireless port!",
+    "updated_at": "2026-12-25T05:43:06.944986+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2kadqeienk-module-9vee",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8928506d-6724-450c-9bea-17747face57d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1d15f774-a5cd-4e55-8a2b-29c8fa640bbb",
+    "environment_name": "qa-w4-my2kadqeienk-env-agw9",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

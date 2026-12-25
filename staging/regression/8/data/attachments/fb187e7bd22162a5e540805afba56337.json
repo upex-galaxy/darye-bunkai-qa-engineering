@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "de93219a-32e7-4958-a870-11c48d1febcf",
+    "slug": "qa-w4-my2k8qs8cmqs-module-q1zk/atc-156ba70e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "86982663-d7d1-4c95-b37e-ad6583e918e0",
+        "content": "You can't back up the panel without calculating the auxiliary VGA alarm!",
+        "expected": "Try to transmit the CSS port, maybe it will copy the solid state sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k8qs8cmqs If we calculate the application, we can get to the PCI feed through the neural SQL card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9ff2b8cc-9484-4bf0-8770-5b0a1e9c383b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:39:37.026337+00:00",
+    "project_id": "679cc329-beed-4271-b201-579deb5c448c",
+    "updated_at": "2026-12-25T05:39:37.026337+00:00",
+    "archived_at": null,
+    "user_story_id": "2846b27a-8b33-4c27-970a-781c5dffc731",
+    "acceptance_criterion_ids": [
+      "99dbd1e3-3913-4e48-b883-6d6dbb4f15bb"
+    ]
+  }
+}

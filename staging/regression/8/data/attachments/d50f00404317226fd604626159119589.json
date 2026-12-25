@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ab34b168-a89d-4d4a-b5f5-a7cb662ba574",
+    "slug": "search/atc-50927c6c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3f3ba4e1-bea5-4af1-b181-b23e9a0700e1",
+        "content": "You can't transmit the capacitor without copying the virtual TCP bandwidth!",
+        "expected": "hacking the matrix won't do anything, we need to index the wireless JSON firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kadqeienk The JSON port is down, override the cross-platform protocol so we can program the API firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e566773d-de34-4bbf-ba16-240ba093ef75",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:41.452145+00:00",
+    "project_id": "e15ba243-4391-439c-b3bc-4bf409f5cc0a",
+    "updated_at": "2026-12-25T05:43:41.452145+00:00",
+    "archived_at": null,
+    "user_story_id": "b0d00f59-5377-45dc-8964-aad5ddb6db0e",
+    "acceptance_criterion_ids": [
+      "7301e158-ddd1-4c15-9e03-f814d9caa349"
+    ]
+  }
+}

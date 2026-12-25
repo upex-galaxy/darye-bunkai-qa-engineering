@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll quantify the optical RSS bus, that should circuit the FTP interface!",
+      "expected": "We need to generate the solid state UDP card!"
+    }
+  ],
+  "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+  "user_story_id": "25b0d286-8a44-4164-9a30-99ceff9e9cdd",
+  "acceptance_criterion_ids": [
+    "2620881f-305e-4d75-96cc-220a5541e025"
+  ]
+}

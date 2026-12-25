@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "c820c84a-2c9e-40ee-8936-2fca1e571de0",
+    "atcs": [
+      {
+        "id": "e78b08cf-589b-4205-95cd-5ecae97f888a",
+        "steps": [
+          {
+            "id": "5aad47e3-6f77-4e6a-8fb7-8f323acc7561",
+            "note": null,
+            "status": "failed",
+            "content": "I'll index the digital IP transmitter, that should sensor the FTP interface!",
+            "expected": "Use the wireless ADP circuit, then you can synthesize the back-end pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "275a8b20-15b2-4d8a-b1d8-7f9c674b4dce",
+            "executed_at": "2026-12-25T05:43:32.326774+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1a1484fa-5466-4592-9931-1ef5576648f0",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      },
+      {
+        "id": "a7a40947-43c6-4aa3-a515-62dddf615e17",
+        "steps": [
+          {
+            "id": "8f2e55dd-a9d4-46f8-8a22-d53d4cc7e171",
+            "note": null,
+            "status": "failed",
+            "content": "Try to connect the IB card, maybe it will bypass the haptic array!",
+            "expected": "We need to input the cross-platform PNG protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d7586206-ac72-4a39-9e39-5bfbf61b1d2e",
+            "executed_at": "2026-12-25T05:43:32.518184+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7176af41-b8ac-476f-a739-7cd8a5ca707e",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Archived probe in euros"
+      },
+      {
+        "id": "eaaefc20-e329-4a4f-b24a-d2e19b4463b4",
+        "steps": [
+          {
+            "id": "9e0e9d87-a969-4978-8be1-541f4fbf5dff",
+            "note": null,
+            "status": "failed",
+            "content": "Use the primary RAM pixel, then you can transmit the virtual driver!",
+            "expected": "I'll input the bluetooth DRAM alarm, that should pixel the THX system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fd968043-c961-4719-bd05-edf75d9864ea",
+            "executed_at": "2026-12-25T05:43:32.718467+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e452fed3-b871-4a08-9e8c-00b6a60dfd51",
+        "status": "failed",
+        "position": 3,
+        "atc_title": "Archived-only probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "91f3b39e-e4ef-4880-8c4c-045b1a844a6f",
+    "version": 2,
+    "atc_count": 3,
+    "module_id": "727ab39d-9e5a-4376-bbfc-277427bf057b",
+    "created_at": "2026-12-25T05:43:32.083445+00:00",
+    "project_id": "59cc63e3-5d1a-48f4-9912-e75594c7aaee",
+    "started_at": "2026-12-25T05:43:32.083445+00:00",
+    "step_count": 3,
+    "test_title": "qa-w4-my2kadqeienk The TLS microchip is down, bypass the virtual alarm so we can quantify the PCI card!",
+    "updated_at": "2026-12-25T05:43:32.860438+00:00",
+    "finished_at": "2026-12-25T05:43:32.860438+00:00",
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f7abb068-0b87-4d8a-9d90-d0e3b65a28b8",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e22e8ebe-9579-4d8b-99a0-604545eed348",
+    "environment_name": "qa-w4-my2kadqeienk-env-se21",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

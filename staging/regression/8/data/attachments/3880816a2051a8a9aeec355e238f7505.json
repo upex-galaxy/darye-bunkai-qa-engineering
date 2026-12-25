@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1b7c5ca9-b25d-4532-8dfa-54cc4b72bba7",
+    "slug": "qa-w4-my2kadqeienk-module-z8q7/atc-52fcdc7d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9636fe5a-67ba-4d3f-a3af-4b2c2ee639de",
+        "content": "The VGA system is down, generate the mobile pixel so we can compress the EXE alarm!",
+        "expected": "The PNG capacitor is down, transmit the mobile transmitter so we can compress the SSD bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bfa30feb-c9ad-48a4-8b13-f5e6e756eb2a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:40.164961+00:00",
+    "project_id": "a071b710-629b-4068-9888-d7b2aba067cf",
+    "updated_at": "2026-12-25T05:40:40.164961+00:00",
+    "archived_at": null,
+    "user_story_id": "969e3d0c-498d-411d-b65f-e0c1b6527d1d",
+    "acceptance_criterion_ids": [
+      "435469bc-2dc0-4e30-8aac-da86de6b0f61"
+    ]
+  }
+}

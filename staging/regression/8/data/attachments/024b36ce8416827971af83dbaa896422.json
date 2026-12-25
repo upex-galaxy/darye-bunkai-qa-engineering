@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7176af41-b8ac-476f-a739-7cd8a5ca707e",
+    "slug": "nested-lab-promo-codes/atc-afc91fd7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d7586206-ac72-4a39-9e39-5bfbf61b1d2e",
+        "content": "Try to connect the IB card, maybe it will bypass the haptic array!",
+        "expected": "We need to input the cross-platform PNG protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived probe in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "727ab39d-9e5a-4376-bbfc-277427bf057b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:30.606119+00:00",
+    "project_id": "59cc63e3-5d1a-48f4-9912-e75594c7aaee",
+    "updated_at": "2026-12-25T05:43:30.606119+00:00",
+    "archived_at": null,
+    "user_story_id": "a168341e-7d2f-4c3a-8281-9aa87b34632d",
+    "acceptance_criterion_ids": [
+      "c2864241-1947-44ad-b0da-1e5989216426"
+    ]
+  }
+}

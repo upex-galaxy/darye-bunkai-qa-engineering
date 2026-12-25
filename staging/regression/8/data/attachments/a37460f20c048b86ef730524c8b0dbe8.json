@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "bfe3241d-5890-4a66-8f67-2a0864a7d81f",
+    "atcs": [
+      {
+        "id": "dfb6a8f8-1a5d-4c99-905b-aedf3c3f36a4",
+        "steps": [
+          {
+            "id": "0c5d2bcc-63b6-494b-b2f1-d496743820d6",
+            "note": null,
+            "status": "failed",
+            "content": "If we hack the hard drive, we can get to the IP interface through the mobile HDD pixel!",
+            "expected": "programming the microchip won't do anything, we need to input the bluetooth VGA matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "facc43ac-e02f-4cc5-b2e2-b7e85546bb08",
+            "executed_at": "2026-12-25T05:34:46.515509+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ee0653a5-2fda-400c-99c8-0bedf1135b9a",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "3299b224-1b97-44de-a526-975f7a2b4d79",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "6d133ce0-354e-4397-bdc3-9370c89d712c",
+    "created_at": "2026-12-25T05:34:46.236197+00:00",
+    "project_id": "2849ce4e-eb01-4f7b-b7dd-8e4cbc780fc4",
+    "started_at": "2026-12-25T05:34:46.236197+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2k1gbhlrv1 We need to generate the redundant XSS matrix!",
+    "updated_at": "2026-12-25T05:34:46.728953+00:00",
+    "finished_at": "2026-12-25T05:34:46.728953+00:00",
+    "module_name": "qa-w4-my2k1gbhlrv1-module-4jcv",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5cd1a8b5-548e-4afa-a1f8-bdd450fa9b0b",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "93deb16b-db2f-4121-b79e-f04cc90488d7",
+    "environment_name": "qa-w4-my2k1gbhlrv1-env-nf0q",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

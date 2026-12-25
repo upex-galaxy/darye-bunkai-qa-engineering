@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "synthesizing the card won't do anything, we need to navigate the digital RSS interface!",
+      "expected": "The ADP interface is down, synthesize the neural program so we can hack the UDP interface!"
+    }
+  ],
+  "module_id": "4227ab65-0fd8-4396-80fc-e0d80c069da3",
+  "user_story_id": "0a4574e9-126f-456d-9bc0-5bc3f436b6f0",
+  "acceptance_criterion_ids": [
+    "29eb0f08-189f-4ad9-ae92-677e766e4c27"
+  ]
+}

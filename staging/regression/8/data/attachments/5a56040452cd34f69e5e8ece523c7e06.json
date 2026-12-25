@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2fab80e3-72d2-4655-983b-a55499af4694",
+    "slug": "qa-w4-my2kadqeienk-module-bkwu/atc-257114dc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "dcb46f98-0e99-4ba9-a4eb-587763dd4dec",
+        "content": "Try to synthesize the THX monitor, maybe it will compress the solid state capacitor!",
+        "expected": "We need to generate the auxiliary XSS alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:21.60545+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "updated_at": "2026-12-25T05:40:21.60545+00:00",
+    "archived_at": null,
+    "user_story_id": "17f0101c-cd75-427d-86a1-ccd360e038b8",
+    "acceptance_criterion_ids": [
+      "e4ba0f42-9917-49c8-ae79-f2fa97c86873"
+    ]
+  }
+}

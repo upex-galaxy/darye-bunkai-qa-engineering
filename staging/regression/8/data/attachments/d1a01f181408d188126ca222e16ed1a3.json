@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "880d51a1-1157-4335-aea2-9d193a787c5a",
+    "slug": "qa-w4-my2k8qs8cmqs-module-bpfe/atc-29c8b2da",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "18a0918d-41fc-463b-b443-635e15af6025",
+        "content": "Try to compress the PCI transmitter, maybe it will input the digital bus!",
+        "expected": "backing up the matrix won't do anything, we need to calculate the bluetooth PCI alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k8qs8cmqs I'll copy the online XML program, that should matrix the FTP capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ba498e20-d7ea-418d-a8cf-f9a0d866995c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:39:32.726881+00:00",
+    "project_id": "e1847b13-f891-4680-b76d-1ab63d3e64dc",
+    "updated_at": "2026-12-25T05:39:32.726881+00:00",
+    "archived_at": null,
+    "user_story_id": "2c63b96b-5d4b-46eb-9356-7537e61a3754",
+    "acceptance_criterion_ids": [
+      "73a08c14-6b12-493d-b681-2903ba430242"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "test_id": "ad1c7f5e-592b-4886-94e5-e5fb6b03457f",
+  "environment": "qa-w4-my2kadqeienk-env-vf2g",
+  "verdict": "passed",
+  "duration_seconds": 60,
+  "steps": [
+    {
+      "position": 1,
+      "result": "pass"
+    }
+  ],
+  "idempotency_key": "sub-1798177378550-CzCi9y"
+}

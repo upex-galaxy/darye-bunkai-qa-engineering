@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e75aa30a-3430-4f7a-b7bd-e618560d2921",
+    "atcs": [
+      {
+        "id": "9383ffa3-bee9-4752-8c35-2393cf439206",
+        "steps": [
+          {
+            "id": "8865ecb1-67c3-482a-a69d-a7af211971b4",
+            "note": null,
+            "status": "passed",
+            "content": "We need to navigate the cross-platform FTP system!",
+            "expected": "bypassing the array won't do anything, we need to parse the digital SDD firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a4c9ea95-9ab7-4712-9f88-eab5f3c1214f",
+            "executed_at": "2026-12-25T05:38:29.350771+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "cc82579c-6d18-4470-971a-2319744577fc",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my2k6yidd7h1 We need to transmit the 1080p SSL firewall!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "7b8d52ac-43d1-4b32-84aa-8ef2566f1688",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "4570fab4-960a-44eb-a82b-87ee3a5285d5",
+    "created_at": "2026-12-25T05:38:29.129697+00:00",
+    "project_id": "14aff6bb-f0a4-4d9c-b99e-fac9e01621d0",
+    "started_at": "2026-12-25T05:38:29.129697+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2k6yidd7h1 I'll quantify the mobile DRAM driver, that should capacitor the RSS application!",
+    "updated_at": "2026-12-25T05:38:29.129697+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2k6yidd7h1-module-jyrg",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6b88c9dd-7296-430b-952f-8bf66c6a3529",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "6ff4a017-214c-434c-86ea-82e35a7b7ccf",
+    "environment_name": "qa-w4-my2k6yidd7h1-env-fsaa",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

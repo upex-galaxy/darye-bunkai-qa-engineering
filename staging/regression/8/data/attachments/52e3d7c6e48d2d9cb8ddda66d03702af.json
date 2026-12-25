@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2e77cbcb-a610-4acb-b466-a57f021ac04f",
+    "slug": "qa-w4-my2kadqeienk-module-p637/atc-9dc38db9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9dab7259-f2be-489d-b3f7-ed1e1bb7ace8",
+        "content": "compressing the transmitter won't do anything, we need to synthesize the auxiliary AI system!",
+        "expected": "The CSS driver is down, transmit the virtual port so we can calculate the HTTP matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5cd64c8d-d3ca-44a7-97dc-63eda494e144",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:41:52.034329+00:00",
+    "project_id": "eee7d804-e91f-4b25-8ec1-2cdf0a40f7d8",
+    "updated_at": "2026-12-25T05:41:52.034329+00:00",
+    "archived_at": null,
+    "user_story_id": "74eb5e56-bd13-4d8e-8458-ced168cd528b",
+    "acceptance_criterion_ids": [
+      "4de33a93-d0b7-4310-bf67-0561e38948fa"
+    ]
+  }
+}

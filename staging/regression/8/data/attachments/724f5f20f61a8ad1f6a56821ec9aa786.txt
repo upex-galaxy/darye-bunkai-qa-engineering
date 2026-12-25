@@ -1,0 +1,46 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/87bb56cb-c2bf-4e82-98b9-b002b61e7909/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/6183ef6e-8e13-4fef-898d-79bfaf0f2003/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/6183ef6e-8e13-4fef-898d-79bfaf0f2003/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/6183ef6e-8e13-4fef-898d-79bfaf0f2003/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/85889ef9-f3a0-45d7-bf9e-c892101b1193/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/6b065a0f-94c6-49c5-ba61-c1956e75f9f0/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/d88289ba-23ff-44b4-be4a-d162eaf820d8/steps/cfe49eff-63fc-422d-9aa8-409a0a14d741/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/d88289ba-23ff-44b4-be4a-d162eaf820d8/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/85889ef9-f3a0-45d7-bf9e-c892101b1193/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/74db789e-ee37-4668-8fd6-e326c596642e/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/74db789e-ee37-4668-8fd6-e326c596642e/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/94043e79-4755-47ca-af5f-46a66ce2ff52/steps/338167dd-cf4c-4e12-869b-c33983830a1e/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/94043e79-4755-47ca-af5f-46a66ce2ff52/steps/339be761-1141-4ecf-8cc7-dbe8f9c3708b/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/94043e79-4755-47ca-af5f-46a66ce2ff52/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/c6d14414-b5f2-4174-9b7e-a1bff1f3852c/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/8abea7df-603f-444f-9307-605f5a63f3e6/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/ee5dceee-b449-4d89-ba74-f53ca7911dcc/steps/d3fe154d-4156-4b4c-9ae8-68d080ef3476/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/ee5dceee-b449-4d89-ba74-f53ca7911dcc/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/85889ef9-f3a0-45d7-bf9e-c892101b1193/user-stories
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/e45f4a9e-968e-42ba-9c9a-80948452e149
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/c6d14414-b5f2-4174-9b7e-a1bff1f3852c/user-stories
+❌ [BK-2732] landsOnLastPickedStoryAfterTwoQuickPicks - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a')
+Expected: visible
+Error: strict mode violation: getByTestId('traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a') resolved to 2 elements:
+    1) <div data-testid="traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a" class="rounded-3 border border-stroke-2 bg-surface-2 shadow-card overflow-hidden">…</div> aka getByRole('main').getByTestId('traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a')
+    2) <div data-testid="traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a" class="rounded-3 border border-stroke-2 bg-surface-2 shadow-card overflow-hidden">…</div> aka getByTestId('traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a') with timeout 10000ms
+  - waiting for getByTestId('traceability-ac-59aca6b5-8d3f-4bef-b438-0bfe6d4a790a')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/87bb56cb-c2bf-4e82-98b9-b002b61e7909

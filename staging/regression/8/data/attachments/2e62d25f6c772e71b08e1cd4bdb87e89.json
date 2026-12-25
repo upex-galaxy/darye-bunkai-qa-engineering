@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1a1484fa-5466-4592-9931-1ef5576648f0",
+    "slug": "nested-lab-promo-codes/atc-778668de",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "275a8b20-15b2-4d8a-b1d8-7f9c674b4dce",
+        "content": "I'll index the digital IP transmitter, that should sensor the FTP interface!",
+        "expected": "Use the wireless ADP circuit, then you can synthesize the back-end pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "727ab39d-9e5a-4376-bbfc-277427bf057b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:30.409755+00:00",
+    "project_id": "59cc63e3-5d1a-48f4-9912-e75594c7aaee",
+    "updated_at": "2026-12-25T05:43:30.409755+00:00",
+    "archived_at": null,
+    "user_story_id": "a168341e-7d2f-4c3a-8281-9aa87b34632d",
+    "acceptance_criterion_ids": [
+      "c2864241-1947-44ad-b0da-1e5989216426"
+    ]
+  }
+}

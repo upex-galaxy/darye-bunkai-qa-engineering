@@ -1,0 +1,34 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/6b88c9dd-7296-430b-952f-8bf66c6a3529/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/14aff6bb-f0a4-4d9c-b99e-fac9e01621d0/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/14aff6bb-f0a4-4d9c-b99e-fac9e01621d0/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/4570fab4-960a-44eb-a82b-87ee3a5285d5/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/d2787bc2-c0af-4223-a7b2-0d94d936e02d/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/e75aa30a-3430-4f7a-b7bd-e618560d2921/steps/8865ecb1-67c3-482a-a69d-a7af211971b4/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/e75aa30a-3430-4f7a-b7bd-e618560d2921/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tests/abbe2382-368f-436d-a620-322e78421fc1/tags
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tests/3a088481-ecdb-4461-8430-ad28711cc75c/tags
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tests/85b72eac-b401-45cc-b59d-e5a450e4397b
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tests/abbe2382-368f-436d-a620-322e78421fc1
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tests/3a088481-ecdb-4461-8430-ad28711cc75c
+❌ [BK-3051] previewMixedChange - FAIL: expect(locator).toHaveCount(expected) failed
+
+Locator:  getByTestId('tests-bulk-modal')
+Expected: 0
+Received: 1
+Timeout:  10000ms
+
+Call log:
+  - Expect "toHaveCount" getByTestId('tests-bulk-modal') with timeout 10000ms
+  - waiting for getByTestId('tests-bulk-modal')
+    24 × locator resolved to 1 element
+       - unexpected value "1"
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/6b88c9dd-7296-430b-952f-8bf66c6a3529

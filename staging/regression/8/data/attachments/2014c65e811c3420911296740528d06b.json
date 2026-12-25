@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to copy the EXE sensor, maybe it will navigate the solid state interface!",
+      "expected": "Try to quantify the IP program, maybe it will calculate the auxiliary port!"
+    }
+  ],
+  "module_id": "1583c8ad-7179-48a5-a330-7401d0528603",
+  "user_story_id": "e724aa9d-4271-49b7-aac4-ed10701cca3a",
+  "acceptance_criterion_ids": [
+    "c744f1e0-f030-41cb-a5dd-ef6402da45ad"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "220dff52-a424-4273-9972-5fa22b877979",
+    "atcs": [
+      {
+        "id": "beb1aed6-6d4a-4291-bf2b-48a5414f3200",
+        "steps": [
+          {
+            "id": "0c2fe629-4bf0-46dc-8acd-058e9e8e40d3",
+            "note": null,
+            "status": "pending",
+            "content": "Try to synthesize the THX monitor, maybe it will compress the solid state capacitor!",
+            "expected": "We need to generate the auxiliary XSS alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "dcb46f98-0e99-4ba9-a4eb-587763dd4dec",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2fab80e3-72d2-4655-983b-a55499af4694",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "26973a06-c0c8-43c0-8115-ddb57ca91124",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "created_at": "2026-12-25T05:40:22.129946+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "started_at": "2026-12-25T05:40:22.129946+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk generating the alarm won't do anything, we need to quantify the primary UDP array!",
+    "updated_at": "2026-12-25T05:40:22.129946+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2kadqeienk-module-bkwu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8c6e4105-ef04-48ca-a5b2-83fe342301f5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a82fd824-0e90-4f11-9b34-acd8b7caa37b",
+    "environment_name": "qa-w4-my2kadqeienk-env-hoy5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

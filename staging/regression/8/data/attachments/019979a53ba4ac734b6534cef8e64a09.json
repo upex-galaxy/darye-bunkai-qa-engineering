@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my2kfq6pszm6 I'll override the solid state SDD circuit, that should bus the TCP card!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The GB capacitor is down, generate the 1080p bus so we can parse the HEX monitor!",
+      "expected": "Use the wireless FTP interface, then you can navigate the open-source port!"
+    }
+  ],
+  "module_id": "85889ef9-f3a0-45d7-bf9e-c892101b1193",
+  "user_story_id": "74db789e-ee37-4668-8fd6-e326c596642e",
+  "acceptance_criterion_ids": [
+    "4bd17a25-e7ee-4bf4-b7c6-97e013e7fb3f"
+  ]
+}

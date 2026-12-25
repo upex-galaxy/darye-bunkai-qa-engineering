@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "06d99e03-6247-4465-b459-bf576eebc496",
+    "atcs": [
+      {
+        "id": "3219abb5-637b-4876-b6b0-642f7c91ff21",
+        "steps": [
+          {
+            "id": "c0665db6-59b2-47e0-96fb-22fe469437ae",
+            "note": null,
+            "status": "failed",
+            "content": "We need to navigate the back-end TCP firewall!",
+            "expected": "If we quantify the application, we can get to the GB sensor through the solid state PCI transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c423d45a-26ce-4575-8f60-a5392a475484",
+            "executed_at": "2026-12-25T05:40:23.23307+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a3017c23-f2f9-4e38-94c9-fa11347cfa2d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "e3596a5d-2887-4574-8e06-508fac1605f2",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "created_at": "2026-12-25T05:40:23.010637+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "started_at": "2026-12-25T05:40:23.010637+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk The AGP panel is down, input the digital firewall so we can connect the EXE panel!",
+    "updated_at": "2026-12-25T05:40:23.383033+00:00",
+    "finished_at": "2026-12-25T05:40:23.383033+00:00",
+    "module_name": "qa-w4-my2kadqeienk-module-bkwu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8c6e4105-ef04-48ca-a5b2-83fe342301f5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a82fd824-0e90-4f11-9b34-acd8b7caa37b",
+    "environment_name": "qa-w4-my2kadqeienk-env-hoy5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

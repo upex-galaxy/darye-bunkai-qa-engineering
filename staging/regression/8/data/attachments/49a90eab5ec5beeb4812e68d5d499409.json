@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d14e119e-1050-419a-b604-b8ed51225318",
+    "slug": "checkout/atc-115c14f7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b2370e15-7a38-4d6a-ad30-d9edf5e66108",
+        "content": "You can't copy the sensor without parsing the digital UDP matrix!",
+        "expected": "Use the multi-byte SQL firewall, then you can back up the primary protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kfq6pszm6 You can't hack the feed without transmitting the cross-platform PCI capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "85889ef9-f3a0-45d7-bf9e-c892101b1193",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:32.257223+00:00",
+    "project_id": "6183ef6e-8e13-4fef-898d-79bfaf0f2003",
+    "updated_at": "2026-12-25T05:44:32.257223+00:00",
+    "archived_at": null,
+    "user_story_id": "74db789e-ee37-4668-8fd6-e326c596642e",
+    "acceptance_criterion_ids": [
+      "a5b1e1e5-663b-49ed-adac-aef4ae67464f"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4910b198-cc70-4b3c-94c4-372357dd3d90",
+    "slug": "checkout/atc-55aa7ffb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6826ebc1-2982-4e9d-8080-dcd9077f7f4f",
+        "content": "If we parse the port, we can get to the XML matrix through the primary ASCII array!",
+        "expected": "You can't quantify the bus without copying the multi-byte HEX card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kesix199b Try to transmit the PNG driver, maybe it will synthesize the open-source sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5687014f-c389-476d-a32b-75550114f9bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:22.315065+00:00",
+    "project_id": "5fd5fbb7-66e5-4763-b4bd-8a965b262d08",
+    "updated_at": "2026-12-25T05:44:22.315065+00:00",
+    "archived_at": null,
+    "user_story_id": "51b7c93d-add9-4f1f-9857-faaac2187612",
+    "acceptance_criterion_ids": [
+      "a628628f-deb5-4cea-b36f-02df69b06109"
+    ]
+  }
+}

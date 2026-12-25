@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "40e27f90-a5f3-4b38-95c4-4c184b91fb2a",
+    "slug": "qa-w4-my2k9jsthu6w-module-6qig/atc-58d770d9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6f1cb909-fb4d-425e-9c33-bba7677e7e59",
+        "content": "If we generate the system, we can get to the UDP transmitter through the redundant JBOD matrix!",
+        "expected": "I'll parse the redundant ASCII monitor, that should feed the ASCII microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k9jsthu6w parsing the hard drive won't do anything, we need to copy the 1080p IP protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cedb6d7b-76e1-4d3a-abe7-abfd258d657d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:39:41.391845+00:00",
+    "project_id": "88c5ba9f-1332-4043-92cd-73dc78821c9f",
+    "updated_at": "2026-12-25T05:39:41.391845+00:00",
+    "archived_at": null,
+    "user_story_id": "01500e5c-2bed-4bb1-82c4-0c394b09922b",
+    "acceptance_criterion_ids": [
+      "b5e2a221-2e36-4626-96e9-82f767c286a3"
+    ]
+  }
+}

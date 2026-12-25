@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't synthesize the feed without synthesizing the auxiliary JSON pixel!",
+      "expected": "We need to transmit the 1080p SCSI pixel!"
+    }
+  ],
+  "module_id": "3ec97e26-65b5-4406-988c-b3b2f0998c7c",
+  "user_story_id": "0c520f09-dad6-48e3-bb61-c2be2be39d25",
+  "acceptance_criterion_ids": [
+    "5db77839-6e82-4c04-b1cd-523986d11458"
+  ]
+}

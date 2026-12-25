@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "2847e810-7d20-461c-92db-cea30c929cb5",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "de45f71f-c12e-4a03-abbb-be7c2bb942a6",
+      "atcs": [
+        {
+          "id": "a1eef926-d127-461a-a13a-22cb4a358160",
+          "slug": "checkout/atc-008813d7",
+          "test": {
+            "id": "b17386e1-8980-4e2b-8092-836206b6130e",
+            "title": "qa-w4-my2k1gbhlrv1 Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my2k1gbhlrv1 If we synthesize the bus, we can get to the FTP panel through the primary RSS program!",
+          "module": {
+            "id": "d69dd7dd-fb48-413f-aecd-6274eb3dee54",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "cac08901-838b-4a78-8015-a71211e6d0b5",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-25T05:35:01.337765+00:00",
+            "finished_at": "2026-12-25T05:35:02.086685+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "8e01aeae-d990-4a7e-afc7-1b9f7fa965b4",
+      "atcs": [
+        {
+          "id": "d2724035-18b1-450b-8233-64b23eedec4b",
+          "slug": "checkout/atc-ea036e9a",
+          "test": {
+            "id": "b17386e1-8980-4e2b-8092-836206b6130e",
+            "title": "qa-w4-my2k1gbhlrv1 Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my2k1gbhlrv1 We need to transmit the cross-platform VGA pixel!",
+          "module": {
+            "id": "d69dd7dd-fb48-413f-aecd-6274eb3dee54",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "cac08901-838b-4a78-8015-a71211e6d0b5",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-25T05:35:01.337765+00:00",
+            "finished_at": "2026-12-25T05:35:02.086685+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

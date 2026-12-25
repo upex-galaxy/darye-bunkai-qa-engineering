@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The VGA system is down, generate the mobile pixel so we can compress the EXE alarm!",
+      "expected": "The PNG capacitor is down, transmit the mobile transmitter so we can compress the SSD bus!"
+    }
+  ],
+  "module_id": "bfa30feb-c9ad-48a4-8b13-f5e6e756eb2a",
+  "user_story_id": "969e3d0c-498d-411d-b65f-e0c1b6527d1d",
+  "acceptance_criterion_ids": [
+    "435469bc-2dc0-4e30-8aac-da86de6b0f61"
+  ]
+}

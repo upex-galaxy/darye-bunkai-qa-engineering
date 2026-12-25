@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to input the auxiliary PCI capacitor!",
+      "expected": "The RAM capacitor is down, connect the auxiliary capacitor so we can reboot the THX card!"
+    }
+  ],
+  "module_id": "f70eaf76-88b5-4492-8558-3976ad0b58b0",
+  "user_story_id": "dace6d9d-229d-409c-b47c-e26c35396b07",
+  "acceptance_criterion_ids": [
+    "5017a905-a7b6-4a48-b5c3-f9b112256a3e"
+  ]
+}

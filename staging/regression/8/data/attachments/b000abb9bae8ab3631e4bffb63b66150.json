@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bd136d14-450a-4dcf-964b-7801ce96aede",
+    "slug": "checkout/atc-31bbe0cc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3ddd873a-7ec1-4a5c-8ffd-74292d9c39ed",
+        "content": "The GB capacitor is down, generate the 1080p bus so we can parse the HEX monitor!",
+        "expected": "Use the wireless FTP interface, then you can navigate the open-source port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kfq6pszm6 I'll override the solid state SDD circuit, that should bus the TCP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "85889ef9-f3a0-45d7-bf9e-c892101b1193",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:31.871662+00:00",
+    "project_id": "6183ef6e-8e13-4fef-898d-79bfaf0f2003",
+    "updated_at": "2026-12-25T05:44:31.871662+00:00",
+    "archived_at": null,
+    "user_story_id": "74db789e-ee37-4668-8fd6-e326c596642e",
+    "acceptance_criterion_ids": [
+      "4bd17a25-e7ee-4bf4-b7c6-97e013e7fb3f"
+    ]
+  }
+}

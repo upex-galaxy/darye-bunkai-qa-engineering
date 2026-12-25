@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "2c755514-0305-4019-bb14-3aff4da554ab",
+    "atcs": [
+      {
+        "id": "f9386f29-b43f-4b43-aa1b-0f6eb5350bb3",
+        "steps": [
+          {
+            "id": "5382a6d1-5058-4411-b158-783b5e232345",
+            "note": null,
+            "status": "failed",
+            "content": "Try to bypass the IP matrix, maybe it will synthesize the optical microchip!",
+            "expected": "You can't compress the interface without hacking the open-source RSS panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "26807ce6-6718-4a0f-90af-e09808655b8e",
+            "executed_at": "2026-12-25T05:41:39.970606+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1a341092-7563-40f4-a386-a9defc89daac",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "036bdd84-72d7-4ae0-97d0-e0bf8dce6e6b",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "9bfd3241-fa12-4afb-a080-329e004d581c",
+    "created_at": "2026-12-25T05:41:39.783444+00:00",
+    "project_id": "13586a7f-e7e7-4f59-a63e-737e1f681c09",
+    "started_at": "2026-12-25T05:41:39.783444+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk generating the system won't do anything, we need to override the mobile SMTP feed!",
+    "updated_at": "2026-12-25T05:41:40.097096+00:00",
+    "finished_at": "2026-12-25T05:41:40.097096+00:00",
+    "module_name": "qa-w4-my2kadqeienk-module-5aqf",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "273e479c-5fd6-4d6a-9941-a6758922f09f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "4c586f33-d7ca-44e0-bd20-55f45b8d35c1",
+    "environment_name": "qa-w4-my2kadqeienk-env-fs8l",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

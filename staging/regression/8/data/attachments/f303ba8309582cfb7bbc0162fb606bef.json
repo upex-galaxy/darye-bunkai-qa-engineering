@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the primary RAM pixel, then you can transmit the virtual driver!",
+      "expected": "I'll input the bluetooth DRAM alarm, that should pixel the THX system!"
+    }
+  ],
+  "module_id": "07c816e8-3744-402c-9a66-356710b7e590",
+  "user_story_id": "0efe1d20-fe73-41ac-b629-614ccf6b1789",
+  "acceptance_criterion_ids": [
+    "cc5671f6-cac5-4378-8971-505118195bb5"
+  ]
+}

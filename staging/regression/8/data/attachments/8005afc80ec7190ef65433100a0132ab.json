@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "3299b224-1b97-44de-a526-975f7a2b4d79",
+    "steps": [
+      {
+        "atc_id": "ee0653a5-2fda-400c-99c8-0bedf1135b9a",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-my2k1gbhlrv1 We need to generate the redundant XSS matrix!",
+    "created_at": "2026-12-25T05:34:45.849414+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "5cd1a8b5-548e-4afa-a1f8-bdd450fa9b0b"
+  }
+}

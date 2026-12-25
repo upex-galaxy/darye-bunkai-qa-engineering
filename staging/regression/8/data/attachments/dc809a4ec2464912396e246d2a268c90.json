@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "17eb30e8-bce4-4d49-aa79-228ade7fdb3f",
+    "slug": "qa-w4-my2kadqeienk-module-qkcf/atc-4e45f63a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9cb9fbad-e99d-4cb2-8dcf-8cebee8e785d",
+        "content": "indexing the protocol won't do anything, we need to index the redundant VGA capacitor!",
+        "expected": "Use the mobile HEX alarm, then you can transmit the redundant matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8237bc5e-fc30-4292-a62f-38bcee6f67b5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:41:31.674218+00:00",
+    "project_id": "19484597-2c2f-492c-a4bb-5575a59a9bf8",
+    "updated_at": "2026-12-25T05:41:31.674218+00:00",
+    "archived_at": null,
+    "user_story_id": "27f17ee0-c94a-4c46-af21-ab024abb9bef",
+    "acceptance_criterion_ids": [
+      "ccc61910-21e1-4996-8d36-5c22d48ff046"
+    ]
+  }
+}

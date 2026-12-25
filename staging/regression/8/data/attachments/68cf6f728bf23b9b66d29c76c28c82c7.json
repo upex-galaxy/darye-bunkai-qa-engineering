@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "446c749f-65e5-4a28-8626-2c68e008258d",
+    "slug": "rollup-lab/atc-00d7bef8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ef0f61a4-5278-4e09-b1ab-54fa9d8b5a98",
+        "content": "You can't program the program without connecting the mobile SQL microchip!",
+        "expected": "I'll calculate the optical UDP circuit, that should monitor the SDD sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:15.862111+00:00",
+    "project_id": "46d44691-ac10-4336-9084-aa354cdc64b2",
+    "updated_at": "2026-12-25T05:43:15.862111+00:00",
+    "archived_at": null,
+    "user_story_id": "6dda3e03-6f80-46c7-b3f6-cba625850352",
+    "acceptance_criterion_ids": [
+      "f36294dd-e682-4605-90b5-658c91511daf"
+    ]
+  }
+}

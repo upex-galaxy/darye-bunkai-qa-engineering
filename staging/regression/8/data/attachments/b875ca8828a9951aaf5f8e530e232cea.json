@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0d5db557-e538-4b3f-8d95-67278ce6559b",
+    "slug": "qa-w4-my2kadqeienk-module-lo5b/atc-fc4260dd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0dd4d8b1-034e-476a-9008-46b7b9f749ee",
+        "content": "The SMTP program is down, quantify the virtual firewall so we can parse the TLS array!",
+        "expected": "Use the online UTF8 system, then you can synthesize the online hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1583c8ad-7179-48a5-a330-7401d0528603",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:30.748184+00:00",
+    "project_id": "ecd102a5-e720-4fe3-8c9a-c48b035fd603",
+    "updated_at": "2026-12-25T05:40:30.748184+00:00",
+    "archived_at": null,
+    "user_story_id": "e724aa9d-4271-49b7-aac4-ed10701cca3a",
+    "acceptance_criterion_ids": [
+      "c744f1e0-f030-41cb-a5dd-ef6402da45ad"
+    ]
+  }
+}

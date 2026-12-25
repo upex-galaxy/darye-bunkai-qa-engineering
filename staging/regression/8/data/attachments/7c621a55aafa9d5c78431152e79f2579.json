@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "forbidden",
+    "message": "This token is scoped to a different workspace.",
+    "request_id": "69e08591-81e3-4cbd-b744-c83c10a42e8c"
+  }
+}

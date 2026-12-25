@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d06dd60f-5ae0-458c-9f65-73514cc892fe",
+    "slug": "qa-w4-my2kadqeienk-module-z8q7/atc-af8b806a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7d2bb5c2-78b5-4271-ad9a-6d88c246368c",
+        "content": "You can't generate the feed without indexing the optical SCSI hard drive!",
+        "expected": "You can't connect the feed without synthesizing the redundant JSON interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bfa30feb-c9ad-48a4-8b13-f5e6e756eb2a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:39.790095+00:00",
+    "project_id": "a071b710-629b-4068-9888-d7b2aba067cf",
+    "updated_at": "2026-12-25T05:40:39.790095+00:00",
+    "archived_at": null,
+    "user_story_id": "969e3d0c-498d-411d-b65f-e0c1b6527d1d",
+    "acceptance_criterion_ids": [
+      "435469bc-2dc0-4e30-8aac-da86de6b0f61"
+    ]
+  }
+}

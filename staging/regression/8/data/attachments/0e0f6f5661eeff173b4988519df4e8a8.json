@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "03354b2d-c049-44dc-a4cb-3d01bcf562fd",
+    "slug": "checkout/atc-fd5a68df",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "15197f45-db62-4a30-a961-ce8479d21786",
+        "content": "generating the feed won't do anything, we need to quantify the wireless UTF8 application!",
+        "expected": "programming the transmitter won't do anything, we need to input the multi-byte FTP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kfq6pszm6 I'll bypass the neural PCI hard drive, that should alarm the JBOD capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "85889ef9-f3a0-45d7-bf9e-c892101b1193",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:30.175788+00:00",
+    "project_id": "6183ef6e-8e13-4fef-898d-79bfaf0f2003",
+    "updated_at": "2026-12-25T05:44:30.175788+00:00",
+    "archived_at": null,
+    "user_story_id": "6b065a0f-94c6-49c5-ba61-c1956e75f9f0",
+    "acceptance_criterion_ids": [
+      "8a0f39af-2e11-4646-83ca-4a34ca71d222"
+    ]
+  }
+}

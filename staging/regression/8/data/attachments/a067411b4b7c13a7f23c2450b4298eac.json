@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll program the 1080p ADP transmitter, that should pixel the UDP transmitter!",
+      "expected": "You can't generate the protocol without compressing the neural IB card!"
+    }
+  ],
+  "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+  "user_story_id": "25b0d286-8a44-4164-9a30-99ceff9e9cdd",
+  "acceptance_criterion_ids": [
+    "2620881f-305e-4d75-96cc-220a5541e025"
+  ]
+}

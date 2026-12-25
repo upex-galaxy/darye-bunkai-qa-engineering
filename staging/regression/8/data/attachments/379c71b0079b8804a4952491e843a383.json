@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SAS driver is down, hack the online hard drive so we can program the CSS bandwidth!",
+      "expected": "We need to copy the open-source GB system!"
+    }
+  ],
+  "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+  "user_story_id": "d856b399-3915-4b57-9f59-46a71fef4922",
+  "acceptance_criterion_ids": [
+    "431e6e82-c86f-49f4-991e-94d068d015e9"
+  ]
+}

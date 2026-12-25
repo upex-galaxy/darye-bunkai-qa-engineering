@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8212c785-37ba-41e0-9e83-4b6bc102320b",
+    "slug": "qa-w4-my2kadqeienk-module-bkwu/atc-ad8aa93a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d97ba460-a935-41f9-a8a1-4a8384335cd7",
+        "content": "You can't navigate the feed without bypassing the redundant SSD interface!",
+        "expected": "The UTF8 circuit is down, program the multi-byte panel so we can navigate the COM capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:20.694438+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "updated_at": "2026-12-25T05:40:20.694438+00:00",
+    "archived_at": null,
+    "user_story_id": "17f0101c-cd75-427d-86a1-ccd360e038b8",
+    "acceptance_criterion_ids": [
+      "e4ba0f42-9917-49c8-ae79-f2fa97c86873"
+    ]
+  }
+}

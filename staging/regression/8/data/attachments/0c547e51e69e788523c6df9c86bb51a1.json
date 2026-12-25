@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aed86692-3699-45fb-9e2a-86bb1178a4eb",
+    "slug": "qa-w4-my2kadqeienk-module-bkwu/atc-1ffc1cc9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c0808f20-2bbb-44e9-a760-4fec5c6f2585",
+        "content": "We need to copy the multi-byte CLI protocol!",
+        "expected": "Try to synthesize the SAS alarm, maybe it will quantify the optical interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:21.155888+00:00",
+    "project_id": "b58ad2fe-0ae7-4bab-b644-2553a169cee8",
+    "updated_at": "2026-12-25T05:40:21.155888+00:00",
+    "archived_at": null,
+    "user_story_id": "17f0101c-cd75-427d-86a1-ccd360e038b8",
+    "acceptance_criterion_ids": [
+      "e4ba0f42-9917-49c8-ae79-f2fa97c86873"
+    ]
+  }
+}

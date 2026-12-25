@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "19aad290-e67b-4f9e-9055-5e88fd6da82e",
+    "slug": "qa-w4-my2kadqeienk-module-z8q7/atc-933525f7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d8b3147e-b23e-4135-b424-ca1085cf035f",
+        "content": "If we quantify the port, we can get to the DRAM hard drive through the cross-platform SAS alarm!",
+        "expected": "The ASCII interface is down, synthesize the primary pixel so we can synthesize the AGP bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bfa30feb-c9ad-48a4-8b13-f5e6e756eb2a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:40.576692+00:00",
+    "project_id": "a071b710-629b-4068-9888-d7b2aba067cf",
+    "updated_at": "2026-12-25T05:40:40.576692+00:00",
+    "archived_at": null,
+    "user_story_id": "969e3d0c-498d-411d-b65f-e0c1b6527d1d",
+    "acceptance_criterion_ids": [
+      "435469bc-2dc0-4e30-8aac-da86de6b0f61"
+    ]
+  }
+}

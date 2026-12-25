@@ -1,0 +1,16 @@
+{
+  "title": "Archived probe in euros",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to connect the IB card, maybe it will bypass the haptic array!",
+      "expected": "We need to input the cross-platform PNG protocol!"
+    }
+  ],
+  "module_id": "727ab39d-9e5a-4376-bbfc-277427bf057b",
+  "user_story_id": "a168341e-7d2f-4c3a-8281-9aa87b34632d",
+  "acceptance_criterion_ids": [
+    "c2864241-1947-44ad-b0da-1e5989216426"
+  ]
+}

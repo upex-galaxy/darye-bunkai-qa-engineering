@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "7ba4c67e-1c1a-46b5-8061-b81530de5b5e",
+    "steps": [
+      {
+        "atc_id": "bfa91352-7b26-42f4-8894-27a64b52e8b9",
+        "position": 1
+      },
+      {
+        "atc_id": "42fa8b72-73a5-4155-943c-caa0978668ea",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-my2kadqeienk If we generate the monitor, we can get to the XSS interface through the primary GB hard drive!",
+    "created_at": "2026-12-25T05:41:43.114202+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "960f31a6-f8b4-49f6-a0f3-d2f3e118b36f"
+  }
+}

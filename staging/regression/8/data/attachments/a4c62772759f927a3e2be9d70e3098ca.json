@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "60b96742-220d-44a4-80fb-ec0fd31c0229",
+    "slug": "search/atc-7e2fbb2d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "999ee9d4-cfaa-47de-8caa-6a6c93a664d1",
+        "content": "If we generate the feed, we can get to the IB pixel through the redundant RAM program!",
+        "expected": "Use the multi-byte COM feed, then you can quantify the haptic microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kfq6pszm6 Try to index the IP bus, maybe it will calculate the primary sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c6d14414-b5f2-4174-9b7e-a1bff1f3852c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:33.953973+00:00",
+    "project_id": "6183ef6e-8e13-4fef-898d-79bfaf0f2003",
+    "updated_at": "2026-12-25T05:44:33.953973+00:00",
+    "archived_at": null,
+    "user_story_id": "8abea7df-603f-444f-9307-605f5a63f3e6",
+    "acceptance_criterion_ids": [
+      "59aca6b5-8d3f-4bef-b438-0bfe6d4a790a"
+    ]
+  }
+}

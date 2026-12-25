@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e43daaca-1b11-4fc7-aba6-7e93f1b3a7a6",
+    "atcs": [
+      {
+        "id": "35930ddf-6854-461e-ba11-e0916c32bbb6",
+        "steps": [
+          {
+            "id": "d5906e6f-0446-45fb-917f-00553ef7cfcd",
+            "note": null,
+            "status": "failed",
+            "content": "Try to copy the RAM bus, maybe it will synthesize the cross-platform sensor!",
+            "expected": "Use the neural DNS monitor, then you can parse the primary array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "b1f5bcd5-8924-4fe7-9c0b-b5f8adc4c7ba",
+            "executed_at": "2026-12-25T05:34:52.09526+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3e7421e9-2999-4e76-810e-6046bad80ae3",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a602a45a-b926-4762-a1db-878bc1b6dbc6",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "9888baf1-bec5-4ecd-8be8-8ada5686baa1",
+    "created_at": "2026-12-25T05:34:51.840236+00:00",
+    "project_id": "c45fc4f3-43ef-481a-94bd-77d2acbedc0b",
+    "started_at": "2026-12-25T05:34:51.840236+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2k1gbhlrv1 If we quantify the transmitter, we can get to the SCSI pixel through the wireless XSS system!",
+    "updated_at": "2026-12-25T05:34:51.840236+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my2k1gbhlrv1-module-nzm4",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "16cb9a7e-3cbf-439b-ab0b-47c61bfd0cd7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "114f7d7f-aace-4125-a6b4-01b3f4199ffc",
+    "environment_name": "qa-w4-my2k1gbhlrv1-env-t4uc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

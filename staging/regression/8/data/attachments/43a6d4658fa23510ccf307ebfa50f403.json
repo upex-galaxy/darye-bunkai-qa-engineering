@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ee0653a5-2fda-400c-99c8-0bedf1135b9a",
+    "slug": "qa-w4-my2k1gbhlrv1-module-4jcv/atc-f8386bfe",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "facc43ac-e02f-4cc5-b2e2-b7e85546bb08",
+        "content": "If we hack the hard drive, we can get to the IP interface through the mobile HDD pixel!",
+        "expected": "programming the microchip won't do anything, we need to input the bluetooth VGA matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6d133ce0-354e-4397-bdc3-9370c89d712c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:34:45.535209+00:00",
+    "project_id": "2849ce4e-eb01-4f7b-b7dd-8e4cbc780fc4",
+    "updated_at": "2026-12-25T05:34:45.535209+00:00",
+    "archived_at": null,
+    "user_story_id": "85103851-b36b-43f1-b6cc-67775ca4a262",
+    "acceptance_criterion_ids": [
+      "cef2e1e8-1c08-4968-a52c-8eba5dbe99c6"
+    ]
+  }
+}

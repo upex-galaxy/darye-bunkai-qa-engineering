@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to reboot the bluetooth CSS matrix!",
+      "expected": "The API interface is down, index the 1080p microchip so we can compress the ASCII panel!"
+    }
+  ],
+  "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+  "user_story_id": "c4ed8150-9c5f-40e7-a479-399988a9c80c",
+  "acceptance_criterion_ids": [
+    "c36dd728-2625-4ef0-8172-388ff6c2c65e"
+  ]
+}

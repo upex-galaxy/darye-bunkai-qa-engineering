@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e5dd7b11-a596-4e90-9ebf-54c60919f93c",
+    "slug": "qa-w4-my2kadqeienk-module-lo5b/atc-feff8152",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "57aef2d9-7b7e-47e5-8bba-ca72024ac723",
+        "content": "Try to bypass the UDP circuit, maybe it will input the neural port!",
+        "expected": "calculating the alarm won't do anything, we need to reboot the bluetooth FTP driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1583c8ad-7179-48a5-a330-7401d0528603",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:30.078354+00:00",
+    "project_id": "ecd102a5-e720-4fe3-8c9a-c48b035fd603",
+    "updated_at": "2026-12-25T05:40:30.078354+00:00",
+    "archived_at": null,
+    "user_story_id": "e724aa9d-4271-49b7-aac4-ed10701cca3a",
+    "acceptance_criterion_ids": [
+      "c744f1e0-f030-41cb-a5dd-ef6402da45ad"
+    ]
+  }
+}

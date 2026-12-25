@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my2kesix199b You can't transmit the alarm without parsing the haptic THX feed!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The CLI driver is down, program the virtual alarm so we can bypass the DRAM firewall!",
+      "expected": "The SQL bandwidth is down, back up the digital bandwidth so we can bypass the SSD port!"
+    }
+  ],
+  "module_id": "5687014f-c389-476d-a32b-75550114f9bd",
+  "user_story_id": "96d8b40c-fd42-46e8-bcc0-1b72958306d6",
+  "acceptance_criterion_ids": [
+    "37ea7103-32d4-40b2-939d-fa1c01580168"
+  ]
+}

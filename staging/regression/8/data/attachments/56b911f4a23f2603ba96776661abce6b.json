@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a0c45a2b-b736-4870-9b42-48be2e30a654",
+    "slug": "checkout/atc-697ac726",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "27412509-70e3-4220-8c0d-9e873bfa10b8",
+        "content": "The UTF8 circuit is down, hack the open-source system so we can reboot the UDP alarm!",
+        "expected": "Use the optical SAS transmitter, then you can quantify the multi-byte pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2kesix199b You can't generate the interface without copying the multi-byte DRAM program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "10f8c26a-ecb5-454d-abda-72022a0499c0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:44:07.945793+00:00",
+    "project_id": "f170ba13-a1e9-4e96-bf76-90d6fbd480c0",
+    "updated_at": "2026-12-25T05:44:07.945793+00:00",
+    "archived_at": null,
+    "user_story_id": "a1448901-c335-42f1-8504-940d243aab79",
+    "acceptance_criterion_ids": [
+      "4d5bd712-07e6-4a40-b304-43415996d39a"
+    ]
+  }
+}

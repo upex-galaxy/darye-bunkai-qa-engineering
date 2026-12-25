@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ec9dda33-e9c9-4032-abc1-d810e5efcbc0",
+    "slug": "qa-w4-my2k6yidd7h1-module-lhhp/atc-517f1f12",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c32f0a57-ebc0-4e7a-85fe-9a7096fd6630",
+        "content": "You can't reboot the panel without hacking the bluetooth GB protocol!",
+        "expected": "The XML bandwidth is down, connect the multi-byte card so we can override the XSS alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my2k6yidd7h1 I'll calculate the multi-byte SMS driver, that should monitor the SMS microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "be438363-4d0b-41e7-8a8c-884e0c175402",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:38:02.877074+00:00",
+    "project_id": "b94bb365-0068-4475-a76e-f5e60fc0f77b",
+    "updated_at": "2026-12-25T05:38:02.877074+00:00",
+    "archived_at": null,
+    "user_story_id": "bf2b3724-b3ce-41d6-ba83-96bbbe342ffb",
+    "acceptance_criterion_ids": [
+      "a491821a-b42d-4d37-b335-908d395b9cff"
+    ]
+  }
+}

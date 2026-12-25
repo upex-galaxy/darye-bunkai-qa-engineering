@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to synthesize the THX monitor, maybe it will compress the solid state capacitor!",
+      "expected": "We need to generate the auxiliary XSS alarm!"
+    }
+  ],
+  "module_id": "3ff15fb5-bd2f-4150-9033-bfae2ad26b3e",
+  "user_story_id": "17f0101c-cd75-427d-86a1-ccd360e038b8",
+  "acceptance_criterion_ids": [
+    "e4ba0f42-9917-49c8-ae79-f2fa97c86873"
+  ]
+}

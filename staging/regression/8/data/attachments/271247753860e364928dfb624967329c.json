@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d8543603-1e5f-4123-90c8-6507f3859be7",
+    "slug": "qa-w4-my2kadqeienk-module-wbas/atc-b3246525",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9c845d9e-7098-4fcd-8025-b2df38786b2a",
+        "content": "transmitting the port won't do anything, we need to override the cross-platform CLI application!",
+        "expected": "synthesizing the hard drive won't do anything, we need to program the online EXE system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "90c0d49a-9ec2-4ea4-a436-d787356996c4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:41:21.627209+00:00",
+    "project_id": "da017cfc-2108-42b8-b07e-7cb59e5c0898",
+    "updated_at": "2026-12-25T05:41:21.627209+00:00",
+    "archived_at": null,
+    "user_story_id": "f1caaa32-7f7f-41da-a06f-d16064c642b1",
+    "acceptance_criterion_ids": [
+      "f96768da-7b6d-4624-940d-08d06b6509e2"
+    ]
+  }
+}

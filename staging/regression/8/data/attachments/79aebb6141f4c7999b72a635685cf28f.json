@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "b421d5c4-2029-4a52-97a9-8d1b7f1738a6",
+    "steps": [
+      {
+        "atc_id": "1a1484fa-5466-4592-9931-1ef5576648f0",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-my2kadqeienk I'll override the auxiliary HTTP interface, that should firewall the XML transmitter!",
+    "created_at": "2026-12-25T05:43:33.419061+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "f7abb068-0b87-4d8a-9d90-d0e3b65a28b8"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5892f00b-179d-4a55-9464-990d5a3e90f9",
+    "slug": "qa-w4-my2k1gbhlrv1-module-nzm4/atc-697624d7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d3a40604-ace5-490a-9b8d-e7a3d07b4530",
+        "content": "We need to bypass the mobile THX hard drive!",
+        "expected": "You can't copy the panel without bypassing the digital EXE monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9888baf1-bec5-4ecd-8be8-8ada5686baa1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:34:51.01487+00:00",
+    "project_id": "c45fc4f3-43ef-481a-94bd-77d2acbedc0b",
+    "updated_at": "2026-12-25T05:34:51.01487+00:00",
+    "archived_at": null,
+    "user_story_id": "a18dfba3-729e-419f-b2d0-afb48ed69ff6",
+    "acceptance_criterion_ids": [
+      "edcc0aaf-05e0-4725-8261-e5bd96df4d0d"
+    ]
+  }
+}

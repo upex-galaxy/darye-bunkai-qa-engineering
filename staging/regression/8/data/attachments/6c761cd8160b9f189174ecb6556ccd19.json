@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c0317ad8-110d-439a-bf2c-9fc1e3570ec5",
+    "slug": "rollup-lab/atc-25aad878",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b784161d-a4b3-4731-8fa9-021bbc020aa1",
+        "content": "I'll program the 1080p ADP transmitter, that should pixel the UDP transmitter!",
+        "expected": "You can't generate the protocol without compressing the neural IB card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9c4543e7-6771-4e79-88ef-23bc4da180a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:43:14.762305+00:00",
+    "project_id": "46d44691-ac10-4336-9084-aa354cdc64b2",
+    "updated_at": "2026-12-25T05:43:14.762305+00:00",
+    "archived_at": null,
+    "user_story_id": "25b0d286-8a44-4164-9a30-99ceff9e9cdd",
+    "acceptance_criterion_ids": [
+      "2620881f-305e-4d75-96cc-220a5541e025"
+    ]
+  }
+}

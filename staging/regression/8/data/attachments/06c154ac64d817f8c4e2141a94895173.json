@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "8238e635-0446-4baf-81a4-ac54af2f933a",
+    "atcs": [
+      {
+        "id": "4e08b070-3198-42cb-b2cf-65a1c2a1490c",
+        "steps": [
+          {
+            "id": "9ca95b80-49dd-4d84-aa77-8e47d57550c4",
+            "note": null,
+            "status": "blocked",
+            "content": "Try to bypass the UDP circuit, maybe it will input the neural port!",
+            "expected": "calculating the alarm won't do anything, we need to reboot the bluetooth FTP driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "57aef2d9-7b7e-47e5-8bba-ca72024ac723",
+            "executed_at": "2026-12-25T05:40:33.654327+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e5dd7b11-a596-4e90-9ebf-54c60919f93c",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "70bd123b-7038-4786-a106-398174268a8e",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "1583c8ad-7179-48a5-a330-7401d0528603",
+    "created_at": "2026-12-25T05:40:33.454284+00:00",
+    "project_id": "ecd102a5-e720-4fe3-8c9a-c48b035fd603",
+    "started_at": "2026-12-25T05:40:33.454284+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kadqeienk Use the solid state SDD hard drive, then you can bypass the primary interface!",
+    "updated_at": "2026-12-25T05:40:33.811931+00:00",
+    "finished_at": "2026-12-25T05:40:33.811931+00:00",
+    "module_name": "qa-w4-my2kadqeienk-module-lo5b",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a4392d87-fa06-4fad-8918-0c205e5ac82b",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7faf987f-6680-45d7-92f1-c315999b8854",
+    "environment_name": "qa-w4-my2kadqeienk-env-e2ga",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

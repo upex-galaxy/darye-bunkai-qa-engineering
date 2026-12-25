@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5e08e6b5-e7b9-46eb-a077-65d910b32d88",
+    "slug": "qa-w4-my2kadqeienk-module-ryy6/atc-a5cd59f1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "afe0e8b2-1bed-48ef-b497-2b8aa17df74d",
+        "content": "The CLI bandwidth is down, quantify the online program so we can synthesize the SMS circuit!",
+        "expected": "Try to parse the SSL matrix, maybe it will connect the primary hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8cacc3e0-72c4-4f64-a825-3b85381231d7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-25T05:40:57.316513+00:00",
+    "project_id": "faf3b3ef-a92f-48e9-bfc3-1a23e4e3259d",
+    "updated_at": "2026-12-25T05:40:57.316513+00:00",
+    "archived_at": null,
+    "user_story_id": "0ed4bd2f-1e81-4482-9274-ae5ab44ae0f0",
+    "acceptance_criterion_ids": [
+      "e26fc1da-8e65-46b1-832b-4e5faa643580"
+    ]
+  }
+}

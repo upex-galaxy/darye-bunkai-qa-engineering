@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "0bf72924-70e7-4095-a235-bca9954fe42b",
+    "atcs": [
+      {
+        "id": "343f7d5e-72ce-4985-9c96-4cc4e0de1ee0",
+        "steps": [
+          {
+            "id": "f2f8a7ba-fa80-4726-8a06-9820b03a4070",
+            "note": null,
+            "status": "passed",
+            "content": "Use the redundant PCI bandwidth, then you can back up the redundant matrix!",
+            "expected": "If we transmit the card, we can get to the JBOD monitor through the haptic SQL protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "46ac65cc-d990-45f6-a49e-4c35fe09b8b5",
+            "executed_at": "2026-12-25T05:43:50.760305+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "979843b2-31ec-4f78-b65f-d98047d15581",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my2kesix199b Try to hack the EXE transmitter, maybe it will compress the bluetooth alarm!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "2e4403cd-3306-4f4c-b3e1-620238789a2e",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "903726c9-eb39-48e1-bf0c-4ce832680c48",
+    "created_at": "2026-12-25T05:43:50.51415+00:00",
+    "project_id": "44e68e11-ec92-461f-941c-5f922596da45",
+    "started_at": "2026-12-25T05:43:50.51415+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my2kesix199b Weekly digests test",
+    "updated_at": "2026-12-25T05:43:50.986595+00:00",
+    "finished_at": "2026-12-25T05:43:50.986595+00:00",
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fc37b43d-385e-4c9c-86cf-474973156a08",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7f156a18-b955-40f1-8275-5ea5f809f79b",
+    "environment_name": "qa-w4-my2kesix199b-env-bvy2",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

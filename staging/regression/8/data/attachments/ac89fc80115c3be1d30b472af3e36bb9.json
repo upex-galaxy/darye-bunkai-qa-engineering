@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "5200218b-80f4-42cc-a8d1-86a01a99e515",
+    "atcs": [
+      {
+        "id": "705707f6-d292-474d-b3fd-48ae53a80d4d",
+        "slug": "qa-w4-my2k8qs8cmqs-module-zhai/atc-cddeb2ed",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "37fc6727-f247-47f1-ada3-45ac3b31627c",
+            "content": "If we connect the port, we can get to the DRAM program through the redundant IP monitor!",
+            "expected": "The THX circuit is down, parse the neural alarm so we can synthesize the AGP panel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my2k8qs8cmqs If we parse the capacitor, we can get to the HEX array through the open-source SQL array!",
+        "status": "pass",
+        "step_id": "5fef70e2-c093-4340-b43a-cec57065ae44",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-25T05:39:06.096096+00:00",
+    "updated_at": "2026-12-25T05:39:06.096096+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "7dec792f-6e21-4e26-9f23-3cfb9caf27e7"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SQL card is down, back up the back-end interface so we can calculate the CLI array!",
+      "expected": "Use the online COM microchip, then you can reboot the bluetooth alarm!"
+    }
+  ],
+  "module_id": "f27ed6ec-6e16-4d33-83f1-1220e1c59776",
+  "user_story_id": "536c604f-9be6-42c5-bba3-d80f64281d28",
+  "acceptance_criterion_ids": [
+    "70760cae-17b7-432c-b6a3-6c2df7a4ee70"
+  ]
+}

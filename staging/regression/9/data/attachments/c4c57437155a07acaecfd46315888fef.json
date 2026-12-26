@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to compress the back-end HEX program!",
+      "expected": "If we copy the matrix, we can get to the AI card through the haptic SAS application!"
+    }
+  ],
+  "module_id": "5863d460-5342-4010-a25e-366357c4dbe1",
+  "user_story_id": "82634944-6fc9-4352-aca3-f62b2862919d",
+  "acceptance_criterion_ids": [
+    "d1ad963c-375d-41dd-8f80-d3662ea419de"
+  ]
+}

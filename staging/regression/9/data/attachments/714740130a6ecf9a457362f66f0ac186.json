@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "0cd09b26-d02e-48db-a27d-dd764e3af536",
+    "atcs": [
+      {
+        "id": "6b667b80-c55a-4fc2-8f25-5d18bdc556ba",
+        "slug": "qa-w4-my3zlneknxvo-module-0nlp/atc-7fc1e647",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "a4f929fe-e8c9-4f70-8a42-db3ac2cf56f6",
+            "content": "We need to back up the auxiliary SDD driver!",
+            "expected": "The SMTP bus is down, reboot the mobile card so we can calculate the API monitor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my3zlneknxvo The TCP firewall is down, synthesize the haptic hard drive so we can reboot the IP system!",
+        "status": "pass",
+        "step_id": "e3c91614-0500-46ed-8a0e-8e2694485689",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-26T05:37:04.748133+00:00",
+    "updated_at": "2026-12-26T05:37:04.748133+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "6c838281-5198-4308-aa5f-ffe7721d3674"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The EXE port is down, compress the primary feed so we can program the FTP feed!",
+      "expected": "We need to connect the optical RAM array!"
+    }
+  ],
+  "module_id": "cae82821-a8ea-461e-aa74-6e205b321bb7",
+  "user_story_id": "41b1efab-7fd4-48da-9fa5-34382eeaae86",
+  "acceptance_criterion_ids": [
+    "151a2db3-27b6-4a54-b9b5-d1abdd44ffa1"
+  ]
+}

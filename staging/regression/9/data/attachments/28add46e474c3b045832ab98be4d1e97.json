@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "04fbf0d2-15dc-4ced-afa0-0d4e4424f806",
+    "slug": "qa-w4-my3znpoxfcmb-module-46il/atc-7e3c4084",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "16871a64-5cd0-4e05-8da4-8b7257882cb1",
+        "content": "We need to quantify the multi-byte JBOD feed!",
+        "expected": "You can't index the monitor without hacking the back-end VGA capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "51f428a3-e696-4fb4-a405-738aaf1a6718",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:40:25.507411+00:00",
+    "project_id": "f105a1a3-a0fd-4347-8c47-e096d7ea65bc",
+    "updated_at": "2026-12-26T05:40:25.507411+00:00",
+    "archived_at": null,
+    "user_story_id": "bcdda368-1300-4aff-a92d-aae47bca474b",
+    "acceptance_criterion_ids": [
+      "d6fba901-88dd-4100-a6af-53198d551503"
+    ]
+  }
+}

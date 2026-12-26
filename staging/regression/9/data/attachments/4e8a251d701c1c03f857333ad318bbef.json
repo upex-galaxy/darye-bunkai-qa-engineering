@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "95a95b24-4922-4e7b-9333-40106f0fdccb",
+    "slug": "rollup-lab/atc-15fe0a51",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "42a9ab79-dae8-4d85-a9d7-6b120801e77e",
+        "content": "If we navigate the interface, we can get to the AI card through the digital PNG bandwidth!",
+        "expected": "Use the auxiliary SQL alarm, then you can reboot the mobile circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:42:28.885504+00:00",
+    "project_id": "c3dad22b-28d1-4d88-9347-d423f20bf924",
+    "updated_at": "2026-12-26T05:42:28.885504+00:00",
+    "archived_at": null,
+    "user_story_id": "bb8a67a3-6820-4d34-b7d0-b3ebbcf0d37a",
+    "acceptance_criterion_ids": [
+      "a269a3e6-e86a-4f7a-a919-60e6b4f38a96"
+    ]
+  }
+}

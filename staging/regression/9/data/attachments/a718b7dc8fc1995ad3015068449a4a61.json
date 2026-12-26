@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9bcf8831-55f8-403e-be4a-26640cf89229",
+    "slug": "qa-w4-my3zlneknxvo-module-vqgu/atc-15be4d3b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "29fdd4b5-567c-44ba-974f-4d3239b6a355",
+        "content": "compressing the alarm won't do anything, we need to compress the solid state UDP matrix!",
+        "expected": "Use the mobile THX feed, then you can synthesize the virtual bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zlneknxvo Try to synthesize the TLS driver, maybe it will parse the haptic card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "90aa0e30-47ff-49df-a343-d358955bfb5a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:37:30.79217+00:00",
+    "project_id": "af4c4432-b2a0-4539-a5bf-309b5510ba42",
+    "updated_at": "2026-12-26T05:37:30.79217+00:00",
+    "archived_at": null,
+    "user_story_id": "50e6128b-8b88-49bc-9e00-bd5643c9c4de",
+    "acceptance_criterion_ids": [
+      "c4f61629-5e73-44f1-989e-d8b35b1de88e"
+    ]
+  }
+}

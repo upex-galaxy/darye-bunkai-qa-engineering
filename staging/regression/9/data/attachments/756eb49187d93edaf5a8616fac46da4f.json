@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "conflict",
+    "message": "You can't change your own role.",
+    "details": {
+      "reason": "cannot_change_own_role"
+    },
+    "request_id": "5db05c0b-efc5-4651-8880-82101df538d5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "compressing the array won't do anything, we need to transmit the redundant UTF8 alarm!",
+      "expected": "Try to generate the THX hard drive, maybe it will input the optical port!"
+    }
+  ],
+  "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+  "user_story_id": "bb8a67a3-6820-4d34-b7d0-b3ebbcf0d37a",
+  "acceptance_criterion_ids": [
+    "a269a3e6-e86a-4f7a-a919-60e6b4f38a96"
+  ]
+}

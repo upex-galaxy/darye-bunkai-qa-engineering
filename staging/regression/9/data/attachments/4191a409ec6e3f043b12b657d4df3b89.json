@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The JBOD program is down, back up the virtual pixel so we can compress the TCP firewall!",
+      "expected": "You can't compress the firewall without synthesizing the primary THX program!"
+    }
+  ],
+  "module_id": "92ad5a5c-447b-4b41-8b85-75ba072b45b0",
+  "user_story_id": "7d9e6cef-8e7a-4790-a443-f03ef0e87c8f",
+  "acceptance_criterion_ids": [
+    "bb2fc73b-1318-457c-80fc-ebf7dc19f719"
+  ]
+}

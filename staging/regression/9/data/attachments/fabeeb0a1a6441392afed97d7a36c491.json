@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5334d6ca-08a4-44e1-ba42-427f2a9c8b9f",
+    "slug": "qa-w4-my3zjlx9obvg-module-28wl/atc-51e00c96",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "664b74a7-2b1a-4975-9da0-3994dd52007e",
+        "content": "Try to generate the IP port, maybe it will generate the cross-platform interface!",
+        "expected": "If we index the card, we can get to the SQL bus through the haptic GB alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zjlx9obvg You can't bypass the panel without indexing the neural AI microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0b383de3-9c6a-48b0-80ca-3f1925cd9feb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:35:23.316043+00:00",
+    "project_id": "38aa940e-3653-4e39-8327-e334b75fef11",
+    "updated_at": "2026-12-26T05:35:23.316043+00:00",
+    "archived_at": null,
+    "user_story_id": "4ce367e5-d386-44b6-a523-22dc552b57d3",
+    "acceptance_criterion_ids": [
+      "da0eefae-ec7e-4807-96b8-1c31751ea111"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "efb98666-a48e-43de-842b-92fa75414543",
+    "atcs": [
+      {
+        "id": "fa366c09-a0ab-4615-a43b-90e8bd2f4b8f",
+        "steps": [
+          {
+            "id": "217f7732-d4ec-479b-9ae4-f14e44c6ca9f",
+            "note": null,
+            "status": "skipped",
+            "content": "parsing the panel won't do anything, we need to input the solid state FTP feed!",
+            "expected": "Try to input the SMS circuit, maybe it will quantify the wireless microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "56df816a-9e86-46ce-b31d-7222d31960be",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "4daa2d6c-d14f-42d1-be20-5bc99ba85309",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "30710758-369a-4220-ac68-4d3c8d52b2b0",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "92ad5a5c-447b-4b41-8b85-75ba072b45b0",
+    "created_at": "2026-12-26T05:38:44.654066+00:00",
+    "project_id": "bb6d6415-d4f0-4da8-8013-3782c6d5c94c",
+    "started_at": "2026-12-26T05:38:44.654066+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my3znpoxfcmb calculating the application won't do anything, we need to hack the mobile SMTP firewall!",
+    "updated_at": "2026-12-26T05:38:44.92536+00:00",
+    "finished_at": "2026-12-26T05:38:44.92536+00:00",
+    "module_name": "qa-w4-my3znpoxfcmb-module-umtt",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "c31f2792-26b1-4b2f-8b59-8f7b1e0e6232",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7b5ef1e9-b4c6-4be0-aac9-6d4b24817c3e",
+    "environment_name": "qa-w4-my3znpoxfcmb-env-uea5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

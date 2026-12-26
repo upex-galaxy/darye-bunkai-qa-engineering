@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7f9f35f2-c38a-4e65-988e-53e5250484b2",
+    "slug": "search/atc-d4ea8381",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1cf0cc9-8f6a-4d71-b7e7-133593689636",
+        "content": "The API pixel is down, back up the redundant matrix so we can navigate the SCSI application!",
+        "expected": "Try to bypass the OCR system, maybe it will generate the mobile program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zqxpztaoy We need to index the haptic XML panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cace87be-601f-4ccc-8642-a983ec029e9f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:43:01.135385+00:00",
+    "project_id": "438174d7-462d-4e90-abac-1019172437ad",
+    "updated_at": "2026-12-26T05:43:01.135385+00:00",
+    "archived_at": null,
+    "user_story_id": "92a58dde-12ba-4c84-8ad9-190048a133da",
+    "acceptance_criterion_ids": [
+      "cd795b99-7fb3-4dd6-9860-fd858cf0fcfc"
+    ]
+  }
+}

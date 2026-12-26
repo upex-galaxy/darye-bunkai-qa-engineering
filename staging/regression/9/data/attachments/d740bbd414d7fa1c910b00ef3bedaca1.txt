@@ -1,0 +1,37 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/9476f2c6-bb14-4f59-82f0-d1aa354de02c/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/f105a1a3-a0fd-4347-8c47-e096d7ea65bc/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/f105a1a3-a0fd-4347-8c47-e096d7ea65bc/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/51f428a3-e696-4fb4-a405-738aaf1a6718/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/bcdda368-1300-4aff-a92d-aae47bca474b/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/345c473b-5a7f-48fb-94c7-13a8d6ed22a9/steps/6ab333f5-5f32-405d-a017-11bb6da1e680/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/345c473b-5a7f-48fb-94c7-13a8d6ed22a9/steps/e662b639-89a8-4662-8c7d-0adb7635a478/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/345c473b-5a7f-48fb-94c7-13a8d6ed22a9/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/0f1a3053-49cb-487a-a55a-317b0b7664d5/steps/3b137f95-8356-4f06-9418-02b0b6ef0c0f/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/0f1a3053-49cb-487a-a55a-317b0b7664d5/steps/02fe842d-a667-4045-94ce-20d143530516/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/0f1a3053-49cb-487a-a55a-317b0b7664d5/finish
+✅ [BK-2986] lettersNewestRunDecideAcrossTwoTests - PASS (3659ms)
+❌ [BK-2986] lettersNewestRunDecideAcrossTwoTests - FAIL: click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for getByTestId('explorer-panel').locator('button[aria-label="Expand module"], button[aria-label="Expand story"]').first()
+    - locator resolved to <button type="button" aria-expanded="false" aria-label="Expand story" data-testid="story-toggle-bcdda368-1300-4aff-a92d-aae47bca474b" class="inline-flex h-6 w-4 flex-shrink-0 items-center justify-center disabled:cursor-default">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    - waiting for element to be visible, enabled and stable
+    - element is not visible
+  - retrying click action
+    - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/9476f2c6-bb14-4f59-82f0-d1aa354de02c

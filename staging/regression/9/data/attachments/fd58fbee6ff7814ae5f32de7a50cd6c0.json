@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d26c9da5-b283-48bf-8759-b45bacd9a905",
+    "slug": "qa-w4-my3znpoxfcmb-module-ehhi/atc-5b180cbf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b2f2ce71-e6fc-494b-a9c8-9698ad883a46",
+        "content": "I'll bypass the back-end IB hard drive, that should transmitter the XML pixel!",
+        "expected": "If we calculate the feed, we can get to the GB monitor through the auxiliary HTTP card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e89144df-f7c8-4214-b9bb-acdbc3fbc3d7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:40:08.312383+00:00",
+    "project_id": "b316f781-6a8c-4617-8cd9-aed7bc7ffdbe",
+    "updated_at": "2026-12-26T05:40:08.312383+00:00",
+    "archived_at": null,
+    "user_story_id": "49a5614a-c47d-4e36-9080-b366ecf9c17a",
+    "acceptance_criterion_ids": [
+      "f076dec0-900f-4660-978f-d3264c34e8ce"
+    ]
+  }
+}

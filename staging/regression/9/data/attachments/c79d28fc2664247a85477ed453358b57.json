@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0ebfd3d9-45ad-4233-8510-d633efefde8c",
+    "slug": "qa-w4-my3znpoxfcmb-module-asbg/atc-9999b2e2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1534bde-c606-42f9-9c85-1cc2c62096d3",
+        "content": "navigating the transmitter won't do anything, we need to parse the optical SMS sensor!",
+        "expected": "The USB bandwidth is down, generate the online transmitter so we can navigate the CSS sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:26.172969+00:00",
+    "project_id": "3125e3c8-01cf-421e-a6dd-f13fa59fa48a",
+    "updated_at": "2026-12-26T05:38:26.172969+00:00",
+    "archived_at": null,
+    "user_story_id": "35b467e0-fe5b-4c87-83ed-e1843f7a3ad5",
+    "acceptance_criterion_ids": [
+      "77e1eadf-a01d-4f99-8ad1-5ae2457cbdfd"
+    ]
+  }
+}

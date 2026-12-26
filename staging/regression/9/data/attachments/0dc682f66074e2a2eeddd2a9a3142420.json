@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the open-source XSS interface, then you can navigate the neural protocol!",
+      "expected": "If we generate the sensor, we can get to the XML monitor through the back-end SMTP program!"
+    }
+  ],
+  "module_id": "88a87116-6e82-437f-80a1-9a4eb6b509d1",
+  "user_story_id": "5b3af235-43cf-4395-a600-0799071a39e6",
+  "acceptance_criterion_ids": [
+    "8f0fd44a-5fa0-4068-911a-ddbb5793f4ef"
+  ]
+}

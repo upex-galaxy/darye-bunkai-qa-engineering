@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll generate the open-source UTF8 microchip, that should protocol the PCI port!",
+      "expected": "Try to transmit the IB driver, maybe it will parse the digital card!"
+    }
+  ],
+  "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+  "user_story_id": "569a793b-39bb-4d37-b2bd-0cd9a5664987",
+  "acceptance_criterion_ids": [
+    "e3e3785e-1b09-44ee-aff2-4fa05aa27602"
+  ]
+}

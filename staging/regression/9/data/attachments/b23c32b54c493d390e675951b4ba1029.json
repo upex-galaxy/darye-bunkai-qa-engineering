@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "43c2bc89-aa48-405b-9be7-d6bc17e5da96",
+    "slug": "checkout/atc-fa036b8f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "92fc40fe-f507-4ab9-be5b-ca274393a1a0",
+        "content": "Use the virtual SMS interface, then you can connect the primary bandwidth!",
+        "expected": "If we synthesize the protocol, we can get to the RSS port through the redundant JSON circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn The PNG bus is down, copy the redundant feed so we can index the RAM transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4061de59-d365-4aaf-80fb-2070dce4439e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:44:15.868287+00:00",
+    "project_id": "13145a0e-6fad-46ca-81cb-25b9aea344b7",
+    "updated_at": "2026-12-26T05:44:15.868287+00:00",
+    "archived_at": null,
+    "user_story_id": "b39fd53c-33f9-45ff-9287-6973ade11662",
+    "acceptance_criterion_ids": [
+      "700c85cc-1acc-4eee-99b2-63b1d7f15e83"
+    ]
+  }
+}

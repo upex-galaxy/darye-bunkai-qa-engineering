@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e3aa7075-1246-4ed2-8d31-572ae5dd3a75",
+    "slug": "checkout/atc-1d1baaa1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f6b9599c-31d3-48ca-ba5b-9050fd4296e2",
+        "content": "The JBOD card is down, connect the haptic circuit so we can transmit the API driver!",
+        "expected": "generating the transmitter won't do anything, we need to input the online PNG monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3ztszf5mmq The PNG alarm is down, program the 1080p protocol so we can bypass the XML array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "40761625-9c70-4d92-8a6a-c0814dcaf3e7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:43:40.452681+00:00",
+    "project_id": "a98152d5-ddb7-482c-b396-20d2857477a4",
+    "updated_at": "2026-12-26T05:43:40.452681+00:00",
+    "archived_at": null,
+    "user_story_id": "999387c8-bcdb-4c89-8edd-53c787296acf",
+    "acceptance_criterion_ids": [
+      "f95fe8d0-f4f2-4005-8376-18b496877a8d"
+    ]
+  }
+}

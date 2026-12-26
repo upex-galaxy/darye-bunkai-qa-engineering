@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my3zuocwgxsn Use the online JSON microchip, then you can input the redundant microchip!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the online THX program!",
+      "expected": "programming the sensor won't do anything, we need to program the open-source XSS port!"
+    }
+  ],
+  "module_id": "4061de59-d365-4aaf-80fb-2070dce4439e",
+  "user_story_id": "b39fd53c-33f9-45ff-9287-6973ade11662",
+  "acceptance_criterion_ids": [
+    "a85a53b7-fbe5-448a-9610-17d49b8afe7f"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "664c4893-17f6-4a37-8cca-95e01e037bf0",
+    "slug": "rollup-lab/atc-66edbba1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "be974c4c-2210-45c1-9f3d-39fc9bed5769",
+        "content": "The PCI circuit is down, hack the digital card so we can program the SCSI port!",
+        "expected": "connecting the monitor won't do anything, we need to override the wireless GB driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:42:26.120214+00:00",
+    "project_id": "c3dad22b-28d1-4d88-9347-d423f20bf924",
+    "updated_at": "2026-12-26T05:42:26.120214+00:00",
+    "archived_at": null,
+    "user_story_id": "ece9fd51-472f-48d8-ba8e-ccae631159bb",
+    "acceptance_criterion_ids": [
+      "b12a8210-3001-485c-bf5d-c273396e9155"
+    ]
+  }
+}

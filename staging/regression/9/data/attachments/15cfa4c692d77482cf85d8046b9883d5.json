@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fb15c4b6-646e-499d-8f28-becae2efdd84",
+    "slug": "checkout/atc-7c14ff7f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a2872890-577c-495c-9bb2-96f014f7fd3f",
+        "content": "Try to synthesize the SAS transmitter, maybe it will synthesize the open-source port!",
+        "expected": "The UTF8 circuit is down, back up the redundant transmitter so we can index the SSL monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn Try to hack the XSS sensor, maybe it will quantify the virtual program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4061de59-d365-4aaf-80fb-2070dce4439e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:44:13.63563+00:00",
+    "project_id": "13145a0e-6fad-46ca-81cb-25b9aea344b7",
+    "updated_at": "2026-12-26T05:44:13.63563+00:00",
+    "archived_at": null,
+    "user_story_id": "2df5da8d-9cf0-488e-a1a0-b28b7df69eba",
+    "acceptance_criterion_ids": [
+      "e802cb82-fa18-4080-9c3c-fc7ea387dc2d"
+    ]
+  }
+}

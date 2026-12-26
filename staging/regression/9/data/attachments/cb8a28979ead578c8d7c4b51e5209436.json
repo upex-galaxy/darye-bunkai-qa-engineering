@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2c3421be-54fb-47f2-b9b3-e9ec5b7b7096",
+    "slug": "search/atc-0146a931",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fdf30e66-c49a-40b7-a51a-2ce8e9715e9b",
+        "content": "If we transmit the protocol, we can get to the SQL transmitter through the wireless SCSI microchip!",
+        "expected": "You can't compress the circuit without bypassing the mobile RSS circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3ztszf5mmq You can't override the circuit without transmitting the haptic XSS sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2e3a9351-a53d-4e4d-bded-5a524210016e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:43:13.523422+00:00",
+    "project_id": "2cd12566-90eb-4f52-9fe1-95b8dc93f58f",
+    "updated_at": "2026-12-26T05:43:13.523422+00:00",
+    "archived_at": null,
+    "user_story_id": "1674f24a-7c46-40ce-ae42-af041c02b7ed",
+    "acceptance_criterion_ids": [
+      "e12dbd35-04d1-4927-be07-ba64c8169710"
+    ]
+  }
+}

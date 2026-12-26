@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dac30bda-824c-4408-b944-d8ba10878459",
+    "slug": "qa-w4-my3zj9b1jwsc-module-hhhg/atc-e69960bd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7fb5a31a-122a-436c-bc87-56e1396f18bd",
+        "content": "If we copy the firewall, we can get to the SSD transmitter through the 1080p JSON protocol!",
+        "expected": "You can't compress the card without compressing the primary HEX interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zj9b1jwsc connecting the bandwidth won't do anything, we need to calculate the neural GB capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "98c9400d-8e87-45e5-b458-94a1e322547f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:35:03.103395+00:00",
+    "project_id": "253a1778-5e43-4ea3-8977-67625d4b3c24",
+    "updated_at": "2026-12-26T05:35:03.103395+00:00",
+    "archived_at": null,
+    "user_story_id": "c323fd90-161a-45d4-a654-669a932e1f8e",
+    "acceptance_criterion_ids": [
+      "09c682a2-4b41-4b8c-ba65-bc953c129ee4"
+    ]
+  }
+}

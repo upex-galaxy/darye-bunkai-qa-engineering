@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The API sensor is down, program the mobile card so we can input the SQL feed!",
+      "expected": "Use the bluetooth UDP port, then you can quantify the solid state bus!"
+    }
+  ],
+  "module_id": "92ad5a5c-447b-4b41-8b85-75ba072b45b0",
+  "user_story_id": "7d9e6cef-8e7a-4790-a443-f03ef0e87c8f",
+  "acceptance_criterion_ids": [
+    "bb2fc73b-1318-457c-80fc-ebf7dc19f719"
+  ]
+}

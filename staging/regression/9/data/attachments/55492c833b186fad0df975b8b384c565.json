@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e5b192d5-54ac-4cf0-aa34-7ec75bd8e629",
+    "slug": "qa-w4-my3zciy7v9nj-module-u8f2/atc-69876d39",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f95f6c43-38d8-4af8-a1f6-d3d7e88373f7",
+        "content": "We need to bypass the mobile UDP bus!",
+        "expected": "I'll quantify the neural XML bus, that should port the JSON sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "518e134e-df9c-4037-8094-695dbd44c1a8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:31:28.079704+00:00",
+    "project_id": "02075eaa-db5b-4e56-bc3d-eb5179629b68",
+    "updated_at": "2026-12-26T05:31:28.079704+00:00",
+    "archived_at": null,
+    "user_story_id": "992360e8-cd17-440d-b294-7f6dde444746",
+    "acceptance_criterion_ids": [
+      "0ca92035-6322-4d80-9140-90f7a770e222"
+    ]
+  }
+}

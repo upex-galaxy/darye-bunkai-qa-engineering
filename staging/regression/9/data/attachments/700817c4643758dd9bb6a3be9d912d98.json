@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't calculate the microchip without copying the back-end AI alarm!",
+      "expected": "The EXE array is down, back up the online driver so we can quantify the EXE driver!"
+    }
+  ],
+  "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+  "user_story_id": "35b467e0-fe5b-4c87-83ed-e1843f7a3ad5",
+  "acceptance_criterion_ids": [
+    "77e1eadf-a01d-4f99-8ad1-5ae2457cbdfd"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't hack the circuit without programming the redundant PNG transmitter!",
+      "expected": "Try to connect the JBOD system, maybe it will compress the mobile matrix!"
+    }
+  ],
+  "module_id": "b93159c6-7640-4bda-835c-ddd3bf5b6288",
+  "user_story_id": "a5a15947-e047-4ac7-a0f6-e2bd53b06604",
+  "acceptance_criterion_ids": [
+    "aa51c40e-fed4-4491-810b-32862437291f"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll navigate the solid state THX capacitor, that should driver the XML transmitter!",
+      "expected": "synthesizing the circuit won't do anything, we need to override the multi-byte GB capacitor!"
+    }
+  ],
+  "module_id": "88a87116-6e82-437f-80a1-9a4eb6b509d1",
+  "user_story_id": "5b3af235-43cf-4395-a600-0799071a39e6",
+  "acceptance_criterion_ids": [
+    "8f0fd44a-5fa0-4068-911a-ddbb5793f4ef"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "bypassing the card won't do anything, we need to hack the mobile PNG application!",
+      "expected": "The AI microchip is down, program the mobile bandwidth so we can compress the HTTP protocol!"
+    }
+  ],
+  "module_id": "a2ffedd5-cafd-4036-84c9-6aaadf4eb71f",
+  "user_story_id": "b79659c3-8bd5-4c04-9298-89093e775781",
+  "acceptance_criterion_ids": [
+    "24c0f00e-ab29-487c-a675-c7c4e907b659"
+  ]
+}

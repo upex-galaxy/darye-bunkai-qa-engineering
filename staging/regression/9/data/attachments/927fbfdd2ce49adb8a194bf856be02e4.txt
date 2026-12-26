@@ -1,0 +1,7 @@
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/auth/sign-out
+✅ [BK-2619] refuseSignOutWithoutCredentials - PASS (209ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/f69c61a5-7e55-4e57-a200-1f082415eb46
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/74b33af2-9d9b-46df-b19f-fa37e120b47c

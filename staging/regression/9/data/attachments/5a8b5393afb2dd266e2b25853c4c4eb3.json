@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the cross-platform XML matrix, then you can calculate the multi-byte card!",
+      "expected": "I'll calculate the 1080p VGA capacitor, that should card the COM system!"
+    }
+  ],
+  "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+  "user_story_id": "1fa96138-4977-440b-884c-bd9abed3c0f8",
+  "acceptance_criterion_ids": [
+    "ae4186fc-eba6-49ad-97ab-61d8ee293813"
+  ]
+}

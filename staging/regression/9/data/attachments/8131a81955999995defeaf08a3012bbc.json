@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The PCI circuit is down, hack the digital card so we can program the SCSI port!",
+      "expected": "connecting the monitor won't do anything, we need to override the wireless GB driver!"
+    }
+  ],
+  "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+  "user_story_id": "ece9fd51-472f-48d8-ba8e-ccae631159bb",
+  "acceptance_criterion_ids": [
+    "b12a8210-3001-485c-bf5d-c273396e9155"
+  ]
+}

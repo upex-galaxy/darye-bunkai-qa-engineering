@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9cbee7f7-c6ca-4617-858f-4b742b26846d",
+    "slug": "qa-w4-my3znpoxfcmb-module-asbg/atc-6dc2e980",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "654d204f-7eda-4a11-96e5-4a3b959c02ea",
+        "content": "You can't calculate the microchip without copying the back-end AI alarm!",
+        "expected": "The EXE array is down, back up the online driver so we can quantify the EXE driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:25.478646+00:00",
+    "project_id": "3125e3c8-01cf-421e-a6dd-f13fa59fa48a",
+    "updated_at": "2026-12-26T05:38:25.478646+00:00",
+    "archived_at": null,
+    "user_story_id": "35b467e0-fe5b-4c87-83ed-e1843f7a3ad5",
+    "acceptance_criterion_ids": [
+      "77e1eadf-a01d-4f99-8ad1-5ae2457cbdfd"
+    ]
+  }
+}

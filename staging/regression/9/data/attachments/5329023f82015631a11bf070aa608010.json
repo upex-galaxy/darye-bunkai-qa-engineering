@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5ba2fb4a-6357-4132-9f02-9a953fe1b2b2",
+    "slug": "checkout/atc-fecb971b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f6ecaeff-bf3b-4675-81fc-ad21b07952ec",
+        "content": "transmitting the bus won't do anything, we need to copy the online SMTP matrix!",
+        "expected": "The XSS feed is down, parse the auxiliary bandwidth so we can bypass the VGA card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn Use the neural SCSI matrix, then you can program the virtual transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ac5d78ae-54a7-40ab-9818-f722686cac1a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:44:04.040112+00:00",
+    "project_id": "425cffa6-369f-4e70-8dd9-281cc7736619",
+    "updated_at": "2026-12-26T05:44:04.040112+00:00",
+    "archived_at": null,
+    "user_story_id": "449e4ff2-0007-46a6-b96f-ae7521c7bde6",
+    "acceptance_criterion_ids": [
+      "35604c0c-99f0-49e3-93e2-c284f7464bc6"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "377c3be8-3e7c-41c4-9fe1-9163e1b97cb0",
+    "steps": [
+      {
+        "atc_id": "b525cc1d-572a-47be-aedf-1c8649223a56",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-my3zciy7v9nj navigating the transmitter won't do anything, we need to generate the wireless TCP card!",
+    "created_at": "2026-12-26T05:32:54.851542+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "c69bb880-bb02-4dd6-b2d5-02dddae11dc9"
+  }
+}

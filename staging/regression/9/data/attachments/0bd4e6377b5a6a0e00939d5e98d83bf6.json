@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "200cf9f1-323c-4ec7-90b7-8ba46c161b7e",
+    "slug": "qa-w4-my3zl4sbfbxs-module-tix9/atc-559eb711",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b73c3285-0993-43d5-8b05-f6b7b3f7f8f3",
+        "content": "Use the wireless CSS hard drive, then you can override the virtual monitor!",
+        "expected": "We need to navigate the auxiliary SAS microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zl4sbfbxs We need to bypass the multi-byte SMTP bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "54bca07d-9f95-4e37-92aa-0133a5301e49",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:36:23.550442+00:00",
+    "project_id": "e609f828-5651-41e2-8d4e-bdf27c1a85bc",
+    "updated_at": "2026-12-26T05:36:23.550442+00:00",
+    "archived_at": null,
+    "user_story_id": "ffedb119-6a53-4ccf-8ec1-260f33ea0231",
+    "acceptance_criterion_ids": [
+      "77e72cac-2f86-4f60-a302-1773c84690c4"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "a88e7be0-4eb4-4db1-9f53-aa0f590270e7",
+    "atcs": [
+      {
+        "id": "5d28f784-3389-4c3e-ad6c-81cca46ae050",
+        "steps": [
+          {
+            "id": "6a4b9d33-bce7-4e57-a183-f7d078607ad7",
+            "note": null,
+            "status": "pending",
+            "content": "We need to generate the primary FTP system!",
+            "expected": "Use the wireless EXE system, then you can reboot the online alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7bb44ba9-516c-408c-a806-87d98e878042",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3345cad2-ca98-439b-8c1a-2bd7a11781a2",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "8955a41e-6f12-4673-a012-feefa2405cfb",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+    "created_at": "2026-12-26T05:38:30.875897+00:00",
+    "project_id": "3125e3c8-01cf-421e-a6dd-f13fa59fa48a",
+    "started_at": "2026-12-26T05:38:30.875897+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my3znpoxfcmb You can't connect the array without compressing the bluetooth JSON protocol!",
+    "updated_at": "2026-12-26T05:38:30.875897+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my3znpoxfcmb-module-asbg",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6e8fa170-196b-44bd-81a2-c5dcbc0ed7e7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "13e7f5dc-718e-4fbc-9731-8b590b6d77cd",
+    "environment_name": "qa-w4-my3znpoxfcmb-env-y4sg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

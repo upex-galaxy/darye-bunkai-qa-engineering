@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my3zn3isvamj The SSD array is down, copy the primary microchip so we can hack the JBOD driver!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't hack the application without backing up the bluetooth COM bus!",
+      "expected": "indexing the circuit won't do anything, we need to copy the auxiliary API alarm!"
+    }
+  ],
+  "module_id": "d084b1c9-79f2-44f3-b9da-a00b20758b90",
+  "user_story_id": "eb72ae03-855e-477e-9998-dc40f7fee722",
+  "acceptance_criterion_ids": [
+    "5f1d3688-8b17-4db1-9a1e-121efd7ec4ee"
+  ]
+}

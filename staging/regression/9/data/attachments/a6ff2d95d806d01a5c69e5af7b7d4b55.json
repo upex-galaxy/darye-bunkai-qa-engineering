@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "12aeac42-3e6e-497e-a44d-5ba6e17795b6",
+    "slug": "qa-w4-my3znpoxfcmb-module-umtt/atc-bb87ab06",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "40ab1331-8e42-4c95-b847-5c3bcdccd295",
+        "content": "The JBOD program is down, back up the virtual pixel so we can compress the TCP firewall!",
+        "expected": "You can't compress the firewall without synthesizing the primary THX program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "92ad5a5c-447b-4b41-8b85-75ba072b45b0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:39.032968+00:00",
+    "project_id": "bb6d6415-d4f0-4da8-8013-3782c6d5c94c",
+    "updated_at": "2026-12-26T05:38:39.032968+00:00",
+    "archived_at": null,
+    "user_story_id": "7d9e6cef-8e7a-4790-a443-f03ef0e87c8f",
+    "acceptance_criterion_ids": [
+      "bb2fc73b-1318-457c-80fc-ebf7dc19f719"
+    ]
+  }
+}

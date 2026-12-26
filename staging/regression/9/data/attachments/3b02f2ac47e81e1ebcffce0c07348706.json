@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "260c499c-a40f-432c-84e2-a131b3fce8c7",
+    "atcs": [
+      {
+        "id": "df94bf1b-e631-4b23-a9c9-0998986828a1",
+        "steps": [
+          {
+            "id": "4c3a9e80-6b08-455c-b5d0-91566ec1300b",
+            "note": null,
+            "status": "pending",
+            "content": "Use the redundant PCI bandwidth, then you can override the neural card!",
+            "expected": "I'll input the optical EXE transmitter, that should hard drive the VGA protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d15d2cfb-faa4-47cb-bb68-af317c76f5f1",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "41897c99-a1c6-45df-aa8c-719fc223b1d1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "481b5384-b739-4aa6-bfb9-5fc3f2a93f91",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "925338a6-d512-4273-942c-9f980f005775",
+    "created_at": "2026-12-26T05:39:32.980848+00:00",
+    "project_id": "66093d8e-864c-4e77-aa88-3bb263b4e0ec",
+    "started_at": "2026-12-26T05:39:32.980848+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my3znpoxfcmb The XML bandwidth is down, input the multi-byte array so we can reboot the COM matrix!",
+    "updated_at": "2026-12-26T05:39:32.980848+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my3znpoxfcmb-module-3nai",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f23e105a-713f-48e9-b9f8-d37bfbd48d52",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "ad6553b9-db1b-48b2-9a3d-ae87366f84bd",
+    "environment_name": "qa-w4-my3znpoxfcmb-env-fyw8",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

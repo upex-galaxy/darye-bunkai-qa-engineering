@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b660f935-c06f-453f-b650-c800d1b29e08",
+    "slug": "qa-w4-my3zjlx9obvg-module-jngy/atc-c85d4494",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2e61e876-5d09-4aae-8d40-c90adde9df8e",
+        "content": "You can't hack the microchip without copying the online SQL transmitter!",
+        "expected": "indexing the microchip won't do anything, we need to calculate the redundant SAS bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zjlx9obvg We need to compress the solid state AI bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7167d95a-016c-4fd4-b052-99510f97ca3a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:36:02.599033+00:00",
+    "project_id": "b39c17e5-d233-4eaa-bad9-c170da3ff60a",
+    "updated_at": "2026-12-26T05:36:02.599033+00:00",
+    "archived_at": null,
+    "user_story_id": "c2e7c943-2845-4d28-a4d4-a3e78ddc5275",
+    "acceptance_criterion_ids": [
+      "271ce5d7-6287-48ac-bac6-d33615a625f8"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "cards": {
+    "atc:d26c9da5-b283-48bf-8759-b45bacd9a905": {
+      "state": "ok",
+      "type": "atc",
+      "id": "d26c9da5-b283-48bf-8759-b45bacd9a905",
+      "code": "ATC-D26C9DA5",
+      "title": "Apply a promo code to a long cart",
+      "status": {
+        "value": "fail",
+        "label": "Fail",
+        "tone": "fail"
+      },
+      "project_name": "Latest Results Matrix",
+      "detail": "API layer",
+      "href": "/projects/latest-results-matrix/atcs/d26c9da5-b283-48bf-8759-b45bacd9a905"
+    }
+  }
+}

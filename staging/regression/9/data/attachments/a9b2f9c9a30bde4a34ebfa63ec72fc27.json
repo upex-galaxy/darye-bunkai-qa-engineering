@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fb7aba93-e915-4a66-92f6-2c0aacc8d5f3",
+    "slug": "checkout/atc-34865a47",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "865c7845-d66a-47e1-b9a4-9e1b60f0e44e",
+        "content": "Try to copy the IB sensor, maybe it will quantify the wireless interface!",
+        "expected": "synthesizing the application won't do anything, we need to hack the auxiliary ADP circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zqxpztaoy You can't bypass the matrix without compressing the virtual IB array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9780d39f-e7cb-4cad-84cf-5058ceb83ee8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:42:57.298755+00:00",
+    "project_id": "438174d7-462d-4e90-abac-1019172437ad",
+    "updated_at": "2026-12-26T05:42:57.298755+00:00",
+    "archived_at": null,
+    "user_story_id": "016a7506-d307-4240-9ccc-b3348cddf489",
+    "acceptance_criterion_ids": [
+      "ccc778b0-8624-493d-9453-88d6129422b0"
+    ]
+  }
+}

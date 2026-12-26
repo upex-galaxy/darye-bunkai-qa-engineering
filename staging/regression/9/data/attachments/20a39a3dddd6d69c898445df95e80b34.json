@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0eaccd49-0a7e-4654-af89-dd767f0aac9f",
+    "slug": "qa-w4-my3zciy7v9nj-module-ib2r/atc-bd8f21c7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f186a7d8-1078-4bca-998b-455f3d21843c",
+        "content": "If we bypass the system, we can get to the JBOD matrix through the cross-platform SSL bandwidth!",
+        "expected": "You can't reboot the feed without compressing the back-end UTF8 program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ce07d104-4ad8-4ef3-b057-38e2286ce316",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:31:20.478586+00:00",
+    "project_id": "11bcac1f-63a4-44c8-b874-8957b17aed6f",
+    "updated_at": "2026-12-26T05:31:20.478586+00:00",
+    "archived_at": null,
+    "user_story_id": "806a2afe-8564-42f5-a90d-59d6a1e62972",
+    "acceptance_criterion_ids": [
+      "73e3d418-cf06-43f8-b409-f8ff01ae8283"
+    ]
+  }
+}

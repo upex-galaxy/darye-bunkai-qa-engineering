@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "cbcd621b-497f-452d-b153-888c4477990e",
+    "atcs": [
+      {
+        "id": "7006cace-fe0b-4707-932a-94e99a539a44",
+        "slug": "qa-w4-my3zlneknxvo-module-4omv/atc-167a0ce8",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "6a4ef9cf-9857-4345-8c95-99d449fab8f4",
+            "content": "The CLI panel is down, compress the redundant protocol so we can bypass the VGA circuit!",
+            "expected": "Use the haptic PCI sensor, then you can compress the haptic program!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my3zlneknxvo I'll reboot the open-source UDP panel, that should firewall the COM alarm!",
+        "status": "pass",
+        "step_id": "ecc74211-fd8e-4068-87e5-fce31b5abde3",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-26T05:36:50.593005+00:00",
+    "updated_at": "2026-12-26T05:36:50.593005+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "96c3f580-1f76-4e05-9dc3-650b1ca0de5f"
+  }
+}

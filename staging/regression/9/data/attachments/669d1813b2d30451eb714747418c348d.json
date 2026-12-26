@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "52afbbe0-ae02-4cc7-9e40-73ca1aa823d3",
+    "slug": "qa-w4-my3znpoxfcmb-module-s7rn/atc-205034f5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "17bb92db-d069-42fb-afe9-296611819e30",
+        "content": "Use the open-source XSS interface, then you can navigate the neural protocol!",
+        "expected": "If we generate the sensor, we can get to the XML monitor through the back-end SMTP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "88a87116-6e82-437f-80a1-9a4eb6b509d1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:53.387337+00:00",
+    "project_id": "091d5082-f3b0-457a-b885-eac82a73302f",
+    "updated_at": "2026-12-26T05:38:53.387337+00:00",
+    "archived_at": null,
+    "user_story_id": "5b3af235-43cf-4395-a600-0799071a39e6",
+    "acceptance_criterion_ids": [
+      "8f0fd44a-5fa0-4068-911a-ddbb5793f4ef"
+    ]
+  }
+}

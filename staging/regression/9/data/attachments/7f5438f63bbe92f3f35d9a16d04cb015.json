@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b29f500d-214d-416e-a201-5e8232cd2352",
+    "slug": "empty-lab/atc-43cae805",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1e834cd5-efce-44c2-93b5-c56cb19444c3",
+        "content": "Try to back up the OCR driver, maybe it will bypass the primary bandwidth!",
+        "expected": "We need to reboot the mobile SSL circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived-only probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8a03b0b5-d6e5-49dc-8a60-ff35e154cca1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:42:45.291143+00:00",
+    "project_id": "afba554f-dc93-4222-90b3-7407b65d1005",
+    "updated_at": "2026-12-26T05:42:45.291143+00:00",
+    "archived_at": null,
+    "user_story_id": "55e82676-270c-4e7f-bf62-43df0bf8ec46",
+    "acceptance_criterion_ids": [
+      "3ceb13f1-2f21-431d-99c2-21c393f2d8fd"
+    ]
+  }
+}

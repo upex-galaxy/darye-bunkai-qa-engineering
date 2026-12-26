@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9c21557-bfe8-49ad-91e5-853dea337317",
+    "slug": "qa-w4-my3zn3isvamj-module-corh/atc-ff25bf91",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "14ba5fc7-0def-44e1-bdd3-01e705d51d96",
+        "content": "parsing the capacitor won't do anything, we need to program the virtual SQL firewall!",
+        "expected": "Try to program the UDP port, maybe it will parse the wireless alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zn3isvamj Use the mobile EXE hard drive, then you can override the bluetooth monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bb25ba23-35fa-41e8-a842-706e2b5adaec",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:06.025881+00:00",
+    "project_id": "4bcb4678-f841-4fda-b90d-78111597de29",
+    "updated_at": "2026-12-26T05:38:06.025881+00:00",
+    "archived_at": null,
+    "user_story_id": "d5c21b6d-2107-4447-9972-a807b853bed5",
+    "acceptance_criterion_ids": [
+      "bd20139a-6762-479f-8d49-79a750198811"
+    ]
+  }
+}

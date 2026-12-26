@@ -1,0 +1,15 @@
+✅ [BK-2609] refuseRevokedPatsOnPatRoutes - PASS (2172ms)
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+✅ [BK-2607] authenticateWithOtherUserPats - PASS (608ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/d3ffe28f-2106-458d-abee-4b7a1e9957dd
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/79c74f02-a748-4845-8242-9e2c71332b11
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/274e4fb1-241a-4a8f-98a1-089187d20b8f
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/0c9519b7-d215-4cc9-85d1-eaa622efd50b

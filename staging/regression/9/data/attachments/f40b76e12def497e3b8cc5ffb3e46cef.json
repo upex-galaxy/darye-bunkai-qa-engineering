@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a433b1ac-823f-4928-9cfe-0cdbc3746a46",
+    "slug": "qa-w4-my3znpoxfcmb-module-asbg/atc-9896518f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fe607692-f6b2-4b5a-8d8c-9a9c5530e5d4",
+        "content": "Try to parse the CLI program, maybe it will bypass the open-source circuit!",
+        "expected": "Use the back-end VGA system, then you can hack the open-source transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:25.121923+00:00",
+    "project_id": "3125e3c8-01cf-421e-a6dd-f13fa59fa48a",
+    "updated_at": "2026-12-26T05:38:25.121923+00:00",
+    "archived_at": null,
+    "user_story_id": "35b467e0-fe5b-4c87-83ed-e1843f7a3ad5",
+    "acceptance_criterion_ids": [
+      "77e1eadf-a01d-4f99-8ad1-5ae2457cbdfd"
+    ]
+  }
+}

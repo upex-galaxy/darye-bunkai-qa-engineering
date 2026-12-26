@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f19a9c80-48fd-42ba-a323-e103d4202667",
+    "slug": "qa-w4-my3zciy7v9nj-module-gmuj/atc-a83f4912",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2fb67288-738e-4931-9040-259fe3a2a30f",
+        "content": "You can't index the feed without copying the digital DRAM program!",
+        "expected": "Use the bluetooth AI application, then you can back up the auxiliary program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7c163a75-4587-46c5-be87-77ea843f1ee6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:31:25.999246+00:00",
+    "project_id": "b5a8fcf3-36e5-4cfe-b9b6-cc27e89660b2",
+    "updated_at": "2026-12-26T05:31:25.999246+00:00",
+    "archived_at": null,
+    "user_story_id": "0101f53e-e2e2-44c0-8adb-2ee0b86ebc6d",
+    "acceptance_criterion_ids": [
+      "975b6573-c8dd-4a19-9e04-78264a41cae7"
+    ]
+  }
+}

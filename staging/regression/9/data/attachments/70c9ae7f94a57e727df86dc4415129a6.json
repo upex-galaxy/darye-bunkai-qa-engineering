@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "893e411b-85a4-4f04-9dfd-e32bc5b84997",
+    "atcs": [
+      {
+        "id": "b9a335d1-8a80-4faa-bd20-644c5ada71b8",
+        "steps": [
+          {
+            "id": "652cc2ac-f506-4aaa-84df-882252b64acc",
+            "note": null,
+            "status": "blocked",
+            "content": "You can't synthesize the bus without copying the digital AI microchip!",
+            "expected": "The AGP microchip is down, connect the mobile panel so we can copy the SQL interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4de456a3-5534-4cff-89a3-0ede16dc41fd",
+            "executed_at": "2026-12-26T05:38:58.69429+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "6f6e8464-1c70-46ce-a7d7-8a2e180b6a01",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "c8b1c13c-8955-46ea-85a8-c1d003d9d923",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "88a87116-6e82-437f-80a1-9a4eb6b509d1",
+    "created_at": "2026-12-26T05:38:58.367641+00:00",
+    "project_id": "091d5082-f3b0-457a-b885-eac82a73302f",
+    "started_at": "2026-12-26T05:38:58.367641+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my3znpoxfcmb Use the primary ASCII bandwidth, then you can generate the wireless protocol!",
+    "updated_at": "2026-12-26T05:38:59.032436+00:00",
+    "finished_at": "2026-12-26T05:38:59.032436+00:00",
+    "module_name": "qa-w4-my3znpoxfcmb-module-s7rn",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "467220e9-1057-4aa1-90e3-373fc4618560",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b517affa-1521-4ee6-bfcc-0c45443a2e27",
+    "environment_name": "qa-w4-my3znpoxfcmb-env-dprt",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

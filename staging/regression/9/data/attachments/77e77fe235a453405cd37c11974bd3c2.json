@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0d397cfc-6054-4f93-bac9-ec073491f3d9",
+    "slug": "checkout/atc-6c606ad6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7b1edf05-637b-4ab0-87d7-368d598ba2de",
+        "content": "You can't override the array without compressing the neural PNG port!",
+        "expected": "I'll override the cross-platform HTTP card, that should protocol the VGA protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zciy7v9nj Try to copy the SQL interface, maybe it will copy the primary port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cf4adb16-28a9-41f5-95c6-0bf296a348cf",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:31:43.336594+00:00",
+    "project_id": "a7dc142a-5183-40f9-b2d6-b7b626bdd35b",
+    "updated_at": "2026-12-26T05:31:43.336594+00:00",
+    "archived_at": null,
+    "user_story_id": "367fe35b-b991-4b9b-8c83-16d987a70dea",
+    "acceptance_criterion_ids": [
+      "b0c0ba73-9666-4471-8c6b-7faf51a90441"
+    ]
+  }
+}

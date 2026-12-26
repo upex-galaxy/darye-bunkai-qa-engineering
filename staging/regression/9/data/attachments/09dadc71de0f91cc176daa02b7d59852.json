@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "577c8dbc-9514-4979-b2f0-219daa092fbc",
+    "slug": "checkout/atc-6ee50e1d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0f4faaaa-d0ae-4d9b-88b7-c5d4aba6b5dd",
+        "content": "I'll parse the auxiliary AI feed, that should application the AGP program!",
+        "expected": "generating the program won't do anything, we need to back up the solid state CLI array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3ztszf5mmq Use the neural SMS hard drive, then you can synthesize the cross-platform bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ce96631c-d436-4b97-82ac-c30fdedf26ea",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:43:07.967532+00:00",
+    "project_id": "2cd12566-90eb-4f52-9fe1-95b8dc93f58f",
+    "updated_at": "2026-12-26T05:43:07.967532+00:00",
+    "archived_at": null,
+    "user_story_id": "81411c76-6c88-4905-811f-8a892387439c",
+    "acceptance_criterion_ids": [
+      "52379062-6953-40dc-906c-a555e951c9b4"
+    ]
+  }
+}

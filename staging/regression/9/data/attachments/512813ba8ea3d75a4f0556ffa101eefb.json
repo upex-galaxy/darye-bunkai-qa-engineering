@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3345cad2-ca98-439b-8c1a-2bd7a11781a2",
+    "slug": "qa-w4-my3znpoxfcmb-module-asbg/atc-f894ddea",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7bb44ba9-516c-408c-a806-87d98e878042",
+        "content": "We need to generate the primary FTP system!",
+        "expected": "Use the wireless EXE system, then you can reboot the online alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:25.830704+00:00",
+    "project_id": "3125e3c8-01cf-421e-a6dd-f13fa59fa48a",
+    "updated_at": "2026-12-26T05:38:25.830704+00:00",
+    "archived_at": null,
+    "user_story_id": "35b467e0-fe5b-4c87-83ed-e1843f7a3ad5",
+    "acceptance_criterion_ids": [
+      "77e1eadf-a01d-4f99-8ad1-5ae2457cbdfd"
+    ]
+  }
+}

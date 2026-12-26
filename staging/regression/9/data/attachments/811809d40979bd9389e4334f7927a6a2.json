@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f55c3ede-a99e-49b8-84a7-c9d50f492c00",
+    "slug": "qa-w4-my3znpoxfcmb-module-46il/atc-77e80f8e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "83c08e7b-ec35-4aac-b771-dc55d0b3c230",
+        "content": "If we navigate the microchip, we can get to the PNG circuit through the online FTP matrix!",
+        "expected": "programming the pixel won't do anything, we need to compress the open-source USB hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a gift code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "51f428a3-e696-4fb4-a405-738aaf1a6718",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:40:25.831413+00:00",
+    "project_id": "f105a1a3-a0fd-4347-8c47-e096d7ea65bc",
+    "updated_at": "2026-12-26T05:40:25.831413+00:00",
+    "archived_at": null,
+    "user_story_id": "bcdda368-1300-4aff-a92d-aae47bca474b",
+    "acceptance_criterion_ids": [
+      "d6fba901-88dd-4100-a6af-53198d551503"
+    ]
+  }
+}

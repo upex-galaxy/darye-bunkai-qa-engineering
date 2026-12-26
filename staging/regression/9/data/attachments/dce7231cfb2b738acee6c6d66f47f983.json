@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "ecefbf95-d40e-4ffb-9928-e26628543a16",
+    "atcs": [
+      {
+        "id": "85d64f37-5e1e-4dc8-80a7-03045626b060",
+        "slug": "qa-w4-my3zjlx9obvg-module-iako/atc-39486bdd",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "8f309601-60e6-4d55-9cbe-cc906e8e92cd",
+            "content": "The DNS firewall is down, back up the cross-platform feed so we can bypass the UTF8 bandwidth!",
+            "expected": "We need to copy the auxiliary DNS protocol!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my3zjlx9obvg We need to hack the redundant SAS capacitor!",
+        "status": "pass",
+        "step_id": "fdfc064b-91ec-4736-b203-3fa95749a657",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-26T05:35:14.137851+00:00",
+    "updated_at": "2026-12-26T05:35:18.026963+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "95b40564-a539-4639-91a4-b4ebbaae9622"
+  }
+}

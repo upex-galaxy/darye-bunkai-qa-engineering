@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ab7172c7-5f32-4fcb-97d6-6fc592af50c1",
+    "slug": "checkout/atc-f422775b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7928b041-a3a8-430f-ae26-24dbbbf4dc3f",
+        "content": "Use the haptic COM port, then you can generate the online monitor!",
+        "expected": "You can't quantify the feed without copying the neural SCSI array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn We need to reboot the primary SMS protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ac5d78ae-54a7-40ab-9818-f722686cac1a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:44:03.397957+00:00",
+    "project_id": "425cffa6-369f-4e70-8dd9-281cc7736619",
+    "updated_at": "2026-12-26T05:44:03.397957+00:00",
+    "archived_at": null,
+    "user_story_id": "449e4ff2-0007-46a6-b96f-ae7521c7bde6",
+    "acceptance_criterion_ids": [
+      "1df381d4-cf3d-401a-aeac-52bed427a13c"
+    ]
+  }
+}

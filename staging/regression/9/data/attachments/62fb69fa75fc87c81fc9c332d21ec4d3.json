@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d84085db-79bc-477e-b2f0-0885758856fb",
+    "slug": "checkout/atc-0c458894",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a815f51b-e805-4671-8db5-f2356a8597c9",
+        "content": "We need to connect the back-end JSON protocol!",
+        "expected": "If we program the alarm, we can get to the RSS firewall through the virtual CLI protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn I'll transmit the open-source TCP capacitor, that should protocol the SCSI panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0347ef83-0101-4411-90f7-6b6f4016e7b4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:43:48.894521+00:00",
+    "project_id": "f31b392c-cc4c-4d29-aca9-ac9d08f7b911",
+    "updated_at": "2026-12-26T05:43:48.894521+00:00",
+    "archived_at": null,
+    "user_story_id": "eab41ee6-a157-449f-80a5-4de75e82acef",
+    "acceptance_criterion_ids": [
+      "5b413927-8822-41a1-8ca8-d388d84f054e"
+    ]
+  }
+}

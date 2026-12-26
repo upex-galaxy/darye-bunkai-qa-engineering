@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bc65716e-a66a-4806-974a-787b97e0e11e",
+    "slug": "checkout/atc-2d5a2a6c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "82636080-0dc1-44a7-8ca0-329bedc2f6ec",
+        "content": "You can't back up the feed without calculating the solid state SSL feed!",
+        "expected": "If we connect the program, we can get to the ASCII protocol through the optical HEX feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn transmitting the protocol won't do anything, we need to parse the bluetooth PNG pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ac5d78ae-54a7-40ab-9818-f722686cac1a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:44:01.06052+00:00",
+    "project_id": "425cffa6-369f-4e70-8dd9-281cc7736619",
+    "updated_at": "2026-12-26T05:44:01.06052+00:00",
+    "archived_at": null,
+    "user_story_id": "2b843a8e-3723-48f0-bce1-04232587490b",
+    "acceptance_criterion_ids": [
+      "999c9c79-b9f3-4cc3-b516-21fd6ef432f1"
+    ]
+  }
+}

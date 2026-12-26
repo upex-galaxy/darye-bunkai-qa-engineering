@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "367fe35b-b991-4b9b-8c83-16d987a70dea",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "b0c0ba73-9666-4471-8c6b-7faf51a90441",
+      "atcs": [
+        {
+          "id": "0d397cfc-6054-4f93-bac9-ec073491f3d9",
+          "slug": "checkout/atc-6c606ad6",
+          "test": {
+            "id": "1b7050c0-2a49-4d05-8ab7-282c8b5e91ba",
+            "title": "qa-w4-my3zciy7v9nj Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my3zciy7v9nj Try to copy the SQL interface, maybe it will copy the primary port!",
+          "module": {
+            "id": "cf4adb16-28a9-41f5-95c6-0bf296a348cf",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "eea1fd22-0bd8-492f-9aa3-449bc66ec583",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-26T05:31:44.622811+00:00",
+            "finished_at": "2026-12-26T05:31:45.57044+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "96ec5fc0-4a3f-4dee-a0e6-3d1a0fc0c183",
+      "atcs": [
+        {
+          "id": "2bab8aee-44a7-4796-9cc5-acda71a71ca4",
+          "slug": "checkout/atc-3af11495",
+          "test": {
+            "id": "1b7050c0-2a49-4d05-8ab7-282c8b5e91ba",
+            "title": "qa-w4-my3zciy7v9nj Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my3zciy7v9nj synthesizing the bandwidth won't do anything, we need to input the mobile USB capacitor!",
+          "module": {
+            "id": "cf4adb16-28a9-41f5-95c6-0bf296a348cf",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "eea1fd22-0bd8-492f-9aa3-449bc66ec583",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-26T05:31:44.622811+00:00",
+            "finished_at": "2026-12-26T05:31:45.57044+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

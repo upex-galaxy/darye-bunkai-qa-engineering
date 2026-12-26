@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we back up the card, we can get to the XML sensor through the solid state JBOD interface!",
+      "expected": "If we generate the transmitter, we can get to the SQL interface through the virtual TLS system!"
+    }
+  ],
+  "module_id": "61c933c4-c1a5-4938-8d80-0c3bb1066d96",
+  "user_story_id": "6704e624-f3ac-4600-b17c-91075f940b05",
+  "acceptance_criterion_ids": [
+    "0d2d1ba9-e453-484e-b1ed-0bb3a27f6a91"
+  ]
+}

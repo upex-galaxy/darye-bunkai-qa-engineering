@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to reboot the ASCII interface, maybe it will navigate the bluetooth application!",
+      "expected": "navigating the monitor won't do anything, we need to input the cross-platform PNG circuit!"
+    }
+  ],
+  "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+  "user_story_id": "95a3c8bf-f6e5-4b68-a6d2-fc1ada6eb156",
+  "acceptance_criterion_ids": [
+    "7a7bfe93-b0d7-49a7-924f-ee2d8c301d96"
+  ]
+}

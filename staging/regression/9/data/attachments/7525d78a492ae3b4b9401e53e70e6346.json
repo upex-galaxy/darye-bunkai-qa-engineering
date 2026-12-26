@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b033f5ac-774f-4dd8-9fe3-2650113447fe",
+    "slug": "search/atc-0f93c4b6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9726709a-2a6a-443d-af62-2dac68f5283c",
+        "content": "Use the wireless JSON microchip, then you can synthesize the virtual microchip!",
+        "expected": "Use the mobile TLS alarm, then you can bypass the redundant protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zuocwgxsn transmitting the sensor won't do anything, we need to calculate the auxiliary AGP bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "076d4248-eda4-4902-b192-2d23c37d5025",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:44:18.938641+00:00",
+    "project_id": "13145a0e-6fad-46ca-81cb-25b9aea344b7",
+    "updated_at": "2026-12-26T05:44:18.938641+00:00",
+    "archived_at": null,
+    "user_story_id": "0476de59-b8fb-4b36-894a-ea03756c36a9",
+    "acceptance_criterion_ids": [
+      "b8af389d-8c27-4e39-9d33-125988f17130"
+    ]
+  }
+}

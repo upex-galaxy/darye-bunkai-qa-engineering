@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to hack the bluetooth SQL sensor!",
+      "expected": "synthesizing the array won't do anything, we need to override the online SAS card!"
+    }
+  ],
+  "module_id": "88a87116-6e82-437f-80a1-9a4eb6b509d1",
+  "user_story_id": "5b3af235-43cf-4395-a600-0799071a39e6",
+  "acceptance_criterion_ids": [
+    "8f0fd44a-5fa0-4068-911a-ddbb5793f4ef"
+  ]
+}

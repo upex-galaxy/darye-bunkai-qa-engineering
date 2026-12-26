@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "31dc0173-ad65-44f7-b3ff-896055d3c765",
+    "slug": "checkout/atc-dbc16cd8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ab7687bc-c6e3-4388-8064-da26e295cdba",
+        "content": "I'll synthesize the open-source THX sensor, that should transmitter the EXE feed!",
+        "expected": "You can't connect the bus without synthesizing the solid state CSS card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3ztszf5mmq programming the interface won't do anything, we need to synthesize the auxiliary ASCII pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "40761625-9c70-4d92-8a6a-c0814dcaf3e7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:43:39.869293+00:00",
+    "project_id": "a98152d5-ddb7-482c-b396-20d2857477a4",
+    "updated_at": "2026-12-26T05:43:39.869293+00:00",
+    "archived_at": null,
+    "user_story_id": "999387c8-bcdb-4c89-8edd-53c787296acf",
+    "acceptance_criterion_ids": [
+      "ff04ee3e-88e6-445d-a1fe-ad336c0a771a"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b0163291-2a81-482f-9cc8-4cea1e81004f",
+    "slug": "qa-w4-my3zlneknxvo-module-2yde/atc-7ae0f9c4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7571694c-a99f-4b2f-b0d1-6c8e64e2cb7b",
+        "content": "If we copy the firewall, we can get to the VGA bandwidth through the bluetooth SSL bus!",
+        "expected": "Try to input the SSL monitor, maybe it will bypass the redundant port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zlneknxvo parsing the matrix won't do anything, we need to navigate the redundant TLS hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "157d78b0-712e-414e-970f-0bda4a47ea7f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:37:47.603473+00:00",
+    "project_id": "4e63223e-bbad-428c-8503-b7c3fce8062d",
+    "updated_at": "2026-12-26T05:37:47.603473+00:00",
+    "archived_at": null,
+    "user_story_id": "63908eac-d131-42ad-89a7-74b8bb0c5192",
+    "acceptance_criterion_ids": [
+      "bb0c15dc-b3cc-4a19-8b41-5ebead12c920"
+    ]
+  }
+}

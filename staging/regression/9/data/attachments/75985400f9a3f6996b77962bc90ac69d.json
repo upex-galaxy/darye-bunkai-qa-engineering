@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "df8b9f1d-8023-4dec-8b5b-83a37af590b7",
+    "slug": "qa-w4-my3znpoxfcmb-module-asbg/atc-210dac6d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "34c2d77a-24d7-4df8-bb7f-349621dea6f4",
+        "content": "I'll compress the digital AGP transmitter, that should system the IP protocol!",
+        "expected": "I'll compress the auxiliary UDP alarm, that should port the OCR program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c7ca77df-5052-4d79-ba0d-46fe4ea84568",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:38:24.329274+00:00",
+    "project_id": "3125e3c8-01cf-421e-a6dd-f13fa59fa48a",
+    "updated_at": "2026-12-26T05:38:24.329274+00:00",
+    "archived_at": null,
+    "user_story_id": "35b467e0-fe5b-4c87-83ed-e1843f7a3ad5",
+    "acceptance_criterion_ids": [
+      "77e1eadf-a01d-4f99-8ad1-5ae2457cbdfd"
+    ]
+  }
+}

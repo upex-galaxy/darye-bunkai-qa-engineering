@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "832b2645-5790-4365-9bf8-0ce546f79fee",
+    "slug": "qa-w4-my3znpoxfcmb-module-l5yb/atc-243fcf84",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b90033a6-7bb5-4ae4-80f0-eff0dfc74a81",
+        "content": "If we back up the card, we can get to the XML sensor through the solid state JBOD interface!",
+        "expected": "If we generate the transmitter, we can get to the SQL interface through the virtual TLS system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "61c933c4-c1a5-4938-8d80-0c3bb1066d96",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:39:54.240588+00:00",
+    "project_id": "7829eb29-190a-4f4b-a19c-ebd52215c13f",
+    "updated_at": "2026-12-26T05:39:54.240588+00:00",
+    "archived_at": null,
+    "user_story_id": "6704e624-f3ac-4600-b17c-91075f940b05",
+    "acceptance_criterion_ids": [
+      "0d2d1ba9-e453-484e-b1ed-0bb3a27f6a91"
+    ]
+  }
+}

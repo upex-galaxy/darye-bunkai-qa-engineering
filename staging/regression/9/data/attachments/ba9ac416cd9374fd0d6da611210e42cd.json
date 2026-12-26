@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7133843d-3d43-48ba-988c-7dc94cd0761d",
+    "slug": "qa-w4-my3znpoxfcmb-module-uvhq/atc-2ca56bc8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c03afe0f-78b8-47e1-bc46-77663111bbfb",
+        "content": "We need to compress the back-end HEX program!",
+        "expected": "If we copy the matrix, we can get to the AI card through the haptic SAS application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5863d460-5342-4010-a25e-366357c4dbe1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:39:42.681485+00:00",
+    "project_id": "aef93f15-40f0-466b-a518-7fc7c4ca9674",
+    "updated_at": "2026-12-26T05:39:42.681485+00:00",
+    "archived_at": null,
+    "user_story_id": "82634944-6fc9-4352-aca3-f62b2862919d",
+    "acceptance_criterion_ids": [
+      "d1ad963c-375d-41dd-8f80-d3662ea419de"
+    ]
+  }
+}

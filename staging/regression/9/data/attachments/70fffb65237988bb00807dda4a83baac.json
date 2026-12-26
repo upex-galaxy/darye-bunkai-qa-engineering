@@ -1,0 +1,44 @@
+{
+  "invites": [
+    {
+      "id": "ff41af32-ffca-4ca7-a006-df74d8099474",
+      "email": "bk-auto-w4-target-160458@olkiveneat.resend.app",
+      "role": "member",
+      "expires_at": "2027-01-02T05:33:46.259147+00:00",
+      "accepted_at": "2026-12-26T05:33:46.658987+00:00",
+      "revoked_at": null,
+      "created_at": "2026-12-26T05:33:46.259147+00:00",
+      "status": "accepted"
+    },
+    {
+      "id": "24c1af6a-3059-4d26-be04-514ca3045053",
+      "email": "bk-auto-w4-viewer-b53d33@olkiveneat.resend.app",
+      "role": "viewer",
+      "expires_at": "2027-01-02T05:33:45.202457+00:00",
+      "accepted_at": "2026-12-26T05:33:45.588712+00:00",
+      "revoked_at": null,
+      "created_at": "2026-12-26T05:33:45.202457+00:00",
+      "status": "accepted"
+    },
+    {
+      "id": "fdba03a5-02af-4c3d-94b7-1c7efd4a7db7",
+      "email": "bk-auto-w4-member-f9cc88@olkiveneat.resend.app",
+      "role": "member",
+      "expires_at": "2027-01-02T05:33:44.148267+00:00",
+      "accepted_at": "2026-12-26T05:33:44.510297+00:00",
+      "revoked_at": null,
+      "created_at": "2026-12-26T05:33:44.148267+00:00",
+      "status": "accepted"
+    },
+    {
+      "id": "da89de8a-94e1-4258-b1f9-a19ce820ffd2",
+      "email": "bk-auto-w4-admin-2988a9@olkiveneat.resend.app",
+      "role": "admin",
+      "expires_at": "2027-01-02T05:33:43.140668+00:00",
+      "accepted_at": "2026-12-26T05:33:43.49313+00:00",
+      "revoked_at": null,
+      "created_at": "2026-12-26T05:33:43.140668+00:00",
+      "status": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to copy the wireless SSD monitor!",
+      "expected": "You can't index the capacitor without programming the neural TCP microchip!"
+    }
+  ],
+  "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+  "user_story_id": "170447df-0dde-4da3-b3d8-cc0935b79064",
+  "acceptance_criterion_ids": [
+    "92f2dc31-72ff-4f96-bf17-cf87d5b604f7"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f35fdbc3-5ea9-4f94-b037-460463d19c73",
+    "slug": "qa-w4-my3zn3isvamj-module-j5pk/atc-36080391",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f184840f-24df-401e-807a-9c5374f3975b",
+        "content": "You can't hack the application without backing up the bluetooth COM bus!",
+        "expected": "indexing the circuit won't do anything, we need to copy the auxiliary API alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zn3isvamj The SSD array is down, copy the primary microchip so we can hack the JBOD driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d084b1c9-79f2-44f3-b9da-a00b20758b90",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:37:54.98693+00:00",
+    "project_id": "34eb2fb4-9249-4a4a-9987-8a2b91abc965",
+    "updated_at": "2026-12-26T05:37:54.98693+00:00",
+    "archived_at": null,
+    "user_story_id": "eb72ae03-855e-477e-9998-dc40f7fee722",
+    "acceptance_criterion_ids": [
+      "5f1d3688-8b17-4db1-9a1e-121efd7ec4ee"
+    ]
+  }
+}

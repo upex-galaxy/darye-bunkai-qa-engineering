@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2d2578df-22d8-4c93-a195-d7c4352d8e25",
+    "slug": "rollup-lab/atc-4e57dbf5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1c5e9d66-9877-4d82-8d5a-1380a95e875b",
+        "content": "compressing the array won't do anything, we need to transmit the redundant UTF8 alarm!",
+        "expected": "Try to generate the THX hard drive, maybe it will input the optical port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fac03d16-776b-4b64-aaef-a808ff3d3167",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:42:28.568901+00:00",
+    "project_id": "c3dad22b-28d1-4d88-9347-d423f20bf924",
+    "updated_at": "2026-12-26T05:42:28.568901+00:00",
+    "archived_at": null,
+    "user_story_id": "bb8a67a3-6820-4d34-b7d0-b3ebbcf0d37a",
+    "acceptance_criterion_ids": [
+      "a269a3e6-e86a-4f7a-a919-60e6b4f38a96"
+    ]
+  }
+}

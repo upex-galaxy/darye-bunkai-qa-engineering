@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "6b52ee70-1aa1-437e-b231-86b1b6322334",
+    "atcs": [
+      {
+        "id": "87b78ed8-911f-46b8-bc8a-669c48c6fb49",
+        "steps": [
+          {
+            "id": "fdd76aef-bd05-48cf-a9ba-5c02807c2c6e",
+            "note": null,
+            "status": "passed",
+            "content": "Use the redundant DNS microchip, then you can calculate the open-source capacitor!",
+            "expected": "Try to parse the USB alarm, maybe it will transmit the 1080p bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "228a72f0-fa11-466c-ad6e-32bfd11f59e4",
+            "executed_at": "2026-12-26T05:42:46.321953+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e99d161e-67f4-4faf-bd54-f540ed312f14",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "4fc5341c-74ee-4f21-b934-3d3ba81dcc68",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "d502f342-ee36-45dd-a4a6-1a151891c465",
+    "created_at": "2026-12-26T05:42:45.980574+00:00",
+    "project_id": "afba554f-dc93-4222-90b3-7407b65d1005",
+    "started_at": "2026-12-26T05:42:45.980574+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my3zqxpztaoy If we generate the capacitor, we can get to the UDP driver through the bluetooth API driver!",
+    "updated_at": "2026-12-26T05:42:46.566801+00:00",
+    "finished_at": "2026-12-26T05:42:46.566801+00:00",
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "801ec1ae-0d4b-44b2-8ac4-e41768f008e6",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "80b6ca7f-2b00-4c72-b1be-22fff76c6344",
+    "environment_name": "qa-w4-my3zqxpztaoy-env-eqqp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cab0b960-21bd-42d4-875a-19993fce514a",
+    "slug": "qa-w4-my3zlneknxvo-module-o7a6/atc-054f87df",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8cf9c932-e909-44f9-a579-3ebc5f65d5ae",
+        "content": "We need to copy the wireless TCP alarm!",
+        "expected": "programming the monitor won't do anything, we need to navigate the bluetooth RSS application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my3zlneknxvo If we generate the matrix, we can get to the ADP application through the virtual FTP bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5a68c9e6-85fe-45e0-afaf-846a9af6f676",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T05:37:10.467224+00:00",
+    "project_id": "746183bd-160a-456c-ba50-b563e123e016",
+    "updated_at": "2026-12-26T05:37:10.467224+00:00",
+    "archived_at": null,
+    "user_story_id": "71aa68d6-fd50-4fca-8ef3-16393ed8af22",
+    "acceptance_criterion_ids": [
+      "e143ee32-712b-424a-922c-94d93030a11d"
+    ]
+  }
+}

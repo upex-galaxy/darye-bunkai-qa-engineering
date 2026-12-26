@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to back up the OCR driver, maybe it will bypass the primary bandwidth!",
+      "expected": "We need to reboot the mobile SSL circuit!"
+    }
+  ],
+  "module_id": "8a03b0b5-d6e5-49dc-8a60-ff35e154cca1",
+  "user_story_id": "55e82676-270c-4e7f-bf62-43df0bf8ec46",
+  "acceptance_criterion_ids": [
+    "3ceb13f1-2f21-431d-99c2-21c393f2d8fd"
+  ]
+}

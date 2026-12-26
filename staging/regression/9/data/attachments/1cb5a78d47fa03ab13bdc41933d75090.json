@@ -1,0 +1,970 @@
+{
+  "data": [
+    {
+      "id": "957936fb-9d5f-4709-9081-2a9c5c75978e",
+      "title": "qa-w4-my3zciy7v9nj bug 51",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:38.917937+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "210fa647-b0f7-48cb-b562-a80050e06dac",
+      "title": "qa-w4-my3zciy7v9nj bug 50",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:38.341508+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "50443f85-01dc-4fbf-9868-51fc8668c0e0",
+      "title": "qa-w4-my3zciy7v9nj bug 49",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:37.800359+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "86cdc798-57c9-4f80-b3bc-cdc94a086d92",
+      "title": "qa-w4-my3zciy7v9nj bug 48",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:37.264961+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "e07441a6-80d9-4a0f-aa6e-87bf511ce5dd",
+      "title": "qa-w4-my3zciy7v9nj bug 47",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:36.752877+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "3e1a55b5-5b44-43a8-a355-ae17c22fd39c",
+      "title": "qa-w4-my3zciy7v9nj bug 46",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:36.256392+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "4c125715-146d-4c38-b3e2-434c777e38ba",
+      "title": "qa-w4-my3zciy7v9nj bug 45",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:35.699381+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "c9e2ca6f-2bcd-439d-b079-885b79a25d83",
+      "title": "qa-w4-my3zciy7v9nj bug 44",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:35.166164+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "ada6d93d-3b65-4683-95ce-e5c15b358a99",
+      "title": "qa-w4-my3zciy7v9nj bug 43",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:34.595413+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "2802703e-6332-4521-a603-edd05bb05b61",
+      "title": "qa-w4-my3zciy7v9nj bug 42",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:34.03243+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "9bb4bd25-e390-459a-b6f2-b9ee19dcaa35",
+      "title": "qa-w4-my3zciy7v9nj bug 41",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:33.49857+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "154444cf-f464-404a-825a-6fe4bf40a937",
+      "title": "qa-w4-my3zciy7v9nj bug 40",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:32.893395+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "9dcd2493-6933-4a0a-b811-5b30f5b8ebad",
+      "title": "qa-w4-my3zciy7v9nj bug 39",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:32.323171+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "42f58c26-9c72-44c3-be81-c40ce430682a",
+      "title": "qa-w4-my3zciy7v9nj bug 38",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:31.817471+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "57b18e90-2886-468c-849d-938afb07de01",
+      "title": "qa-w4-my3zciy7v9nj bug 37",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:31.315499+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "752cfebf-d45d-45d2-9d95-9480a73ad107",
+      "title": "qa-w4-my3zciy7v9nj bug 36",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:30.779964+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "f8213625-9d1f-480c-81a7-b9bd48e91976",
+      "title": "qa-w4-my3zciy7v9nj bug 35",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:30.210812+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "74e7d4c5-a38f-43f7-bca0-0098f415ad25",
+      "title": "qa-w4-my3zciy7v9nj bug 34",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:29.674101+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "fb405d28-0e22-4967-8036-2741be41c6c7",
+      "title": "qa-w4-my3zciy7v9nj bug 33",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:29.161088+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "8de2fc5c-2ad2-4b5c-86cc-03bd87376d59",
+      "title": "qa-w4-my3zciy7v9nj bug 32",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:28.621906+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "08e70970-120d-41e1-8718-e0f54fe0f916",
+      "title": "qa-w4-my3zciy7v9nj bug 31",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:27.883976+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "5d3fc596-33d0-4963-a1f3-b62968efb8af",
+      "title": "qa-w4-my3zciy7v9nj bug 30",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:27.371424+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "0fc983bc-4954-4c7b-8852-09c47da000bc",
+      "title": "qa-w4-my3zciy7v9nj bug 29",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:26.843127+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "acf3ba33-c227-42af-8a16-54a6216e678e",
+      "title": "qa-w4-my3zciy7v9nj bug 28",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:26.337909+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "6c16fe20-2397-4119-8909-cef720a0a261",
+      "title": "qa-w4-my3zciy7v9nj bug 27",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:25.76671+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "ef4f839c-f392-48bd-9ee5-c14159cab1fc",
+      "title": "qa-w4-my3zciy7v9nj bug 26",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:25.207047+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "4e3d2c81-bbd6-4b24-ae4f-3a3478f72436",
+      "title": "qa-w4-my3zciy7v9nj bug 25",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:24.674144+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "f77a37f4-425e-4009-bb18-ba79bee00201",
+      "title": "qa-w4-my3zciy7v9nj bug 24",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:24.151545+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "79a74a09-5010-412c-b916-4a14828d2fa7",
+      "title": "qa-w4-my3zciy7v9nj bug 23",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:23.63259+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "45829303-f4c4-4e76-8f33-2600626d5b93",
+      "title": "qa-w4-my3zciy7v9nj bug 22",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:23.102712+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "956cd490-dd36-440e-84fd-ea39b28165c6",
+      "title": "qa-w4-my3zciy7v9nj bug 21",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:22.524273+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "11b4dd14-a9bf-4c03-b616-cf18257a99b4",
+      "title": "qa-w4-my3zciy7v9nj bug 20",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:21.664233+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "60399f4f-e38e-439b-9d16-e678daf39aa9",
+      "title": "qa-w4-my3zciy7v9nj bug 19",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:21.142437+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "652b5feb-aae0-487b-aefc-c1db9b32ed3e",
+      "title": "qa-w4-my3zciy7v9nj bug 18",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:20.595936+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "5608bd6f-9a9c-4944-adb4-405a82151d68",
+      "title": "qa-w4-my3zciy7v9nj bug 17",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:20.050234+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "b3e8c09e-06b4-49c0-b612-3cc4f0ae77b8",
+      "title": "qa-w4-my3zciy7v9nj bug 16",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:19.511394+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "387c721d-54f0-4683-92c5-4c71055813c7",
+      "title": "qa-w4-my3zciy7v9nj bug 15",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:18.989847+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "04b2df71-b882-4e83-8a52-862d0707b483",
+      "title": "qa-w4-my3zciy7v9nj bug 14",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:18.417421+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "0c07cb27-4f43-4210-bfdf-a29daaca5a63",
+      "title": "qa-w4-my3zciy7v9nj bug 13",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:17.759092+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "4dfac220-361d-4e1a-b179-fdde9cb19652",
+      "title": "qa-w4-my3zciy7v9nj bug 12",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:17.215105+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "fed8827e-5a37-478b-9f76-7647bfaae718",
+      "title": "qa-w4-my3zciy7v9nj bug 11",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:16.660596+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "f2d75521-5fd7-43a4-a494-8d5239996062",
+      "title": "qa-w4-my3zciy7v9nj bug 10",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:16.131938+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "93037589-5c2a-403b-ae4a-d478d65b37ea",
+      "title": "qa-w4-my3zciy7v9nj bug 9",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:15.368085+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "cb84f38e-c1cf-424f-a3fd-4f2a7a709bee",
+      "title": "qa-w4-my3zciy7v9nj bug 8",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:14.719787+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "45c5dbf4-2975-48c5-b77a-b9fe3fed6dc9",
+      "title": "qa-w4-my3zciy7v9nj bug 7",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:14.101393+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "30f5e6e8-1e2a-42b3-9073-2bc0a03fa823",
+      "title": "qa-w4-my3zciy7v9nj bug 6",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:13.569783+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "0695ab1f-c48b-4e91-9d77-cf2f6d4a294f",
+      "title": "qa-w4-my3zciy7v9nj bug 5",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:13.049016+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "a6340a61-7bd1-4693-8135-203cae5186d2",
+      "title": "qa-w4-my3zciy7v9nj bug 4",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:12.492445+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "0acd1219-91cd-440b-954d-691f5bbbeeec",
+      "title": "qa-w4-my3zciy7v9nj bug 3",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:11.885069+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    },
+    {
+      "id": "995af037-c336-4b03-b864-118a70723d8c",
+      "title": "qa-w4-my3zciy7v9nj bug 2",
+      "module": {
+        "id": "4e6eee4a-7b14-46cf-be27-e3dc51399a71",
+        "name": "qa-w4-my3zciy7v9nj-module-upyt",
+        "path": "qa-w4-my3zciy7v9nj-module-upyt"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-26T05:33:11.320689+00:00",
+      "project_id": "7f4c8785-34c1-42d6-bf30-e822bd3a5189",
+      "project_name": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "project_slug": "qa-w4-my3zciy7v9nj-project-2r3f",
+      "workspace_id": "a0f3373b-dc45-486e-be6a-ceaabff5a5d1",
+      "assignee_user_id": null,
+      "assignee": null
+    }
+  ],
+  "aggregates": {
+    "by_status": {
+      "open": 51,
+      "closed": 0,
+      "resolved": 0,
+      "in_progress": 0
+    },
+    "by_severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 51,
+      "P4": 0
+    }
+  },
+  "next_cursor": "UDN8MjAyNi0xMi0yNlQwNTozMzoxMS4zMjA2ODkrMDA6MDB8OTk1YWYwMzctYzMzNi00YjAzLWI4NjQtMTE4YTcwNzIzZDhj",
+  "workspace_bug_count": 51
+}

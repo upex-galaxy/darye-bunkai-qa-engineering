@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d7ad43f7-9475-4007-b9f6-a4777d9885af",
+    "slug": "rollup-lab/atc-5196bb4b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "965f6241-ab4e-4f0d-b7fa-82811a81501c",
+        "content": "We need to reboot the mobile SCSI array!",
+        "expected": "I'll override the primary SQL driver, that should firewall the TLS firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:36.684687+00:00",
+    "project_id": "f20c5acf-be54-45af-8b43-e10b49eabba3",
+    "updated_at": "2026-12-27T05:28:36.684687+00:00",
+    "archived_at": null,
+    "user_story_id": "423a8fa0-e714-48d1-9994-2859fc220ff6",
+    "acceptance_criterion_ids": [
+      "852fc4a6-7205-424d-be81-964f56f97f35"
+    ]
+  }
+}

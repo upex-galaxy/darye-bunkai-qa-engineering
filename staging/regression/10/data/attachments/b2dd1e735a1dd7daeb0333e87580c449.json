@@ -1,0 +1,32 @@
+[
+  {
+    "attempt": "clear revoked_at on a revoked PAT",
+    "status": 200,
+    "rows": 0
+  },
+  {
+    "attempt": "clear expires_at on an active PAT",
+    "status": 403,
+    "rows": null
+  },
+  {
+    "attempt": "widen scopes to workspace:admin",
+    "status": 403,
+    "rows": null
+  },
+  {
+    "attempt": "move the PAT to another workspace",
+    "status": 403,
+    "rows": null
+  },
+  {
+    "attempt": "insert a new PAT row",
+    "status": 403,
+    "rows": null
+  },
+  {
+    "attempt": "delete an active PAT row",
+    "status": 403,
+    "rows": null
+  }
+]

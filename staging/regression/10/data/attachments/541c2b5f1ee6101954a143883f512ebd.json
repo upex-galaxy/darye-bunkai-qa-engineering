@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "b89d278b-534f-4abf-97a6-ea5140f3852f",
+    "atcs": [
+      {
+        "id": "4fb1d1e1-e30e-4358-a026-74ae90669ca9",
+        "steps": [
+          {
+            "id": "84b76002-d44c-4f0b-ba39-fa6115cf6fa9",
+            "note": null,
+            "status": "failed",
+            "content": "Use the multi-byte UTF8 application, then you can bypass the mobile driver!",
+            "expected": "We need to bypass the primary CLI bus!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e8f96dd7-10fd-4fa2-b911-26907e97dff5",
+            "executed_at": "2026-12-27T05:26:19.205122+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b51e5e42-c190-4256-adfc-4067ff214811",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "1fea8496-20bb-463a-b068-fb44d63c77f4",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "011cfc7b-bda8-4e81-b5c2-6408d9ce482a",
+    "created_at": "2026-12-27T05:26:18.926287+00:00",
+    "project_id": "0013d2d3-c362-46f2-9cae-af74ba44d5be",
+    "started_at": "2026-12-27T05:26:18.926287+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx The CSS pixel is down, generate the mobile program so we can input the CSS array!",
+    "updated_at": "2026-12-27T05:26:19.373751+00:00",
+    "finished_at": "2026-12-27T05:26:19.373751+00:00",
+    "module_name": "qa-w4-my5en6zrl5vx-module-e1mm",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "502a2c7b-907f-4f13-a4dd-544d2f17723a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2dc1b228-7b39-44e9-a752-857fef4a681b",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-mitg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

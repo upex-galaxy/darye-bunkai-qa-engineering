@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2a83c67f-cc3d-4e5b-963a-f7143e6c0131",
+    "slug": "qa-w4-my5emnq6jytt-module-ppjl/atc-daaf7d2a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fce7aa78-a253-49a9-97ae-e992a82786c8",
+        "content": "The USB panel is down, index the haptic system so we can override the IP application!",
+        "expected": "Use the virtual FTP driver, then you can program the primary capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5emnq6jytt Use the virtual JSON program, then you can copy the mobile pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9b870977-9d1b-4309-a7ea-aea806e5d69b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:22.948872+00:00",
+    "project_id": "187c1b19-b50d-4e48-8049-960a8f30b495",
+    "updated_at": "2026-12-27T05:25:22.948872+00:00",
+    "archived_at": null,
+    "user_story_id": "f3dc5da9-975b-42f9-8f9e-8d0d87655dfe",
+    "acceptance_criterion_ids": [
+      "22706423-f473-4a83-a820-9abc3df270bc"
+    ]
+  }
+}

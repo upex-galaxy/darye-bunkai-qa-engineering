@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my5en6zrl5vx You can't quantify the capacitor without generating the primary COM monitor!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to hack the SAS array, maybe it will parse the multi-byte alarm!",
+      "expected": "Try to back up the USB microchip, maybe it will input the bluetooth alarm!"
+    }
+  ],
+  "module_id": "d712531f-faa4-4d2a-9da4-8305d05a6f23",
+  "user_story_id": "bbf040c1-851d-4691-95d5-385cd1301454",
+  "acceptance_criterion_ids": [
+    "303a3b39-0b78-4709-9ff8-68d0712e8fb3"
+  ]
+}

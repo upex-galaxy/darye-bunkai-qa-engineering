@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b51e5e42-c190-4256-adfc-4067ff214811",
+    "slug": "qa-w4-my5en6zrl5vx-module-e1mm/atc-8cd485e2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e8f96dd7-10fd-4fa2-b911-26907e97dff5",
+        "content": "Use the multi-byte UTF8 application, then you can bypass the mobile driver!",
+        "expected": "We need to bypass the primary CLI bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "011cfc7b-bda8-4e81-b5c2-6408d9ce482a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:26:18.438534+00:00",
+    "project_id": "0013d2d3-c362-46f2-9cae-af74ba44d5be",
+    "updated_at": "2026-12-27T05:26:18.438534+00:00",
+    "archived_at": null,
+    "user_story_id": "814abad6-de61-40dd-ba78-70201234c4a7",
+    "acceptance_criterion_ids": [
+      "5d3adb3e-c31e-4451-83ed-5f78f4b35b99"
+    ]
+  }
+}

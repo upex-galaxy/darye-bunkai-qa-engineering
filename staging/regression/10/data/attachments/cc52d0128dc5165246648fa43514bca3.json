@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "8000ab07-0d3a-47ed-a767-fdb59b8786d8",
+    "steps": [
+      {
+        "atc_id": "6039f4d7-2ee9-4697-937e-f75d63918cf7",
+        "position": 1
+      }
+    ],
+    "title": "Invoice export",
+    "created_at": "2026-12-27T05:24:00.125375+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "cd8a9dea-ceaf-4c24-9505-8a9cb215ec1f"
+  }
+}

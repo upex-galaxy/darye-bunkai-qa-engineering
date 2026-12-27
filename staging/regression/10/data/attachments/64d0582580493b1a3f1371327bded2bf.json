@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e1cd6fa4-0cc7-4db0-8bb3-f605de76a23b",
+    "slug": "qa-w4-my5en6zrl5vx-module-y1zh/atc-9023f4db",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "262abe44-eaf6-4e9e-8f41-3acf30cdfc7e",
+        "content": "The OCR bandwidth is down, override the wireless array so we can bypass the SCSI microchip!",
+        "expected": "I'll override the mobile FTP hard drive, that should circuit the PCI port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd73ea3e-e577-4397-bfbe-5e8f7abf670c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:59.926684+00:00",
+    "project_id": "c36387b6-7452-4958-964f-95c3fda9d476",
+    "updated_at": "2026-12-27T05:25:59.926684+00:00",
+    "archived_at": null,
+    "user_story_id": "a179c084-505f-465a-b923-14e44f6ad398",
+    "acceptance_criterion_ids": [
+      "03771866-1f02-42fe-b2e2-9a8a82f02e86"
+    ]
+  }
+}

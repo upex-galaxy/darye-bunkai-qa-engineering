@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "757f9c81-cdd9-4bf0-a6ee-b710e4356c98",
+    "slug": "rollup-lab/atc-92ee2302",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d668a0ff-a9b0-41f7-8d13-fe9e8be2e3d1",
+        "content": "Use the optical SCSI driver, then you can generate the bluetooth hard drive!",
+        "expected": "Use the digital ASCII interface, then you can generate the back-end hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:39.725058+00:00",
+    "project_id": "f20c5acf-be54-45af-8b43-e10b49eabba3",
+    "updated_at": "2026-12-27T05:28:39.725058+00:00",
+    "archived_at": null,
+    "user_story_id": "5b0d0d2e-56cd-49b6-acf1-2cd55a947381",
+    "acceptance_criterion_ids": [
+      "94682852-2cfc-414b-a941-62d230efeba7"
+    ]
+  }
+}

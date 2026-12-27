@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll program the solid state AGP driver, that should bus the EXE feed!",
+      "expected": "You can't calculate the card without navigating the optical SQL bus!"
+    }
+  ],
+  "module_id": "0bd29c4e-1507-41e0-9274-416abe643871",
+  "user_story_id": "ced63e97-5683-4ab7-ab7f-da13b0cd872a",
+  "acceptance_criterion_ids": [
+    "bcf39c88-1b8a-4bf4-a62f-842dc20111c9"
+  ]
+}

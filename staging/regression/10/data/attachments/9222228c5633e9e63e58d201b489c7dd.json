@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The JSON alarm is down, reboot the redundant program so we can quantify the ASCII monitor!",
+      "expected": "The RAM monitor is down, program the optical feed so we can back up the SMS capacitor!"
+    }
+  ],
+  "module_id": "f78e07b7-d91f-45b4-894a-abe048904ad7",
+  "user_story_id": "bdb1f75a-cda4-4dbb-af12-0f65b1795661",
+  "acceptance_criterion_ids": [
+    "016ef05f-6902-403b-8cc2-30ff778e9cbb"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "793d6e94-f73a-41f0-85dc-bbde3a94b18e",
+    "slug": "checkout/atc-f1e3067c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c751d7ee-78be-4742-99bf-21793850559c",
+        "content": "You can't bypass the protocol without bypassing the wireless CSS port!",
+        "expected": "We need to navigate the 1080p IP card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx Try to quantify the PCI port, maybe it will parse the optical bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8e0f8b81-3249-44c8-8730-94fd787eba49",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:35.057201+00:00",
+    "project_id": "0062f67d-d730-4d61-a77b-244c637e9e67",
+    "updated_at": "2026-12-27T05:29:35.057201+00:00",
+    "archived_at": null,
+    "user_story_id": "3778910f-b9e9-4855-b169-cd22a18d195c",
+    "acceptance_criterion_ids": [
+      "0f11d046-79ec-4641-a8ed-ebf1c5d6bb84"
+    ]
+  }
+}

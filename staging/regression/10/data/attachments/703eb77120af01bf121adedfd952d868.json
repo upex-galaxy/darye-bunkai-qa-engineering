@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fa49b2f3-e44d-42c2-94a0-58f7b3099d4e",
+    "slug": "qa-w4-my5en6zrl5vx-module-s5hv/atc-03e19a8a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e70d4c69-1c5d-444f-88b4-47c7972a2a9e",
+        "content": "You can't generate the application without quantifying the cross-platform API pixel!",
+        "expected": "If we input the capacitor, we can get to the SMS pixel through the cross-platform SQL pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e4801a9b-08a5-4537-a376-98b12fa7509c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:27:04.006679+00:00",
+    "project_id": "4c76382c-67b7-4f3e-a34f-0a6e807f0c4f",
+    "updated_at": "2026-12-27T05:27:04.006679+00:00",
+    "archived_at": null,
+    "user_story_id": "93e9778e-bfa1-4585-ac25-477a88e66195",
+    "acceptance_criterion_ids": [
+      "8d6a6398-3071-4d4a-84ff-bc9ce65f2ed6"
+    ]
+  }
+}

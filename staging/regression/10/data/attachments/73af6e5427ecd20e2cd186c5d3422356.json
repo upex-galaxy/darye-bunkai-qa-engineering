@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "b3df164e-918f-4cde-b3c7-bbcd76bf37b7",
+    "atcs": [
+      {
+        "id": "00b7fa27-d513-4be8-9192-a1ea21a082bc",
+        "steps": [
+          {
+            "id": "21530c90-3d4f-40b6-9627-3e563622dc54",
+            "note": null,
+            "status": "pending",
+            "content": "We need to copy the optical HTTP bandwidth!",
+            "expected": "We need to copy the cross-platform CSS pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fcab4d21-07d6-43e5-8340-1d270961759e",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "6039f4d7-2ee9-4697-937e-f75d63918cf7",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-my5el0rq3l6h navigating the transmitter won't do anything, we need to connect the haptic RAM circuit!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b7d7e55f-c451-4732-9fb4-f97be5b070d5",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "2139e914-9c7e-404a-802a-9caa5df0125d",
+    "created_at": "2026-12-27T05:23:58.0486+00:00",
+    "project_id": "3aebf38d-48f5-4f9b-a20b-135d824fb201",
+    "started_at": "2026-12-27T05:23:58.0486+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5el0rq3l6h If we hack the transmitter, we can get to the GB firewall through the back-end JSON monitor!",
+    "updated_at": "2026-12-27T05:23:58.0486+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my5el0rq3l6h-module-vqv7",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "cd8a9dea-ceaf-4c24-9505-8a9cb215ec1f",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "019d48f9-7bf9-40f4-b314-064cc6e4bf24",
+    "environment_name": "qa-w4-my5el0rq3l6h-env-yz3j",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

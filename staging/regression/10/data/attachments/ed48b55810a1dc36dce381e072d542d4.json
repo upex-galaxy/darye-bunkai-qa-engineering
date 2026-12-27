@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "7dc72396-1eca-4e0b-a4a9-86fd576ce5f0",
+    "atcs": [
+      {
+        "id": "c2da4d91-12a7-46cc-bd5c-ad46df859bad",
+        "slug": "qa-w4-my5ejl63fusn-module-i8ow/atc-a04ccfa8",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "25e1213e-21db-4b30-9bbc-24e4fc1ecb88",
+            "content": "Use the redundant GB panel, then you can calculate the neural hard drive!",
+            "expected": "I'll quantify the open-source VGA feed, that should interface the HTTP pixel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my5ejl63fusn Try to input the IP system, maybe it will parse the redundant alarm!",
+        "status": "pass",
+        "step_id": "2199f135-73e2-45c4-8a6d-ff51ad5d7466",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-27T05:23:05.451304+00:00",
+    "updated_at": "2026-12-27T05:23:08.167886+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "755d2d4c-4370-4918-9a2a-e8fd587de4aa"
+  }
+}

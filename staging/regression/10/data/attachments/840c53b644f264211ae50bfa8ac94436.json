@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8161c36f-2ffb-40a7-96a6-b03e60a613fb",
+    "slug": "qa-w4-my5ejl63fusn-module-0je0/atc-2f6ca339",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3a44c0ad-8d3c-4b5b-9f17-5ef3f020d9ea",
+        "content": "You can't calculate the feed without indexing the mobile XML card!",
+        "expected": "You can't calculate the sensor without transmitting the digital PNG monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5ejl63fusn I'll calculate the virtual THX monitor, that should driver the SMS driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7af33176-5cc5-4d3c-b7c7-a1270bb4336f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:23:11.522428+00:00",
+    "project_id": "a95a955c-6f52-4887-883e-1c4e0fea2128",
+    "updated_at": "2026-12-27T05:23:11.522428+00:00",
+    "archived_at": null,
+    "user_story_id": "a106965b-b05b-4f6f-8b15-b40f9f58e89b",
+    "acceptance_criterion_ids": [
+      "2df535d5-da4b-4b48-9977-906c7d3cbc71"
+    ]
+  }
+}

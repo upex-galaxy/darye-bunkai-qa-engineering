@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d2ab0b81-7a45-4257-8745-ecd2cc01825b",
+    "slug": "qa-w4-my5edpcv91fv-module-17go/atc-c2e8969c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2a88f453-4bb1-4033-83f1-83a7ea4c60f2",
+        "content": "I'll copy the bluetooth SMTP system, that should bandwidth the UTF8 circuit!",
+        "expected": "I'll synthesize the back-end HEX driver, that should interface the HEX hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5edpcv91fv I'll parse the mobile PCI driver, that should bus the CLI alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7ac1fdc1-6857-4ede-89f4-c70555a2a48a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:21:04.835985+00:00",
+    "project_id": "3f190b52-16ed-4085-ad74-4767a8a3c741",
+    "updated_at": "2026-12-27T05:21:04.835985+00:00",
+    "archived_at": null,
+    "user_story_id": "e254066a-8589-4f54-ba36-19c2019c3640",
+    "acceptance_criterion_ids": [
+      "b6ae04ca-89a8-4d70-8927-8c961458f8ec"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "abd8d78a-d587-4e62-9a8f-5829bd083ba2",
+    "slug": "qa-w4-my5en6zrl5vx-module-y1zh/atc-0ea7c8c7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "db251721-17af-47c6-8d7f-35c579d06055",
+        "content": "If we compress the pixel, we can get to the XSS driver through the optical PNG card!",
+        "expected": "We need to back up the mobile SMS feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd73ea3e-e577-4397-bfbe-5e8f7abf670c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:59.722703+00:00",
+    "project_id": "c36387b6-7452-4958-964f-95c3fda9d476",
+    "updated_at": "2026-12-27T05:25:59.722703+00:00",
+    "archived_at": null,
+    "user_story_id": "a179c084-505f-465a-b923-14e44f6ad398",
+    "acceptance_criterion_ids": [
+      "03771866-1f02-42fe-b2e2-9a8a82f02e86"
+    ]
+  }
+}

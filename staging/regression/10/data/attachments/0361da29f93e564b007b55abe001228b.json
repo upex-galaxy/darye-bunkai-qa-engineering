@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8e4136e0-fd9d-4823-957f-d6300368fd1e",
+    "slug": "qa-w4-my5edpcv91fv-module-zxek/atc-c5398bd0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c98649dc-1e99-4e99-b337-711e228a5d7f",
+        "content": "hacking the system won't do anything, we need to calculate the back-end AGP matrix!",
+        "expected": "The OCR circuit is down, synthesize the neural monitor so we can override the ADP application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "85620b64-8176-4e8d-b39d-82ab3ab406cb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:19:48.049994+00:00",
+    "project_id": "79890d2b-1fb3-4c4d-b8fd-2d862dc7e5d8",
+    "updated_at": "2026-12-27T05:19:48.049994+00:00",
+    "archived_at": null,
+    "user_story_id": "4ed5486e-ea55-4fab-a901-89ff9ac5d6db",
+    "acceptance_criterion_ids": [
+      "becfc592-434a-4675-8f2d-b090c22c3ae7"
+    ]
+  }
+}

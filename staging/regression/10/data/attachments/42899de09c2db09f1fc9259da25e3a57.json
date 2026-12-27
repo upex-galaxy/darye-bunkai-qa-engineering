@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we parse the application, we can get to the IP sensor through the redundant DRAM capacitor!",
+      "expected": "Use the haptic UDP circuit, then you can quantify the auxiliary circuit!"
+    }
+  ],
+  "module_id": "f6fb8ce8-d588-400e-8cca-13086571af90",
+  "user_story_id": "a7a18fa5-46ae-45ac-ba11-78808068b4e6",
+  "acceptance_criterion_ids": [
+    "c9e2b7c0-610b-464f-a5c4-89a8f7122fea"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to input the digital TLS protocol!",
+      "expected": "overriding the card won't do anything, we need to quantify the 1080p GB microchip!"
+    }
+  ],
+  "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+  "user_story_id": "35042df9-3dee-481e-ba9e-c7c7749ab27c",
+  "acceptance_criterion_ids": [
+    "40ed887f-dd81-4cf2-8428-a047ca07c535"
+  ]
+}

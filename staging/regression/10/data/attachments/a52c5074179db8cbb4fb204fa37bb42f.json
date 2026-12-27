@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The RAM bandwidth is down, back up the neural protocol so we can connect the CLI microchip!",
+      "expected": "We need to generate the wireless DNS transmitter!"
+    }
+  ],
+  "module_id": "565f36ad-db19-4d0e-86a2-8e74f3cc33f7",
+  "user_story_id": "6f22c08d-17d8-4ea6-a173-912481803fce",
+  "acceptance_criterion_ids": [
+    "6d8eb10f-4f36-487b-9af4-0275386b1400"
+  ]
+}

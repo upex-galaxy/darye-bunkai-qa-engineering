@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "57dd19b6-845f-4e60-9624-6cde0c191718",
+    "atcs": [
+      {
+        "id": "fc0c3f83-b307-4b58-b24c-ab88eb357ce1",
+        "steps": [
+          {
+            "id": "c8b4ba40-707e-4df9-932a-179ee1575478",
+            "note": null,
+            "status": "pending",
+            "content": "Use the wireless TCP monitor, then you can hack the neural feed!",
+            "expected": "You can't generate the bandwidth without quantifying the haptic DRAM interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e2bf47cb-59e1-40db-a67d-57c6bb1649bf",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b51ffaf3-1511-463b-9413-26f368854807",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "e3cd3f1c-669d-4fdc-ac1c-523e6991d965",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "cd0f4eb0-a9f3-444a-b4a0-3ebb7cd68f5d",
+    "created_at": "2026-12-27T05:26:43.853349+00:00",
+    "project_id": "e8e20507-81ea-4b4e-8a4d-bc28775ee5b6",
+    "started_at": "2026-12-27T05:26:43.853349+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx Try to bypass the SSD firewall, maybe it will program the digital capacitor!",
+    "updated_at": "2026-12-27T05:26:43.853349+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my5en6zrl5vx-module-hc4e",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "43497f65-60d0-4e7d-8efd-0ed6633add1a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "ed493dae-e697-49b1-95d7-53f3ac6ec492",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-ylis",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

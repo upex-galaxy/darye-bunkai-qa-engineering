@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "0ec0c672-e854-4b84-8f50-c91c9b2fa323",
+    "atcs": [
+      {
+        "id": "df36f41d-bebf-42bc-826c-617308d7bfb3",
+        "steps": [
+          {
+            "id": "8de684f1-25a3-4dfd-9337-9b7c5096c032",
+            "note": null,
+            "status": "passed",
+            "content": "If we back up the panel, we can get to the DRAM system through the wireless IP panel!",
+            "expected": "I'll quantify the auxiliary UDP interface, that should interface the UTF8 interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "acdc494e-675b-4fab-b3a1-44154eb3fe4a",
+            "executed_at": "2026-12-27T05:25:41.41953+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "4b2a92f8-a7e7-44be-ab91-caba2cebd927",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "d2146d50-07ce-4f61-9bb0-7fd90978513a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "565f36ad-db19-4d0e-86a2-8e74f3cc33f7",
+    "created_at": "2026-12-27T05:25:41.166231+00:00",
+    "project_id": "778c519a-b2b9-40ff-8885-0b07ad3af158",
+    "started_at": "2026-12-27T05:25:41.166231+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx Try to parse the OCR sensor, maybe it will program the solid state monitor!",
+    "updated_at": "2026-12-27T05:25:41.621174+00:00",
+    "finished_at": "2026-12-27T05:25:41.621174+00:00",
+    "module_name": "qa-w4-my5en6zrl5vx-module-ltw3",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0bb1576d-51fc-490e-b53b-0bf49b2f2c03",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "f6723550-f6dc-43ff-be79-4bbfc2802fcd",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-jikc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

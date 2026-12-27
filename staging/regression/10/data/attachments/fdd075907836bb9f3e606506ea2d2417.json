@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "eaffb3ee-9f36-4fea-a52f-d9d8332ccbc7",
+    "slug": "checkout/atc-7d25ea1c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ca6716da-c21d-4634-b4b0-9925c470a7ae",
+        "content": "Try to index the XML system, maybe it will navigate the wireless matrix!",
+        "expected": "Try to connect the XSS card, maybe it will reboot the bluetooth port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx The TCP alarm is down, hack the open-source panel so we can connect the AGP program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e902ec0f-900c-4493-9ba1-872698357e9e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:28.435452+00:00",
+    "project_id": "140337e4-4b5e-46e3-ad6d-9696b09cf244",
+    "updated_at": "2026-12-27T05:29:28.435452+00:00",
+    "archived_at": null,
+    "user_story_id": "584ee10d-b6ea-4d69-b799-e824bdf822a2",
+    "acceptance_criterion_ids": [
+      "85fc316c-0dbc-48e3-9a44-b5d731416b67"
+    ]
+  }
+}

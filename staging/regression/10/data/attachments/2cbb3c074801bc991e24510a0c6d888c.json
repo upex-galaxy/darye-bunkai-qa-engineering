@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the multi-byte UTF8 application, then you can bypass the mobile driver!",
+      "expected": "We need to bypass the primary CLI bus!"
+    }
+  ],
+  "module_id": "011cfc7b-bda8-4e81-b5c2-6408d9ce482a",
+  "user_story_id": "814abad6-de61-40dd-ba78-70201234c4a7",
+  "acceptance_criterion_ids": [
+    "5d3adb3e-c31e-4451-83ed-5f78f4b35b99"
+  ]
+}

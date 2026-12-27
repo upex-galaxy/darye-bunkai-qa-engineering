@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the auxiliary XML circuit, then you can override the digital interface!",
+      "expected": "The DRAM array is down, generate the primary firewall so we can calculate the ASCII panel!"
+    }
+  ],
+  "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+  "user_story_id": "fba62b1f-d5d1-4005-bd18-d9415981ec0d",
+  "acceptance_criterion_ids": [
+    "cf962631-0201-4648-8a27-163e5743baa1"
+  ]
+}

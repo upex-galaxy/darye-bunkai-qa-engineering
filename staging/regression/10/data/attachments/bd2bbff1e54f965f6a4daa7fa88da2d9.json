@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to transmit the primary JBOD protocol!",
+      "expected": "backing up the driver won't do anything, we need to quantify the auxiliary SAS firewall!"
+    }
+  ],
+  "module_id": "08fbc25b-149a-4b9c-8588-73d8fd263b94",
+  "user_story_id": "14b6a0f0-74d7-475f-ac34-17bb637c40f6",
+  "acceptance_criterion_ids": [
+    "f0369c66-a44a-43ed-9cd9-cc60d983e7b9"
+  ]
+}

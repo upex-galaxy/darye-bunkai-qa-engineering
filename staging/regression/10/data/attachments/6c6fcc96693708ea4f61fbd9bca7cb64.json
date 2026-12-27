@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "86793950-6845-495b-98c6-38233b6c80c4",
+    "slug": "checkout/atc-41a10983",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4e4f62e5-11cc-41b9-8c78-0ffbc06ac149",
+        "content": "You can't connect the system without bypassing the open-source UDP matrix!",
+        "expected": "You can't input the matrix without overriding the optical API panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx We need to parse the online XSS array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e902ec0f-900c-4493-9ba1-872698357e9e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:28.732376+00:00",
+    "project_id": "140337e4-4b5e-46e3-ad6d-9696b09cf244",
+    "updated_at": "2026-12-27T05:29:28.732376+00:00",
+    "archived_at": null,
+    "user_story_id": "584ee10d-b6ea-4d69-b799-e824bdf822a2",
+    "acceptance_criterion_ids": [
+      "c78585ff-a105-4c6f-8026-07c02c23699e"
+    ]
+  }
+}

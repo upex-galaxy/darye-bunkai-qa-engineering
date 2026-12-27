@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8200c55f-6c9b-4703-a324-02906869858e",
+    "slug": "qa-w4-my5en6zrl5vx-module-kyxb/atc-67064348",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f42db3fd-3707-41aa-a3d7-b81cc34b3ecd",
+        "content": "I'll back up the optical JSON feed, that should bus the RSS driver!",
+        "expected": "navigating the card won't do anything, we need to quantify the online AGP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "52fd9fd7-b67d-49b7-9e2c-421138ff3cb1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:26:09.565965+00:00",
+    "project_id": "1fa8f53f-554f-4ca8-a0b6-4c8c173f7100",
+    "updated_at": "2026-12-27T05:26:09.565965+00:00",
+    "archived_at": null,
+    "user_story_id": "349cf393-e4be-4e98-967c-a20ba80c5680",
+    "acceptance_criterion_ids": [
+      "7727cf02-3f2f-416c-8f9a-f8929d0551e6"
+    ]
+  }
+}

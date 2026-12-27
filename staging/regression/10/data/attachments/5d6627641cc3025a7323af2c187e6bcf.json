@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "910c02fd-ba1e-40f0-8115-40a523d91350",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "00901351-2c7c-493c-bf65-f9375e33f74b",
+      "atcs": [
+        {
+          "id": "954efadb-0bde-49c9-8fc9-0ad68996e0ea",
+          "slug": "checkout/atc-e3deb0cd",
+          "test": {
+            "id": "ad484ae1-7d1e-43d8-a146-9646e7bce969",
+            "title": "qa-w4-my5edpcv91fv Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my5edpcv91fv Use the haptic XSS sensor, then you can quantify the virtual interface!",
+          "module": {
+            "id": "9e17b552-7541-4a7c-95b5-90095f8ec2f1",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "d1c64573-3978-4c49-81ab-95002b3ecda0",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-27T05:20:03.265123+00:00",
+            "finished_at": "2026-12-27T05:20:03.979571+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "0ea242c1-d480-4f4a-ad81-bb4100ae46f6",
+      "atcs": [
+        {
+          "id": "1ec1ac9b-2bf7-4d70-aead-98120ae9b293",
+          "slug": "checkout/atc-dc05d16e",
+          "test": {
+            "id": "ad484ae1-7d1e-43d8-a146-9646e7bce969",
+            "title": "qa-w4-my5edpcv91fv Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my5edpcv91fv You can't input the circuit without synthesizing the solid state SMTP array!",
+          "module": {
+            "id": "9e17b552-7541-4a7c-95b5-90095f8ec2f1",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "d1c64573-3978-4c49-81ab-95002b3ecda0",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-27T05:20:03.265123+00:00",
+            "finished_at": "2026-12-27T05:20:03.979571+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

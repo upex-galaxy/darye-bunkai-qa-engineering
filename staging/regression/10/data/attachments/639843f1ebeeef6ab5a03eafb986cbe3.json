@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "de77988f-b83f-4516-a1ca-30c3372836ac",
+    "slug": "qa-w4-my5edpcv91fv-module-lmvs/atc-08d93fe2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "271f7c0f-6370-409b-bf70-41bae36368fe",
+        "content": "If we generate the capacitor, we can get to the SQL capacitor through the open-source COM monitor!",
+        "expected": "If we connect the circuit, we can get to the RAM microchip through the virtual SDD panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "290aad38-e473-485d-933d-60c47658501d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:19:49.713257+00:00",
+    "project_id": "6f7853e3-881e-4e3a-b1ba-2cb98c44865c",
+    "updated_at": "2026-12-27T05:19:49.713257+00:00",
+    "archived_at": null,
+    "user_story_id": "ab090636-5ff9-4d61-9da4-4a67427e81d1",
+    "acceptance_criterion_ids": [
+      "6f525c4b-a332-4261-8ec9-740ca6fedd3c"
+    ]
+  }
+}

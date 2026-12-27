@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3a544d62-9e7d-42ea-b319-824ddf8fcfb1",
+    "slug": "qa-w4-my5edpcv91fv-module-lmvs/atc-692532a2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a1bda34f-73ad-41f6-9eaa-bfaf9e57fcf9",
+        "content": "We need to override the mobile SSD driver!",
+        "expected": "The HEX array is down, back up the open-source port so we can compress the TLS card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "290aad38-e473-485d-933d-60c47658501d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:19:49.956323+00:00",
+    "project_id": "6f7853e3-881e-4e3a-b1ba-2cb98c44865c",
+    "updated_at": "2026-12-27T05:19:49.956323+00:00",
+    "archived_at": null,
+    "user_story_id": "ab090636-5ff9-4d61-9da4-4a67427e81d1",
+    "acceptance_criterion_ids": [
+      "6f525c4b-a332-4261-8ec9-740ca6fedd3c"
+    ]
+  }
+}

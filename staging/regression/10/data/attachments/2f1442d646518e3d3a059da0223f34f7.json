@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "861e6a5d-0d3a-4a77-9f67-af33aa757acc",
+    "slug": "qa-w4-my5en6zrl5vx-module-ltw3/atc-49cffe13",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "db88511d-11b2-4e44-a79c-02991460ff1d",
+        "content": "Use the open-source RSS application, then you can program the open-source bandwidth!",
+        "expected": "You can't quantify the matrix without indexing the online ASCII port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "565f36ad-db19-4d0e-86a2-8e74f3cc33f7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:39.511162+00:00",
+    "project_id": "778c519a-b2b9-40ff-8885-0b07ad3af158",
+    "updated_at": "2026-12-27T05:25:39.511162+00:00",
+    "archived_at": null,
+    "user_story_id": "6f22c08d-17d8-4ea6-a173-912481803fce",
+    "acceptance_criterion_ids": [
+      "6d8eb10f-4f36-487b-9af4-0275386b1400"
+    ]
+  }
+}

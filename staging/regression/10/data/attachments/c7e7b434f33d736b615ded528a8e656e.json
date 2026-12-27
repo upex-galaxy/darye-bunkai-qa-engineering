@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b51ffaf3-1511-463b-9413-26f368854807",
+    "slug": "qa-w4-my5en6zrl5vx-module-hc4e/atc-91f1d49d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e2bf47cb-59e1-40db-a67d-57c6bb1649bf",
+        "content": "Use the wireless TCP monitor, then you can hack the neural feed!",
+        "expected": "You can't generate the bandwidth without quantifying the haptic DRAM interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cd0f4eb0-a9f3-444a-b4a0-3ebb7cd68f5d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:26:42.697987+00:00",
+    "project_id": "e8e20507-81ea-4b4e-8a4d-bc28775ee5b6",
+    "updated_at": "2026-12-27T05:26:42.697987+00:00",
+    "archived_at": null,
+    "user_story_id": "273c1e76-91a2-4a46-a2d1-14c6976141da",
+    "acceptance_criterion_ids": [
+      "1e45f325-8521-40a9-abb7-2607989b94d4"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1ec1ac9b-2bf7-4d70-aead-98120ae9b293",
+    "slug": "checkout/atc-dc05d16e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9c5eaffa-9b65-408d-b6e8-e4aa2f8b62f8",
+        "content": "We need to parse the haptic VGA monitor!",
+        "expected": "I'll back up the digital SDD circuit, that should array the SMS matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5edpcv91fv You can't input the circuit without synthesizing the solid state SMTP array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9e17b552-7541-4a7c-95b5-90095f8ec2f1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:20:02.624208+00:00",
+    "project_id": "95d62001-650b-4578-bd8b-1e9653c2fada",
+    "updated_at": "2026-12-27T05:20:02.624208+00:00",
+    "archived_at": null,
+    "user_story_id": "910c02fd-ba1e-40f0-8115-40a523d91350",
+    "acceptance_criterion_ids": [
+      "0ea242c1-d480-4f4a-ad81-bb4100ae46f6"
+    ]
+  }
+}

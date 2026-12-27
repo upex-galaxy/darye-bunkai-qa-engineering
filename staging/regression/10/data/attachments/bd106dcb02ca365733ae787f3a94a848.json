@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a QR code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to parse the HEX feed, maybe it will calculate the open-source program!",
+      "expected": "Use the auxiliary ADP pixel, then you can input the auxiliary alarm!"
+    }
+  ],
+  "module_id": "488ba0df-63af-461b-add2-428c84599852",
+  "user_story_id": "c5aba899-8ed1-4642-a0e0-e10788c09f27",
+  "acceptance_criterion_ids": [
+    "e8e2f2e9-6dba-4af2-846f-fa8c96031ac8"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4133a75b-1e7b-4c40-a42a-c19082591563",
+    "slug": "qa-w4-my5emnq6jytt-module-eztt/atc-39484065",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b5b89f4d-0a0f-47f1-91f1-3312585a336b",
+        "content": "You can't navigate the port without calculating the bluetooth JSON driver!",
+        "expected": "We need to copy the online FTP port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5emnq6jytt If we input the system, we can get to the SQL port through the online RSS transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ce5cf9b2-1022-471b-9ce6-911851218682",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:14.161003+00:00",
+    "project_id": "454b6bf2-94ff-4044-a7c4-cf53ea823940",
+    "updated_at": "2026-12-27T05:25:14.161003+00:00",
+    "archived_at": null,
+    "user_story_id": "9355d886-49de-476c-b2dc-f459ad9fea34",
+    "acceptance_criterion_ids": [
+      "9abfdfd8-8c23-45a8-ab0e-2d9f5ab4cb17"
+    ]
+  }
+}

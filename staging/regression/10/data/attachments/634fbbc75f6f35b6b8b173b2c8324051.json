@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e81d12f4-286b-4b38-8d6a-55716bcbc89b",
+    "slug": "rollup-lab/atc-7d4dd686",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b446ba43-ef1a-4f26-8f26-b4483bc818da",
+        "content": "We need to quantify the online AGP firewall!",
+        "expected": "Try to generate the UDP firewall, maybe it will transmit the auxiliary program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:36.498585+00:00",
+    "project_id": "f20c5acf-be54-45af-8b43-e10b49eabba3",
+    "updated_at": "2026-12-27T05:28:36.498585+00:00",
+    "archived_at": null,
+    "user_story_id": "423a8fa0-e714-48d1-9994-2859fc220ff6",
+    "acceptance_criterion_ids": [
+      "852fc4a6-7205-424d-be81-964f56f97f35"
+    ]
+  }
+}

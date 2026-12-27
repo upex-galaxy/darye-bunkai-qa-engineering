@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6039f4d7-2ee9-4697-937e-f75d63918cf7",
+    "slug": "qa-w4-my5el0rq3l6h-module-vqv7/atc-75b39b6c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fcab4d21-07d6-43e5-8340-1d270961759e",
+        "content": "We need to copy the optical HTTP bandwidth!",
+        "expected": "We need to copy the cross-platform CSS pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5el0rq3l6h navigating the transmitter won't do anything, we need to connect the haptic RAM circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2139e914-9c7e-404a-802a-9caa5df0125d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:23:57.578153+00:00",
+    "project_id": "3aebf38d-48f5-4f9b-a20b-135d824fb201",
+    "updated_at": "2026-12-27T05:23:57.578153+00:00",
+    "archived_at": null,
+    "user_story_id": "949d69c5-38f6-461d-b895-1c887071086c",
+    "acceptance_criterion_ids": [
+      "1a65e768-1ff2-4010-89aa-efe9c07b02ae"
+    ]
+  }
+}

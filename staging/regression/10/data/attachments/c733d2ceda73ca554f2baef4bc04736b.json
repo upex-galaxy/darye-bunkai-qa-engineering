@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my5en6zrl5vx We need to parse the online XSS array!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't connect the system without bypassing the open-source UDP matrix!",
+      "expected": "You can't input the matrix without overriding the optical API panel!"
+    }
+  ],
+  "module_id": "e902ec0f-900c-4493-9ba1-872698357e9e",
+  "user_story_id": "584ee10d-b6ea-4d69-b799-e824bdf822a2",
+  "acceptance_criterion_ids": [
+    "c78585ff-a105-4c6f-8026-07c02c23699e"
+  ]
+}

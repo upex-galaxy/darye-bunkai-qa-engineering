@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "22a0fb41-fc12-42da-933c-04d22d92d408",
+    "slug": "nested-lab/atc-6a3ba8fa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d531f052-6382-4b16-bdce-b1c4b8137a27",
+        "content": "The JSON alarm is down, reboot the redundant program so we can quantify the ASCII monitor!",
+        "expected": "The RAM monitor is down, program the optical feed so we can back up the SMS capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f78e07b7-d91f-45b4-894a-abe048904ad7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:50.383574+00:00",
+    "project_id": "507dedcb-b8f2-40c5-b6a7-5b9da810b0db",
+    "updated_at": "2026-12-27T05:28:50.383574+00:00",
+    "archived_at": null,
+    "user_story_id": "bdb1f75a-cda4-4dbb-af12-0f65b1795661",
+    "acceptance_criterion_ids": [
+      "016ef05f-6902-403b-8cc2-30ff778e9cbb"
+    ]
+  }
+}

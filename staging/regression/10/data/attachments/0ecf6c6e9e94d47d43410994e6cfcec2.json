@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the optical IB bus, then you can navigate the 1080p capacitor!",
+      "expected": "Use the haptic FTP program, then you can quantify the bluetooth firewall!"
+    }
+  ],
+  "module_id": "e9fd3ded-490c-4376-ae2f-3c208b5698c5",
+  "user_story_id": "027b1c3e-9096-4281-9c8a-a3f03bfbd3cc",
+  "acceptance_criterion_ids": [
+    "dae23f5c-55b9-41ef-880a-80f1e0a9ebcc"
+  ]
+}

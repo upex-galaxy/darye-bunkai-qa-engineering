@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "df7fad1b-7515-42ea-8c95-7b1782eb4a2d",
+    "atcs": [
+      {
+        "id": "6039f4d7-2ee9-4697-937e-f75d63918cf7",
+        "slug": "qa-w4-my5el0rq3l6h-module-vqv7/atc-75b39b6c",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "fcab4d21-07d6-43e5-8340-1d270961759e",
+            "content": "We need to copy the optical HTTP bandwidth!",
+            "expected": "We need to copy the cross-platform CSS pixel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my5el0rq3l6h navigating the transmitter won't do anything, we need to connect the haptic RAM circuit!",
+        "status": "pass",
+        "step_id": "a0b15605-4d54-47f4-8eb5-b79c3eef7d34",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-27T05:23:58.588158+00:00",
+    "updated_at": "2026-12-27T05:23:58.588158+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "cd8a9dea-ceaf-4c24-9505-8a9cb215ec1f"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "60298556-8cd5-4a12-a701-160d8c69a326",
+    "slug": "qa-w4-my5elfpfl8lz-module-tsvq/atc-87f7c148",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6b8a3d18-bcbc-4a60-b1f7-5bb32916382a",
+        "content": "The EXE panel is down, navigate the online application so we can back up the PNG matrix!",
+        "expected": "compressing the pixel won't do anything, we need to reboot the open-source DRAM monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5elfpfl8lz You can't quantify the capacitor without programming the virtual JSON bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4d8edc38-e71e-4cba-9af3-907e9c572462",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:24:17.773632+00:00",
+    "project_id": "b7b7a395-38f0-46e1-baaa-2354593e5e80",
+    "updated_at": "2026-12-27T05:24:17.773632+00:00",
+    "archived_at": null,
+    "user_story_id": "20f2dd47-e3d7-4e79-96d9-6e53c85d11a0",
+    "acceptance_criterion_ids": [
+      "e5d641e7-6166-4e79-b6b7-7ab150a57b01"
+    ]
+  }
+}

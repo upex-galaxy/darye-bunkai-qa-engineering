@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e17939eb-d736-45b4-8990-7f48895f3ae3",
+    "slug": "checkout/atc-5d2a77b6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "85aa0168-1fa8-4c96-94fd-2c38ef680efc",
+        "content": "The USB hard drive is down, generate the online interface so we can compress the CSS sensor!",
+        "expected": "Use the bluetooth AGP port, then you can navigate the auxiliary alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx Try to quantify the ASCII system, maybe it will connect the digital hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e84643a8-c37d-4463-a83c-e371865a7cea",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:59.077173+00:00",
+    "project_id": "6aaa1ef9-33d0-4eb5-aa6c-6924f0ca4558",
+    "updated_at": "2026-12-27T05:28:59.077173+00:00",
+    "archived_at": null,
+    "user_story_id": "80023e0b-d6f3-48be-8e31-7eea613cc82f",
+    "acceptance_criterion_ids": [
+      "a2e6c86d-6ec2-40ac-91a4-3cd393e073c9"
+    ]
+  }
+}

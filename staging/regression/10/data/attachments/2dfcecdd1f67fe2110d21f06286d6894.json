@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "1120274e-3e92-4d93-a2e5-894df501f5df",
+    "atcs": [
+      {
+        "id": "1785104f-4ef5-4655-8739-2e577cd7ef5e",
+        "steps": [
+          {
+            "id": "ee60b256-0e89-4c63-83cb-c20cc9d82aa1",
+            "note": null,
+            "status": "passed",
+            "content": "Try to navigate the SMS protocol, maybe it will connect the neural system!",
+            "expected": "Use the solid state SCSI system, then you can override the neural circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1c9b3217-9636-4505-a911-70a40832d86d",
+            "executed_at": "2026-12-27T05:24:29.292891+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "37187e39-2b7c-4986-8548-d1b2ec7325f8",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my5elfpfl8lz Try to program the XSS feed, maybe it will generate the optical card!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "16658193-0016-4dec-a3b2-7c2906a6d7a8",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "cdc1c022-3e8d-4750-94cc-9c3f9844d165",
+    "created_at": "2026-12-27T05:24:28.994815+00:00",
+    "project_id": "1c0807ba-e2b1-4dea-a813-ad0999aabc66",
+    "started_at": "2026-12-27T05:24:28.994815+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5elfpfl8lz You can't hack the circuit without navigating the neural HEX bandwidth!",
+    "updated_at": "2026-12-27T05:24:29.439967+00:00",
+    "finished_at": "2026-12-27T05:24:29.439967+00:00",
+    "module_name": "qa-w4-my5elfpfl8lz-module-dyaf",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "768e5e5d-1237-4daa-ac8d-2ae56e8138d9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "0c64470a-28a5-4be0-9651-afa8b26e4ac7",
+    "environment_name": "qa-w4-my5elfpfl8lz-env-vcjd",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

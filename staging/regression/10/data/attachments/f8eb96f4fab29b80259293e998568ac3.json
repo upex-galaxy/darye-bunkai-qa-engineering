@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ffc70884-489f-4e6b-8180-aca350027a97",
+    "slug": "rollup-lab/atc-9e3b3650",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "08cf6cf0-f236-44a9-8e15-607b22c46421",
+        "content": "I'll program the 1080p UDP system, that should sensor the XML capacitor!",
+        "expected": "Use the primary DNS firewall, then you can synthesize the digital transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:37.231494+00:00",
+    "project_id": "f20c5acf-be54-45af-8b43-e10b49eabba3",
+    "updated_at": "2026-12-27T05:28:37.231494+00:00",
+    "archived_at": null,
+    "user_story_id": "5862dc89-2ded-430c-a14f-a59a2dcf5786",
+    "acceptance_criterion_ids": [
+      "f72ccfef-b8de-415d-a5d7-80021141bd8e"
+    ]
+  }
+}

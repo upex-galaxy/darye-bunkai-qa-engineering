@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we parse the driver, we can get to the SSD transmitter through the auxiliary SDD system!",
+      "expected": "backing up the driver won't do anything, we need to hack the 1080p THX bus!"
+    }
+  ],
+  "module_id": "565f36ad-db19-4d0e-86a2-8e74f3cc33f7",
+  "user_story_id": "6f22c08d-17d8-4ea6-a173-912481803fce",
+  "acceptance_criterion_ids": [
+    "6d8eb10f-4f36-487b-9af4-0275386b1400"
+  ]
+}

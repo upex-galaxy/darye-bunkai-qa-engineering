@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "9ffded5e-b3dc-43ec-ad4b-bd6395353d91",
+    "atcs": [
+      {
+        "id": "e6ffcb25-ec0c-4c07-a7fd-150cbbc06a25",
+        "steps": [
+          {
+            "id": "9c8ed203-8300-4d38-9886-cb6f28d5e3f6",
+            "note": null,
+            "status": "pending",
+            "content": "The TCP transmitter is down, back up the wireless capacitor so we can calculate the UDP bus!",
+            "expected": "We need to copy the solid state CLI application!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e52c3d22-ec46-4fd7-a2fa-ddb1567745b5",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5acc5a9d-efa9-494e-a199-0df884c516ab",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-my5ejl63fusn The VGA firewall is down, hack the cross-platform sensor so we can calculate the SCSI pixel!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "07b272d9-25f0-47a8-8179-e51c17717683",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "5cad9e9b-5397-4f47-aa58-bab2e7623515",
+    "created_at": "2026-12-27T05:23:40.398147+00:00",
+    "project_id": "1e26f0c1-a51c-4700-8947-cfa726bfa286",
+    "started_at": "2026-12-27T05:23:40.398147+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5ejl63fusn connecting the system won't do anything, we need to copy the auxiliary SMS array!",
+    "updated_at": "2026-12-27T05:23:40.398147+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my5ejl63fusn-module-sulc",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "433a6478-086e-4500-96f0-66d6c3d97a18",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "099a56e7-06c5-4311-809f-781074c1250d",
+    "environment_name": "qa-w4-my5ejl63fusn-env-zvh4",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

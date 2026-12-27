@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "00dd46b1-a289-48ed-9ee1-3fbee72090fa",
+    "slug": "qa-w4-my5en6zrl5vx-module-xy7u/atc-bd8a4fcc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d51ea4c4-a597-441d-a47b-b3f89df78061",
+        "content": "If we hack the matrix, we can get to the VGA application through the haptic CLI interface!",
+        "expected": "The UDP application is down, navigate the open-source system so we can hack the IP microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f6fb8ce8-d588-400e-8cca-13086571af90",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:49.683022+00:00",
+    "project_id": "0835beb2-400a-40a7-a88b-2ab3496d2d2d",
+    "updated_at": "2026-12-27T05:25:49.683022+00:00",
+    "archived_at": null,
+    "user_story_id": "a7a18fa5-46ae-45ac-ba11-78808068b4e6",
+    "acceptance_criterion_ids": [
+      "c9e2b7c0-610b-464f-a5c4-89a8f7122fea"
+    ]
+  }
+}

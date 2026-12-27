@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "41fec954-71b8-407f-8240-5d4d36402ab9",
+    "slug": "qa-w4-my5en6zrl5vx-module-a0ib/atc-54dac375",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "29079132-2291-45dd-89e0-9ad5d974227d",
+        "content": "You can't quantify the sensor without transmitting the mobile OCR panel!",
+        "expected": "Try to transmit the SQL monitor, maybe it will hack the neural matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fa36180c-a0b2-44ed-b2f9-d8670c444bf5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:27:14.409513+00:00",
+    "project_id": "52ee65e4-c5bc-42bf-8d06-2548a2c27681",
+    "updated_at": "2026-12-27T05:27:14.409513+00:00",
+    "archived_at": null,
+    "user_story_id": "ab087d20-d0ef-4191-a927-496cdec1f4a0",
+    "acceptance_criterion_ids": [
+      "fff0714c-194f-4e5b-a88e-eb6ea79ff3b1"
+    ]
+  }
+}

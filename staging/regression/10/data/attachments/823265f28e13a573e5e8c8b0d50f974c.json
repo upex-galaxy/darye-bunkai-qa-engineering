@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "89c4e3df-2173-4dc0-be3e-5648cd08371f",
+    "slug": "search/atc-384fd59d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5cd84abf-900b-4b28-b1ad-902399befe85",
+        "content": "overriding the card won't do anything, we need to quantify the neural RSS program!",
+        "expected": "The AI program is down, copy the primary microchip so we can back up the SAS bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx The XML protocol is down, connect the wireless alarm so we can hack the CLI hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e6d499c5-dbb0-4d9c-8e8e-a22c27a5ba4e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:10.901565+00:00",
+    "project_id": "304c2b37-a568-4763-926f-d3192873fd62",
+    "updated_at": "2026-12-27T05:29:10.901565+00:00",
+    "archived_at": null,
+    "user_story_id": "266ea6c6-8ed3-4ac6-b3c3-37d4c237532e",
+    "acceptance_criterion_ids": [
+      "8e43c062-1359-4d04-a2b0-4aa35827222b"
+    ]
+  }
+}

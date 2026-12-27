@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "e7a5b23f-5060-46c4-8a5e-d8227fcbf1cc",
+    "atcs": [
+      {
+        "id": "bb4db8a1-7c05-4ac9-a0ea-032e67bab6ed",
+        "steps": [
+          {
+            "id": "57b7e95b-3e45-416e-b6d5-cbdc08ccad3f",
+            "note": null,
+            "status": "passed",
+            "content": "You can't quantify the sensor without transmitting the mobile OCR panel!",
+            "expected": "Try to transmit the SQL monitor, maybe it will hack the neural matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "29079132-2291-45dd-89e0-9ad5d974227d",
+            "executed_at": "2026-12-27T05:28:21.018824+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "41fec954-71b8-407f-8240-5d4d36402ab9",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "f65faccf-2633-4fcf-9a83-ef7d901fe62c",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "fa36180c-a0b2-44ed-b2f9-d8670c444bf5",
+    "created_at": "2026-12-27T05:28:21.018824+00:00",
+    "project_id": "52ee65e4-c5bc-42bf-8d06-2548a2c27681",
+    "started_at": "2026-12-27T05:27:21.018824+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx We need to back up the redundant GB circuit!",
+    "updated_at": "2026-12-27T05:28:21.018824+00:00",
+    "finished_at": "2026-12-27T05:28:21.018824+00:00",
+    "module_name": "qa-w4-my5en6zrl5vx-module-a0ib",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8930756c-535d-40ca-9b4c-0a643196eae9",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-my5en6zrl5vx-ci",
+    "pipeline_name": null,
+    "environment_id": "81af033b-827d-4d69-8422-d3596132707f",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-nzkg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

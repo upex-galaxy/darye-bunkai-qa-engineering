@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "738db65f-65b6-4fa7-8f37-19bc9617403a",
+    "atcs": [
+      {
+        "id": "cd516806-0b4c-4d70-a4d7-9a9e8c227b56",
+        "steps": [
+          {
+            "id": "c08bd0d8-1673-45f0-8e98-a3b4225688a1",
+            "note": null,
+            "status": "passed",
+            "content": "The JSON alarm is down, reboot the redundant program so we can quantify the ASCII monitor!",
+            "expected": "The RAM monitor is down, program the optical feed so we can back up the SMS capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d531f052-6382-4b16-bdce-b1c4b8137a27",
+            "executed_at": "2026-12-27T05:28:51.651534+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "22a0fb41-fc12-42da-933c-04d22d92d408",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "9887e5d5-c214-42c3-b49f-5bc35e404270",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "f78e07b7-d91f-45b4-894a-abe048904ad7",
+    "created_at": "2026-12-27T05:28:51.457503+00:00",
+    "project_id": "507dedcb-b8f2-40c5-b6a7-5b9da810b0db",
+    "started_at": "2026-12-27T05:28:51.457503+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx Try to override the IB panel, maybe it will calculate the solid state program!",
+    "updated_at": "2026-12-27T05:28:51.457503+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6ce3b3ef-a76c-4fba-8bd8-afb53dccd664",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b28db9be-328b-47df-9d5b-3f5e2ac4a0b3",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-q7xc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

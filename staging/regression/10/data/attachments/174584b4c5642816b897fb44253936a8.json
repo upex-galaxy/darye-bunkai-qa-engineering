@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "11f0929a-e95f-4882-86ae-8e0f1a539d02",
+    "slug": "rollup-lab/atc-16a06f03",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "901b3a4e-d227-43ba-9c5d-0c2ba4b9de47",
+        "content": "If we quantify the driver, we can get to the AI alarm through the haptic API program!",
+        "expected": "bypassing the hard drive won't do anything, we need to bypass the primary RAM protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:28:35.960672+00:00",
+    "project_id": "f20c5acf-be54-45af-8b43-e10b49eabba3",
+    "updated_at": "2026-12-27T05:28:35.960672+00:00",
+    "archived_at": null,
+    "user_story_id": "6c4ca004-e13a-4234-84b6-5035b0636c44",
+    "acceptance_criterion_ids": [
+      "c539b163-3be3-40e4-b08f-896992ce9232"
+    ]
+  }
+}

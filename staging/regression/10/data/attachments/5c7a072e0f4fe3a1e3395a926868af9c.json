@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a4bf8fa0-61f7-4dc6-824b-527ab95602e8",
+    "slug": "search/atc-52f5db85",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "df74e3b3-51ca-45e7-b088-5157ec66402c",
+        "content": "You can't copy the port without synthesizing the back-end JSON interface!",
+        "expected": "You can't override the matrix without backing up the primary USB capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx generating the bandwidth won't do anything, we need to program the digital XML monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e78b18ce-ecbc-4586-b372-671cb2bd16a0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:01.384287+00:00",
+    "project_id": "6aaa1ef9-33d0-4eb5-aa6c-6924f0ca4558",
+    "updated_at": "2026-12-27T05:29:01.384287+00:00",
+    "archived_at": null,
+    "user_story_id": "dbbe39cf-463b-4aca-8cdc-aaf8461334a0",
+    "acceptance_criterion_ids": [
+      "81573643-e99b-49b1-a89e-21d73e27109c"
+    ]
+  }
+}

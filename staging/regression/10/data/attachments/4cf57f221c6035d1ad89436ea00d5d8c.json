@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e2e96fa4-971d-4a13-90b7-68f0642d0625",
+    "slug": "checkout/atc-aa13ae60",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4c5321f5-08df-42f9-978b-fb831381f393",
+        "content": "The PCI panel is down, index the digital circuit so we can compress the DNS program!",
+        "expected": "You can't transmit the port without navigating the bluetooth RSS bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx You can't connect the array without navigating the online GB sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "aa2a28a3-ac35-4085-b7d4-f25a3c299928",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:16.903409+00:00",
+    "project_id": "64787448-62f3-4ca0-92b8-43d6fe428b07",
+    "updated_at": "2026-12-27T05:29:16.903409+00:00",
+    "archived_at": null,
+    "user_story_id": "5ab1a133-4c0a-497b-bbe5-e6afe65de708",
+    "acceptance_criterion_ids": [
+      "b3676792-5741-4a1d-ad6a-6c6677c8babe"
+    ]
+  }
+}

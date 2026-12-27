@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "87b9aadc-dce6-4b4e-9a9c-34accc95a52b",
+    "slug": "checkout/atc-92638504",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a2fa4c23-2f65-44dc-a034-db65fa74d255",
+        "content": "Use the auxiliary THX protocol, then you can override the open-source protocol!",
+        "expected": "copying the system won't do anything, we need to transmit the auxiliary IP system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5eslu5ydqb Try to calculate the FTP sensor, maybe it will reboot the digital microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5dc0ed1b-0cf6-43c3-9182-f238a2150b52",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:53.586976+00:00",
+    "project_id": "058ffcc3-a9a4-458f-be2d-754ff7f3745a",
+    "updated_at": "2026-12-27T05:29:53.586976+00:00",
+    "archived_at": null,
+    "user_story_id": "7f94199a-3320-4c1c-996c-54b4a85ecc61",
+    "acceptance_criterion_ids": [
+      "40edb001-8fc5-4cd4-8730-800560f148eb"
+    ]
+  }
+}

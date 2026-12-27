@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to input the EXE matrix, maybe it will calculate the neural interface!",
+      "expected": "You can't hack the system without hacking the back-end IP system!"
+    }
+  ],
+  "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+  "user_story_id": "5b0d0d2e-56cd-49b6-acf1-2cd55a947381",
+  "acceptance_criterion_ids": [
+    "94682852-2cfc-414b-a941-62d230efeba7"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b51dcf82-429e-4470-8f8b-be1d08ba17db",
+    "slug": "qa-w4-my5elfpfl8lz-module-gvet/atc-02b3bcbb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "34fc848b-4c5f-410b-80cf-5428eb6bd20d",
+        "content": "If we transmit the alarm, we can get to the AGP transmitter through the open-source SMTP monitor!",
+        "expected": "If we compress the port, we can get to the AGP sensor through the cross-platform HEX card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5elfpfl8lz Try to transmit the GB hard drive, maybe it will connect the haptic protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a4d6984c-dd71-493f-9989-b81f9e8a0a89",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:24:33.523434+00:00",
+    "project_id": "ebab20ad-eeb6-479d-8560-7f7d9d932c30",
+    "updated_at": "2026-12-27T05:24:33.523434+00:00",
+    "archived_at": null,
+    "user_story_id": "db63a6c9-8388-419c-b6c6-faf5a2375a91",
+    "acceptance_criterion_ids": [
+      "bc5fb9b1-65d5-4b88-8b55-1753d1161ba9"
+    ]
+  }
+}

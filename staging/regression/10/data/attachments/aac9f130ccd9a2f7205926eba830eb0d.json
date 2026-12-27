@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "0aa4f8fa-926d-4e30-b83f-19f7afd04893",
+    "atcs": [
+      {
+        "id": "6e2c6b2e-1280-46dc-9eb6-d03beb244f29",
+        "steps": [
+          {
+            "id": "0f9d9575-f478-4033-8ebe-267ecbb56368",
+            "note": null,
+            "status": "passed",
+            "content": "Try to parse the HEX feed, maybe it will calculate the open-source program!",
+            "expected": "Use the auxiliary ADP pixel, then you can input the auxiliary alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "8bfb28d6-78be-4d85-b2de-844cb0ae4ea3",
+            "executed_at": "2026-12-27T05:28:28.753234+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d38c39ce-8fdd-454c-979b-6e9f1eb03b26",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "522242cd-2533-4385-b96b-fabf9cc35654",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "488ba0df-63af-461b-add2-428c84599852",
+    "created_at": "2026-12-27T05:28:28.753234+00:00",
+    "project_id": "01903c81-4121-4a8a-b85d-0e0adaa3e574",
+    "started_at": "2026-12-27T03:28:28.753234+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx Try to program the THX matrix, maybe it will calculate the wireless capacitor!",
+    "updated_at": "2026-12-27T05:28:28.753234+00:00",
+    "finished_at": "2026-12-27T05:28:28.753234+00:00",
+    "module_name": "qa-w4-my5en6zrl5vx-module-f8f9",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "bc0e68de-ff58-4707-bf88-68dad7af9ad5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-my5en6zrl5vx-ci",
+    "pipeline_name": null,
+    "environment_id": "fdec8069-07a0-461e-b5b5-d8d9d787e2e9",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-jmj2",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

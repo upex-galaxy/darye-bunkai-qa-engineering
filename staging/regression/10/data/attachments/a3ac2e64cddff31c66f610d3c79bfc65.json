@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to parse the DNS firewall, maybe it will reboot the online firewall!",
+      "expected": "You can't compress the microchip without quantifying the redundant IB circuit!"
+    }
+  ],
+  "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+  "user_story_id": "5862dc89-2ded-430c-a14f-a59a2dcf5786",
+  "acceptance_criterion_ids": [
+    "f72ccfef-b8de-415d-a5d7-80021141bd8e"
+  ]
+}

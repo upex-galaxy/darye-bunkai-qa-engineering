@@ -1,0 +1,40 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/8a60d44f-0fe6-48a6-af47-22d9041cb1bf/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c2e79542-ff78-45c6-b625-c960315b9e58/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c2e79542-ff78-45c6-b625-c960315b9e58/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c2e79542-ff78-45c6-b625-c960315b9e58/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/3f99c2f0-40dc-4eef-998d-f8e8ed5a4fef/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/3e115d64-76a6-4f38-b9f1-6b63d4372f02/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/73146726-0e78-46b3-ba9d-ba75150b4314/steps/9ac01b0a-7459-4c0c-9035-18241f3748d1/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/73146726-0e78-46b3-ba9d-ba75150b4314/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/3f99c2f0-40dc-4eef-998d-f8e8ed5a4fef/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/53a25e50-092e-47bb-93ce-9e38adcb0fe5/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/53a25e50-092e-47bb-93ce-9e38adcb0fe5/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/2d2a3108-5d60-4aae-a9a7-e5b0868c338a/steps/8f28d04c-38bd-42cf-a50c-2fa518aeba3e/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/2d2a3108-5d60-4aae-a9a7-e5b0868c338a/steps/0dbd7802-375e-4a96-9696-58caf9f085ba/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/2d2a3108-5d60-4aae-a9a7-e5b0868c338a/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/e55a49ce-4acc-4bf4-9f98-60f5dfb295ff/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/3f99c2f0-40dc-4eef-998d-f8e8ed5a4fef/user-stories
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/3ae75e27-fb4a-4324-a4c5-696a8343f252
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/e55a49ce-4acc-4bf4-9f98-60f5dfb295ff/user-stories
+❌ [BK-2729] leavesNoTraceOfPreviousChainAfterSwitch - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70')
+Expected: visible
+Error: strict mode violation: getByTestId('traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70') resolved to 2 elements:
+    1) <div data-testid="traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70" class="rounded-3 border border-stroke-2 bg-surface-2 shadow-card overflow-hidden">…</div> aka getByRole('main').getByTestId('traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70')
+    2) <div data-testid="traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70" class="rounded-3 border border-stroke-2 bg-surface-2 shadow-card overflow-hidden">…</div> aka getByTestId('traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70') with timeout 10000ms
+  - waiting for getByTestId('traceability-ac-34f19cde-36b0-4f01-b053-c36513a00b70')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/8a60d44f-0fe6-48a6-af47-22d9041cb1bf

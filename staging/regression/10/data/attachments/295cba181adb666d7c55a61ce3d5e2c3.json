@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to override the OCR feed, maybe it will index the auxiliary program!",
+      "expected": "We need to back up the wireless ASCII driver!"
+    }
+  ],
+  "module_id": "290aad38-e473-485d-933d-60c47658501d",
+  "user_story_id": "ab090636-5ff9-4d61-9da4-4a67427e81d1",
+  "acceptance_criterion_ids": [
+    "6f525c4b-a332-4261-8ec9-740ca6fedd3c"
+  ]
+}

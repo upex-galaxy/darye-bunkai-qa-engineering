@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "52af50b3-8fd5-4dd1-a8b1-0148b8945dbb",
+    "slug": "qa-w4-my5em2734qhy-module-mo0v/atc-e0289d5b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6db1c531-0dc6-4039-b296-d203598031a4",
+        "content": "I'll hack the bluetooth API circuit, that should card the RSS feed!",
+        "expected": "Try to parse the VGA bus, maybe it will connect the 1080p microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5em2734qhy If we synthesize the capacitor, we can get to the GB circuit through the back-end CSS array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "84c65aeb-cbe3-4bbb-9a31-c3e7f0dd028c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:24:51.796541+00:00",
+    "project_id": "9b67f0cc-d74d-40a7-bc74-a1608548fa10",
+    "updated_at": "2026-12-27T05:24:51.796541+00:00",
+    "archived_at": null,
+    "user_story_id": "b35ab54a-24ff-40d8-96af-34d0ff1583d7",
+    "acceptance_criterion_ids": [
+      "4be4da8f-89b4-4642-8fb7-5d33d0cbd5c4"
+    ]
+  }
+}

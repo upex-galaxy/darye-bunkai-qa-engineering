@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "54c9330e-547c-4051-805a-ce5362e90b75",
+    "slug": "qa-w4-my5en6zrl5vx-module-xy7u/atc-18abd9ed",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "05dc5e4f-5248-4f4d-822c-741cfad4fbc8",
+        "content": "If we parse the application, we can get to the IP sensor through the redundant DRAM capacitor!",
+        "expected": "Use the haptic UDP circuit, then you can quantify the auxiliary circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f6fb8ce8-d588-400e-8cca-13086571af90",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:25:49.891629+00:00",
+    "project_id": "0835beb2-400a-40a7-a88b-2ab3496d2d2d",
+    "updated_at": "2026-12-27T05:25:49.891629+00:00",
+    "archived_at": null,
+    "user_story_id": "a7a18fa5-46ae-45ac-ba11-78808068b4e6",
+    "acceptance_criterion_ids": [
+      "c9e2b7c0-610b-464f-a5c4-89a8f7122fea"
+    ]
+  }
+}

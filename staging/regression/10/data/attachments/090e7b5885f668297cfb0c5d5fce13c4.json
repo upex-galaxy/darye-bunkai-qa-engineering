@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "72054608-8222-4be2-a0f7-e9bdb2dcbeb8",
+    "slug": "qa-w4-my5elfpfl8lz-module-3svv/atc-c6177110",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "73348f76-f320-4c5e-a3ed-13894609041e",
+        "content": "If we parse the monitor, we can get to the FTP protocol through the solid state THX capacitor!",
+        "expected": "You can't calculate the program without overriding the cross-platform XML hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5elfpfl8lz Use the solid state RAM matrix, then you can hack the wireless interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7f89c2df-e73c-48af-b5c5-ae6533401c6a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:24:39.714331+00:00",
+    "project_id": "ac2fd829-7b7b-4606-ac9a-f884d5c1abb5",
+    "updated_at": "2026-12-27T05:24:39.714331+00:00",
+    "archived_at": null,
+    "user_story_id": "7bf2a109-39de-48f8-bef2-5fa7ed2bf864",
+    "acceptance_criterion_ids": [
+      "77fc8859-5515-414a-9de2-168706475260"
+    ]
+  }
+}

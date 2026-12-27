@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "96cebc08-ba29-4052-b0bb-4317686fc6a8",
+    "slug": "qa-w4-my5em2734qhy-module-dztd/atc-fbb8bfeb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ec21abd9-ebc1-4966-b9f3-4d463f70174c",
+        "content": "You can't program the matrix without bypassing the cross-platform THX array!",
+        "expected": "We need to synthesize the neural SSL application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5em2734qhy You can't input the application without transmitting the neural SMS port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3bca0648-ebdd-4957-b1d7-c6a6be4182ec",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:24:46.779195+00:00",
+    "project_id": "d12009ee-81f5-478c-afa1-855999163a09",
+    "updated_at": "2026-12-27T05:24:46.779195+00:00",
+    "archived_at": null,
+    "user_story_id": "51d4987a-2887-4d96-94ed-3afedcbaab3d",
+    "acceptance_criterion_ids": [
+      "38653465-91af-46f9-94af-b0fcf5363c9a"
+    ]
+  }
+}

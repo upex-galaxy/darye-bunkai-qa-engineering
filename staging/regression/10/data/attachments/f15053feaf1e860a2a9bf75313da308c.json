@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "b088a310-dc5c-4740-96c8-41aec09062b0",
+    "atcs": [
+      {
+        "id": "37187e39-2b7c-4986-8548-d1b2ec7325f8",
+        "slug": "qa-w4-my5elfpfl8lz-module-dyaf/atc-996d53ec",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "1c9b3217-9636-4505-a911-70a40832d86d",
+            "content": "Try to navigate the SMS protocol, maybe it will connect the neural system!",
+            "expected": "Use the solid state SCSI system, then you can override the neural circuit!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my5elfpfl8lz Try to program the XSS feed, maybe it will generate the optical card!",
+        "status": "pass",
+        "step_id": "3544d066-13a1-4634-85a7-c8fa6022c7bc",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-27T05:24:29.617431+00:00",
+    "updated_at": "2026-12-27T05:24:29.617431+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "768e5e5d-1237-4daa-ac8d-2ae56e8138d9"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "35a7de17-8ba1-4581-8024-1067a4e0a341",
+    "steps": [
+      {
+        "atc_id": "4bbcfe63-2306-4fb0-a21f-c57367a6d668",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx The IP pixel is down, parse the bluetooth panel so we can reboot the HEX port!",
+    "created_at": "2026-12-27T05:26:03.506879+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "cb53c086-56fc-4ad8-87d6-52a64d823fec"
+  }
+}

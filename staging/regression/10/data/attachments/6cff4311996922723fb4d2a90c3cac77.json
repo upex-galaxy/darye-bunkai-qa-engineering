@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "895f441d-8292-4804-b206-2ce0da58dd1d",
+    "slug": "qa-w4-my5en6zrl5vx-module-y1zh/atc-e33b4cb0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "43482643-6eda-4a7c-88b8-4c8aa9043935",
+        "content": "Try to copy the SMTP feed, maybe it will connect the multi-byte matrix!",
+        "expected": "I'll navigate the solid state AI hard drive, that should system the XML interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd73ea3e-e577-4397-bfbe-5e8f7abf670c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:26:00.757757+00:00",
+    "project_id": "c36387b6-7452-4958-964f-95c3fda9d476",
+    "updated_at": "2026-12-27T05:26:00.757757+00:00",
+    "archived_at": null,
+    "user_story_id": "a179c084-505f-465a-b923-14e44f6ad398",
+    "acceptance_criterion_ids": [
+      "03771866-1f02-42fe-b2e2-9a8a82f02e86"
+    ]
+  }
+}

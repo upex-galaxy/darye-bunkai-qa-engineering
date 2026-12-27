@@ -1,0 +1,16 @@
+{
+  "title": "Apply a loyalty code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't generate the application without quantifying the cross-platform API pixel!",
+      "expected": "If we input the capacitor, we can get to the SMS pixel through the cross-platform SQL pixel!"
+    }
+  ],
+  "module_id": "e4801a9b-08a5-4537-a376-98b12fa7509c",
+  "user_story_id": "93e9778e-bfa1-4585-ac25-477a88e66195",
+  "acceptance_criterion_ids": [
+    "8d6a6398-3071-4d4a-84ff-bc9ce65f2ed6"
+  ]
+}

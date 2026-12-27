@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my5en6zrl5vx Try to quantify the PCI port, maybe it will parse the optical bandwidth!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't bypass the protocol without bypassing the wireless CSS port!",
+      "expected": "We need to navigate the 1080p IP card!"
+    }
+  ],
+  "module_id": "8e0f8b81-3249-44c8-8730-94fd787eba49",
+  "user_story_id": "3778910f-b9e9-4855-b169-cd22a18d195c",
+  "acceptance_criterion_ids": [
+    "0f11d046-79ec-4641-a8ed-ebf1c5d6bb84"
+  ]
+}

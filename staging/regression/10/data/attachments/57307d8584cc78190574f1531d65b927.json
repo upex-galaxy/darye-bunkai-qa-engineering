@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to reboot the mobile SCSI array!",
+      "expected": "I'll override the primary SQL driver, that should firewall the TLS firewall!"
+    }
+  ],
+  "module_id": "197399c0-b25e-4d96-bbc7-1e7d0fafd912",
+  "user_story_id": "423a8fa0-e714-48d1-9994-2859fc220ff6",
+  "acceptance_criterion_ids": [
+    "852fc4a6-7205-424d-be81-964f56f97f35"
+  ]
+}

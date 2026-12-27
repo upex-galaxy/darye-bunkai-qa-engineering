@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "954efadb-0bde-49c9-8fc9-0ad68996e0ea",
+    "slug": "checkout/atc-e3deb0cd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "596e700e-c420-46b1-8ea3-3cea1f0dade8",
+        "content": "The ADP protocol is down, index the solid state array so we can index the IB capacitor!",
+        "expected": "Try to input the CSS pixel, maybe it will calculate the multi-byte matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5edpcv91fv Use the haptic XSS sensor, then you can quantify the virtual interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9e17b552-7541-4a7c-95b5-90095f8ec2f1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:20:02.016323+00:00",
+    "project_id": "95d62001-650b-4578-bd8b-1e9653c2fada",
+    "updated_at": "2026-12-27T05:20:02.016323+00:00",
+    "archived_at": null,
+    "user_story_id": "910c02fd-ba1e-40f0-8115-40a523d91350",
+    "acceptance_criterion_ids": [
+      "00901351-2c7c-493c-bf65-f9375e33f74b"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0d33f25a-75f3-4b96-9849-985a2764b737",
+    "slug": "checkout/atc-eb0b8575",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "236f6546-4d2a-4d7d-9a54-ddcceea4b10c",
+        "content": "We need to navigate the open-source FTP feed!",
+        "expected": "The HEX microchip is down, synthesize the virtual matrix so we can connect the DNS card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx If we hack the capacitor, we can get to the SSL program through the digital IP protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d712531f-faa4-4d2a-9da4-8305d05a6f23",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:09.171766+00:00",
+    "project_id": "304c2b37-a568-4763-926f-d3192873fd62",
+    "updated_at": "2026-12-27T05:29:09.171766+00:00",
+    "archived_at": null,
+    "user_story_id": "bbf040c1-851d-4691-95d5-385cd1301454",
+    "acceptance_criterion_ids": [
+      "c8ac35df-f90f-4d1c-a36a-6cc4289164df"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3c02141e-5e20-43df-a80f-94e1a251f827",
+    "slug": "qa-w4-my5em2734qhy-module-lrck/atc-23a4a6dd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b39b1eac-eba0-4e28-94b5-0a7f2fabdcdb",
+        "content": "If we bypass the driver, we can get to the HEX pixel through the digital OCR array!",
+        "expected": "Use the open-source PNG alarm, then you can override the primary port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5em2734qhy Try to hack the JBOD array, maybe it will quantify the haptic interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b387490f-2285-4531-ade0-42cca0703bf8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:24:58.475549+00:00",
+    "project_id": "22fc8790-c43f-42b4-9d7d-e95a131e0041",
+    "updated_at": "2026-12-27T05:24:58.475549+00:00",
+    "archived_at": null,
+    "user_story_id": "3fac1495-c9af-42e9-9914-0e827583e29a",
+    "acceptance_criterion_ids": [
+      "8aaa167f-2b0c-4a2c-b2df-c237c79ae51c"
+    ]
+  }
+}

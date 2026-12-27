@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3cedecf9-20b4-4209-b809-78c2a3e07a44",
+    "slug": "qa-w4-my5ejl63fusn-module-qfca/atc-56e60de2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2a66af0e-eb48-4dad-90cf-3e099f0e2203",
+        "content": "We need to back up the multi-byte UDP application!",
+        "expected": "We need to input the virtual DRAM firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5ejl63fusn I'll transmit the mobile USB array, that should bus the PCI transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "451b2ae1-3cf2-486a-b2a0-74e080159851",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:22:56.468123+00:00",
+    "project_id": "a3b69935-3a23-4ab6-828f-3c43245363cf",
+    "updated_at": "2026-12-27T05:22:56.468123+00:00",
+    "archived_at": null,
+    "user_story_id": "aadee737-0374-4f63-9ce5-783dd98d4d21",
+    "acceptance_criterion_ids": [
+      "fdf2df10-0c13-4b54-9674-0710d1c57eb7"
+    ]
+  }
+}

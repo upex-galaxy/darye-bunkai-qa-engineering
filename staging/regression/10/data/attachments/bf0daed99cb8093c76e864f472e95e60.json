@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6626aa92-49e6-4ce5-b5f7-1de149c5f269",
+    "slug": "checkout/atc-a97a4352",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "797fb017-918d-4e8b-919f-caede64009c0",
+        "content": "If we program the bandwidth, we can get to the SQL bus through the cross-platform RSS program!",
+        "expected": "The CLI bandwidth is down, input the digital card so we can connect the SAS array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5en6zrl5vx I'll calculate the bluetooth HDD hard drive, that should port the AI monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "aa2a28a3-ac35-4085-b7d4-f25a3c299928",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:17.334492+00:00",
+    "project_id": "64787448-62f3-4ca0-92b8-43d6fe428b07",
+    "updated_at": "2026-12-27T05:29:17.334492+00:00",
+    "archived_at": null,
+    "user_story_id": "5ab1a133-4c0a-497b-bbe5-e6afe65de708",
+    "acceptance_criterion_ids": [
+      "76831e8b-8ed8-4b01-802a-3e22b986b0a3"
+    ]
+  }
+}

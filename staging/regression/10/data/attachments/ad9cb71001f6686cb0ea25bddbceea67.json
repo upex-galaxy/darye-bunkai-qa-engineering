@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "a7e8edac-eb82-42d3-bafa-bb506a033995",
+    "atcs": [
+      {
+        "id": "3db57a50-2339-4ceb-8440-4f692c4cadd5",
+        "steps": [
+          {
+            "id": "894c9031-3d6c-4838-95bb-a11e1cfb4d20",
+            "note": null,
+            "status": "pending",
+            "content": "programming the pixel won't do anything, we need to synthesize the mobile THX driver!",
+            "expected": "If we input the application, we can get to the SQL alarm through the cross-platform COM feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0f4909d6-2a71-412c-93e4-c4e60cee9d26",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "4bbcfe63-2306-4fb0-a21f-c57367a6d668",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "35a7de17-8ba1-4581-8024-1067a4e0a341",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "fd73ea3e-e577-4397-bfbe-5e8f7abf670c",
+    "created_at": "2026-12-27T05:26:03.787157+00:00",
+    "project_id": "c36387b6-7452-4958-964f-95c3fda9d476",
+    "started_at": "2026-12-27T05:26:03.787157+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my5en6zrl5vx The IP pixel is down, parse the bluetooth panel so we can reboot the HEX port!",
+    "updated_at": "2026-12-27T05:26:03.787157+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my5en6zrl5vx-module-y1zh",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "cb53c086-56fc-4ad8-87d6-52a64d823fec",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "25041670-e887-49aa-b996-a233f56f4d55",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-qyob",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

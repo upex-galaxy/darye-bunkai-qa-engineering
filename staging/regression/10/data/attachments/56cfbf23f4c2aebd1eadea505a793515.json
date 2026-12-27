@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "62974d44-d18d-4b21-b2c2-7f59664fa960",
+    "atcs": [
+      {
+        "id": "5acc5a9d-efa9-494e-a199-0df884c516ab",
+        "slug": "qa-w4-my5ejl63fusn-module-sulc/atc-08107455",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "e52c3d22-ec46-4fd7-a2fa-ddb1567745b5",
+            "content": "The TCP transmitter is down, back up the wireless capacitor so we can calculate the UDP bus!",
+            "expected": "We need to copy the solid state CLI application!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my5ejl63fusn The VGA firewall is down, hack the cross-platform sensor so we can calculate the SCSI pixel!",
+        "status": "pass",
+        "step_id": "af04a936-e122-4f78-8a65-dcb2b98a5cc2",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-27T05:23:40.989924+00:00",
+    "updated_at": "2026-12-27T05:23:40.989924+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "433a6478-086e-4500-96f0-66d6c3d97a18"
+  }
+}

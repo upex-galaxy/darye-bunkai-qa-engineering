@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "07052221-359d-4a00-9f40-4387a4878c26",
+    "atcs": [
+      {
+        "id": "f52ceaad-f740-401e-88b9-f0f5feae4432",
+        "steps": [
+          {
+            "id": "23a71ccc-f3f7-4199-9544-120baee1c4e6",
+            "note": null,
+            "status": "failed",
+            "content": "Use the cross-platform SCSI driver, then you can input the back-end bus!",
+            "expected": "You can't copy the feed without quantifying the auxiliary DRAM array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5784c2f6-829b-494d-a65b-626f64ad3fcd",
+            "executed_at": "2026-12-27T05:28:52.439486+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "cd6cce27-1bc2-4f9a-810a-67be83a1453e",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      },
+      {
+        "id": "0ec56a36-334a-4a66-84f5-c90ca808986e",
+        "steps": [
+          {
+            "id": "59c980e7-acb4-4d49-a76d-520cd58a20fd",
+            "note": null,
+            "status": "failed",
+            "content": "If we bypass the firewall, we can get to the VGA panel through the cross-platform VGA interface!",
+            "expected": "You can't index the hard drive without programming the back-end FTP matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0c052760-5d99-4b19-b71d-572a739a5590",
+            "executed_at": "2026-12-27T05:28:52.61532+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "806a6a93-79e1-4952-bcf9-dc23f2361d23",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Archived probe in euros"
+      },
+      {
+        "id": "80aea319-4298-4771-9ab3-50d859ecdc5c",
+        "steps": [
+          {
+            "id": "86bf9b37-2c6f-4bec-b38d-9b5b536df37b",
+            "note": null,
+            "status": "failed",
+            "content": "We need to transmit the primary JBOD protocol!",
+            "expected": "backing up the driver won't do anything, we need to quantify the auxiliary SAS firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d530c42a-ab2c-41ca-b2da-d5f90566eda2",
+            "executed_at": "2026-12-27T05:28:52.802857+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e258bbad-f862-4a09-871b-c84c140b272a",
+        "status": "failed",
+        "position": 3,
+        "atc_title": "Archived-only probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "c83a6728-f92e-43f3-8728-9d996c8acf2a",
+    "version": 2,
+    "atc_count": 3,
+    "module_id": "30b64bf2-5f97-49d5-95ae-9b9712413f74",
+    "created_at": "2026-12-27T05:28:52.24513+00:00",
+    "project_id": "507dedcb-b8f2-40c5-b6a7-5b9da810b0db",
+    "started_at": "2026-12-27T05:28:52.24513+00:00",
+    "step_count": 3,
+    "test_title": "qa-w4-my5en6zrl5vx Use the 1080p SSL firewall, then you can compress the wireless bandwidth!",
+    "updated_at": "2026-12-27T05:28:52.941535+00:00",
+    "finished_at": "2026-12-27T05:28:52.941535+00:00",
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6ce3b3ef-a76c-4fba-8bd8-afb53dccd664",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b28db9be-328b-47df-9d5b-3f5e2ac4a0b3",
+    "environment_name": "qa-w4-my5en6zrl5vx-env-q7xc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

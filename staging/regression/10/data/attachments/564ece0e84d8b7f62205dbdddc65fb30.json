@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code over the cart limit",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to override the mobile SSD driver!",
+      "expected": "The HEX array is down, back up the open-source port so we can compress the TLS card!"
+    }
+  ],
+  "module_id": "290aad38-e473-485d-933d-60c47658501d",
+  "user_story_id": "ab090636-5ff9-4d61-9da4-4a67427e81d1",
+  "acceptance_criterion_ids": [
+    "6f525c4b-a332-4261-8ec9-740ca6fedd3c"
+  ]
+}

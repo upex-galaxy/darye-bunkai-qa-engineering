@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ceafbeb2-9625-4ff2-9a76-7421d1907952",
+    "slug": "search/atc-5dba34ac",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "03dab66d-3390-47b1-ad0d-52c825b21815",
+        "content": "You can't generate the microchip without compressing the multi-byte JSON program!",
+        "expected": "The CSS program is down, parse the optical sensor so we can generate the SMTP protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my5eslu5ydqb Try to navigate the FTP circuit, maybe it will transmit the back-end alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2bf12f93-6a43-4ab3-9f6e-b2ac6708f5af",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-27T05:29:55.164202+00:00",
+    "project_id": "058ffcc3-a9a4-458f-be2d-754ff7f3745a",
+    "updated_at": "2026-12-27T05:29:55.164202+00:00",
+    "archived_at": null,
+    "user_story_id": "9e791617-dd45-4452-a0f6-9299ac6a3d52",
+    "acceptance_criterion_ids": [
+      "34f72a87-36a1-49cd-9631-a03d1dd7297b"
+    ]
+  }
+}

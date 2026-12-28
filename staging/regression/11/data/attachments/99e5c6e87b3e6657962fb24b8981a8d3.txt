@@ -1,0 +1,4 @@
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/auth/signin
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+✅ [BK-3358] signInSuccessfully - PASS (986ms)
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/a37b7f8d-d182-4f9e-8da0-9577d72bbcd4

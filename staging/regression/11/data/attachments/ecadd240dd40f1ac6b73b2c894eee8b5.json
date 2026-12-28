@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d38befd1-dad2-441e-8464-aee3a29e7f9b",
+    "slug": "qa-w4-my6v6sfh1kwq-module-co2t/atc-eb153fd2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0c509515-d8c0-48b4-94ea-686a18c3ff18",
+        "content": "The FTP application is down, connect the solid state card so we can quantify the AGP bandwidth!",
+        "expected": "If we parse the microchip, we can get to the CLI interface through the online API circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v6sfh1kwq Use the mobile AGP array, then you can quantify the open-source bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4e020933-5b7d-441b-9401-a837ca9a9b7d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:56:33.223366+00:00",
+    "project_id": "1fbe821f-9ad2-424d-97f0-d391be1f2f83",
+    "updated_at": "2026-12-28T05:56:33.223366+00:00",
+    "archived_at": null,
+    "user_story_id": "2f838cca-a786-49dc-9b40-59225b228612",
+    "acceptance_criterion_ids": [
+      "5dbc1fd6-b5b6-4678-9c73-5cee78cec606"
+    ]
+  }
+}

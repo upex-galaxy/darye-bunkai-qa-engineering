@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "eb9a87bc-4e66-44a2-b75d-02a427c911fd",
+    "steps": [
+      {
+        "atc_id": "d931b34b-cae8-49af-9808-c31e5af1bbd2",
+        "position": 1
+      }
+    ],
+    "title": "Cart totals with coupon",
+    "created_at": "2026-12-28T05:55:30.766957+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "127b35f1-8fcd-4ece-b319-4b0ccc63638a"
+  }
+}

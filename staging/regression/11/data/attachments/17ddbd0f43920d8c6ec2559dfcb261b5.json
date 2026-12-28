@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "validation_failed",
+    "message": "Role must be one of viewer, member or admin.",
+    "details": {
+      "reason": "invalid_member_role"
+    },
+    "request_id": "86689854-9d9d-4cc8-942d-d8f9cf7814d3"
+  }
+}

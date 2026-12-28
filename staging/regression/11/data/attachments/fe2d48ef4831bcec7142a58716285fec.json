@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "781342e5-f02c-4a60-bc4f-c297eb721e24",
+    "slug": "qa-w4-my6v3xncqpii-module-kmu5/atc-cf58a23e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "83ce82ba-43c2-4daa-91f6-a9297b501282",
+        "content": "Try to synthesize the TLS bus, maybe it will connect the 1080p system!",
+        "expected": "Use the auxiliary FTP program, then you can reboot the back-end array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v3xncqpii I'll connect the primary ASCII hard drive, that should system the PNG firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d05068d5-27e4-4304-94eb-1f59188974df",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:55:10.947458+00:00",
+    "project_id": "3d2bff5c-16f9-4b26-9856-2425d3a49dd4",
+    "updated_at": "2026-12-28T05:55:10.947458+00:00",
+    "archived_at": null,
+    "user_story_id": "e0bd1dc6-73ed-48b4-acb6-f1a039876de0",
+    "acceptance_criterion_ids": [
+      "ede62ffd-bb1e-4a9b-aa77-649466bbaa5d"
+    ]
+  }
+}

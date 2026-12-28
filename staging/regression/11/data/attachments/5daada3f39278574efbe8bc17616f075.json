@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "e14a4bad-fbde-44c9-8c19-9d47ea18a845",
+    "atcs": [
+      {
+        "id": "781342e5-f02c-4a60-bc4f-c297eb721e24",
+        "slug": "qa-w4-my6v3xncqpii-module-kmu5/atc-cf58a23e",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "83ce82ba-43c2-4daa-91f6-a9297b501282",
+            "content": "Try to synthesize the TLS bus, maybe it will connect the 1080p system!",
+            "expected": "Use the auxiliary FTP program, then you can reboot the back-end array!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my6v3xncqpii I'll connect the primary ASCII hard drive, that should system the PNG firewall!",
+        "status": "pass",
+        "step_id": "0caf3d4c-a129-4676-a452-40dd1be43a5d",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-28T05:55:12.470425+00:00",
+    "updated_at": "2026-12-28T05:55:12.679836+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "9914a531-2a14-4bbb-9c29-c439d5b946be"
+  }
+}

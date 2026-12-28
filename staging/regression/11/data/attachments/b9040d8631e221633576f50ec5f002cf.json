@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we hack the alarm, we can get to the SMTP circuit through the solid state ASCII protocol!",
+      "expected": "Try to input the XSS protocol, maybe it will synthesize the virtual capacitor!"
+    }
+  ],
+  "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+  "user_story_id": "8ae02d84-d6d2-4628-a68a-25fe06bb4fdc",
+  "acceptance_criterion_ids": [
+    "422205f1-155a-44fe-b398-60c8ac27c9e6"
+  ]
+}

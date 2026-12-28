@@ -1,0 +1,30 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/0dff9847-4809-451d-b96a-c5f46f7b51f4/invites
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/invites/accept
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/0dff9847-4809-451d-b96a-c5f46f7b51f4/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/ebf881a8-2d26-4e7d-884a-3f078753749d/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/ebf881a8-2d26-4e7d-884a-3f078753749d/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/fd6f17b6-33ff-497b-82d5-e07272ce8646/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/7bc160b8-3224-4f49-9c41-6d8b62bdec16/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/ad8ca3a7-fdc5-4061-afd8-a943eb56f7ee/steps/38eb8c22-56e4-473e-9fc2-fac3b1a184d7/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/ad8ca3a7-fdc5-4061-afd8-a943eb56f7ee/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+❌ [BK-3036] showNoSelectionControlsToViewer - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('tests-list')
+Expected: visible
+Error: strict mode violation: getByTestId('tests-list') resolved to 2 elements:
+    1) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByRole('main').getByTestId('tests-list')
+    2) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByTestId('tests-list').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('tests-list') with timeout 10000ms
+  - waiting for getByTestId('tests-list')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/0dff9847-4809-451d-b96a-c5f46f7b51f4

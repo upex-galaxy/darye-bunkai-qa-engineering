@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0ae38ab6-895c-477e-9b80-0858769c8726",
+    "slug": "qa-w4-my6v7asem2da-module-15hu/atc-3a3be03c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "887c1f9c-4afc-4e56-be2f-619525d5d102",
+        "content": "I'll compress the 1080p SDD alarm, that should bandwidth the THX matrix!",
+        "expected": "We need to override the haptic XSS firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:16.057522+00:00",
+    "project_id": "b488f72a-79b4-4a99-b2c3-7dba2104e250",
+    "updated_at": "2026-12-28T05:57:16.057522+00:00",
+    "archived_at": null,
+    "user_story_id": "a434f082-eaa6-46b5-af23-bf61d18bf43f",
+    "acceptance_criterion_ids": [
+      "eb373fe7-fb98-46d6-9547-4db66fd65b2a"
+    ]
+  }
+}

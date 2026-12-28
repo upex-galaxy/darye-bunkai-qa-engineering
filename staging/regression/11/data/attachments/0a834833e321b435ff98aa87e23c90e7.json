@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "ff20301c-4982-4430-87b3-6c7cbd62f476",
+      "entity_type": "bug",
+      "action": "bug.assigned",
+      "action_label": "assigned this defect to bk-auto-w4-target-160458@olkiveneat.resend.app",
+      "actor": {
+        "user_id": "c7b8e189-486f-408c-a871-f7ff7e928608",
+        "email": "bk-auto-w4-owner-f40db1@olkiveneat.resend.app"
+      },
+      "item": {
+        "label": "a bug",
+        "entity_id": "57ba0e5d-115c-451c-a7e4-13e805737ffb",
+        "href": "/projects/qa-w4-my6ux8ldz7fz-project-lwys/bugs/57ba0e5d-115c-451c-a7e4-13e805737ffb"
+      },
+      "payload": {
+        "assignee_user_id": "80b9520a-20df-459c-88e1-d8ccb661d3fe",
+        "previous_assignee_user_id": null
+      },
+      "created_at": "2026-12-28T05:52:36.73453+00:00"
+    },
+    {
+      "id": "91891be6-da45-4c21-b4a4-61779d827f60",
+      "entity_type": "bug",
+      "action": "bug.assigned",
+      "action_label": "assigned this defect to bk-auto-w4-target-160458@olkiveneat.resend.app",
+      "actor": {
+        "user_id": "c7b8e189-486f-408c-a871-f7ff7e928608",
+        "email": "bk-auto-w4-owner-f40db1@olkiveneat.resend.app"
+      },
+      "item": {
+        "label": "a bug",
+        "entity_id": "800acef7-072c-4b11-b5da-e2df7325f286",
+        "href": "/projects/qa-w4-my6ux8ldz7fz-project-lwys/bugs/800acef7-072c-4b11-b5da-e2df7325f286"
+      },
+      "payload": {
+        "assignee_user_id": "80b9520a-20df-459c-88e1-d8ccb661d3fe",
+        "previous_assignee_user_id": null
+      },
+      "created_at": "2026-12-28T05:52:36.112562+00:00"
+    }
+  ],
+  "next_cursor": null
+}

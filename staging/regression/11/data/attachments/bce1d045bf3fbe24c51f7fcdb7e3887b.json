@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "982612e4-5492-4818-8d46-43b23ec5cc07",
+    "slug": "nested-lab/atc-fb02ab77",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1a1d8984-8848-493d-9670-e353e3f0c38e",
+        "content": "The EXE panel is down, parse the wireless pixel so we can hack the SQL microchip!",
+        "expected": "Use the optical SMTP card, then you can compress the optical circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b4af6a31-7c3c-475d-a0e1-6c652c5b0e67",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:09.125152+00:00",
+    "project_id": "e09d1d49-e589-4aca-b756-0a157eebdaa9",
+    "updated_at": "2026-12-28T06:00:09.125152+00:00",
+    "archived_at": null,
+    "user_story_id": "172306c8-6388-4aca-a3d5-d0dd938964c4",
+    "acceptance_criterion_ids": [
+      "a207a5af-88d8-4547-bc0d-8bd4b6198f55"
+    ]
+  }
+}

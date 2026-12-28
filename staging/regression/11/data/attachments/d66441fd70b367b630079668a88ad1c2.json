@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7d4b0316-d243-4d9c-8289-73f84fc7db8f",
+    "slug": "qa-w4-my6v7asem2da-module-gu04/atc-34f3291d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2b914db3-5ee4-486d-b4c6-907e845e4405",
+        "content": "Try to transmit the XSS panel, maybe it will copy the haptic program!",
+        "expected": "I'll input the mobile PNG program, that should application the IB array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b1e6714b-8715-4a9b-a13b-4b161a683b6e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:59.112902+00:00",
+    "project_id": "c8839968-c608-4736-9695-7bfe5672618c",
+    "updated_at": "2026-12-28T05:57:59.112902+00:00",
+    "archived_at": null,
+    "user_story_id": "0df81217-070f-43b3-805e-990e95f31569",
+    "acceptance_criterion_ids": [
+      "1d782468-d412-4326-b8b3-a2d189cdf330"
+    ]
+  }
+}

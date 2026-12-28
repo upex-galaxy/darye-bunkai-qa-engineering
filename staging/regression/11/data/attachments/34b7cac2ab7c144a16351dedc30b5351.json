@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "da4b85b1-0bf6-48d4-b4ca-68b5fba2a90f",
+    "slug": "qa-w4-my6v7asem2da-module-15hu/atc-d727c981",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "663580d1-e42a-458d-840a-71fa65120e5b",
+        "content": "We need to override the open-source IP port!",
+        "expected": "quantifying the hard drive won't do anything, we need to calculate the redundant PNG matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:16.855923+00:00",
+    "project_id": "b488f72a-79b4-4a99-b2c3-7dba2104e250",
+    "updated_at": "2026-12-28T05:57:16.855923+00:00",
+    "archived_at": null,
+    "user_story_id": "a434f082-eaa6-46b5-af23-bf61d18bf43f",
+    "acceptance_criterion_ids": [
+      "eb373fe7-fb98-46d6-9547-4db66fd65b2a"
+    ]
+  }
+}

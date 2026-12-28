@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c2f8301f-8467-4047-8eae-74bff2b138ed",
+    "slug": "qa-w4-my6v7asem2da-module-b9b0/atc-679f87ce",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "695a2ddd-42ef-4274-9133-9f1de5e5e4a0",
+        "content": "Use the mobile TCP firewall, then you can connect the open-source pixel!",
+        "expected": "copying the firewall won't do anything, we need to index the cross-platform EXE array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "dfc011c5-1b70-45cd-985d-aed1f5a3ed92",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:56:57.286584+00:00",
+    "project_id": "ec3186c6-f69b-43bb-9556-5b854637a96b",
+    "updated_at": "2026-12-28T05:56:57.286584+00:00",
+    "archived_at": null,
+    "user_story_id": "84eacecc-4ec2-4db9-bd17-8bd0e4915658",
+    "acceptance_criterion_ids": [
+      "15cb7e5c-ab23-4731-9e12-5c6818bfaefa"
+    ]
+  }
+}

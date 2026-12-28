@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "77125c66-996b-4b5f-9bff-dc86eaba2a5a",
+    "slug": "checkout/atc-32b73970",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "db3394d1-89a3-4e94-a4c6-a92e1979c678",
+        "content": "Use the 1080p PCI program, then you can generate the bluetooth microchip!",
+        "expected": "overriding the pixel won't do anything, we need to input the back-end SSL panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v7asem2da I'll parse the redundant IP interface, that should transmitter the IB transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1555582f-9cb6-45cd-93a0-5ad56d72f204",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:55.353134+00:00",
+    "project_id": "6d529cfd-bb43-456a-9bad-e5d6fc43c5f7",
+    "updated_at": "2026-12-28T06:00:55.353134+00:00",
+    "archived_at": null,
+    "user_story_id": "ab59a981-12c4-4471-ba14-4cca5159fa73",
+    "acceptance_criterion_ids": [
+      "b56474b6-8b36-4630-a043-68a732ba3d9f"
+    ]
+  }
+}

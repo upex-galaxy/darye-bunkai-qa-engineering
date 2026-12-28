@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to compress the SCSI system, maybe it will hack the digital array!",
+      "expected": "Try to back up the IP feed, maybe it will parse the redundant matrix!"
+    }
+  ],
+  "module_id": "b86a47e9-d651-4d69-a9e2-6f013efb3464",
+  "user_story_id": "2d32cd07-f75f-4a1b-8ce5-fef44a30b96d",
+  "acceptance_criterion_ids": [
+    "21f1ae0a-a5c9-4e8e-a9b0-8fa571e3a84e"
+  ]
+}

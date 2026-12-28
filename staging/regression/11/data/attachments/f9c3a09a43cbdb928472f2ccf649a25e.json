@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "2abd490d-349b-4cbf-86eb-17311e0f9868",
+    "atcs": [
+      {
+        "id": "52ac41c7-ad84-4904-b5bd-e208b275926e",
+        "steps": [
+          {
+            "id": "13ab7496-6399-4803-b4e5-c0f9e519bc73",
+            "note": null,
+            "status": "skipped",
+            "content": "Use the multi-byte HDD bandwidth, then you can reboot the optical transmitter!",
+            "expected": "We need to override the neural SCSI circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7e615cc0-d57f-4c88-9012-7f278ff4a3b1",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1f550d93-25bb-40df-a1fe-e9cafacb4d94",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "b0c0695e-2268-456d-ae10-036dbfbc7990",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "created_at": "2026-12-28T05:57:10.688612+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "started_at": "2026-12-28T05:57:10.688612+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da I'll bypass the primary PNG firewall, that should card the RAM transmitter!",
+    "updated_at": "2026-12-28T05:57:10.842516+00:00",
+    "finished_at": "2026-12-28T05:57:10.842516+00:00",
+    "module_name": "qa-w4-my6v7asem2da-module-ibvp",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "18a2c4c1-6cfe-494c-a85a-32f329fa7868",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "35d01464-2850-4e61-b76b-e0e206f2fd03",
+    "environment_name": "qa-w4-my6v7asem2da-env-ll7t",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

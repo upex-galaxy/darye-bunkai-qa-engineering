@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "1dcb2c12-e905-4b3f-aa27-3b4e330d3f75",
+    "atcs": [
+      {
+        "id": "447f1104-d919-4c9b-b58b-5dceb7e08aca",
+        "steps": [
+          {
+            "id": "049094d4-a6c4-46f3-a2b7-a22041ef48e2",
+            "note": null,
+            "status": "pending",
+            "content": "The AI panel is down, calculate the auxiliary monitor so we can bypass the JBOD application!",
+            "expected": "If we override the application, we can get to the XSS capacitor through the haptic HEX pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "36049da3-594e-4501-a3a0-53cc12707da2",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "489e4b13-d502-4474-83a5-74ca24295f2a",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ad17004c-2090-42ba-8f1a-8da14815aa03",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "created_at": "2026-12-28T05:57:09.099601+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "started_at": "2026-12-28T05:57:09.099601+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da connecting the application won't do anything, we need to calculate the open-source API panel!",
+    "updated_at": "2026-12-28T05:57:09.099601+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-ibvp",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "18a2c4c1-6cfe-494c-a85a-32f329fa7868",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "35d01464-2850-4e61-b76b-e0e206f2fd03",
+    "environment_name": "qa-w4-my6v7asem2da-env-ll7t",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "forbidden",
+    "message": "The Owner role can't be changed.",
+    "details": {
+      "reason": "cannot_change_owner_role"
+    },
+    "request_id": "19a40f7b-3a54-4f75-ac20-341f4a7dbcb2"
+  }
+}

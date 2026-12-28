@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1591f5b2-a5ca-45d1-8ab9-216779228f71",
+    "slug": "qa-w4-my6v7asem2da-module-fylh/atc-b0d16dcd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "849cde8f-af87-4048-95f1-e99ade9db42d",
+        "content": "If we hack the driver, we can get to the UTF8 array through the wireless SSD transmitter!",
+        "expected": "hacking the array won't do anything, we need to navigate the neural EXE hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "907eb87c-41a0-4929-96df-bfd24eda259d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:41.931386+00:00",
+    "project_id": "fe80f182-bed4-4a4c-8b97-081e9fbb0776",
+    "updated_at": "2026-12-28T05:57:41.931386+00:00",
+    "archived_at": null,
+    "user_story_id": "dacb794b-969a-4c7b-9597-a510aeea11f6",
+    "acceptance_criterion_ids": [
+      "e0bdf86d-d0de-4326-87b2-6068378a55cb"
+    ]
+  }
+}

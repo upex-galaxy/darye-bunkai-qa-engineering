@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "52261b3a-a27e-4515-89e1-326d45bb0a8f",
+    "atcs": [
+      {
+        "id": "d1a01f74-366f-44be-ae20-30a85300942d",
+        "steps": [
+          {
+            "id": "41be47f6-8f48-49e4-a067-3b217a0b6939",
+            "note": null,
+            "status": "passed",
+            "content": "You can't generate the interface without generating the primary FTP interface!",
+            "expected": "You can't reboot the array without transmitting the bluetooth SDD microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c0bfaf96-ea97-4880-bdf8-9ffa88d2f905",
+            "executed_at": "2026-12-28T05:55:39.316685+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2cc109ad-3489-4c04-b25d-dbd38e017567",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my6v5lkj5nzt I'll reboot the cross-platform HDD matrix, that should card the UTF8 port!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "39b9a422-3b18-49a3-bd7c-fb1f4c32eeb5",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "bc1de664-1e2b-495f-9e3a-dbb95f0c1c9a",
+    "created_at": "2026-12-28T05:55:39.118826+00:00",
+    "project_id": "cb26cdf9-6cfb-4029-a4fb-32209f244410",
+    "started_at": "2026-12-28T05:55:39.118826+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v5lkj5nzt You can't override the array without transmitting the mobile SDD panel!",
+    "updated_at": "2026-12-28T05:55:39.458768+00:00",
+    "finished_at": "2026-12-28T05:55:39.458768+00:00",
+    "module_name": "qa-w4-my6v5lkj5nzt-module-qcst",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "abbe34f9-3f51-4260-b7b0-2e5d937985a7",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1f5a7f40-99b1-4749-bf19-e283389d0c41",
+    "environment_name": "qa-w4-my6v5lkj5nzt-env-2jlu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

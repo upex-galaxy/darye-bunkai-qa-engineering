@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2675e177-2231-4786-8888-e3a1c450dbf9",
+    "slug": "qa-w4-my6v3xncqpii-module-prhk/atc-4910d3a6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0171c198-db5d-4683-aa39-adebc455ca8f",
+        "content": "Use the digital OCR port, then you can back up the haptic hard drive!",
+        "expected": "The EXE matrix is down, transmit the mobile transmitter so we can generate the SCSI system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v3xncqpii The DRAM monitor is down, synthesize the cross-platform feed so we can bypass the PNG hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "746f4797-a0e5-4a8b-b7ce-04cdac5c83bf",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:54:25.598947+00:00",
+    "project_id": "e7bf3a49-2249-4a18-8166-189d14d0bc4e",
+    "updated_at": "2026-12-28T05:54:25.598947+00:00",
+    "archived_at": null,
+    "user_story_id": "c0c9a6e7-3fb6-4096-a913-0f657e31a1a3",
+    "acceptance_criterion_ids": [
+      "ce5ed3f8-2650-47da-82fa-068beabb1aa7"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "eb9a87bc-4e66-44a2-b75d-02a427c911fd",
+    "atcs": [
+      {
+        "id": "d931b34b-cae8-49af-9808-c31e5af1bbd2",
+        "slug": "qa-w4-my6v5eftxsqd-module-dt6i/atc-e1fe1d82",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "c79d43c4-e90c-48e4-9198-8bfb81dc0dbd",
+            "content": "Use the virtual FTP matrix, then you can generate the online interface!",
+            "expected": "Try to bypass the GB panel, maybe it will calculate the redundant microchip!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my6v5eftxsqd The HEX interface is down, hack the open-source bandwidth so we can connect the TLS driver!",
+        "status": "pass",
+        "step_id": "74956853-787b-44ea-8222-31948725926d",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-28T05:55:30.766957+00:00",
+    "updated_at": "2026-12-28T05:55:30.969543+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "127b35f1-8fcd-4ece-b319-4b0ccc63638a"
+  }
+}

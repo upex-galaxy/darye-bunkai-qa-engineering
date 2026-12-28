@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5d6c80c4-9453-40df-a535-572f1a5b6ee4",
+    "slug": "qa-w4-my6v7asem2da-module-15hu/atc-7a1e712c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0288feb3-bb89-40a3-b9cf-73c8a2f341f0",
+        "content": "We need to program the back-end EXE microchip!",
+        "expected": "Use the optical SMS protocol, then you can program the primary microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:16.669757+00:00",
+    "project_id": "b488f72a-79b4-4a99-b2c3-7dba2104e250",
+    "updated_at": "2026-12-28T05:57:16.669757+00:00",
+    "archived_at": null,
+    "user_story_id": "a434f082-eaa6-46b5-af23-bf61d18bf43f",
+    "acceptance_criterion_ids": [
+      "eb373fe7-fb98-46d6-9547-4db66fd65b2a"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "d32b9090-255d-401d-ac60-4a729015656f",
+    "atcs": [
+      {
+        "id": "22c0d16a-4028-4565-9e97-44968311c23f",
+        "steps": [
+          {
+            "id": "b979dfab-7663-46f7-ab30-fbcec418fadd",
+            "note": null,
+            "status": "pending",
+            "content": "Try to parse the DNS pixel, maybe it will parse the open-source alarm!",
+            "expected": "copying the alarm won't do anything, we need to parse the solid state CSS program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "81cad92b-e128-4aee-a2b7-ff7866ce0bcf",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "26407d47-242d-4759-a34e-f1ce85aa651b",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "379af9b5-cbd3-439f-879f-bb57c66584f0",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "created_at": "2026-12-28T05:57:11.293672+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "started_at": "2026-12-28T05:57:11.293672+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da We need to reboot the back-end ASCII interface!",
+    "updated_at": "2026-12-28T05:57:11.293672+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-ibvp",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "18a2c4c1-6cfe-494c-a85a-32f329fa7868",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "35d01464-2850-4e61-b76b-e0e206f2fd03",
+    "environment_name": "qa-w4-my6v7asem2da-env-ll7t",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

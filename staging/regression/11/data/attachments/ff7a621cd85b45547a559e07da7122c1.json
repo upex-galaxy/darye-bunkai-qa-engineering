@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "7382b4a7-3146-45e8-8c3c-05428f5e8c19",
+    "atcs": [
+      {
+        "id": "a3414f60-5d14-440e-8515-24ad68d24764",
+        "steps": [
+          {
+            "id": "ed8210f2-0021-40f5-a667-969ba64c5ff5",
+            "note": null,
+            "status": "failed",
+            "content": "I'll quantify the redundant SSD alarm, that should interface the GB driver!",
+            "expected": "We need to index the bluetooth DNS pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "3b901523-cc4b-45a0-8660-3be916ed7ee7",
+            "executed_at": "2026-12-28T05:58:17.954735+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "72004ef5-517f-48a2-8a03-4ddd2bb72b3d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "ee60c35c-da4e-43d8-a18e-9effa717de0d",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "37ef367f-fb77-476f-9abf-81d01d02b2fb",
+    "created_at": "2026-12-28T05:58:17.752754+00:00",
+    "project_id": "11e6de3a-2104-41ae-837a-584182393c15",
+    "started_at": "2026-12-28T05:58:17.752754+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da Use the wireless SAS alarm, then you can bypass the wireless driver!",
+    "updated_at": "2026-12-28T05:58:18.070347+00:00",
+    "finished_at": "2026-12-28T05:58:18.070347+00:00",
+    "module_name": "qa-w4-my6v7asem2da-module-a5ls",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8df1621e-8fa9-4ae8-bcff-cd53812b8a67",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "75c2ab29-9ece-4113-be1e-7838d3bd6c6b",
+    "environment_name": "qa-w4-my6v7asem2da-env-6ogg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

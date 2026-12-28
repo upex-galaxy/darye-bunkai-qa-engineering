@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d21e2884-bb80-46f3-abe8-b01e5ab49d38",
+    "slug": "checkout/atc-27097001",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "66fccb92-cff3-444c-b8e5-0afd3e1bdaf1",
+        "content": "I'll compress the cross-platform AGP pixel, that should microchip the AGP sensor!",
+        "expected": "You can't back up the feed without overriding the cross-platform EXE sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v7asem2da We need to quantify the bluetooth PNG sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d8a504a6-81b0-491b-9e24-911d148e5174",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:19.492669+00:00",
+    "project_id": "9c92b269-f77a-42e7-866a-51ae274d7afc",
+    "updated_at": "2026-12-28T06:00:19.492669+00:00",
+    "archived_at": null,
+    "user_story_id": "e73e0917-0324-4fe5-a881-e7fe85f36b96",
+    "acceptance_criterion_ids": [
+      "cd3feb66-1fee-4c8c-bd9c-1d0a473c51e4"
+    ]
+  }
+}

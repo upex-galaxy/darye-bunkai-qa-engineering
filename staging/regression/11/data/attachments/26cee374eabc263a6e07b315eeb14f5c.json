@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fc0cbdb4-042d-4f53-8d5f-7b99b3b5dea5",
+    "slug": "checkout/atc-5c4cf981",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "843a7d2e-d80b-4a52-8307-47b7e3b2402d",
+        "content": "You can't synthesize the panel without hacking the 1080p DRAM protocol!",
+        "expected": "You can't override the program without programming the auxiliary TCP feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6vcjvgvdky The OCR program is down, override the haptic array so we can generate the SCSI microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "821ab47f-8bb7-4c5a-acb6-74f1777b6f6d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:01:12.390463+00:00",
+    "project_id": "b344255f-1748-4c9f-8e7d-3bd9412015cd",
+    "updated_at": "2026-12-28T06:01:12.390463+00:00",
+    "archived_at": null,
+    "user_story_id": "34d1d6f7-9984-4969-bdaa-60b8639c1d4d",
+    "acceptance_criterion_ids": [
+      "759e65fa-ffd7-42f0-b5eb-b351f7ff6685"
+    ]
+  }
+}

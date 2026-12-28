@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to navigate the CSS interface, maybe it will transmit the 1080p feed!",
+      "expected": "synthesizing the monitor won't do anything, we need to program the multi-byte DRAM bus!"
+    }
+  ],
+  "module_id": "3b95d626-4a04-4d9a-9e4e-81b95500c117",
+  "user_story_id": "732ea17d-1aa7-4c97-bad0-c904204754a8",
+  "acceptance_criterion_ids": [
+    "590dc667-04e8-45c3-b301-9550d4c4c621"
+  ]
+}

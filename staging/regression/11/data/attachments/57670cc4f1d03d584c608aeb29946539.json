@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "66f57f9a-d28a-4212-a6dc-59dbb710fe46",
+    "slug": "qa-w4-my6v7asem2da-module-b9b0/atc-4683d6e5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "59f7eadb-e8d8-4905-a611-cc730a59a037",
+        "content": "You can't compress the bus without overriding the solid state API interface!",
+        "expected": "The IP feed is down, bypass the cross-platform driver so we can parse the XML monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "dfc011c5-1b70-45cd-985d-aed1f5a3ed92",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:56:57.506063+00:00",
+    "project_id": "ec3186c6-f69b-43bb-9556-5b854637a96b",
+    "updated_at": "2026-12-28T05:56:57.506063+00:00",
+    "archived_at": null,
+    "user_story_id": "84eacecc-4ec2-4db9-bd17-8bd0e4915658",
+    "acceptance_criterion_ids": [
+      "15cb7e5c-ab23-4731-9e12-5c6818bfaefa"
+    ]
+  }
+}

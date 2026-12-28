@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't override the microchip without programming the open-source JBOD sensor!",
+      "expected": "The JBOD interface is down, index the 1080p pixel so we can synthesize the RSS panel!"
+    }
+  ],
+  "module_id": "3b95d626-4a04-4d9a-9e4e-81b95500c117",
+  "user_story_id": "732ea17d-1aa7-4c97-bad0-c904204754a8",
+  "acceptance_criterion_ids": [
+    "590dc667-04e8-45c3-b301-9550d4c4c621"
+  ]
+}

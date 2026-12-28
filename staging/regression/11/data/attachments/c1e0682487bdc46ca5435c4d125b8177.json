@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to navigate the bluetooth TLS panel!",
+      "expected": "We need to override the primary DNS panel!"
+    }
+  ],
+  "module_id": "d3e53e44-7509-41ac-bb43-d3e6bc94e8af",
+  "user_story_id": "4ac47d7f-8e0d-44e0-8d5a-4df16639bce9",
+  "acceptance_criterion_ids": [
+    "aef84537-bf0f-410b-b3e6-c63de3b95e3a"
+  ]
+}

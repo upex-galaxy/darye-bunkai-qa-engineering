@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c7a9b1cf-c3da-40ff-9f90-88863bb56981",
+    "slug": "search/atc-a068927d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6064fabb-c047-471d-846c-d141acb051f3",
+        "content": "We need to parse the primary RAM protocol!",
+        "expected": "The AGP sensor is down, synthesize the online sensor so we can synthesize the SMTP port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6vcjvgvdky Try to override the IP system, maybe it will input the cross-platform hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "794b8d3a-d8ef-4ae5-9eab-e4db0fa386d6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:01:23.874146+00:00",
+    "project_id": "c8b60849-737b-436f-9c80-4aade18d9394",
+    "updated_at": "2026-12-28T06:01:23.874146+00:00",
+    "archived_at": null,
+    "user_story_id": "767b3850-8055-4664-a312-23a16b920b92",
+    "acceptance_criterion_ids": [
+      "29251735-74cb-438d-8322-469525469c78"
+    ]
+  }
+}

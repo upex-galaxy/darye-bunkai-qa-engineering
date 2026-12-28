@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ca434175-4fe3-48c4-8659-52795e634784",
+    "slug": "qa-w4-my6v7asem2da-module-vdmf/atc-698d1412",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d3cf7785-2b50-4851-a3f7-a25367b972a4",
+        "content": "If we compress the pixel, we can get to the HEX microchip through the optical JBOD driver!",
+        "expected": "Use the auxiliary TCP capacitor, then you can index the primary microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "44f1988c-fa9f-492e-b940-e6d91d2a33ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:34.176564+00:00",
+    "project_id": "918d80cf-daaf-417e-ab0b-bcc83d3f3e20",
+    "updated_at": "2026-12-28T05:57:34.176564+00:00",
+    "archived_at": null,
+    "user_story_id": "dc18217f-3a65-414c-a9fd-65e00152b5df",
+    "acceptance_criterion_ids": [
+      "cf6aaa52-0a44-4f5f-b424-19e3d0005044"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "8c3966cf-9154-4382-a5a9-ba1ceeca585c",
+    "atcs": [
+      {
+        "id": "32ab782a-327f-43ce-9f23-31e90b405ca4",
+        "steps": [
+          {
+            "id": "d9fcc233-46c3-43c2-93e7-8b0869d064be",
+            "note": null,
+            "status": "pending",
+            "content": "bypassing the alarm won't do anything, we need to copy the primary CLI pixel!",
+            "expected": "compressing the capacitor won't do anything, we need to override the open-source XSS program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "608495b4-a2c2-4190-9f58-3d0622e9bfcd",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "71bf32cd-d28b-4615-a08c-d5f66247e567",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "554c1b1f-7975-493f-a868-6a38dfee67e4",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "created_at": "2026-12-28T05:57:08.253774+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "started_at": "2026-12-28T05:57:08.253774+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da I'll navigate the multi-byte SAS monitor, that should sensor the HTTP program!",
+    "updated_at": "2026-12-28T05:57:08.253774+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-ibvp",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "18a2c4c1-6cfe-494c-a85a-32f329fa7868",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "35d01464-2850-4e61-b76b-e0e206f2fd03",
+    "environment_name": "qa-w4-my6v7asem2da-env-ll7t",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "c521c847-ba42-47f0-b32d-22146b06cf60",
+    "atcs": [
+      {
+        "id": "24745ab7-c304-4f5f-a88c-ce6b1fc416d6",
+        "steps": [
+          {
+            "id": "df01fad7-bcfb-49a6-87e4-9a4856683d93",
+            "note": null,
+            "status": "pending",
+            "content": "You can't override the alarm without calculating the auxiliary THX card!",
+            "expected": "We need to connect the primary UTF8 feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "46237e53-5396-45dd-99d2-d1b1193315bc",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a2efcd1e-22be-4ae5-963e-17b35b577fc1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "d080d8c2-36ae-4520-9a03-8e34cf37e472",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "9b8c0af0-8891-4dc9-8394-4de4debaeea6",
+    "created_at": "2026-12-28T05:59:45.324991+00:00",
+    "project_id": "72f714fc-57de-40f9-86b9-6ce113bb6a7b",
+    "started_at": "2026-12-28T05:59:45.324991+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da bypassing the circuit won't do anything, we need to compress the cross-platform XSS alarm!",
+    "updated_at": "2026-12-28T05:59:45.324991+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-9meq",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "620b8123-0497-4c50-b7d6-b43f6fb79b44",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2271e256-ac36-4bec-ac7a-b471f18ca89a",
+    "environment_name": "qa-w4-my6v7asem2da-env-r2li",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

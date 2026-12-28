@@ -1,0 +1,17 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/323630a7-f3ba-4ebd-b73a-0d8ef8cb0c41/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/a4f8c53c-0618-4395-867a-885ab0955b54/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/a4f8c53c-0618-4395-867a-885ab0955b54/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/ccde6f51-3917-4615-8381-709bc9b12a15/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/3f905e2e-c32c-4b0c-bbad-3b16235b7857/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/c0ae6b78-0208-4597-b2fb-4395c53418aa/steps/db2c07dd-6090-489e-b786-e124a561f96b/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/c0ae6b78-0208-4597-b2fb-4395c53418aa/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/06f3eda1-d8ef-454c-a954-2985d821ebb9/steps/4c175df1-1408-4659-96e4-6c5ab83d03c2/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/06f3eda1-d8ef-454c-a954-2985d821ebb9/finish
+✅ [BK-2980] readsPassWhenNewestRunPassedAfterOlderFail - PASS (5141ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/323630a7-f3ba-4ebd-b73a-0d8ef8cb0c41

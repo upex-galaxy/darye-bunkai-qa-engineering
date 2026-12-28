@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "106b3fab-718d-4f52-af76-a78e0456d20a",
+    "slug": "qa-w4-my6v7asem2da-module-b9b0/atc-3cf28c0c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "aecfc69d-72c1-437b-8815-f78c0070c23e",
+        "content": "The SMS panel is down, override the solid state bus so we can connect the OCR bandwidth!",
+        "expected": "I'll quantify the haptic XSS port, that should pixel the SAS capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "dfc011c5-1b70-45cd-985d-aed1f5a3ed92",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:56:58.127783+00:00",
+    "project_id": "ec3186c6-f69b-43bb-9556-5b854637a96b",
+    "updated_at": "2026-12-28T05:56:58.127783+00:00",
+    "archived_at": null,
+    "user_story_id": "84eacecc-4ec2-4db9-bd17-8bd0e4915658",
+    "acceptance_criterion_ids": [
+      "15cb7e5c-ab23-4731-9e12-5c6818bfaefa"
+    ]
+  }
+}

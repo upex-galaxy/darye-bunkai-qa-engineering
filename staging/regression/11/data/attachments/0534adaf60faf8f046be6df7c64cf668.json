@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "38fd705b-023f-4923-8682-6e4de1853ffe",
+    "slug": "qa-w4-my6v7asem2da-module-0pqg/atc-b4d79f64",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9df1f48d-1af4-4d2a-bea6-fb94e1c51d9f",
+        "content": "overriding the bus won't do anything, we need to generate the primary COM capacitor!",
+        "expected": "Try to quantify the OCR alarm, maybe it will navigate the cross-platform hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2c02774e-5ac5-4bba-a409-ff116675aafe",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:58:20.930759+00:00",
+    "project_id": "7af6aa9e-dbc9-4dd4-9786-bde37e3308ae",
+    "updated_at": "2026-12-28T05:58:20.930759+00:00",
+    "archived_at": null,
+    "user_story_id": "774d0d26-e949-4d2d-b649-a2d2becfaab4",
+    "acceptance_criterion_ids": [
+      "c7a88bca-2568-4195-97bb-0d90b52d56f8"
+    ]
+  }
+}

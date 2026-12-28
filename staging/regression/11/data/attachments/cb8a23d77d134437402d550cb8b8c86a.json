@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "78fabdf6-31f1-466d-8cd6-faae8799df62",
+    "atcs": [
+      {
+        "id": "6015ca31-6077-44f9-bde1-dc1c215349d9",
+        "steps": [
+          {
+            "id": "f13b1640-9404-4e5f-a83d-3003b0fd849d",
+            "note": null,
+            "status": "blocked",
+            "content": "I'll compress the 1080p SDD alarm, that should bandwidth the THX matrix!",
+            "expected": "We need to override the haptic XSS firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "887c1f9c-4afc-4e56-be2f-619525d5d102",
+            "executed_at": "2026-12-28T05:57:19.25556+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0ae38ab6-895c-477e-9b80-0858769c8726",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "5c8f68e9-e0ec-4adf-a0f8-8eb7bd70e4a1",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+    "created_at": "2026-12-28T05:57:19.030384+00:00",
+    "project_id": "b488f72a-79b4-4a99-b2c3-7dba2104e250",
+    "started_at": "2026-12-28T05:57:19.030384+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da You can't connect the protocol without indexing the back-end SDD application!",
+    "updated_at": "2026-12-28T05:57:19.030384+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-15hu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "c5e50b0c-de8f-48d1-af55-2095f0ebd937",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3a458bfc-aca5-4794-a4b8-9ec331affdc2",
+    "environment_name": "qa-w4-my6v7asem2da-env-alec",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

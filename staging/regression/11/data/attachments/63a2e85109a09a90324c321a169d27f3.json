@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "996793e8-08df-4f4a-8ae7-395ed4a5c12b",
+    "atcs": [
+      {
+        "id": "2475b06d-6ec6-402e-a76b-66a6049844c6",
+        "steps": [
+          {
+            "id": "b671faf3-8c76-4155-a206-8bf498198c12",
+            "note": null,
+            "status": "pending",
+            "content": "Try to navigate the CSS interface, maybe it will transmit the 1080p feed!",
+            "expected": "synthesizing the monitor won't do anything, we need to program the multi-byte DRAM bus!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "46d7577b-1d55-47b5-a1f9-20e0f9262c80",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7578757a-a1ac-4577-b0a7-6e1ed57d79c1",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "9e03b51a-6651-49e3-8b70-4490cfce47ae",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3b95d626-4a04-4d9a-9e4e-81b95500c117",
+    "created_at": "2026-12-28T05:50:55.489007+00:00",
+    "project_id": "7ac1997e-b3da-4360-bbe7-7ac995a0de6b",
+    "started_at": "2026-12-28T05:50:55.489007+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6ux8ldz7fz Try to generate the SSL feed, maybe it will back up the redundant system!",
+    "updated_at": "2026-12-28T05:50:55.489007+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6ux8ldz7fz-module-4sqv",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "af945155-65fe-47ea-abc4-fe5543c67b55",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a6829974-9757-4dde-894a-df64b633c966",
+    "environment_name": "qa-w4-my6ux8ldz7fz-env-wtpl",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

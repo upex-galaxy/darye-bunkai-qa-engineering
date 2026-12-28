@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7125dd79-37cb-4abc-a24b-bb7ace208ffa",
+    "slug": "checkout/atc-608c497c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1e843d12-37ac-4474-a56b-d06fd23a4d18",
+        "content": "The FTP microchip is down, compress the open-source array so we can synthesize the CLI program!",
+        "expected": "Use the bluetooth SDD bus, then you can input the open-source sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v7asem2da Try to parse the HEX panel, maybe it will input the virtual application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0dd67711-9e5f-4aed-ad49-90614a1155c0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:29.728775+00:00",
+    "project_id": "7c449e96-1a4a-4a66-816a-dc1d22f5b636",
+    "updated_at": "2026-12-28T06:00:29.728775+00:00",
+    "archived_at": null,
+    "user_story_id": "a1092680-a239-4790-a03e-ef1333d8b4d5",
+    "acceptance_criterion_ids": [
+      "cb7930ec-071f-44dd-9f6b-4a508820c40d"
+    ]
+  }
+}

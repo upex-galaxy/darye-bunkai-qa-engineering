@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4c935ddc-01f6-43a0-9497-71cf4b750d37",
+    "slug": "qa-w4-my6v7asem2da-module-b9b0/atc-6881e237",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0b800c8e-fafd-4796-861f-ade033db92b9",
+        "content": "The GB driver is down, calculate the wireless program so we can navigate the API alarm!",
+        "expected": "Use the primary IP card, then you can quantify the open-source pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "dfc011c5-1b70-45cd-985d-aed1f5a3ed92",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:56:57.946213+00:00",
+    "project_id": "ec3186c6-f69b-43bb-9556-5b854637a96b",
+    "updated_at": "2026-12-28T05:56:57.946213+00:00",
+    "archived_at": null,
+    "user_story_id": "84eacecc-4ec2-4db9-bd17-8bd0e4915658",
+    "acceptance_criterion_ids": [
+      "15cb7e5c-ab23-4731-9e12-5c6818bfaefa"
+    ]
+  }
+}

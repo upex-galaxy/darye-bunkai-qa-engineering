@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "1e930de0-a7ee-4998-aaca-08fd4b18df88",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "351309c0-ccb3-4807-b97d-c00e7008cd18",
+      "atcs": [
+        {
+          "id": "b1d21c2c-1a11-46c1-a099-3f03710a0015",
+          "slug": "checkout/atc-63a2a2eb",
+          "test": {
+            "id": "0fa30bf8-c9ef-4506-8e5e-02fdef5769bc",
+            "title": "qa-w4-my6ux8ldz7fz Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my6ux8ldz7fz If we compress the monitor, we can get to the CSS hard drive through the optical IP matrix!",
+          "module": {
+            "id": "1ee81353-de9e-40d7-bdd9-4fab8dcd0cea",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "3b7a570c-f344-4c3f-976d-ebf44e0ec9a0",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-28T05:51:09.548621+00:00",
+            "finished_at": "2026-12-28T05:51:10.52353+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "2d85977f-f643-4502-a220-73a5a5f31b37",
+      "atcs": [
+        {
+          "id": "7bd4795e-1f0d-4498-ba1a-f435bc44065c",
+          "slug": "checkout/atc-062b22e3",
+          "test": {
+            "id": "0fa30bf8-c9ef-4506-8e5e-02fdef5769bc",
+            "title": "qa-w4-my6ux8ldz7fz Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my6ux8ldz7fz You can't program the capacitor without compressing the primary IB transmitter!",
+          "module": {
+            "id": "1ee81353-de9e-40d7-bdd9-4fab8dcd0cea",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "3b7a570c-f344-4c3f-976d-ebf44e0ec9a0",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-28T05:51:09.548621+00:00",
+            "finished_at": "2026-12-28T05:51:10.52353+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

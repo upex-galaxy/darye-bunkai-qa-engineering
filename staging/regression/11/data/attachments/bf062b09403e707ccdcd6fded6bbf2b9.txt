@@ -1,0 +1,27 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/9d12daac-e246-4d51-be2f-62ff12967917/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/480fffbd-71d3-4020-9251-6ec969777c58/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/480fffbd-71d3-4020-9251-6ec969777c58/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/53545319-b04d-4b1a-a094-a72d4998d7f5/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/fdee0432-9020-41aa-b56d-1876d0073f21/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/dd4c2e21-f909-42df-9a73-a60fd77cfd9e/steps/68ae0dde-62ca-4f14-a864-51e7979df565/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/dd4c2e21-f909-42df-9a73-a60fd77cfd9e/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+❌ [BK-3037] showBulkBarWithLiveCount - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('tests-list')
+Expected: visible
+Error: strict mode violation: getByTestId('tests-list') resolved to 2 elements:
+    1) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByRole('main').getByTestId('tests-list')
+    2) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByTestId('tests-list').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('tests-list') with timeout 10000ms
+  - waiting for getByTestId('tests-list')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/9d12daac-e246-4d51-be2f-62ff12967917

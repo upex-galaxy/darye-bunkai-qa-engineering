@@ -1,0 +1,34 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/81d1db26-880b-424b-a01f-61c83787d07e/invites
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/invites/accept
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/81d1db26-880b-424b-a01f-61c83787d07e/invites
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/invites/accept
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/81d1db26-880b-424b-a01f-61c83787d07e/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c0fd1472-05fe-40e4-aec9-a6ad4bec36c3/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c0fd1472-05fe-40e4-aec9-a6ad4bec36c3/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/e7e3299a-6c3b-4fab-8ad0-e1c32ecb5ae8/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/2f930770-75ab-4430-b01f-f3d59667dc1b/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/50005b68-9d93-4462-be3f-08c143941ae9/steps/c8f6027d-e630-49f8-bfdb-42ce25f2ec91/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/50005b68-9d93-4462-be3f-08c143941ae9/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+✅ [BK-3035] showSelectionControlsToWriter - PASS (1117ms)
+❌ [BK-3035] showSelectionControlsToWriter - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('tests-list')
+Expected: visible
+Error: strict mode violation: getByTestId('tests-list') resolved to 2 elements:
+    1) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByRole('main').getByTestId('tests-list')
+    2) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByTestId('tests-list').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('tests-list') with timeout 10000ms
+  - waiting for getByTestId('tests-list')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/81d1db26-880b-424b-a01f-61c83787d07e

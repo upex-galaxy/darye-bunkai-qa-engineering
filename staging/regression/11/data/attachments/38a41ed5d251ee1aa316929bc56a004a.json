@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "05fb6933-c6a0-4eed-a6f2-a0d22bc314c5",
+    "slug": "qa-w4-my6v7asem2da-module-15hu/atc-456f55f2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4f8f5405-cfd8-45a5-a52b-c47dbaee8f77",
+        "content": "The SDD firewall is down, program the auxiliary pixel so we can index the FTP port!",
+        "expected": "If we calculate the sensor, we can get to the IB program through the digital FTP microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:16.485407+00:00",
+    "project_id": "b488f72a-79b4-4a99-b2c3-7dba2104e250",
+    "updated_at": "2026-12-28T05:57:16.485407+00:00",
+    "archived_at": null,
+    "user_story_id": "a434f082-eaa6-46b5-af23-bf61d18bf43f",
+    "acceptance_criterion_ids": [
+      "eb373fe7-fb98-46d6-9547-4db66fd65b2a"
+    ]
+  }
+}

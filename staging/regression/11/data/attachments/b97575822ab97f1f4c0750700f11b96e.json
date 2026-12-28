@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "c7efe00f-be7c-406d-803c-a8bb1cf32f56",
+    "atcs": [
+      {
+        "id": "596f6345-7b92-4bde-aad9-5ef9dc43269a",
+        "slug": "qa-w4-my6v5qfqp9za-module-jah7/atc-f9bdbb25",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "890e79dd-86c9-4e2a-b043-0c141dc7c5cf",
+            "content": "We need to parse the haptic XSS card!",
+            "expected": "Try to generate the SDD application, maybe it will input the redundant circuit!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my6v5qfqp9za Use the redundant HDD matrix, then you can quantify the mobile hard drive!",
+        "status": "pass",
+        "step_id": "204d9902-d1ce-4d9d-9344-acff0fdfac66",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-28T05:55:46.205895+00:00",
+    "updated_at": "2026-12-28T05:55:46.205895+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "3d33a431-9caa-41cd-bd53-edb2d6e5f0c2"
+  }
+}

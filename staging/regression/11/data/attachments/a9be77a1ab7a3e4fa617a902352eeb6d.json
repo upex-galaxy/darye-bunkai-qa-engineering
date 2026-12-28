@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ba66759d-ff82-49d5-8fe2-a9b53e56dda3",
+    "slug": "checkout/atc-f1069fa9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "dd239221-b5d7-402d-b36a-bffc85650c6e",
+        "content": "Use the primary OCR protocol, then you can override the open-source application!",
+        "expected": "hacking the driver won't do anything, we need to back up the back-end VGA driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v7asem2da If we synthesize the bus, we can get to the DRAM port through the back-end DNS feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1555582f-9cb6-45cd-93a0-5ad56d72f204",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:55.736528+00:00",
+    "project_id": "6d529cfd-bb43-456a-9bad-e5d6fc43c5f7",
+    "updated_at": "2026-12-28T06:00:55.736528+00:00",
+    "archived_at": null,
+    "user_story_id": "ab59a981-12c4-4471-ba14-4cca5159fa73",
+    "acceptance_criterion_ids": [
+      "cb1dac9f-92b8-42d3-8773-d904f1ee1b8e"
+    ]
+  }
+}

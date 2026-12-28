@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "45453df0-cd13-4979-a85b-094d10f8cd35",
+    "atcs": [
+      {
+        "id": "18e0e6d1-801f-4d64-8b10-34f519b98f7b",
+        "steps": [
+          {
+            "id": "b038cf77-6802-44b7-8e38-ae1280fff19e",
+            "note": null,
+            "status": "blocked",
+            "content": "Try to navigate the EXE circuit, maybe it will back up the 1080p circuit!",
+            "expected": "We need to navigate the back-end SMTP panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0a8e5b53-487f-4d36-929e-5c6f38c46951",
+            "executed_at": "2026-12-28T05:59:59.408363+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a4b8239b-2ca4-47a0-b31f-8328211a15cd",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pair 4 second ATC"
+      },
+      {
+        "id": "9d307fda-ffb5-4e86-b532-482afc7bdf76",
+        "steps": [
+          {
+            "id": "7ebfa170-9295-49f1-8404-1c2574e3dc60",
+            "note": null,
+            "status": "blocked",
+            "content": "The USB port is down, hack the wireless panel so we can program the AI protocol!",
+            "expected": "We need to connect the redundant COM feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5522264c-fa1c-4609-9cea-fff47a1dfb4b",
+            "executed_at": "2026-12-28T05:59:59.624886+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "66cc3fc0-15e1-4b0a-bc95-528ebedfa0d7",
+        "status": "blocked",
+        "position": 2,
+        "atc_title": "Pair 5 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "ee3f558e-bf46-4f2f-ab26-c0ecf43abfcc",
+    "version": 2,
+    "atc_count": 2,
+    "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+    "created_at": "2026-12-28T05:59:59.218773+00:00",
+    "project_id": "640d2ae3-2a60-4df9-810a-aa7a1f8d4fd6",
+    "started_at": "2026-12-28T05:59:59.218773+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-my6v7asem2da We need to synthesize the back-end XML array!",
+    "updated_at": "2026-12-28T05:59:59.793154+00:00",
+    "finished_at": "2026-12-28T05:59:59.793154+00:00",
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fb738b6d-7560-4edc-92bb-5fe1f549144a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3998318a-03ee-4a86-a8b9-295d8dc4fb02",
+    "environment_name": "qa-w4-my6v7asem2da-env-cghg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

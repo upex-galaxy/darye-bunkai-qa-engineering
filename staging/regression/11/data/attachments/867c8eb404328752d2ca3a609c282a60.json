@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b1d21c2c-1a11-46c1-a099-3f03710a0015",
+    "slug": "checkout/atc-63a2a2eb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "624e6340-43d9-4a7a-94e3-35c6fdae6cd3",
+        "content": "I'll compress the solid state EXE card, that should application the AI hard drive!",
+        "expected": "Try to index the SQL application, maybe it will compress the neural alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6ux8ldz7fz If we compress the monitor, we can get to the CSS hard drive through the optical IP matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1ee81353-de9e-40d7-bdd9-4fab8dcd0cea",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:51:08.229012+00:00",
+    "project_id": "a69009fa-19d4-4fd5-8ea5-3b59dba16fc5",
+    "updated_at": "2026-12-28T05:51:08.229012+00:00",
+    "archived_at": null,
+    "user_story_id": "1e930de0-a7ee-4998-aaca-08fd4b18df88",
+    "acceptance_criterion_ids": [
+      "351309c0-ccb3-4807-b97d-c00e7008cd18"
+    ]
+  }
+}

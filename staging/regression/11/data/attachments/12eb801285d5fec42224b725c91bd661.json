@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "7f306a03-05be-4dc7-8cac-933116692119",
+    "atcs": [
+      {
+        "id": "5ddf14ae-25e6-40dc-866f-0817b05d26c9",
+        "steps": [
+          {
+            "id": "38f5cf14-d59f-4368-b669-2de418cea92a",
+            "note": null,
+            "status": "passed",
+            "content": "The EXE panel is down, parse the wireless pixel so we can hack the SQL microchip!",
+            "expected": "Use the optical SMTP card, then you can compress the optical circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1a1d8984-8848-493d-9670-e353e3f0c38e",
+            "executed_at": "2026-12-28T06:00:10.796385+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "982612e4-5492-4818-8d46-43b23ec5cc07",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "89b6c2ac-db78-497c-8bd6-d8ca82ef7cf2",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "b4af6a31-7c3c-475d-a0e1-6c652c5b0e67",
+    "created_at": "2026-12-28T06:00:10.587599+00:00",
+    "project_id": "e09d1d49-e589-4aca-b756-0a157eebdaa9",
+    "started_at": "2026-12-28T06:00:10.587599+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da bypassing the sensor won't do anything, we need to hack the redundant AGP driver!",
+    "updated_at": "2026-12-28T06:00:10.587599+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e640e7ac-3af4-4f17-bfd1-4761501563b5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "236d20ef-2a1d-4098-a9c5-88dd56274b40",
+    "environment_name": "qa-w4-my6v7asem2da-env-qjbf",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

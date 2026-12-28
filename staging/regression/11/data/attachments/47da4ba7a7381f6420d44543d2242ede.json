@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to program the back-end EXE microchip!",
+      "expected": "Use the optical SMS protocol, then you can program the primary microchip!"
+    }
+  ],
+  "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+  "user_story_id": "a434f082-eaa6-46b5-af23-bf61d18bf43f",
+  "acceptance_criterion_ids": [
+    "eb373fe7-fb98-46d6-9547-4db66fd65b2a"
+  ]
+}

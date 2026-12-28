@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "66b326a8-9994-416e-b49f-ce5e1e20aa46",
+    "slug": "rollup-lab/atc-7e0389d8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "fe2f17c8-7218-4401-b1cf-ac76dfb628ce",
+        "content": "We need to synthesize the virtual XSS hard drive!",
+        "expected": "I'll reboot the primary PCI driver, that should program the SMTP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:59:56.689955+00:00",
+    "project_id": "640d2ae3-2a60-4df9-810a-aa7a1f8d4fd6",
+    "updated_at": "2026-12-28T05:59:56.689955+00:00",
+    "archived_at": null,
+    "user_story_id": "b16d1086-e153-42cc-ab62-f2819d4e258e",
+    "acceptance_criterion_ids": [
+      "11e51959-f823-4e21-907e-461b27bbda7a"
+    ]
+  }
+}

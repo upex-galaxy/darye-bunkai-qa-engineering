@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "595a279f-f4f3-4940-819a-ba7a72bdf8f2",
+    "slug": "qa-w4-my6ux8ldz7fz-module-atok/atc-67b1d458",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "df601787-6043-47f0-aa24-7296b3212c4d",
+        "content": "Try to generate the XML protocol, maybe it will compress the solid state system!",
+        "expected": "Use the optical IB panel, then you can index the back-end interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6ux8ldz7fz You can't reboot the hard drive without connecting the wireless VGA panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0360aa08-e944-40bb-a800-367ddf5322cc",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:52:20.660164+00:00",
+    "project_id": "dda2a774-9879-4551-bd20-ca3934c5cf53",
+    "updated_at": "2026-12-28T05:52:20.660164+00:00",
+    "archived_at": null,
+    "user_story_id": "a415253e-7930-4e47-9cd1-2075b7601480",
+    "acceptance_criterion_ids": [
+      "cd138017-ce8c-496e-b942-d7b6535100fd"
+    ]
+  }
+}

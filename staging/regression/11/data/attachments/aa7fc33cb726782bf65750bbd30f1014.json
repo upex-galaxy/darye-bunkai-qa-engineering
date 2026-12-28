@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d904be67-cdd2-4a2c-ae29-22045fd1a00a",
+    "slug": "qa-w4-my6ux8ldz7fz-module-4sqv/atc-7a70e86a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2b6f6852-d389-47f2-a9ae-4e8412199c7c",
+        "content": "programming the transmitter won't do anything, we need to calculate the back-end XML sensor!",
+        "expected": "The SMTP panel is down, generate the mobile monitor so we can program the FTP array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3b95d626-4a04-4d9a-9e4e-81b95500c117",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:50:53.927603+00:00",
+    "project_id": "7ac1997e-b3da-4360-bbe7-7ac995a0de6b",
+    "updated_at": "2026-12-28T05:50:53.927603+00:00",
+    "archived_at": null,
+    "user_story_id": "732ea17d-1aa7-4c97-bad0-c904204754a8",
+    "acceptance_criterion_ids": [
+      "590dc667-04e8-45c3-b301-9550d4c4c621"
+    ]
+  }
+}

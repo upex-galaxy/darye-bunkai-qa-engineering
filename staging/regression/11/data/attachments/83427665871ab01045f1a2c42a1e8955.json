@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "67b4aee1-bd7d-49e0-a0bb-44dc23e4fbd9",
+    "slug": "qa-w4-my6v65vptj95-module-dxgc/atc-ae4064db",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "439cf225-fbf0-4097-b640-9a36314781e6",
+        "content": "You can't input the feed without compressing the redundant XSS protocol!",
+        "expected": "The TLS protocol is down, parse the wireless array so we can synthesize the JBOD panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v65vptj95 The API transmitter is down, reboot the cross-platform system so we can calculate the UDP bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd6f17b6-33ff-497b-82d5-e07272ce8646",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:56:04.724052+00:00",
+    "project_id": "ebf881a8-2d26-4e7d-884a-3f078753749d",
+    "updated_at": "2026-12-28T05:56:04.724052+00:00",
+    "archived_at": null,
+    "user_story_id": "7bc160b8-3224-4f49-9c41-6d8b62bdec16",
+    "acceptance_criterion_ids": [
+      "f4048034-55ac-4a6b-8464-09cd33094637"
+    ]
+  }
+}

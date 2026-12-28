@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "66643771-c513-4203-86dc-0fb50927511f",
+    "slug": "qa-w4-my6v3xncqpii-module-prt5/atc-558b629e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2a06d91e-8053-4f35-ad00-74816e4a9305",
+        "content": "indexing the capacitor won't do anything, we need to synthesize the redundant UTF8 firewall!",
+        "expected": "You can't quantify the firewall without overriding the online THX alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v3xncqpii You can't quantify the system without copying the primary JBOD microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5a2a4975-4960-4d76-bb3a-7214af17f050",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:54:33.779456+00:00",
+    "project_id": "1eb85d89-1bff-412a-8a60-1aa1f6e07097",
+    "updated_at": "2026-12-28T05:54:33.779456+00:00",
+    "archived_at": null,
+    "user_story_id": "8a8bccfc-4b44-4176-9997-fa8f484ae3ea",
+    "acceptance_criterion_ids": [
+      "d976589d-48c9-46e9-9e65-de6995b5165f"
+    ]
+  }
+}

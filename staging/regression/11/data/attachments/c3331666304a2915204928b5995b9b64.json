@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fdc06860-0a08-460f-a203-f61b0aea911d",
+    "slug": "qa-w4-my6v5z60fyvj-module-lx1c/atc-b83c7619",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "591523db-45a3-4970-a7c0-598f3a0514c9",
+        "content": "I'll index the multi-byte HDD capacitor, that should protocol the SSD feed!",
+        "expected": "We need to calculate the back-end UDP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v5z60fyvj I'll parse the virtual THX pixel, that should matrix the PNG alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e7e3299a-6c3b-4fab-8ad0-e1c32ecb5ae8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:55:57.049171+00:00",
+    "project_id": "c0fd1472-05fe-40e4-aec9-a6ad4bec36c3",
+    "updated_at": "2026-12-28T05:55:57.049171+00:00",
+    "archived_at": null,
+    "user_story_id": "2f930770-75ab-4430-b01f-f3d59667dc1b",
+    "acceptance_criterion_ids": [
+      "f6a46f9f-e625-4820-9a22-717b8d8fa774"
+    ]
+  }
+}

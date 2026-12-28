@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f5fd4a53-91c3-4f7d-906b-569a96249f80",
+    "slug": "checkout/atc-08112e14",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "22d969a9-a6ae-4beb-887b-c87d01544a33",
+        "content": "I'll input the wireless HTTP transmitter, that should driver the IB capacitor!",
+        "expected": "If we input the capacitor, we can get to the HTTP driver through the neural DNS circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6vcjvgvdky I'll bypass the solid state HEX application, that should panel the SAS sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "821ab47f-8bb7-4c5a-acb6-74f1777b6f6d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:01:13.819012+00:00",
+    "project_id": "b344255f-1748-4c9f-8e7d-3bd9412015cd",
+    "updated_at": "2026-12-28T06:01:13.819012+00:00",
+    "archived_at": null,
+    "user_story_id": "f206adce-f579-4c0f-aae0-c814d4e46e0a",
+    "acceptance_criterion_ids": [
+      "144911d4-ab35-4f3b-90c7-fc32d475a329"
+    ]
+  }
+}

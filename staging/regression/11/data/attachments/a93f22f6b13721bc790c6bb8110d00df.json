@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to transmit the XSS panel, maybe it will copy the haptic program!",
+      "expected": "I'll input the mobile PNG program, that should application the IB array!"
+    }
+  ],
+  "module_id": "b1e6714b-8715-4a9b-a13b-4b161a683b6e",
+  "user_story_id": "0df81217-070f-43b3-805e-990e95f31569",
+  "acceptance_criterion_ids": [
+    "1d782468-d412-4326-b8b3-a2d189cdf330"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1f550d93-25bb-40df-a1fe-e9cafacb4d94",
+    "slug": "qa-w4-my6v7asem2da-module-ibvp/atc-1c585dd1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7e615cc0-d57f-4c88-9012-7f278ff4a3b1",
+        "content": "Use the multi-byte HDD bandwidth, then you can reboot the optical transmitter!",
+        "expected": "We need to override the neural SCSI circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:07.470949+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "updated_at": "2026-12-28T05:57:07.470949+00:00",
+    "archived_at": null,
+    "user_story_id": "2e2ac725-08d0-4500-9bdf-c610f0fa1834",
+    "acceptance_criterion_ids": [
+      "02c31f4f-a772-410a-9105-83ff08880d9a"
+    ]
+  }
+}

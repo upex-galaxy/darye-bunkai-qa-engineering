@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "compressing the array won't do anything, we need to program the back-end AGP port!",
+      "expected": "The AI alarm is down, quantify the bluetooth bus so we can compress the HEX array!"
+    }
+  ],
+  "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+  "user_story_id": "3eff5bc6-3e13-405b-ba10-cab333d1eb24",
+  "acceptance_criterion_ids": [
+    "64837f65-146a-4e12-b073-6108c0016102"
+  ]
+}

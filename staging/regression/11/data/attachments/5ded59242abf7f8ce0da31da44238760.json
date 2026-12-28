@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "489e4b13-d502-4474-83a5-74ca24295f2a",
+    "slug": "qa-w4-my6v7asem2da-module-ibvp/atc-56d09445",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "36049da3-594e-4501-a3a0-53cc12707da2",
+        "content": "The AI panel is down, calculate the auxiliary monitor so we can bypass the JBOD application!",
+        "expected": "If we override the application, we can get to the XSS capacitor through the haptic HEX pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:06.685754+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "updated_at": "2026-12-28T05:57:06.685754+00:00",
+    "archived_at": null,
+    "user_story_id": "2e2ac725-08d0-4500-9bdf-c610f0fa1834",
+    "acceptance_criterion_ids": [
+      "02c31f4f-a772-410a-9105-83ff08880d9a"
+    ]
+  }
+}

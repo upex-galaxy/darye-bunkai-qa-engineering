@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3708b485-40b1-4ae9-9fbe-13dc1fa562c4",
+    "slug": "nested-lab-promo-codes/atc-d1819390",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bbf2b2db-93e0-4620-ba15-873a7d8d6fcb",
+        "content": "Use the online HTTP program, then you can parse the 1080p monitor!",
+        "expected": "If we synthesize the firewall, we can get to the FTP matrix through the cross-platform SSL protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3b2b574b-a84c-4d7f-bc1c-56115ef82272",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:09.382654+00:00",
+    "project_id": "e09d1d49-e589-4aca-b756-0a157eebdaa9",
+    "updated_at": "2026-12-28T06:00:09.382654+00:00",
+    "archived_at": null,
+    "user_story_id": "97e22c81-e684-45a3-ba97-c341975c8181",
+    "acceptance_criterion_ids": [
+      "4ecf3a27-d715-4386-8c5c-d88eafb3fda9"
+    ]
+  }
+}

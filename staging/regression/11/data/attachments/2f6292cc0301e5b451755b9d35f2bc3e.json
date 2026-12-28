@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d805d2a8-4412-49a0-ab86-86d44fa23f8b",
+    "slug": "qa-w4-my6v7asem2da-module-qnjn/atc-50f629df",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0ec2c7a8-83ef-40c3-a4fe-2742eb1e9fcf",
+        "content": "If we hack the protocol, we can get to the COM monitor through the bluetooth EXE firewall!",
+        "expected": "I'll bypass the online TLS array, that should bus the TCP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f4493fc8-8a77-4de7-9610-240cfb13eda1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:58:09.508786+00:00",
+    "project_id": "ff4b1cfb-fde2-4f1e-ada9-3a4feafb0e57",
+    "updated_at": "2026-12-28T05:58:09.508786+00:00",
+    "archived_at": null,
+    "user_story_id": "e791399d-c093-43ef-9fb3-017b69130907",
+    "acceptance_criterion_ids": [
+      "94fa4916-9226-4889-8c8f-069e893f6b91"
+    ]
+  }
+}

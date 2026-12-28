@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9ceadb2e-8124-4d08-9ff1-d84670c5edd0",
+    "slug": "qa-w4-my6v7asem2da-module-4qlk/atc-f5ef2014",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ac3423d9-0a3a-4c20-abaa-50d4135bd842",
+        "content": "quantifying the hard drive won't do anything, we need to reboot the primary HEX feed!",
+        "expected": "The SSD matrix is down, calculate the haptic bus so we can quantify the GB capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4e24b9ba-dab2-41cc-85eb-91634c6ee8b5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:58:31.016378+00:00",
+    "project_id": "b07d150c-af09-4af5-9950-6e939428112a",
+    "updated_at": "2026-12-28T05:58:31.016378+00:00",
+    "archived_at": null,
+    "user_story_id": "1d0a43b7-6374-4886-8656-90363927b77a",
+    "acceptance_criterion_ids": [
+      "646a340a-3ad6-4d74-95d1-eb2e4864c676"
+    ]
+  }
+}

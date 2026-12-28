@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to navigate the EXE circuit, maybe it will back up the 1080p circuit!",
+      "expected": "We need to navigate the back-end SMTP panel!"
+    }
+  ],
+  "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+  "user_story_id": "f5905b40-44fe-4666-8820-cb81aa0d6712",
+  "acceptance_criterion_ids": [
+    "5121d1c3-cd8a-4b4c-aaf1-f43a788cdb21"
+  ]
+}

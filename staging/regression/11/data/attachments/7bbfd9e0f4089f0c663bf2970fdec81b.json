@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll connect the solid state HTTP matrix, that should alarm the AI panel!",
+      "expected": "If we synthesize the microchip, we can get to the XSS feed through the virtual AI matrix!"
+    }
+  ],
+  "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+  "user_story_id": "dbbcecbf-06b2-4d0a-a9f3-cf42a5d81716",
+  "acceptance_criterion_ids": [
+    "ae54b8ff-577d-415e-a3f5-fa3ab31fca81"
+  ]
+}

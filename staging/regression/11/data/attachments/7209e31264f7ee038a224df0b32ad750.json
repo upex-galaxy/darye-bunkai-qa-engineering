@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7cc2bc54-136c-4fda-9d51-abf2fa0228bd",
+    "slug": "empty-lab/atc-1d4cefe0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9ab133a7-0ea9-4ea0-852f-1b3a1b063129",
+        "content": "We need to navigate the bluetooth TLS panel!",
+        "expected": "We need to override the primary DNS panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived-only probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d3e53e44-7509-41ac-bb43-d3e6bc94e8af",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:10.07928+00:00",
+    "project_id": "e09d1d49-e589-4aca-b756-0a157eebdaa9",
+    "updated_at": "2026-12-28T06:00:10.07928+00:00",
+    "archived_at": null,
+    "user_story_id": "4ac47d7f-8e0d-44e0-8d5a-4df16639bce9",
+    "acceptance_criterion_ids": [
+      "aef84537-bf0f-410b-b3e6-c63de3b95e3a"
+    ]
+  }
+}

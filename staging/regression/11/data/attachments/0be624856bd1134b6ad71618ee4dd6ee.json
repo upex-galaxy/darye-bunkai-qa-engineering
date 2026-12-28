@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d89c4423-e154-4d67-a2ad-bc07f832ae74",
+    "atcs": [
+      {
+        "id": "231fee6f-10d3-4c4b-afe5-f3f3f8c7aa37",
+        "steps": [
+          {
+            "id": "c27c26ec-5d88-44d3-8782-a1d2763e4f16",
+            "note": null,
+            "status": "failed",
+            "content": "Try to calculate the AI feed, maybe it will synthesize the 1080p transmitter!",
+            "expected": "Use the back-end XSS bandwidth, then you can synthesize the bluetooth protocol!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "58a0c151-2f8d-4b5b-8ace-9048e689477a",
+            "executed_at": "2026-12-28T05:56:59.641688+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "480700b0-0586-4c49-aead-40f95336866d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c1e7b81b-b839-4f4f-ad75-e37a49210853",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "dfc011c5-1b70-45cd-985d-aed1f5a3ed92",
+    "created_at": "2026-12-28T05:56:59.386458+00:00",
+    "project_id": "ec3186c6-f69b-43bb-9556-5b854637a96b",
+    "started_at": "2026-12-28T05:56:59.386458+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da copying the transmitter won't do anything, we need to back up the open-source RAM protocol!",
+    "updated_at": "2026-12-28T05:56:59.386458+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-b9b0",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8e893277-6bad-4929-af07-2109c5429160",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "6f4a09f7-0fcd-4982-a720-0ebd21ba653f",
+    "environment_name": "qa-w4-my6v7asem2da-env-v9s5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

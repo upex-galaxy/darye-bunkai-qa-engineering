@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "2ce6d9e2-85d0-4b98-9149-7e1e4474b50f",
+    "atcs": [
+      {
+        "id": "7686e7e1-b206-454a-b470-145482b4aaf9",
+        "steps": [
+          {
+            "id": "d188a3ae-0405-44c8-a8d1-8c4d4dafe322",
+            "note": null,
+            "status": "failed",
+            "content": "I'll connect the solid state HTTP matrix, that should alarm the AI panel!",
+            "expected": "If we synthesize the microchip, we can get to the XSS feed through the virtual AI matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "55c05c50-b52d-4e73-bee6-6a5ee10bc5ff",
+            "executed_at": "2026-12-28T05:59:58.367443+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5d0c2b0f-1024-4db7-b59e-ca269c94af23",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Pair 5 second ATC"
+      },
+      {
+        "id": "1f2e14f8-e7df-41a6-b876-e0fe99caea32",
+        "steps": [
+          {
+            "id": "816ece2a-cd37-48be-a428-f56f640101f4",
+            "note": null,
+            "status": "pending",
+            "content": "We need to synthesize the virtual XSS hard drive!",
+            "expected": "I'll reboot the primary PCI driver, that should program the SMTP transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fe2f17c8-7218-4401-b1cf-ac76dfb628ce",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "66b326a8-9994-416e-b49f-ce5e1e20aa46",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 6 second ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ba6e7f67-ef62-49fa-909c-1c204b93b9e3",
+    "version": 1,
+    "atc_count": 2,
+    "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+    "created_at": "2026-12-28T05:59:58.182947+00:00",
+    "project_id": "640d2ae3-2a60-4df9-810a-aa7a1f8d4fd6",
+    "started_at": "2026-12-28T05:59:58.182947+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-my6v7asem2da If we navigate the panel, we can get to the PCI pixel through the wireless USB program!",
+    "updated_at": "2026-12-28T05:59:58.182947+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fb738b6d-7560-4edc-92bb-5fe1f549144a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3998318a-03ee-4a86-a8b9-295d8dc4fb02",
+    "environment_name": "qa-w4-my6v7asem2da-env-cghg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

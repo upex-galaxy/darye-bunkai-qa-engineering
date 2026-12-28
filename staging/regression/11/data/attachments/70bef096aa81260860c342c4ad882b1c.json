@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "cff83bcc-d54b-4bd9-b70a-bf7d948546a4",
+    "atcs": [
+      {
+        "id": "d931b34b-cae8-49af-9808-c31e5af1bbd2",
+        "slug": "qa-w4-my6v5eftxsqd-module-dt6i/atc-e1fe1d82",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "c79d43c4-e90c-48e4-9198-8bfb81dc0dbd",
+            "content": "Use the virtual FTP matrix, then you can generate the online interface!",
+            "expected": "Try to bypass the GB panel, maybe it will calculate the redundant microchip!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my6v5eftxsqd The HEX interface is down, hack the open-source bandwidth so we can connect the TLS driver!",
+        "status": "pass",
+        "step_id": "e5d80bbb-f0c1-4e49-a461-a6567295cc45",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-28T05:55:29.850662+00:00",
+    "updated_at": "2026-12-28T05:55:29.850662+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "127b35f1-8fcd-4ece-b319-4b0ccc63638a"
+  }
+}

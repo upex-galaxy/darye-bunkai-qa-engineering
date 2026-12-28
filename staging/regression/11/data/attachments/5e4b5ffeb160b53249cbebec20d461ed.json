@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "c0e37738-c4f7-4b85-9351-455da3bd1e4d",
+    "steps": [
+      {
+        "atc_id": "fc0cbdb4-042d-4f53-8d5f-7b99b3b5dea5",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-my6vcjvgvdky Password reset test",
+    "created_at": "2026-12-28T06:01:12.602049+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "40905351-b25b-4f6c-a081-bb78c8ce9f8e"
+  }
+}

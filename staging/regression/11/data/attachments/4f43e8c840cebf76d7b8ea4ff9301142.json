@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e692eb46-10ec-46dc-aa8a-de427448eb1d",
+    "slug": "checkout/atc-c7634a76",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "00a0c039-5b39-4b0a-88e1-561b54546111",
+        "content": "I'll copy the solid state IP driver, that should array the SCSI port!",
+        "expected": "You can't override the array without overriding the virtual SMTP sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6v7asem2da navigating the circuit won't do anything, we need to index the online VGA firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0dd67711-9e5f-4aed-ad49-90614a1155c0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:00:31.717499+00:00",
+    "project_id": "7c449e96-1a4a-4a66-816a-dc1d22f5b636",
+    "updated_at": "2026-12-28T06:00:31.717499+00:00",
+    "archived_at": null,
+    "user_story_id": "d62af121-4e6a-4bcc-942e-6a0739e50ad7",
+    "acceptance_criterion_ids": [
+      "d8d13280-3ccf-4fc5-9ad8-3067ad0fd034"
+    ]
+  }
+}

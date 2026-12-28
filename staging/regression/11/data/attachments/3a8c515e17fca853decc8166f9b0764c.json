@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "ab6b62c7-75e4-449a-b28c-4c5e11a8c76f",
+    "steps": [
+      {
+        "atc_id": "e692eb46-10ec-46dc-aa8a-de427448eb1d",
+        "position": 1
+      },
+      {
+        "atc_id": "d48989b4-aff3-46f2-8b90-b1da285e0967",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-my6v7asem2da Cart totals test",
+    "created_at": "2026-12-28T06:00:32.549785+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "43e52485-9c08-4761-912d-d28df33b44bf"
+  }
+}

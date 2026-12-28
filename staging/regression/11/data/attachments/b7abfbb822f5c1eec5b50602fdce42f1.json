@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "100bbde2-a975-4ebd-9dd4-80f505fe104f",
+    "atcs": [
+      {
+        "id": "f00128f4-7e99-4834-8e6c-459cfc4af35c",
+        "steps": [
+          {
+            "id": "2e16ce16-e043-4e71-b4ce-6b0adc4a421e",
+            "note": null,
+            "status": "blocked",
+            "content": "programming the transmitter won't do anything, we need to calculate the back-end XML sensor!",
+            "expected": "The SMTP panel is down, generate the mobile monitor so we can program the FTP array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2b6f6852-d389-47f2-a9ae-4e8412199c7c",
+            "executed_at": "2026-12-28T05:50:56.800758+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d904be67-cdd2-4a2c-ae29-22045fd1a00a",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "a3e18cda-ab43-4503-9ded-70ed8795ad17",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3b95d626-4a04-4d9a-9e4e-81b95500c117",
+    "created_at": "2026-12-28T05:50:56.476541+00:00",
+    "project_id": "7ac1997e-b3da-4360-bbe7-7ac995a0de6b",
+    "started_at": "2026-12-28T05:50:56.476541+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6ux8ldz7fz compressing the circuit won't do anything, we need to synthesize the wireless HTTP firewall!",
+    "updated_at": "2026-12-28T05:50:57.082879+00:00",
+    "finished_at": "2026-12-28T05:50:57.082879+00:00",
+    "module_name": "qa-w4-my6ux8ldz7fz-module-4sqv",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "af945155-65fe-47ea-abc4-fe5543c67b55",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "a6829974-9757-4dde-894a-df64b633c966",
+    "environment_name": "qa-w4-my6ux8ldz7fz-env-wtpl",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

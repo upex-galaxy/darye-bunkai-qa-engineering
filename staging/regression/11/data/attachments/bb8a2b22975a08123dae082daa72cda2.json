@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my6v7asem2da You can't reboot the sensor without overriding the online XML bus!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "transmitting the interface won't do anything, we need to reboot the solid state RAM circuit!",
+      "expected": "You can't bypass the card without synthesizing the primary UDP transmitter!"
+    }
+  ],
+  "module_id": "0679fc7a-41b2-4c6b-a0d7-0052f335c9df",
+  "user_story_id": "0a1980ef-823b-4d17-980c-7ad08bbe15f1",
+  "acceptance_criterion_ids": [
+    "7fb1761d-e672-4df0-9fdb-dd35b1bb9046"
+  ]
+}

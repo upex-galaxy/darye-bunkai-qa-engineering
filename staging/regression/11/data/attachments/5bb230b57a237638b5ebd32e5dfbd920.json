@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "50005b68-9d93-4462-be3f-08c143941ae9",
+    "atcs": [
+      {
+        "id": "77ad86a7-226c-4288-a34b-d4b6737cfcf9",
+        "steps": [
+          {
+            "id": "c8f6027d-e630-49f8-bfdb-42ce25f2ec91",
+            "note": null,
+            "status": "passed",
+            "content": "I'll index the multi-byte HDD capacitor, that should protocol the SSD feed!",
+            "expected": "We need to calculate the back-end UDP panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "591523db-45a3-4970-a7c0-598f3a0514c9",
+            "executed_at": "2026-12-28T05:55:57.758618+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "fdc06860-0a08-460f-a203-f61b0aea911d",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my6v5z60fyvj I'll parse the virtual THX pixel, that should matrix the PNG alarm!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "fe10982e-2917-490c-a964-50c50e0db0b4",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "e7e3299a-6c3b-4fab-8ad0-e1c32ecb5ae8",
+    "created_at": "2026-12-28T05:55:57.543125+00:00",
+    "project_id": "c0fd1472-05fe-40e4-aec9-a6ad4bec36c3",
+    "started_at": "2026-12-28T05:55:57.543125+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v5z60fyvj The SCSI monitor is down, generate the redundant panel so we can program the OCR port!",
+    "updated_at": "2026-12-28T05:55:57.543125+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v5z60fyvj-module-lx1c",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "81d1db26-880b-424b-a01f-61c83787d07e",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2d60c610-ede1-4c91-8322-a8541b1034af",
+    "environment_name": "qa-w4-my6v5z60fyvj-env-jscc",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

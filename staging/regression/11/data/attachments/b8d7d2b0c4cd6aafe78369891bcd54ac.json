@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The USB port is down, hack the wireless panel so we can program the AI protocol!",
+      "expected": "We need to connect the redundant COM feed!"
+    }
+  ],
+  "module_id": "9eb6d585-a597-4ec9-9fbe-afba24b94bde",
+  "user_story_id": "dbbcecbf-06b2-4d0a-a9f3-cf42a5d81716",
+  "acceptance_criterion_ids": [
+    "ae54b8ff-577d-415e-a3f5-fa3ab31fca81"
+  ]
+}

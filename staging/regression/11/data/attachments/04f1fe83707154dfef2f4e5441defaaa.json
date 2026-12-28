@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to hack the IP firewall, maybe it will bypass the solid state hard drive!",
+      "expected": "Try to calculate the USB panel, maybe it will compress the virtual program!"
+    }
+  ],
+  "module_id": "29fe99c7-07d4-4152-bec7-ac80646fe8a6",
+  "user_story_id": "a3c8abde-7003-4784-ac93-1116bbaeff43",
+  "acceptance_criterion_ids": [
+    "6edc2e81-0fbb-4eed-a3fe-a8e46c8a43c8"
+  ]
+}

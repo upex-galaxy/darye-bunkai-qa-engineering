@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "72004ef5-517f-48a2-8a03-4ddd2bb72b3d",
+    "slug": "qa-w4-my6v7asem2da-module-a5ls/atc-0724a137",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3b901523-cc4b-45a0-8660-3be916ed7ee7",
+        "content": "I'll quantify the redundant SSD alarm, that should interface the GB driver!",
+        "expected": "We need to index the bluetooth DNS pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37ef367f-fb77-476f-9abf-81d01d02b2fb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:58:17.327978+00:00",
+    "project_id": "11e6de3a-2104-41ae-837a-584182393c15",
+    "updated_at": "2026-12-28T05:58:17.327978+00:00",
+    "archived_at": null,
+    "user_story_id": "b3064dd2-1e94-4f89-9c02-97597fdc6934",
+    "acceptance_criterion_ids": [
+      "c950edc2-4de0-4980-ba06-7c5cc6f55f6c"
+    ]
+  }
+}

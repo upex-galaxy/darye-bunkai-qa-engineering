@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b038b1d7-7614-4b73-a0ac-29cf7c63a4ef",
+    "slug": "qa-w4-my6v7asem2da-module-6tiu/atc-915d49e8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b9232273-e171-4b49-8559-5a234251e14b",
+        "content": "Use the multi-byte EXE port, then you can transmit the open-source monitor!",
+        "expected": "We need to parse the auxiliary UDP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ccde6f51-3917-4615-8381-709bc9b12a15",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:25.441363+00:00",
+    "project_id": "a4f8c53c-0618-4395-867a-885ab0955b54",
+    "updated_at": "2026-12-28T05:57:25.441363+00:00",
+    "archived_at": null,
+    "user_story_id": "3f905e2e-c32c-4b0c-bbad-3b16235b7857",
+    "acceptance_criterion_ids": [
+      "23558d69-f839-4e19-a187-0ee702102252"
+    ]
+  }
+}

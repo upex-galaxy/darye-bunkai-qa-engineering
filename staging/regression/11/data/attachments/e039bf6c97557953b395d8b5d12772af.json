@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a QR code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't override the alarm without calculating the auxiliary THX card!",
+      "expected": "We need to connect the primary UTF8 feed!"
+    }
+  ],
+  "module_id": "9b8c0af0-8891-4dc9-8394-4de4debaeea6",
+  "user_story_id": "94f697d0-d59c-44f3-b997-1ebd1d4eb8be",
+  "acceptance_criterion_ids": [
+    "2e7bce55-9e26-43e0-bb49-f465716fd435"
+  ]
+}

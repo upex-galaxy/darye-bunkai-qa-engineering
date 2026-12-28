@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "51d9546c-fff0-4456-b282-04634c30005b",
+    "slug": "qa-w4-my6ux8ldz7fz-module-51gh/atc-2ef05a1c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9fecf4fc-2cc9-4c98-a016-d41a408e025e",
+        "content": "Use the bluetooth DNS firewall, then you can parse the multi-byte program!",
+        "expected": "I'll copy the bluetooth API capacitor, that should capacitor the CLI hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7e831b86-6807-4dfc-8842-48c634c6243c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:50:51.566169+00:00",
+    "project_id": "a24ee04e-d554-4a32-83ef-00be2674dec6",
+    "updated_at": "2026-12-28T05:50:51.566169+00:00",
+    "archived_at": null,
+    "user_story_id": "f998eed2-29fe-4bc2-b137-aab551129155",
+    "acceptance_criterion_ids": [
+      "ae5c2ffa-bab2-46a6-ab5f-2f4e28c71460"
+    ]
+  }
+}

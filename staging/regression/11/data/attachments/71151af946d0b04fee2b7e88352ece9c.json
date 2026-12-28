@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "42288a6a-6547-4544-accc-cc256cd476a6",
+    "atcs": [
+      {
+        "id": "fd7d87aa-b884-4ef8-9ef4-8614ca249ff5",
+        "steps": [
+          {
+            "id": "0aa48e0a-7b86-4695-90d4-f8bdd9aae58c",
+            "note": null,
+            "status": "blocked",
+            "content": "Use the mobile TCP firewall, then you can connect the open-source pixel!",
+            "expected": "copying the firewall won't do anything, we need to index the cross-platform EXE array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "695a2ddd-42ef-4274-9133-9f1de5e5e4a0",
+            "executed_at": "2026-12-28T05:57:00.803079+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c2f8301f-8467-4047-8eae-74bff2b138ed",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "1312fd28-c08b-4eb7-a1b4-ac42880cb03d",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "dfc011c5-1b70-45cd-985d-aed1f5a3ed92",
+    "created_at": "2026-12-28T05:57:00.434155+00:00",
+    "project_id": "ec3186c6-f69b-43bb-9556-5b854637a96b",
+    "started_at": "2026-12-28T05:57:00.434155+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da We need to input the open-source THX circuit!",
+    "updated_at": "2026-12-28T05:57:00.434155+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-b9b0",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8e893277-6bad-4929-af07-2109c5429160",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "6f4a09f7-0fcd-4982-a720-0ebd21ba653f",
+    "environment_name": "qa-w4-my6v7asem2da-env-v9s5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

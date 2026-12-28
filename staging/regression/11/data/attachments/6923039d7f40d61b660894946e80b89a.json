@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "71bf32cd-d28b-4615-a08c-d5f66247e567",
+    "slug": "qa-w4-my6v7asem2da-module-ibvp/atc-c2a26a1b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "608495b4-a2c2-4190-9f58-3d0622e9bfcd",
+        "content": "bypassing the alarm won't do anything, we need to copy the primary CLI pixel!",
+        "expected": "compressing the capacitor won't do anything, we need to override the open-source XSS program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65956964-7224-4489-a401-225fdc433a4a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T05:57:07.67111+00:00",
+    "project_id": "ff0d38ec-977f-456e-b02e-a65b994e98a7",
+    "updated_at": "2026-12-28T05:57:07.67111+00:00",
+    "archived_at": null,
+    "user_story_id": "2e2ac725-08d0-4500-9bdf-c610f0fa1834",
+    "acceptance_criterion_ids": [
+      "02c31f4f-a772-410a-9105-83ff08880d9a"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "d36893c7-d561-40d7-904b-c050d156a5bd",
+    "atcs": [
+      {
+        "id": "9e7cc578-727c-4ccd-8ba0-033d24a7ad9e",
+        "steps": [
+          {
+            "id": "ea68cb54-c455-44f9-a700-f425b540931c",
+            "note": null,
+            "status": "pending",
+            "content": "We need to program the back-end EXE microchip!",
+            "expected": "Use the optical SMS protocol, then you can program the primary microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0288feb3-bb89-40a3-b9cf-73c8a2f341f0",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5d6c80c4-9453-40df-a535-572f1a5b6ee4",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b1b629b0-deb5-48ae-af6d-e840acc31562",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "0b3b673f-592b-4c0c-99c6-8b89c8995633",
+    "created_at": "2026-12-28T05:57:19.800375+00:00",
+    "project_id": "b488f72a-79b4-4a99-b2c3-7dba2104e250",
+    "started_at": "2026-12-28T05:57:19.800375+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my6v7asem2da We need to copy the digital SSL interface!",
+    "updated_at": "2026-12-28T05:57:19.800375+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my6v7asem2da-module-15hu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "c5e50b0c-de8f-48d1-af55-2095f0ebd937",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3a458bfc-aca5-4794-a4b8-9ec331affdc2",
+    "environment_name": "qa-w4-my6v7asem2da-env-alec",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

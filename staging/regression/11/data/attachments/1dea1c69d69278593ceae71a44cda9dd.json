@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c2c8c2f6-b0b6-4502-b5ab-74b1cfca2f88",
+    "slug": "checkout/atc-19f52c5b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9078a3db-7cd4-481b-bf73-80b8c466c06d",
+        "content": "bypassing the monitor won't do anything, we need to reboot the optical GB pixel!",
+        "expected": "If we program the card, we can get to the HTTP panel through the mobile PNG transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my6vcjvgvdky I'll input the redundant GB driver, that should interface the IB sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ddcbec7b-aec8-402d-9c75-32a60767fb09",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-28T06:01:02.671754+00:00",
+    "project_id": "07ecc1a8-7bfd-42f2-88ea-fc7f4997e4ac",
+    "updated_at": "2026-12-28T06:01:02.671754+00:00",
+    "archived_at": null,
+    "user_story_id": "43657e73-ca07-464c-a60a-49bf1ead4a50",
+    "acceptance_criterion_ids": [
+      "0d7e8604-01fe-4b7a-ad63-f6c8d6d0d0a1"
+    ]
+  }
+}

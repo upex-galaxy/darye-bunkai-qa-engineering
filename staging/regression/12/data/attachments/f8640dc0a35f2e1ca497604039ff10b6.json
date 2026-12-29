@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1a5c0ee2-594b-42a1-b614-6b4879376ce2",
+    "slug": "qa-w4-my8cua0urdfd-module-sx1x/atc-68d352d6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5fc249a2-cd75-4097-9ba9-48ff3b482576",
+        "content": "Use the redundant CSS monitor, then you can input the auxiliary microchip!",
+        "expected": "We need to hack the auxiliary FTP pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8cua0urdfd Try to input the THX sensor, maybe it will synthesize the virtual program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "cecf1791-4e57-4e0c-8b24-a649efe3b15c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:58:31.405824+00:00",
+    "project_id": "2fc212ca-74a4-4b31-9892-7855e07e9f9c",
+    "updated_at": "2026-12-29T06:58:31.405824+00:00",
+    "archived_at": null,
+    "user_story_id": "307fb7d2-a3c1-4951-866e-c199d120482d",
+    "acceptance_criterion_ids": [
+      "aeab704a-6cb5-407d-8a8d-e7226dfd5012"
+    ]
+  }
+}

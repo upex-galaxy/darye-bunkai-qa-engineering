@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my8cv4qawjp6 Try to reboot the API port, maybe it will generate the back-end firewall!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "indexing the circuit won't do anything, we need to bypass the solid state GB system!",
+      "expected": "We need to generate the back-end OCR feed!"
+    }
+  ],
+  "module_id": "de931451-1394-450c-8be2-6ef909158de6",
+  "user_story_id": "730cfd57-05e5-4623-a9c9-9baf6e983c5d",
+  "acceptance_criterion_ids": [
+    "2ca838c1-3a39-4076-a191-0131dbdcbfc6"
+  ]
+}

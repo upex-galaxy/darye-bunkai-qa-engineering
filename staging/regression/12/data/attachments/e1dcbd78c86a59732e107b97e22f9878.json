@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SMS transmitter is down, back up the primary array so we can quantify the FTP pixel!",
+      "expected": "I'll generate the wireless UDP transmitter, that should interface the CSS monitor!"
+    }
+  ],
+  "module_id": "15e099a2-d6cc-47ba-99b0-5aa1247835f0",
+  "user_story_id": "c8478e71-cc1c-4166-9a77-fbe29f5e0029",
+  "acceptance_criterion_ids": [
+    "64650218-e7e4-4492-9958-cff04ed5e5ff"
+  ]
+}

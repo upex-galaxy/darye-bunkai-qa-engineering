@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e8ad8a04-e3d1-469d-a559-5fc3459a6b16",
+    "slug": "checkout/atc-891a731a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7f7c2943-e8e9-4ee3-8eb0-8603f130a93c",
+        "content": "If we bypass the feed, we can get to the IP feed through the solid state AGP interface!",
+        "expected": "hacking the program won't do anything, we need to quantify the haptic OCR sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux Use the virtual DRAM port, then you can parse the back-end system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1db37fe3-8c5e-438f-ab34-60c3739dc175",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:17.421693+00:00",
+    "project_id": "3bd61198-f051-47b3-842c-51043ee490ed",
+    "updated_at": "2026-12-29T07:05:17.421693+00:00",
+    "archived_at": null,
+    "user_story_id": "f3e2bfcc-6cd7-459d-8884-f455d731fdd8",
+    "acceptance_criterion_ids": [
+      "fa7dc452-c572-4faf-9d09-49e7eaa8bb97"
+    ]
+  }
+}

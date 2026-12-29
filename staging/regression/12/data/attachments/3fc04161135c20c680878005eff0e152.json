@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "57c90f41-50e8-4ad7-8841-d34eeea3827d",
+    "slug": "rollup-lab/atc-116cf97c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c1bd2597-b2f4-49a1-a4c7-58fbf24666f3",
+        "content": "generating the matrix won't do anything, we need to override the mobile USB circuit!",
+        "expected": "You can't parse the bus without backing up the open-source IB microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:04:22.409054+00:00",
+    "project_id": "0874a6a0-a8c2-42af-b317-8fc5b923be9f",
+    "updated_at": "2026-12-29T07:04:22.409054+00:00",
+    "archived_at": null,
+    "user_story_id": "4c6bba5c-7640-4d74-9bf3-372905f1881f",
+    "acceptance_criterion_ids": [
+      "cb5030ce-d69d-4706-9e9e-812398f35bfb"
+    ]
+  }
+}

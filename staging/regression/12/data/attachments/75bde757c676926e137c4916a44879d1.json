@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ecd45d84-972d-41a9-98f5-3bc821b8d643",
+    "slug": "qa-w4-my8cwl2gwxy0-module-rq0h/atc-d88452b5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "85a64e95-d56f-4e79-8473-1b3e4e95c31f",
+        "content": "If we override the driver, we can get to the GB panel through the auxiliary SAS monitor!",
+        "expected": "Try to quantify the SSL capacitor, maybe it will synthesize the virtual card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "be8ba856-71da-4a71-9fb9-fe18c088d0da",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:01:07.332997+00:00",
+    "project_id": "c5357020-bac6-44a2-93fc-97b5337c3a32",
+    "updated_at": "2026-12-29T07:01:07.332997+00:00",
+    "archived_at": null,
+    "user_story_id": "fae0efc2-922f-4938-a8da-bbbc9e715125",
+    "acceptance_criterion_ids": [
+      "361fb8df-ee43-48aa-923b-e8e5e786f403"
+    ]
+  }
+}

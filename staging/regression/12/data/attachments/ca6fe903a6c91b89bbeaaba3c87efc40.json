@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0ac9dd44-9a6d-426a-a7ab-afa4aa715e37",
+    "slug": "qa-w4-my8crpotrv4a-module-52z9/atc-97ea7525",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "259c2e8f-d00d-4321-b3c3-08da44370898",
+        "content": "Use the solid state AGP port, then you can back up the mobile matrix!",
+        "expected": "You can't index the system without overriding the auxiliary HTTP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8crpotrv4a We need to reboot the haptic API card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "64aa537f-fcfb-4cd3-940e-d3354f5c053d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:56:39.313009+00:00",
+    "project_id": "f304c2b1-6d7a-45cc-9a5f-21d2a2d44515",
+    "updated_at": "2026-12-29T06:56:39.313009+00:00",
+    "archived_at": null,
+    "user_story_id": "7942499d-bda9-4c18-8ef8-31b183adf189",
+    "acceptance_criterion_ids": [
+      "81aca0a5-8b4a-419c-8477-c53e7ffd337d"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "59558e5e-06fa-401c-a062-6d3a1c1ab090",
+    "atcs": [
+      {
+        "id": "7e3f8b39-ab1d-488a-bfa6-25807052b9dd",
+        "steps": [
+          {
+            "id": "d24a3cd9-11ff-4bff-adbf-00c01085d388",
+            "note": null,
+            "status": "passed",
+            "content": "I'll generate the haptic UDP driver, that should feed the JBOD hard drive!",
+            "expected": "Use the bluetooth AGP pixel, then you can navigate the haptic pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "903007a1-9449-44ec-af8d-e8629ccd168f",
+            "executed_at": "2026-12-29T07:04:47.846473+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "8198df25-2510-4bc5-bb71-61022a31e2eb",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "e0a7b4c6-d5fa-48d4-9c10-b458c3cc72c0",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "3eb96ef7-bdf5-446d-818a-9e3c62d31038",
+    "created_at": "2026-12-29T07:04:47.49447+00:00",
+    "project_id": "d0e1494c-6d9c-4575-9494-df816740bf27",
+    "started_at": "2026-12-29T07:04:47.49447+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cwl2gwxy0 Try to connect the SSL program, maybe it will index the neural program!",
+    "updated_at": "2026-12-29T07:04:47.49447+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "94c660ef-d85b-4348-ab70-311922820cc4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "87f39c08-8b26-4174-802d-03eeae51fe61",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-zgbl",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

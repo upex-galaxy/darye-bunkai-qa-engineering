@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b8f06699-b22e-48e3-9b1d-631b40dc19a9",
+    "slug": "checkout/atc-3f16f354",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "39977b6a-f7ca-45bf-a3d4-82fe7edd76b5",
+        "content": "If we connect the capacitor, we can get to the UTF8 driver through the mobile SMS microchip!",
+        "expected": "navigating the application won't do anything, we need to input the bluetooth RSS bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux indexing the panel won't do anything, we need to parse the digital SCSI alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1db37fe3-8c5e-438f-ab34-60c3739dc175",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:14.239785+00:00",
+    "project_id": "3bd61198-f051-47b3-842c-51043ee490ed",
+    "updated_at": "2026-12-29T07:05:14.239785+00:00",
+    "archived_at": null,
+    "user_story_id": "caa00152-86b0-4a5c-b347-fa6bff4545fc",
+    "acceptance_criterion_ids": [
+      "817e0624-2f27-4c8f-a8a5-74f766c89e42"
+    ]
+  }
+}

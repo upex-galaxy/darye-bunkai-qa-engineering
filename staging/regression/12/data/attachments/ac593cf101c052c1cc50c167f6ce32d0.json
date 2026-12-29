@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the auxiliary FTP sensor, then you can back up the neural driver!",
+      "expected": "We need to transmit the primary USB panel!"
+    }
+  ],
+  "module_id": "8c62916d-ddf7-43d3-be1d-313846dc7096",
+  "user_story_id": "16d91aec-60ff-46dc-85df-a54ce4dcb413",
+  "acceptance_criterion_ids": [
+    "388aaf0b-15ae-4b2d-946e-32d50faede47"
+  ]
+}

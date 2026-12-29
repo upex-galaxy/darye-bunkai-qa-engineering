@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "641be0cf-af9d-4c83-a136-401f87dc667d",
+    "slug": "qa-w4-my8cuoztmlun-module-xay3/atc-be60b814",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "962cdca9-e557-452e-93b2-9b78b59e6c84",
+        "content": "The AGP panel is down, quantify the wireless alarm so we can index the HTTP sensor!",
+        "expected": "If we bypass the monitor, we can get to the API sensor through the cross-platform SCSI card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8cuoztmlun calculating the card won't do anything, we need to calculate the back-end SSD program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bcd8605c-9ea7-435d-a5af-84d7b467fccb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:58:49.386294+00:00",
+    "project_id": "ea23b7a6-f8f0-43e3-9d7f-0fcde9fb4ca5",
+    "updated_at": "2026-12-29T06:58:49.386294+00:00",
+    "archived_at": null,
+    "user_story_id": "e4365810-5b01-4e29-accf-c4e1cd391b26",
+    "acceptance_criterion_ids": [
+      "271fa6e2-bf16-4fa7-a4d6-32fe7fdd66bd"
+    ]
+  }
+}

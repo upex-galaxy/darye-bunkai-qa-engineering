@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "30dc220b-3439-405b-9750-88ed6c9be4d6",
+    "slug": "qa-w4-my8ch6el1u0j-module-03oe/atc-bf139c39",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1274a478-5fc3-4e0d-b3a5-38dc233020f2",
+        "content": "I'll synthesize the digital SCSI protocol, that should circuit the API transmitter!",
+        "expected": "Use the open-source PCI driver, then you can override the wireless feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5c049030-2f23-43d1-b898-aa5d6b312f85",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:49:44.552115+00:00",
+    "project_id": "fdbaf78e-feed-45be-81b0-33294cbc552f",
+    "updated_at": "2026-12-29T06:49:44.552115+00:00",
+    "archived_at": null,
+    "user_story_id": "a6d22d7c-34ca-442c-8f1d-c131a6c3778e",
+    "acceptance_criterion_ids": [
+      "059fa382-463c-4309-9c1a-34ad747fb712"
+    ]
+  }
+}

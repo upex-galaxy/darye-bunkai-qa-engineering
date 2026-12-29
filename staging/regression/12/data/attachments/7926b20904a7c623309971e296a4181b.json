@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "999512e5-9639-4b36-9542-46809e5ec3b3",
+    "atcs": [
+      {
+        "id": "71e16657-2851-4ccd-a249-9f930c7ec3d8",
+        "steps": [
+          {
+            "id": "c95b02c0-7cf3-40b7-b134-795326eb8710",
+            "note": null,
+            "status": "pending",
+            "content": "Use the auxiliary FTP sensor, then you can back up the neural driver!",
+            "expected": "We need to transmit the primary USB panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "018f6fc6-1753-4c92-aeb9-f5e5d3131446",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "91183a7c-c259-48c8-8e03-0b0090439408",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6fe58ddb-063d-4160-a89d-84633b43fecd",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "8c62916d-ddf7-43d3-be1d-313846dc7096",
+    "created_at": "2026-12-29T07:00:20.903381+00:00",
+    "project_id": "f95a4d4b-7f7f-4812-be73-c3239d599b32",
+    "started_at": "2026-12-29T07:00:20.903381+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cwl2gwxy0 If we program the panel, we can get to the DNS alarm through the cross-platform CSS circuit!",
+    "updated_at": "2026-12-29T07:00:20.903381+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my8cwl2gwxy0-module-sduz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "dc754082-d496-468c-be82-2b5f8f2a5b9c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b6971afb-3fa4-49d8-9928-896c44626718",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-zgdg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

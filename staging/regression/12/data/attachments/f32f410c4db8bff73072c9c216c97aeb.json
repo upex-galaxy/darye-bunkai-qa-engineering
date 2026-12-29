@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my8ch6el1u0j Try to parse the SAS pixel, maybe it will back up the wireless alarm!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to index the mobile CLI alarm!",
+      "expected": "We need to connect the cross-platform IB bus!"
+    }
+  ],
+  "module_id": "b29d2041-305d-4fc3-b6d4-27bd2f26c719",
+  "user_story_id": "44467ae9-5ad5-42f4-a27f-6eef71a91eb6",
+  "acceptance_criterion_ids": [
+    "e4bf2317-cfff-4e64-9e3b-369040cd008d"
+  ]
+}

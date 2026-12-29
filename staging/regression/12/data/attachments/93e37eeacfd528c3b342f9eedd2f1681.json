@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "cee729be-bf99-44dd-a5c6-eeffd65cf9f3",
+    "atcs": [
+      {
+        "id": "662442c2-43c8-454a-b314-20c2cc48b230",
+        "steps": [
+          {
+            "id": "ace7005c-7aaf-41d0-9dfe-d9233608ed3a",
+            "note": null,
+            "status": "failed",
+            "content": "You can't connect the panel without copying the wireless HTTP driver!",
+            "expected": "You can't generate the circuit without copying the back-end GB driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c4a69a1a-ed2c-4371-b910-044f4aa1508d",
+            "executed_at": "2026-12-29T07:04:30.574696+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b80c09bf-df6e-44c5-9cbb-0331dd5a26f4",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Pair 5 second ATC"
+      },
+      {
+        "id": "ada4cc78-ea3b-4694-a77f-64343fbf5034",
+        "steps": [
+          {
+            "id": "51a5bf68-aa4d-42f6-93e5-6889866aaa2c",
+            "note": null,
+            "status": "failed",
+            "content": "You can't connect the interface without parsing the digital IP protocol!",
+            "expected": "You can't transmit the interface without overriding the digital TLS driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "bbc02388-6a9c-45c1-93b1-685e847282ca",
+            "executed_at": "2026-12-29T07:04:31.004362+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b4256d76-b9aa-401d-9b8f-2c2ad5a40fef",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Pair 6 second ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "c351ea64-d255-46e6-866c-6354decec242",
+    "version": 1,
+    "atc_count": 2,
+    "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+    "created_at": "2026-12-29T07:04:30.226935+00:00",
+    "project_id": "0874a6a0-a8c2-42af-b317-8fc5b923be9f",
+    "started_at": "2026-12-29T07:04:30.226935+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-my8cwl2gwxy0 Use the online AI application, then you can bypass the solid state bus!",
+    "updated_at": "2026-12-29T07:04:30.226935+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "2e84b52c-f05f-49b0-8e2c-1467fcfa3c22",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "9f5957ef-0bdd-456e-855f-437c7c0b0008",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-phte",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

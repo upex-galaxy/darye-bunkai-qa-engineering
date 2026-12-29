@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code to a long cart",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we index the circuit, we can get to the HEX system through the haptic PCI array!",
+      "expected": "If we program the panel, we can get to the DNS matrix through the open-source SCSI microchip!"
+    }
+  ],
+  "module_id": "317404bb-396a-4e61-be0e-eba162526be0",
+  "user_story_id": "3f312e72-89be-48a7-be34-e8ae321a0105",
+  "acceptance_criterion_ids": [
+    "4662a3ce-3b30-4a31-8a63-f65bf9e6e2a3"
+  ]
+}

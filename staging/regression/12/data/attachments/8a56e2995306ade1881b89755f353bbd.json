@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fb3b8ae4-3fc3-4fcc-b79b-d4f0d3682005",
+    "slug": "qa-w4-my8ch6el1u0j-module-ork6/atc-e2ec9fcb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "abf209a8-37bb-4469-89fd-2b38e321c6fb",
+        "content": "The DRAM firewall is down, compress the bluetooth capacitor so we can quantify the UTF8 transmitter!",
+        "expected": "We need to index the open-source SCSI port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8ch6el1u0j You can't bypass the port without copying the solid state IP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "14de26f0-ba31-484f-be66-1024b9295a20",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:50:40.862626+00:00",
+    "project_id": "39d4b22b-3d16-4d4d-892c-00006810dabc",
+    "updated_at": "2026-12-29T06:50:40.862626+00:00",
+    "archived_at": null,
+    "user_story_id": "38ee0618-c9da-4ebd-bead-91c8666cedd0",
+    "acceptance_criterion_ids": [
+      "7390893c-3203-4762-b325-0d27a7f026ce"
+    ]
+  }
+}

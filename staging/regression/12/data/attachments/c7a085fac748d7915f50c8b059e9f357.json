@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to reboot the SMTP port, maybe it will bypass the bluetooth firewall!",
+      "expected": "You can't bypass the card without bypassing the online XSS protocol!"
+    }
+  ],
+  "module_id": "0f90cb3d-4521-4471-becb-f09e2b2df609",
+  "user_story_id": "4d586125-8144-4f1a-ae96-2617b1b6a65b",
+  "acceptance_criterion_ids": [
+    "f62c1850-43cf-4112-9c44-0f27c68eb7c3"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to generate the HDD microchip, maybe it will input the wireless driver!",
+      "expected": "transmitting the driver won't do anything, we need to generate the 1080p AGP interface!"
+    }
+  ],
+  "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+  "user_story_id": "cd70efbc-01e0-4ec5-918f-7af8fc25518b",
+  "acceptance_criterion_ids": [
+    "da5d5f0f-ff18-4ba4-af10-78f0b4f718ef"
+  ]
+}

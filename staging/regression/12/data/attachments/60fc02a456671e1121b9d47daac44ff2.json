@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e554eb0f-5b96-4c2f-9abd-c2e4f6b0d257",
+    "slug": "search/atc-3e65bc16",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "df97e9fc-473d-4dab-a022-2af00528181d",
+        "content": "We need to transmit the haptic SAS monitor!",
+        "expected": "You can't compress the bus without parsing the online HEX microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux We need to bypass the back-end ASCII microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "45d4f41b-8b2b-4c4f-bc19-940786c7b6c3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:06:34.603564+00:00",
+    "project_id": "434532ff-3a0a-456b-b330-13d9f857d344",
+    "updated_at": "2026-12-29T07:06:34.603564+00:00",
+    "archived_at": null,
+    "user_story_id": "fb4a4057-985d-4f38-ad34-513819077000",
+    "acceptance_criterion_ids": [
+      "f27945b2-878a-4e6e-8c1e-1bdf0fd9d784"
+    ]
+  }
+}

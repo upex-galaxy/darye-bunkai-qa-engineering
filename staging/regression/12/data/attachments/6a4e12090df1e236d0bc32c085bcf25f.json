@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f7a86940-3bab-4a73-b67f-a8c8118d638f",
+    "slug": "qa-w4-my8cvwt9btio-module-1fdg/atc-c53def56",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "095d3bbe-4a03-40a1-9fab-a8dab7295866",
+        "content": "I'll compress the neural UTF8 monitor, that should array the SQL card!",
+        "expected": "The RAM microchip is down, back up the bluetooth port so we can reboot the RAM program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8cvwt9btio If we reboot the hard drive, we can get to the JBOD firewall through the redundant IB program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6f2fa172-4538-4911-b2e4-33f521025d2c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:59:57.785377+00:00",
+    "project_id": "790710a1-3624-40ad-b707-f90e8a871907",
+    "updated_at": "2026-12-29T06:59:57.785377+00:00",
+    "archived_at": null,
+    "user_story_id": "58f893f8-d119-499f-8251-05a48caa1857",
+    "acceptance_criterion_ids": [
+      "fe5cc3a8-f414-4663-9e45-9c5c61fb9f1c"
+    ]
+  }
+}

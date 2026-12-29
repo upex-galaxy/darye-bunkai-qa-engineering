@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8827e746-7fab-4348-b9f4-dd86e9db2960",
+    "slug": "qa-w4-my8cwl2gwxy0-module-2z1i/atc-b1e20a52",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ef5285fc-0280-4d12-9500-2ce46d5f2d17",
+        "content": "If we override the array, we can get to the HDD bandwidth through the primary IB port!",
+        "expected": "Use the mobile TLS transmitter, then you can calculate the bluetooth port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b9e3dc12-03b4-4373-8c52-0284df44cdaf",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:01:21.575172+00:00",
+    "project_id": "7cdb4159-d402-46fb-8ebe-e9247a25e222",
+    "updated_at": "2026-12-29T07:01:21.575172+00:00",
+    "archived_at": null,
+    "user_story_id": "23706fea-c870-4cb0-9a63-01dfe3556530",
+    "acceptance_criterion_ids": [
+      "719ba39c-e03d-4f0e-a83a-b45a51bfd3b0"
+    ]
+  }
+}

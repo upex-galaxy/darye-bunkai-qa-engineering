@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1e3a3569-2717-4521-b758-b1b3c13aa0cb",
+    "slug": "checkout/atc-9b430851",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6c8cfd31-4308-4c37-873a-4abf2d17e814",
+        "content": "You can't transmit the array without parsing the virtual EXE application!",
+        "expected": "Try to parse the OCR interface, maybe it will override the wireless matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux We need to transmit the multi-byte OCR bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7f944ff7-01f5-4349-bcf0-2f3c1894f0c2",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:51.071616+00:00",
+    "project_id": "82a7eec3-200b-4ddc-9dde-afdb9e4b1f2f",
+    "updated_at": "2026-12-29T07:05:51.071616+00:00",
+    "archived_at": null,
+    "user_story_id": "fba8a823-fc50-403f-8914-b331133ae045",
+    "acceptance_criterion_ids": [
+      "97799eb1-e0bd-456a-b5bf-c97837a6af62"
+    ]
+  }
+}

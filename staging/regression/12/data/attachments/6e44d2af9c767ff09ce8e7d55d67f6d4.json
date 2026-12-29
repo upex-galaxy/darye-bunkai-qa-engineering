@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2f430914-6a25-4ef6-bf15-5792a81b3bed",
+    "slug": "qa-w4-my8cwl2gwxy0-module-sduz/atc-1fbe1098",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "427aa34f-493d-40ef-ac62-9e2586abddd0",
+        "content": "Try to input the SQL capacitor, maybe it will input the mobile application!",
+        "expected": "The XML monitor is down, copy the online application so we can synthesize the HDD microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8c62916d-ddf7-43d3-be1d-313846dc7096",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:00:19.166271+00:00",
+    "project_id": "f95a4d4b-7f7f-4812-be73-c3239d599b32",
+    "updated_at": "2026-12-29T07:00:19.166271+00:00",
+    "archived_at": null,
+    "user_story_id": "16d91aec-60ff-46dc-85df-a54ce4dcb413",
+    "acceptance_criterion_ids": [
+      "388aaf0b-15ae-4b2d-946e-32d50faede47"
+    ]
+  }
+}

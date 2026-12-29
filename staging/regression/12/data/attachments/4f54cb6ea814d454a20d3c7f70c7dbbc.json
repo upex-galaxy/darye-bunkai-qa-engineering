@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ff48e597-167a-483b-b81a-6ee6ac9ba281",
+    "slug": "nested-lab-promo-codes/atc-1c61bae2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "57ca95d3-5bdc-4420-a36f-e88a77010209",
+        "content": "Try to quantify the IP port, maybe it will program the open-source capacitor!",
+        "expected": "Try to copy the JBOD capacitor, maybe it will transmit the haptic feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d5807bfd-de86-49af-be18-1a8c4d869c45",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:04:45.868773+00:00",
+    "project_id": "d0e1494c-6d9c-4575-9494-df816740bf27",
+    "updated_at": "2026-12-29T07:04:45.868773+00:00",
+    "archived_at": null,
+    "user_story_id": "5e954cfc-fe9c-46a8-96e3-efbac266f5d8",
+    "acceptance_criterion_ids": [
+      "31617843-f570-4362-a4c8-c227ced7c689"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e3c32670-997e-4d97-817d-d361c6c5e34c",
+    "atcs": [
+      {
+        "id": "f5f85b81-3e74-4ace-8a7b-8e836ee30b76",
+        "steps": [
+          {
+            "id": "9c33ebb3-4455-4c80-a80b-7166e5c8afc1",
+            "note": null,
+            "status": "passed",
+            "content": "Try to quantify the IP port, maybe it will program the open-source capacitor!",
+            "expected": "Try to copy the JBOD capacitor, maybe it will transmit the haptic feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "57ca95d3-5bdc-4420-a36f-e88a77010209",
+            "executed_at": "2026-12-29T07:04:55.808561+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ff48e597-167a-483b-b81a-6ee6ac9ba281",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "1c5e4409-974a-4f12-9550-882872dd4e75",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "d5807bfd-de86-49af-be18-1a8c4d869c45",
+    "created_at": "2026-12-29T07:04:55.483558+00:00",
+    "project_id": "d0e1494c-6d9c-4575-9494-df816740bf27",
+    "started_at": "2026-12-29T07:04:55.483558+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cwl2gwxy0 Try to copy the ASCII circuit, maybe it will calculate the 1080p transmitter!",
+    "updated_at": "2026-12-29T07:04:55.483558+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "94c660ef-d85b-4348-ab70-311922820cc4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "87f39c08-8b26-4174-802d-03eeae51fe61",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-zgbl",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

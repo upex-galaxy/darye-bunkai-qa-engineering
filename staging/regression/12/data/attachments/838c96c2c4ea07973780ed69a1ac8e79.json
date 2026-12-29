@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my8d2xpwqqux You can't quantify the port without bypassing the optical VGA alarm!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll bypass the auxiliary VGA circuit, that should bus the USB protocol!",
+      "expected": "We need to parse the wireless SCSI monitor!"
+    }
+  ],
+  "module_id": "7f944ff7-01f5-4349-bcf0-2f3c1894f0c2",
+  "user_story_id": "fba8a823-fc50-403f-8914-b331133ae045",
+  "acceptance_criterion_ids": [
+    "60505b60-cbd8-4def-aad3-7d38fe042e93"
+  ]
+}

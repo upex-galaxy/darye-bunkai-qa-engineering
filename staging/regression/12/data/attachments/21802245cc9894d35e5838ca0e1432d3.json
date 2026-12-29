@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bd11cda4-01a6-4af8-8043-afb00a507d59",
+    "slug": "qa-w4-my8ch6el1u0j-module-wwoh/atc-f043ed4f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c6aae5ac-f388-48a4-a39a-815481499ea2",
+        "content": "You can't quantify the circuit without copying the mobile DRAM system!",
+        "expected": "You can't navigate the monitor without quantifying the mobile ADP firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2404ace4-b8d2-4fe6-8e55-38ac4b47076c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:49:39.578095+00:00",
+    "project_id": "ff920532-2a26-4c36-8831-ef616fa9104f",
+    "updated_at": "2026-12-29T06:49:39.578095+00:00",
+    "archived_at": null,
+    "user_story_id": "983adb86-9ddd-45d7-8b6a-755555116b45",
+    "acceptance_criterion_ids": [
+      "a86cb71e-d80c-4a3c-94ec-cac98cceded5"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "9f0cb8cc-acde-4c95-808c-750ed3d63597",
+    "atcs": [
+      {
+        "id": "710b4962-41bf-4a72-bcd3-0e94b66f6722",
+        "steps": [
+          {
+            "id": "1739b168-be3b-4a45-9da9-2b834c320477",
+            "note": null,
+            "status": "pending",
+            "content": "Use the redundant CSS monitor, then you can input the auxiliary microchip!",
+            "expected": "We need to hack the auxiliary FTP pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "5fc249a2-cd75-4097-9ba9-48ff3b482576",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "1a5c0ee2-594b-42a1-b614-6b4879376ce2",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-my8cua0urdfd Try to input the THX sensor, maybe it will synthesize the virtual program!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "7e28eee1-87bf-4254-a6ae-ace9b4f59ae9",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "cecf1791-4e57-4e0c-8b24-a649efe3b15c",
+    "created_at": "2026-12-29T06:58:32.19068+00:00",
+    "project_id": "2fc212ca-74a4-4b31-9892-7855e07e9f9c",
+    "started_at": "2026-12-29T06:58:32.19068+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cua0urdfd Try to generate the JSON bandwidth, maybe it will parse the digital driver!",
+    "updated_at": "2026-12-29T06:58:32.19068+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my8cua0urdfd-module-sx1x",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "acbfe86e-30b6-44c5-8d40-4a53d05d783a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "908f4cdb-e666-4d8f-ad35-8d49eaf02dd4",
+    "environment_name": "qa-w4-my8cua0urdfd-env-yqb9",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

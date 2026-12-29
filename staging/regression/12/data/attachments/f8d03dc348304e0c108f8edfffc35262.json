@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "de6e5f9c-2f8a-4bcf-9c1a-db33d4152e69",
+    "slug": "qa-w4-my8cuoztmlun-module-w2wf/atc-5fb6cf55",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bfcf5401-2987-4f5d-a0e4-f7342f215d57",
+        "content": "hacking the capacitor won't do anything, we need to quantify the neural ASCII system!",
+        "expected": "If we input the driver, we can get to the SAS program through the wireless SMS port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8cuoztmlun I'll navigate the solid state IP array, that should capacitor the OCR transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4d3005c6-561d-4c7f-8bd6-79f3005e5424",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:58:59.532375+00:00",
+    "project_id": "8c45385d-4905-462e-a3b5-9545dc09d718",
+    "updated_at": "2026-12-29T06:58:59.532375+00:00",
+    "archived_at": null,
+    "user_story_id": "c4802dc2-b583-4692-8183-b96b51f2c3c0",
+    "acceptance_criterion_ids": [
+      "58590647-564b-42a8-a0e3-c7858811c475"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e4ddc1ec-f3f8-4001-9bcd-b38d54b9d770",
+    "slug": "search/atc-80aac7a7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "916fc189-b005-44ae-8af4-52325c0a4031",
+        "content": "Try to transmit the SQL transmitter, maybe it will calculate the neural monitor!",
+        "expected": "Try to navigate the VGA microchip, maybe it will bypass the solid state feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8cwl2gwxy0 Use the bluetooth VGA hard drive, then you can transmit the multi-byte hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "edbf82ee-8fd8-4669-a4cb-86fee66d05a9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:05.787118+00:00",
+    "project_id": "30006bd3-7011-4604-9f5f-6b1de0d39136",
+    "updated_at": "2026-12-29T07:05:05.787118+00:00",
+    "archived_at": null,
+    "user_story_id": "9aff466a-e43d-47df-ae05-8a660f09dbb7",
+    "acceptance_criterion_ids": [
+      "7bbee106-5ebd-4b96-89d8-51a313cad7ba"
+    ]
+  }
+}

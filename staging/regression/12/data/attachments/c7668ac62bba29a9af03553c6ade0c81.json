@@ -1,0 +1,12 @@
+{
+  "invite": {
+    "id": "16dba1b9-3709-4120-88de-c6c0c3ec8c71",
+    "email": "bk-auto-w4-member-f9cc88@olkiveneat.resend.app",
+    "role": "member",
+    "expires_at": "2027-01-05T06:50:44.207612+00:00",
+    "created_at": "2026-12-29T06:50:44.207612+00:00"
+  },
+  "token": "***",
+  "accept_url": "https://staging-upexbunkai.vercel.app/invites/accept?token=[redacted]",
+  "warning": "Copy this URL now — the token cannot be retrieved later."
+}

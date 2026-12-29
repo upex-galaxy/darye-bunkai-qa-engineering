@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "d73da33d-d6ea-4301-b071-0ec07b2e7598",
+    "atcs": [
+      {
+        "id": "083422f0-6218-40e5-abc4-f4354761c21d",
+        "steps": [
+          {
+            "id": "209db5f2-29e5-4b17-ac66-4bbba55dd986",
+            "note": null,
+            "status": "pending",
+            "content": "bypassing the monitor won't do anything, we need to parse the redundant HEX port!",
+            "expected": "Try to calculate the SCSI alarm, maybe it will compress the digital panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a429456f-fd83-42c8-a022-298e274adc19",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "a5816044-2e78-4685-827e-e20b1538d065",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply an expired promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "69643d37-9de7-41f0-a994-564e038e7126",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "8c62916d-ddf7-43d3-be1d-313846dc7096",
+    "created_at": "2026-12-29T07:00:22.449025+00:00",
+    "project_id": "f95a4d4b-7f7f-4812-be73-c3239d599b32",
+    "started_at": "2026-12-29T07:00:22.449025+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cwl2gwxy0 Try to input the API port, maybe it will calculate the multi-byte sensor!",
+    "updated_at": "2026-12-29T07:00:22.449025+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my8cwl2gwxy0-module-sduz",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "dc754082-d496-468c-be82-2b5f8f2a5b9c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b6971afb-3fa4-49d8-9928-896c44626718",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-zgdg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

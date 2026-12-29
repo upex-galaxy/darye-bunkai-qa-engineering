@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8198df25-2510-4bc5-bb71-61022a31e2eb",
+    "slug": "nested-lab/atc-d2c8be2d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "903007a1-9449-44ec-af8d-e8629ccd168f",
+        "content": "I'll generate the haptic UDP driver, that should feed the JBOD hard drive!",
+        "expected": "Use the bluetooth AGP pixel, then you can navigate the haptic pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3eb96ef7-bdf5-446d-818a-9e3c62d31038",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:04:45.533661+00:00",
+    "project_id": "d0e1494c-6d9c-4575-9494-df816740bf27",
+    "updated_at": "2026-12-29T07:04:45.533661+00:00",
+    "archived_at": null,
+    "user_story_id": "9ac23e9b-be00-4965-a4d5-f57671661176",
+    "acceptance_criterion_ids": [
+      "8d0a0272-5adb-4a3b-a7da-acf7f5440023"
+    ]
+  }
+}

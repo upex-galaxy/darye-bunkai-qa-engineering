@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my8d2xpwqqux parsing the sensor won't do anything, we need to connect the bluetooth IB microchip!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the redundant API circuit, then you can program the wireless alarm!",
+      "expected": "You can't parse the matrix without hacking the 1080p HEX bandwidth!"
+    }
+  ],
+  "module_id": "d1fc34a5-060f-4b5b-a9c9-de6b544349c7",
+  "user_story_id": "ddd8b400-a49b-4357-b0bf-51436280e768",
+  "acceptance_criterion_ids": [
+    "42b27ee6-6db2-453d-8e2b-9a74bf5c42f7"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to back up the multi-byte JBOD alarm!",
+      "expected": "If we navigate the bandwidth, we can get to the SMS program through the solid state AI matrix!"
+    }
+  ],
+  "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+  "user_story_id": "d769ac79-9ac5-445f-bc4e-78ed12047024",
+  "acceptance_criterion_ids": [
+    "46af8b07-2d97-4a26-9613-f906b2f38dd1"
+  ]
+}

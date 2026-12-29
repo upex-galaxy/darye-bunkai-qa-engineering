@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "dde51edd-556d-4633-b774-61be57a8e0e3",
+    "atcs": [
+      {
+        "id": "99de3e78-b84c-4081-b23a-9905d595f87e",
+        "steps": [
+          {
+            "id": "12ea3732-9e49-454a-9d46-5530ab00a319",
+            "note": null,
+            "status": "pending",
+            "content": "I'll synthesize the digital SCSI protocol, that should circuit the API transmitter!",
+            "expected": "Use the open-source PCI driver, then you can override the wireless feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1274a478-5fc3-4e0d-b3a5-38dc233020f2",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "30dc220b-3439-405b-9750-88ed6c9be4d6",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "3c01ef34-ee85-40c3-8096-56f0323a6c1e",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "5c049030-2f23-43d1-b898-aa5d6b312f85",
+    "created_at": "2026-12-29T06:49:45.742613+00:00",
+    "project_id": "fdbaf78e-feed-45be-81b0-33294cbc552f",
+    "started_at": "2026-12-29T06:49:45.742613+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8ch6el1u0j The IB circuit is down, synthesize the back-end feed so we can navigate the SSL panel!",
+    "updated_at": "2026-12-29T06:49:45.742613+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my8ch6el1u0j-module-03oe",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a48d8330-ba94-4ad5-97a3-7e79eeef7399",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "447a9a19-9182-41bd-b61d-8cc3d907791f",
+    "environment_name": "qa-w4-my8ch6el1u0j-env-6ndj",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

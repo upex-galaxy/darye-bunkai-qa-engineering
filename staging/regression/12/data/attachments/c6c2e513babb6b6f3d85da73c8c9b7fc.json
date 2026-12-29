@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fce6548c-b38d-4b9a-b7bd-43f956de825d",
+    "slug": "search/atc-0ac27765",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ff053cb0-3e36-47f0-81e5-a60395574298",
+        "content": "If we quantify the interface, we can get to the IP driver through the haptic XML bandwidth!",
+        "expected": "Try to input the DNS pixel, maybe it will override the mobile capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux We need to input the haptic SSD driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1f28fcbb-f114-4077-9cee-a448fc9b8364",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:20.25551+00:00",
+    "project_id": "3bd61198-f051-47b3-842c-51043ee490ed",
+    "updated_at": "2026-12-29T07:05:20.25551+00:00",
+    "archived_at": null,
+    "user_story_id": "d9138585-a270-49fd-81e5-8020ea6ca53d",
+    "acceptance_criterion_ids": [
+      "797b50e8-5afd-4e0b-a54a-4de6b2210bb7"
+    ]
+  }
+}

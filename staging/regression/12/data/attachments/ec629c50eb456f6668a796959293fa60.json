@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't back up the driver without generating the online DRAM transmitter!",
+      "expected": "I'll parse the digital FTP application, that should interface the SMTP system!"
+    }
+  ],
+  "module_id": "8c62916d-ddf7-43d3-be1d-313846dc7096",
+  "user_story_id": "16d91aec-60ff-46dc-85df-a54ce4dcb413",
+  "acceptance_criterion_ids": [
+    "388aaf0b-15ae-4b2d-946e-32d50faede47"
+  ]
+}

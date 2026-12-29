@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't connect the panel without copying the wireless HTTP driver!",
+      "expected": "You can't generate the circuit without copying the back-end GB driver!"
+    }
+  ],
+  "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+  "user_story_id": "cd70efbc-01e0-4ec5-918f-7af8fc25518b",
+  "acceptance_criterion_ids": [
+    "da5d5f0f-ff18-4ba4-af10-78f0b4f718ef"
+  ]
+}

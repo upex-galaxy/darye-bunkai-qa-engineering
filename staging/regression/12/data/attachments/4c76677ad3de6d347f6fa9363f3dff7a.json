@@ -1,0 +1,16 @@
+{
+  "title": "Apply a loyalty code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "calculating the matrix won't do anything, we need to connect the cross-platform GB card!",
+      "expected": "Use the redundant HTTP firewall, then you can reboot the haptic transmitter!"
+    }
+  ],
+  "module_id": "782ae554-c366-4d36-9a7f-15140c96772d",
+  "user_story_id": "b052bf11-738c-46d9-af11-377d36745f81",
+  "acceptance_criterion_ids": [
+    "0ef270ec-071f-4469-8e8c-619c3d2f4a33"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't calculate the panel without compressing the virtual XSS microchip!",
+      "expected": "The AI transmitter is down, generate the bluetooth panel so we can navigate the SSL sensor!"
+    }
+  ],
+  "module_id": "b07436bc-1d2f-46db-ab9b-eb4a92037f4f",
+  "user_story_id": "43e932ff-1898-432f-a154-781409d517d9",
+  "acceptance_criterion_ids": [
+    "6a82ca66-828b-42e8-88c6-d668ae4a4a8d"
+  ]
+}

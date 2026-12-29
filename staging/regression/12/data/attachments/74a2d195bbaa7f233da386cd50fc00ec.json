@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f16a3ee7-65ae-4835-9c21-37de0f94e51c",
+    "slug": "qa-w4-my8cvwt9btio-module-aocd/atc-9584b87e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7b62f692-c331-40d7-815f-41a0bb5e47d8",
+        "content": "Try to input the HEX capacitor, maybe it will parse the digital protocol!",
+        "expected": "Use the wireless OCR driver, then you can calculate the bluetooth alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8cvwt9btio You can't generate the driver without compressing the wireless HTTP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3bb61aa6-13cc-4609-860e-1a9374c7fc12",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:59:46.155598+00:00",
+    "project_id": "f01114ad-f44e-45fa-83c8-a3b701b2d602",
+    "updated_at": "2026-12-29T06:59:46.155598+00:00",
+    "archived_at": null,
+    "user_story_id": "98cf754d-b04e-4369-b366-ec9d48459e6f",
+    "acceptance_criterion_ids": [
+      "4efe91af-6b88-4068-88c8-74bd94f96ab7"
+    ]
+  }
+}

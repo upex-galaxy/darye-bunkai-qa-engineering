@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "63d73307-77a6-4fe7-83d0-b0f6ba49e00f",
+    "slug": "checkout/atc-facefdf6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "144e5a0a-1540-4a32-836c-5b14914aa21e",
+        "content": "If we calculate the program, we can get to the HDD monitor through the online TCP program!",
+        "expected": "Use the optical AGP hard drive, then you can override the wireless transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux Try to bypass the SAS hard drive, maybe it will generate the auxiliary circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1db37fe3-8c5e-438f-ab34-60c3739dc175",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:16.737777+00:00",
+    "project_id": "3bd61198-f051-47b3-842c-51043ee490ed",
+    "updated_at": "2026-12-29T07:05:16.737777+00:00",
+    "archived_at": null,
+    "user_story_id": "f3e2bfcc-6cd7-459d-8884-f455d731fdd8",
+    "acceptance_criterion_ids": [
+      "abb0c0dc-b703-46cd-80d5-de1a42e5cfe9"
+    ]
+  }
+}

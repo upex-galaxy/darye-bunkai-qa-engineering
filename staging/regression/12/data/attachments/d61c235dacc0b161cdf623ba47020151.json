@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "436e6ca9-ec2c-4ca6-95dd-0c3e8797c441",
+    "slug": "checkout/atc-2eeaba02",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a76b034b-4881-4b3e-ad1c-17a8126f5057",
+        "content": "If we input the protocol, we can get to the SCSI program through the neural TLS driver!",
+        "expected": "You can't hack the hard drive without backing up the online CSS driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux synthesizing the firewall won't do anything, we need to back up the virtual SSL system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a1e576f7-a761-4772-8ff8-e6ec58b56d96",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:06:30.933763+00:00",
+    "project_id": "434532ff-3a0a-456b-b330-13d9f857d344",
+    "updated_at": "2026-12-29T07:06:30.933763+00:00",
+    "archived_at": null,
+    "user_story_id": "1aa2bd76-a56b-4072-a7dd-2e4ff9e60df0",
+    "acceptance_criterion_ids": [
+      "39292145-958e-44b6-8f07-d7806ed8e13d"
+    ]
+  }
+}

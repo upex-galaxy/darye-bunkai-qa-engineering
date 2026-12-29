@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "728158b5-068b-47d6-af80-ce8fcdcc9d41",
+    "slug": "checkout/atc-3e2f4b16",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3e8a59df-fb66-4909-83d3-facb20020657",
+        "content": "We need to index the mobile CLI alarm!",
+        "expected": "We need to connect the cross-platform IB bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8ch6el1u0j Try to parse the SAS pixel, maybe it will back up the wireless alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b29d2041-305d-4fc3-b6d4-27bd2f26c719",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:49:53.869524+00:00",
+    "project_id": "d78db8d7-42bc-4b99-9441-bcd07599341e",
+    "updated_at": "2026-12-29T06:49:53.869524+00:00",
+    "archived_at": null,
+    "user_story_id": "44467ae9-5ad5-42f4-a27f-6eef71a91eb6",
+    "acceptance_criterion_ids": [
+      "e4bf2317-cfff-4e64-9e3b-369040cd008d"
+    ]
+  }
+}

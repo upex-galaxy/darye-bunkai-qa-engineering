@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "54ede1df-6131-4bc9-bad7-912f6ab4d823",
+    "slug": "checkout/atc-01d91871",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "afc9fe82-8e0e-4a5b-9e73-637adbc4ce39",
+        "content": "If we hack the feed, we can get to the SQL card through the digital UTF8 bandwidth!",
+        "expected": "We need to compress the solid state AI matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux generating the panel won't do anything, we need to compress the back-end ADP matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a1e576f7-a761-4772-8ff8-e6ec58b56d96",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:06:31.609953+00:00",
+    "project_id": "434532ff-3a0a-456b-b330-13d9f857d344",
+    "updated_at": "2026-12-29T07:06:31.609953+00:00",
+    "archived_at": null,
+    "user_story_id": "1aa2bd76-a56b-4072-a7dd-2e4ff9e60df0",
+    "acceptance_criterion_ids": [
+      "e05f6021-6d7d-4d84-8c66-80b99d533555"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5cfa3ddb-68dc-4357-bec7-d921d65db0ac",
+    "slug": "qa-w4-my8cwl2gwxy0-module-oepw/atc-cfdacc88",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "88447281-f42d-45f2-bc71-ac812a5b4a89",
+        "content": "calculating the matrix won't do anything, we need to connect the cross-platform GB card!",
+        "expected": "Use the redundant HTTP firewall, then you can reboot the haptic transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "782ae554-c366-4d36-9a7f-15140c96772d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:02:35.717229+00:00",
+    "project_id": "06aba573-117a-4499-a330-c46178779c55",
+    "updated_at": "2026-12-29T07:02:35.717229+00:00",
+    "archived_at": null,
+    "user_story_id": "b052bf11-738c-46d9-af11-377d36745f81",
+    "acceptance_criterion_ids": [
+      "0ef270ec-071f-4469-8e8c-619c3d2f4a33"
+    ]
+  }
+}

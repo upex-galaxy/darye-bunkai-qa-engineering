@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dde9637d-307e-4997-9370-65cf6d4a55d8",
+    "slug": "qa-w4-my8crpotrv4a-module-pza6/atc-0e7fb6ee",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "edf7e591-aa3b-4be2-b66b-c2453debda96",
+        "content": "I'll navigate the wireless DRAM circuit, that should port the HEX capacitor!",
+        "expected": "If we synthesize the bandwidth, we can get to the DNS feed through the primary SSL array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8crpotrv4a Try to synthesize the CSS hard drive, maybe it will input the cross-platform card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2ef4b69a-6d74-4b09-a570-8c0e8d108f78",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:57:44.221784+00:00",
+    "project_id": "f198185e-151f-4449-860d-8b63ed30d5de",
+    "updated_at": "2026-12-29T06:57:44.221784+00:00",
+    "archived_at": null,
+    "user_story_id": "d31beba2-7d06-420b-9c72-9d92cea2f573",
+    "acceptance_criterion_ids": [
+      "251a27a6-4547-4a47-9dce-986e271cd4bc"
+    ]
+  }
+}

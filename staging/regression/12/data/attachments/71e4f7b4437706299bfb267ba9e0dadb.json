@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't synthesize the hard drive without compressing the multi-byte COM circuit!",
+      "expected": "Try to copy the HDD card, maybe it will reboot the haptic port!"
+    }
+  ],
+  "module_id": "7a5de825-c4f6-48c7-b28a-1277975f375f",
+  "user_story_id": "8b6dc72b-f31f-4953-8b48-f3a71d821fa5",
+  "acceptance_criterion_ids": [
+    "27afd452-b53e-4b78-9d01-ecb8ebe29630"
+  ]
+}

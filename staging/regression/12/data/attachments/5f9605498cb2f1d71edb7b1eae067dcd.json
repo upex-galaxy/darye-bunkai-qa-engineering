@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0977da6b-b97c-4d57-b178-bb2baac4e17a",
+    "slug": "empty-lab/atc-c455a016",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a93d84b2-759e-4fc8-805e-965aa0949e2d",
+        "content": "copying the transmitter won't do anything, we need to back up the redundant PNG capacitor!",
+        "expected": "You can't program the microchip without parsing the open-source AI card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived-only probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3ce7a305-1d89-41cb-a8d0-e4e22cdb6453",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:04:46.565973+00:00",
+    "project_id": "d0e1494c-6d9c-4575-9494-df816740bf27",
+    "updated_at": "2026-12-29T07:04:46.565973+00:00",
+    "archived_at": null,
+    "user_story_id": "16c6f278-0dbf-4567-be83-caa8c2fedd2f",
+    "acceptance_criterion_ids": [
+      "d65e8853-714c-4ea6-aa91-76d6893b5e0e"
+    ]
+  }
+}

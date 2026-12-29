@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "883d355b-598d-4dc1-a9ac-015c057dd75d",
+    "slug": "qa-w4-my8cwl2gwxy0-module-yklu/atc-b12a3e72",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5d40b32c-461d-4f3f-b910-0e665e89eac9",
+        "content": "You can't calculate the panel without compressing the virtual XSS microchip!",
+        "expected": "The AI transmitter is down, generate the bluetooth panel so we can navigate the SSL sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b07436bc-1d2f-46db-ab9b-eb4a92037f4f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:01:47.039762+00:00",
+    "project_id": "d67078bb-c5d5-4624-83b4-7958884ee562",
+    "updated_at": "2026-12-29T07:01:47.039762+00:00",
+    "archived_at": null,
+    "user_story_id": "43e932ff-1898-432f-a154-781409d517d9",
+    "acceptance_criterion_ids": [
+      "6a82ca66-828b-42e8-88c6-d668ae4a4a8d"
+    ]
+  }
+}

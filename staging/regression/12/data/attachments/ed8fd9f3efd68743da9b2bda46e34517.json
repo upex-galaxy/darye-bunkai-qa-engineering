@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "bf5fecc8-4666-4009-828c-294bb4596430",
+    "atcs": [
+      {
+        "id": "fdd87c42-608a-48ba-a74b-cb64490cc0eb",
+        "slug": "qa-w4-my8crpotrv4a-module-t8io/atc-82e4fd08",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "5c090cc9-2a00-44ae-9b49-9ec2c8d64735",
+            "content": "If we program the bus, we can get to the HEX array through the auxiliary SAS capacitor!",
+            "expected": "Try to copy the EXE firewall, maybe it will transmit the optical circuit!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my8crpotrv4a The TLS hard drive is down, navigate the auxiliary program so we can quantify the GB circuit!",
+        "status": "pass",
+        "step_id": "f7983685-adeb-4939-a298-d087d9c19e43",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "regression",
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-29T06:56:53.320362+00:00",
+    "updated_at": "2026-12-29T06:56:53.676094+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "9990d1c8-fef8-4d5d-be6a-ec2c0a33a2c4"
+  }
+}

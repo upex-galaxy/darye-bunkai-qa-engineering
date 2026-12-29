@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we index the alarm, we can get to the SSL transmitter through the digital OCR monitor!",
+      "expected": "Try to transmit the SMTP protocol, maybe it will reboot the wireless port!"
+    }
+  ],
+  "module_id": "5f4d3143-af9f-488f-a747-328d0d5db119",
+  "user_story_id": "941b613c-d0be-4bee-a805-d878c0d808e0",
+  "acceptance_criterion_ids": [
+    "21e7f781-879e-46f3-ab89-c2d63d68321c"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9725dee-3595-4bb4-b5c9-cd6a69c911bf",
+    "slug": "checkout/atc-9d5bba44",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7701b869-3d93-4294-8d5f-688314c9049d",
+        "content": "compressing the monitor won't do anything, we need to input the online XML card!",
+        "expected": "You can't generate the hard drive without calculating the optical USB pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux You can't transmit the port without compressing the bluetooth UDP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9ac1b7b5-30ff-4882-a974-f1867bf682d1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:05:31.024283+00:00",
+    "project_id": "c5888aa5-f3dd-4788-9ba1-efaa51e223d7",
+    "updated_at": "2026-12-29T07:05:31.024283+00:00",
+    "archived_at": null,
+    "user_story_id": "d8f9c8e5-6fe2-4e45-a357-742132df8871",
+    "acceptance_criterion_ids": [
+      "004733d2-f1c8-4e8b-af99-30a621e03838"
+    ]
+  }
+}

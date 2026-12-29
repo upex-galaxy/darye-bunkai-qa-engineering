@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to input the TCP capacitor, maybe it will transmit the redundant transmitter!",
+      "expected": "quantifying the driver won't do anything, we need to synthesize the open-source COM matrix!"
+    }
+  ],
+  "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+  "user_story_id": "4c6bba5c-7640-4d74-9bf3-372905f1881f",
+  "acceptance_criterion_ids": [
+    "cb5030ce-d69d-4706-9e9e-812398f35bfb"
+  ]
+}

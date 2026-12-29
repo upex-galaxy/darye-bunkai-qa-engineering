@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d8f55793-6857-4e1b-a84b-453e6fdc1fc8",
+    "slug": "checkout/atc-8c7b469d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f2a8f0da-4b2a-4fd9-a7db-174cb24b1704",
+        "content": "compressing the bandwidth won't do anything, we need to compress the wireless JSON bus!",
+        "expected": "Try to quantify the TCP panel, maybe it will synthesize the mobile driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux If we connect the capacitor, we can get to the HDD protocol through the primary IP bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2bfa6095-8cab-46a1-8676-10e7f8e7c2ca",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:06:00.985616+00:00",
+    "project_id": "0bc8aee9-d6c8-4425-8268-c5116083ca56",
+    "updated_at": "2026-12-29T07:06:00.985616+00:00",
+    "archived_at": null,
+    "user_story_id": "46094d90-a2df-4101-aa3a-de54812e8e81",
+    "acceptance_criterion_ids": [
+      "78d9e6ad-069f-4c80-bdcf-9cf88c15311d"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we override the driver, we can get to the GB panel through the auxiliary SAS monitor!",
+      "expected": "Try to quantify the SSL capacitor, maybe it will synthesize the virtual card!"
+    }
+  ],
+  "module_id": "be8ba856-71da-4a71-9fb9-fe18c088d0da",
+  "user_story_id": "fae0efc2-922f-4938-a8da-bbbc9e715125",
+  "acceptance_criterion_ids": [
+    "361fb8df-ee43-48aa-923b-e8e5e786f403"
+  ]
+}

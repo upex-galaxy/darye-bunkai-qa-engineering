@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "28b3e481-01d5-461a-ac41-95d05812e143",
+    "atcs": [
+      {
+        "id": "471cb638-2659-423c-920a-390d700f5633",
+        "steps": [
+          {
+            "id": "a614e8bd-58ee-430d-bc9d-ada6fb542a86",
+            "note": null,
+            "status": "pending",
+            "content": "We need to bypass the digital CLI feed!",
+            "expected": "You can't copy the pixel without compressing the mobile UTF8 capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "cdf17e48-85a7-4113-8cf0-74ca9f0c2c17",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c2f3f9c7-fa15-450f-9b00-4154d2c72532",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "cf082759-fe01-47ad-9900-73a8c6c38ecb",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "7cfa493e-4c3b-4669-ba56-e94f831fc0e3",
+    "created_at": "2026-12-29T07:00:57.976361+00:00",
+    "project_id": "701a131a-2d7b-42d1-a6eb-ec5bf5281f34",
+    "started_at": "2026-12-29T07:00:57.976361+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cwl2gwxy0 Try to connect the JBOD interface, maybe it will parse the solid state microchip!",
+    "updated_at": "2026-12-29T07:00:57.976361+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my8cwl2gwxy0-module-q2iv",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "9277045a-3704-4f38-b5ee-756e64c1785c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "84864629-48d9-4566-bf07-7edf2f6cd379",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-2n18",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

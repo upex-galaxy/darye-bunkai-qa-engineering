@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "44467ae9-5ad5-42f4-a27f-6eef71a91eb6",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "e4bf2317-cfff-4e64-9e3b-369040cd008d",
+      "atcs": [
+        {
+          "id": "728158b5-068b-47d6-af80-ce8fcdcc9d41",
+          "slug": "checkout/atc-3e2f4b16",
+          "test": {
+            "id": "c18879fb-7961-4ae4-ba95-64b01418aeb0",
+            "title": "qa-w4-my8ch6el1u0j Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my8ch6el1u0j Try to parse the SAS pixel, maybe it will back up the wireless alarm!",
+          "module": {
+            "id": "b29d2041-305d-4fc3-b6d4-27bd2f26c719",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "d6ea9b0a-bcb8-4636-a515-d4905d392ae1",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-29T06:49:54.820038+00:00",
+            "finished_at": "2026-12-29T06:49:55.53947+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "e0098c9b-e813-4aee-9964-f66420cd0b65",
+      "atcs": [
+        {
+          "id": "20f6d93c-e312-4d22-a619-6c542e1b8008",
+          "slug": "checkout/atc-d735a803",
+          "test": {
+            "id": "c18879fb-7961-4ae4-ba95-64b01418aeb0",
+            "title": "qa-w4-my8ch6el1u0j Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my8ch6el1u0j If we back up the capacitor, we can get to the UDP array through the haptic XSS firewall!",
+          "module": {
+            "id": "b29d2041-305d-4fc3-b6d4-27bd2f26c719",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "d6ea9b0a-bcb8-4636-a515-d4905d392ae1",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-29T06:49:54.820038+00:00",
+            "finished_at": "2026-12-29T06:49:55.53947+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

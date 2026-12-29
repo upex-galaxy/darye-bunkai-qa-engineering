@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to bypass the haptic UTF8 port!",
+      "expected": "You can't override the circuit without bypassing the primary RSS application!"
+    }
+  ],
+  "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+  "user_story_id": "77a979b8-1ee5-4497-ac92-46689137f8a3",
+  "acceptance_criterion_ids": [
+    "5482d347-089f-448e-a7b9-a93b46fdaaad"
+  ]
+}

@@ -1,0 +1,26 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/b97d1f38-afd0-4235-ab7c-6424118d127d/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c6783aca-646c-4d6a-8a1f-08df9a3f874c/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/c6783aca-646c-4d6a-8a1f-08df9a3f874c/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/3278e735-184c-43f0-b7e5-53106901d971/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/d3ad1e0d-5ca2-4c77-86b1-9acf6777bbbd/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/6ed58a14-a789-45df-8894-3e9ca4797440/steps/c0075d9d-d18f-4cc0-a684-95257e1006eb/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/6ed58a14-a789-45df-8894-3e9ca4797440/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+❌ [BK-3044] refuseInvalidTagEntry - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('tests-list')
+Expected: visible
+Error: strict mode violation: getByTestId('tests-list') resolved to 2 elements:
+    1) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByRole('main').getByTestId('tests-list')
+    2) <div data-testid="tests-list" class="flex flex-1 flex-col overflow-hidden compact:overflow-y-auto compact:overflow-x-auto">…</div> aka getByTestId('tests-list').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('tests-list') with timeout 10000ms
+  - waiting for getByTestId('tests-list')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/b97d1f38-afd0-4235-ab7c-6424118d127d

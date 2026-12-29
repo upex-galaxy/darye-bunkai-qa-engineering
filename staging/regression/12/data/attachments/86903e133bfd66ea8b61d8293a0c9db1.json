@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "93a74511-5230-4b12-bdc1-9dc405df7a44",
+    "atcs": [
+      {
+        "id": "0ac9dd44-9a6d-426a-a7ab-afa4aa715e37",
+        "slug": "qa-w4-my8crpotrv4a-module-52z9/atc-97ea7525",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "259c2e8f-d00d-4321-b3c3-08da44370898",
+            "content": "Use the solid state AGP port, then you can back up the mobile matrix!",
+            "expected": "You can't index the system without overriding the auxiliary HTTP alarm!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my8crpotrv4a We need to reboot the haptic API card!",
+        "status": "pass",
+        "step_id": "4a18b13e-70e5-4cf2-8eb8-1ab1efd643ac",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-29T06:56:41.687128+00:00",
+    "updated_at": "2026-12-29T06:56:46.190688+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "475c97db-3d72-4b63-9e1e-4e1a9027ec1a"
+  }
+}

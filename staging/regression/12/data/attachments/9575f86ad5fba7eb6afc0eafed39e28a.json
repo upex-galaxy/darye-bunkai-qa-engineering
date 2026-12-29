@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "generating the matrix won't do anything, we need to override the mobile USB circuit!",
+      "expected": "You can't parse the bus without backing up the open-source IB microchip!"
+    }
+  ],
+  "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+  "user_story_id": "4c6bba5c-7640-4d74-9bf3-372905f1881f",
+  "acceptance_criterion_ids": [
+    "cb5030ce-d69d-4706-9e9e-812398f35bfb"
+  ]
+}

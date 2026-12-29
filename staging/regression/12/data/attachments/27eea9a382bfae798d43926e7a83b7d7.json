@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9c5ecf5e-e52b-4873-9419-2eaac05063d1",
+    "slug": "rollup-lab/atc-a5f86d0d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "87c9db8b-7bd7-404c-9a25-44d3132348fc",
+        "content": "Try to navigate the OCR capacitor, maybe it will compress the cross-platform monitor!",
+        "expected": "Try to quantify the TCP array, maybe it will transmit the virtual firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a81e7fe9-5d76-466f-823c-d5ff6a5f5425",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:04:23.792644+00:00",
+    "project_id": "0874a6a0-a8c2-42af-b317-8fc5b923be9f",
+    "updated_at": "2026-12-29T07:04:23.792644+00:00",
+    "archived_at": null,
+    "user_story_id": "8a91db14-c75b-469d-9778-87c769bba0f4",
+    "acceptance_criterion_ids": [
+      "3eeb52d1-3cf7-46c8-8d93-80158d72960e"
+    ]
+  }
+}

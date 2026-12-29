@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "copying the transmitter won't do anything, we need to back up the redundant PNG capacitor!",
+      "expected": "You can't program the microchip without parsing the open-source AI card!"
+    }
+  ],
+  "module_id": "3ce7a305-1d89-41cb-a8d0-e4e22cdb6453",
+  "user_story_id": "16c6f278-0dbf-4567-be83-caa8c2fedd2f",
+  "acceptance_criterion_ids": [
+    "d65e8853-714c-4ea6-aa91-76d6893b5e0e"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "405ed4b7-b514-4936-9f36-4124f0114fe8",
+    "atcs": [
+      {
+        "id": "96006402-2069-475b-8d81-3d869ba718f5",
+        "steps": [
+          {
+            "id": "5294e0d5-3c38-49a1-bf75-041facf04c07",
+            "note": null,
+            "status": "pending",
+            "content": "The AGP panel is down, quantify the wireless alarm so we can index the HTTP sensor!",
+            "expected": "If we bypass the monitor, we can get to the API sensor through the cross-platform SCSI card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "962cdca9-e557-452e-93b2-9b78b59e6c84",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "641be0cf-af9d-4c83-a136-401f87dc667d",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-my8cuoztmlun calculating the card won't do anything, we need to calculate the back-end SSD program!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "4f123cac-3679-4c57-bc6c-f221ea42a563",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "bcd8605c-9ea7-435d-a5af-84d7b467fccb",
+    "created_at": "2026-12-29T06:58:50.167649+00:00",
+    "project_id": "ea23b7a6-f8f0-43e3-9d7f-0fcde9fb4ca5",
+    "started_at": "2026-12-29T06:58:50.167649+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cuoztmlun You can't navigate the feed without connecting the bluetooth UDP hard drive!",
+    "updated_at": "2026-12-29T06:58:50.167649+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my8cuoztmlun-module-xay3",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "c538f9c7-f75e-4278-9b2a-dfc839038e40",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "844bf2ea-44a3-4696-9cde-d0b859f0aa7a",
+    "environment_name": "qa-w4-my8cuoztmlun-env-yph3",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

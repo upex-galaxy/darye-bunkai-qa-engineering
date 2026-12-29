@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "22e9eacf-0976-4270-82ed-9d43e69c4937",
+    "slug": "nested-lab-promo-codes/atc-3e7a30a2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "90ed4251-498e-4f68-be1e-16270d946557",
+        "content": "You can't input the sensor without synthesizing the 1080p TCP system!",
+        "expected": "If we reboot the protocol, we can get to the SCSI interface through the neural HEX feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived probe in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d5807bfd-de86-49af-be18-1a8c4d869c45",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:04:46.209758+00:00",
+    "project_id": "d0e1494c-6d9c-4575-9494-df816740bf27",
+    "updated_at": "2026-12-29T07:04:46.209758+00:00",
+    "archived_at": null,
+    "user_story_id": "5e954cfc-fe9c-46a8-96e3-efbac266f5d8",
+    "acceptance_criterion_ids": [
+      "31617843-f570-4362-a4c8-c227ced7c689"
+    ]
+  }
+}

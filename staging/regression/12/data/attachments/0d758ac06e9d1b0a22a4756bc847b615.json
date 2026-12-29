@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "084bf0b8-65ea-4add-a530-12b64a026bbc",
+    "slug": "qa-w4-my8cwl2gwxy0-module-i2e6/atc-bbf42d70",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e1f56b98-20fd-4520-9f0b-02c7280aedd6",
+        "content": "Try to reboot the SMTP port, maybe it will bypass the bluetooth firewall!",
+        "expected": "You can't bypass the card without bypassing the online XSS protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0f90cb3d-4521-4471-becb-f09e2b2df609",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:02:28.157271+00:00",
+    "project_id": "82bbd39c-a5b1-4348-a026-711526db4913",
+    "updated_at": "2026-12-29T07:02:28.157271+00:00",
+    "archived_at": null,
+    "user_story_id": "4d586125-8144-4f1a-ae96-2617b1b6a65b",
+    "acceptance_criterion_ids": [
+      "f62c1850-43cf-4112-9c44-0f27c68eb7c3"
+    ]
+  }
+}

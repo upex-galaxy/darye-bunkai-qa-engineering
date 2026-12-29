@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b475b49e-6d3e-4a95-aff5-15b4e214c5f0",
+    "slug": "qa-w4-my8crpotrv4a-module-tg5n/atc-0431b80f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b582a285-5559-4f43-a487-4116a4d3a922",
+        "content": "You can't synthesize the matrix without indexing the optical RAM matrix!",
+        "expected": "We need to parse the wireless JBOD matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8crpotrv4a Try to generate the CLI interface, maybe it will connect the redundant transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "673a03dc-7629-41dd-87ba-8c93417600fa",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T06:57:04.384221+00:00",
+    "project_id": "ed1da7d1-dba9-4d03-9e1b-fcb3a17e7226",
+    "updated_at": "2026-12-29T06:57:04.384221+00:00",
+    "archived_at": null,
+    "user_story_id": "2633ab62-25ac-406d-8747-bed481d14144",
+    "acceptance_criterion_ids": [
+      "d12f9994-3feb-40be-9827-e92c0f06941b"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7b358a12-7a6a-44bd-b238-4aa6ec9af9f4",
+    "slug": "qa-w4-my8cwl2gwxy0-module-9u7p/atc-82d08119",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "73bbe089-53ad-4a18-89a3-4c5713f8d3d4",
+        "content": "If we index the alarm, we can get to the SSL transmitter through the digital OCR monitor!",
+        "expected": "Try to transmit the SMTP protocol, maybe it will reboot the wireless port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5f4d3143-af9f-488f-a747-328d0d5db119",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:00:34.42944+00:00",
+    "project_id": "6928f943-1978-4bf2-8f95-627554475bb0",
+    "updated_at": "2026-12-29T07:00:34.42944+00:00",
+    "archived_at": null,
+    "user_story_id": "941b613c-d0be-4bee-a805-d878c0d808e0",
+    "acceptance_criterion_ids": [
+      "21e7f781-879e-46f3-ab89-c2d63d68321c"
+    ]
+  }
+}

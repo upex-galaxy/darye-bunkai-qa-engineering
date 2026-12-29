@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "91183a7c-c259-48c8-8e03-0b0090439408",
+    "slug": "qa-w4-my8cwl2gwxy0-module-sduz/atc-982e12d3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "018f6fc6-1753-4c92-aeb9-f5e5d3131446",
+        "content": "Use the auxiliary FTP sensor, then you can back up the neural driver!",
+        "expected": "We need to transmit the primary USB panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8c62916d-ddf7-43d3-be1d-313846dc7096",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:00:19.985273+00:00",
+    "project_id": "f95a4d4b-7f7f-4812-be73-c3239d599b32",
+    "updated_at": "2026-12-29T07:00:19.985273+00:00",
+    "archived_at": null,
+    "user_story_id": "16d91aec-60ff-46dc-85df-a54ce4dcb413",
+    "acceptance_criterion_ids": [
+      "388aaf0b-15ae-4b2d-946e-32d50faede47"
+    ]
+  }
+}

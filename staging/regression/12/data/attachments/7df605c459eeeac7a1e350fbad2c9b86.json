@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "34e91b97-251e-4067-ab4f-643b41187991",
+    "slug": "checkout/atc-3635f0fe",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "03c4f4ba-ee4c-416f-b861-fc28042b6d89",
+        "content": "Use the wireless XSS firewall, then you can copy the primary microchip!",
+        "expected": "Use the mobile SQL monitor, then you can quantify the bluetooth bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my8d2xpwqqux Use the bluetooth IB hard drive, then you can synthesize the back-end protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2bfa6095-8cab-46a1-8676-10e7f8e7c2ca",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:06:01.707039+00:00",
+    "project_id": "0bc8aee9-d6c8-4425-8268-c5116083ca56",
+    "updated_at": "2026-12-29T07:06:01.707039+00:00",
+    "archived_at": null,
+    "user_story_id": "46094d90-a2df-4101-aa3a-de54812e8e81",
+    "acceptance_criterion_ids": [
+      "586c0313-1c10-4f92-a623-4783c9d4a24f"
+    ]
+  }
+}

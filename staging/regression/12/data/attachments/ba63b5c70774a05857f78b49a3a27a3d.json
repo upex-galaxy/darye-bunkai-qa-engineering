@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4a99181f-2119-4d36-b4b3-0589387be3a8",
+    "slug": "qa-w4-my8cwl2gwxy0-module-9u7p/atc-20010bb2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "918bdaa7-c9f1-4782-b661-08de1effc143",
+        "content": "compressing the monitor won't do anything, we need to reboot the virtual ADP protocol!",
+        "expected": "You can't compress the matrix without calculating the wireless RSS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5f4d3143-af9f-488f-a747-328d0d5db119",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-29T07:00:35.170972+00:00",
+    "project_id": "6928f943-1978-4bf2-8f95-627554475bb0",
+    "updated_at": "2026-12-29T07:00:35.170972+00:00",
+    "archived_at": null,
+    "user_story_id": "941b613c-d0be-4bee-a805-d878c0d808e0",
+    "acceptance_criterion_ids": [
+      "21e7f781-879e-46f3-ab89-c2d63d68321c"
+    ]
+  }
+}

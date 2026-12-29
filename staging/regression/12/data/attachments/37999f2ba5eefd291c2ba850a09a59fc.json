@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "c8c12aa1-07e2-4196-9656-a696ff6c4ced",
+    "atcs": [
+      {
+        "id": "6ab44efd-aeb7-40f7-9267-97baccab2c0c",
+        "steps": [
+          {
+            "id": "6fae4a1d-c128-4271-b30d-059e17d5954c",
+            "note": null,
+            "status": "blocked",
+            "content": "If we index the alarm, we can get to the SSL transmitter through the digital OCR monitor!",
+            "expected": "Try to transmit the SMTP protocol, maybe it will reboot the wireless port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "73bbe089-53ad-4a18-89a3-4c5713f8d3d4",
+            "executed_at": "2026-12-29T07:00:40.423319+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7b358a12-7a6a-44bd-b238-4aa6ec9af9f4",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "801a1124-c7ce-4665-92bb-85548dbfc03d",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "5f4d3143-af9f-488f-a747-328d0d5db119",
+    "created_at": "2026-12-29T07:00:39.972682+00:00",
+    "project_id": "6928f943-1978-4bf2-8f95-627554475bb0",
+    "started_at": "2026-12-29T07:00:39.972682+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my8cwl2gwxy0 Try to navigate the SAS hard drive, maybe it will program the redundant bus!",
+    "updated_at": "2026-12-29T07:00:40.725087+00:00",
+    "finished_at": "2026-12-29T07:00:40.725087+00:00",
+    "module_name": "qa-w4-my8cwl2gwxy0-module-9u7p",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "778194ff-bdb4-4c0a-ad83-18bd14578983",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "700880c2-0b1e-4065-bcc9-1dc9b3e50b58",
+    "environment_name": "qa-w4-my8cwl2gwxy0-env-x4cn",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

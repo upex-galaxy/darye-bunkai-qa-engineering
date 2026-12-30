@@ -36,6 +36,10 @@ export class AccountMenu extends UiBase {
   private readonly loginDocument = (request: Request): boolean =>
     request.isNavigationRequest() && request.resourceType() === 'document' && new URL(request.url()).pathname === '/login';
 
+  private readonly everywhereModal = (): Locator => this.page.getByTestId('sign-out-everywhere-modal');
+
+  private readonly loginEmail = (): Locator => this.page.getByTestId('login-email');
+
   private outcomeToast(): Locator {
     return this.page.locator('[data-sonner-toast]');
   }
@@ -70,13 +74,13 @@ export class AccountMenu extends UiBase {
     await this.signOutItem.click();
 
     const request = await sent;
-    await expect(this.page.getByTestId('sign-out-everywhere-modal')).toHaveCount(0);
+    await expect(this.everywhereModal()).toHaveCount(0);
     expect(request.postDataJSON()).toEqual({});
     const response = await answered;
     const responseBody: unknown = await response.json().catch(() => null);
     await loaded;
     await this.page.waitForURL(url => url.pathname === '/login');
-    await expect(this.page.getByTestId('login-email')).toBeVisible();
+    await expect(this.loginEmail()).toBeVisible();
     expect(await this.markerGone()).toBe(true);
     expect(await this.flash()).toBeNull();
     await expect(this.outcomeToast()).toHaveCount(0);
@@ -88,7 +92,7 @@ export class AccountMenu extends UiBase {
     await this.markWindow();
     await this.open();
     await this.signOutEverywhereItem.click();
-    await expect(this.page.getByTestId('sign-out-everywhere-modal')).toBeVisible();
+    await expect(this.everywhereModal()).toBeVisible();
     const sent = this.page.waitForRequest(this.signOutRequest);
     const answered = this.page.waitForResponse(response => this.signOutRequest(response.request()));
     const loaded = this.page.waitForRequest(this.loginDocument);
@@ -106,7 +110,7 @@ export class AccountMenu extends UiBase {
     await expect(this.outcomeToast().filter({ hasText: expected.message })).toBeVisible();
 
     await this.page.reload();
-    await expect(this.page.getByTestId('login-email')).toBeVisible();
+    await expect(this.loginEmail()).toBeVisible();
     await expect(this.outcomeToast()).toHaveCount(0);
     expect(await this.flash()).toBeNull();
     return { requestBody: request.postDataJSON(), status: response.status(), responseBody };

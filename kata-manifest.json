@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-23T16:40:18.173Z",
+  "generatedAt": "2026-12-30T17:43:31.882Z",
   "components": {
     "api": [
       {
@@ -270,12 +270,12 @@
           {
             "id": "BK-3320",
             "method": "signOutThisBrowserOnly",
-            "line": 63
+            "line": 67
           },
           {
             "id": "BK-3322",
             "method": "signOutEverywhereConfirmed",
-            "line": 86
+            "line": 90
           }
         ]
       },

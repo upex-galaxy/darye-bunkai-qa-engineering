@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-30T17:43:31.882Z",
+  "generatedAt": "2026-12-30T17:44:45.400Z",
   "components": {
     "api": [
       {
@@ -596,6 +596,7 @@
         "keepOnlyActive",
         "mintPats",
         "replay",
+        "revokeOwn",
         "revokedPat",
         "sandboxWorkspaces",
         "saveSession",

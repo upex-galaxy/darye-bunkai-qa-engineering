@@ -20,10 +20,12 @@ test.describe('BK-2706: sign out from the account menu ends only this browser', 
         await expect(session.ui.page.getByTestId('account-menu-trigger')).toBeVisible();
       }
 
+      const firstState = await first.context.storageState();
+
       await first.ui.accountMenu.signOutThisBrowserOnly();
 
-      const [firstMe] = await first.api.auth.getMe();
-      expect(firstMe.status(), 'the first browser is signed out').toBe(401);
+      const [replayedMe] = await (await steps.replay(firstState)).auth.getMe();
+      expect(replayedMe.status(), 'the first browser session is ended on the server').toBe(401);
       await second.ui.page.reload();
       expect(new URL(second.ui.page.url()).pathname, 'the second browser stays signed in').not.toBe('/login');
       await expect(second.ui.page.getByTestId('account-menu-trigger')).toBeVisible();

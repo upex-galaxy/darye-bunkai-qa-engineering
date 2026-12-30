@@ -112,6 +112,14 @@ export class SignOutSteps extends TestContext {
     }
   }
 
+  async revokeOwn(api: ApiFixture, ownIds: string[]): Promise<void> {
+    for (const token of await api.tokens.activeTokens()) {
+      if (ownIds.includes(token.id)) {
+        await api.tokens.revokeToken(token.id);
+      }
+    }
+  }
+
   async revokedPat(api: ApiFixture, label: string): Promise<MintedPat & { revokedAt: string }> {
     const [pat] = await this.mintPats(api, [patPayload(label)]);
     await api.tokens.revokeToken(pat.id);

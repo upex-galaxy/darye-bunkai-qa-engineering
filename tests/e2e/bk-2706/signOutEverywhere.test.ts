@@ -12,14 +12,15 @@ test.describe('BK-2706: sign out everywhere from the account menu revokes the to
     let other: BrowserSession | undefined;
     let post: FreshSession | undefined;
     let workspaceId: string | undefined;
+    const otherOwnIds: string[] = [];
     try {
       first = await steps.browserSession(browser, { slot: 5, label: 'tc4-first' });
       const second = await steps.browserSession(browser, { slot: 5, label: 'tc4-second' });
       other = await steps.browserSession(browser, { slot: 3, label: 'tc4-other' });
+      otherOwnIds.push(other.signin.pat.id);
       workspaceId = await steps.sharedWorkspace(first, other);
       const otherPats = await steps.mintPats(other.api, webPatPayloads('tc4-other', 2));
-      const otherIds = otherPats.map(pat => pat.id).sort();
-      await steps.keepOnlyActive(other.api, otherIds);
+      otherOwnIds.push(...otherPats.map(pat => pat.id));
       const revoked = await steps.revokedPat(first.api, 'tc4-r');
       const pats = await steps.mintPats(first.api, webPatPayloads('tc4'));
       const patIds = pats.map(pat => pat.id).sort();
@@ -34,10 +35,12 @@ test.describe('BK-2706: sign out everywhere from the account menu revokes the to
         await expect(session.ui.page.getByTestId('account-menu-trigger')).toBeVisible();
       }
 
+      const firstState = await first.context.storageState();
+
       await first.ui.accountMenu.signOutEverywhereConfirmed({ answer: EVERYWHERE_ANSWER, message: EVERYWHERE_MESSAGE });
 
-      const [firstMe] = await first.api.auth.getMe();
-      expect(firstMe.status(), 'the first browser is signed out').toBe(401);
+      const [replayedMe] = await (await steps.replay(firstState)).auth.getMe();
+      expect(replayedMe.status(), 'the first browser session is ended on the server').toBe(401);
       await second.ui.page.reload();
       expect(new URL(second.ui.page.url()).pathname, 'the second browser is sent to /login').toBe('/login');
       for (const pat of pats) {
@@ -64,7 +67,7 @@ test.describe('BK-2706: sign out everywhere from the account menu revokes the to
       if (other !== undefined) {
         const [otherMe] = await other.api.auth.getMe();
         if (otherMe.status() === 200) {
-          await steps.keepOnlyActive(other.api, []);
+          await steps.revokeOwn(other.api, otherOwnIds);
         }
       }
       await steps.dispose();

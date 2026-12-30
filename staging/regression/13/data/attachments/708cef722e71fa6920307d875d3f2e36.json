@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "23587d7c-2cda-4214-a7b0-443f15a91f5e",
+    "slug": "checkout/atc-47728bd0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7e4f8185-402e-4af4-b479-d443f9308f24",
+        "content": "You can't override the feed without navigating the wireless XML sensor!",
+        "expected": "If we compress the program, we can get to the JSON bandwidth through the online COM circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc The VGA microchip is down, generate the solid state microchip so we can hack the THX interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7d0585d9-e7d8-4cd8-98f5-c836ab698e8d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:02:15.053865+00:00",
+    "project_id": "5d764580-1c86-4e93-b941-a662a9487ac6",
+    "updated_at": "2026-12-30T06:02:15.053865+00:00",
+    "archived_at": null,
+    "user_story_id": "e7f8bfd8-ede6-4072-9cee-d478cdc7916d",
+    "acceptance_criterion_ids": [
+      "9858480c-72d3-445d-9d1d-fdf3fba472fd"
+    ]
+  }
+}

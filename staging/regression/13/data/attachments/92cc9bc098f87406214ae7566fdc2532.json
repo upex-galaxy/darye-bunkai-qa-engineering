@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "7247ea7e-4e85-4ba8-8c90-1bd76b7de740",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "bff839ad-3218-4852-af66-c9e3411cd76d",
+      "atcs": [
+        {
+          "id": "3a16faac-105e-4a7b-a84e-b054ea6a86fa",
+          "slug": "checkout/atc-cabfa28c",
+          "test": {
+            "id": "c83783ff-9bc6-4189-b0bb-6673d5b9f52a",
+            "title": "qa-w4-my9pw52mj1jk Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my9pw52mj1jk We need to index the virtual OCR protocol!",
+          "module": {
+            "id": "05c658ba-599a-4773-b14a-56e93fbfce91",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "ddd76cfb-ffae-441b-9687-4bd9458ffdda",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-30T05:53:13.157169+00:00",
+            "finished_at": "2026-12-30T05:53:13.738973+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "b0a48655-d250-4dde-a40a-30331dbcc927",
+      "atcs": [
+        {
+          "id": "c22689dd-cd96-45bc-a720-b227af3c08d5",
+          "slug": "checkout/atc-7043fdd0",
+          "test": {
+            "id": "c83783ff-9bc6-4189-b0bb-6673d5b9f52a",
+            "title": "qa-w4-my9pw52mj1jk Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-my9pw52mj1jk We need to transmit the optical JBOD port!",
+          "module": {
+            "id": "05c658ba-599a-4773-b14a-56e93fbfce91",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "ddd76cfb-ffae-441b-9687-4bd9458ffdda",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-30T05:53:13.157169+00:00",
+            "finished_at": "2026-12-30T05:53:13.738973+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

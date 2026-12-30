@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "copying the interface won't do anything, we need to program the open-source SDD transmitter!",
+      "expected": "If we quantify the monitor, we can get to the TLS port through the solid state SAS port!"
+    }
+  ],
+  "module_id": "ab0958a2-b1cd-45a6-aa1a-262d2f7bf2f4",
+  "user_story_id": "33c37ec4-8815-4aa3-83bb-ee532b5ab541",
+  "acceptance_criterion_ids": [
+    "65a15feb-effa-4ca1-b708-3a030cc202ab"
+  ]
+}

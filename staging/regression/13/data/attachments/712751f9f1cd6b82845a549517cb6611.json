@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "643b183a-531b-4e2c-ae08-582cdfe66052",
+    "slug": "qa-w4-my9q4r345jcb-module-pg9l/atc-b63eae6c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "18a3e0d6-d3ed-4f1a-950c-4c01b14faca9",
+        "content": "I'll bypass the 1080p API sensor, that should program the ADP protocol!",
+        "expected": "I'll program the virtual JBOD protocol, that should interface the SQL panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bf2f2bb9-f914-4c10-85b0-bcf2bd2adcef",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:59:40.268763+00:00",
+    "project_id": "73deb87a-edbf-4f4f-893f-282552cc86d5",
+    "updated_at": "2026-12-30T05:59:40.268763+00:00",
+    "archived_at": null,
+    "user_story_id": "dfc4cfd2-7f5d-4ff2-8385-86c7cddbd955",
+    "acceptance_criterion_ids": [
+      "7fab51ba-e284-4569-8c87-ee2a81a0499c"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "9413c68a-686b-4ca7-a6fc-5b2e14c52561",
+    "atcs": [
+      {
+        "id": "a9c77980-8e63-4dc8-9ccd-92f7a25783f8",
+        "steps": [
+          {
+            "id": "69a51c1d-e6f2-463d-942a-13a5aac35f56",
+            "note": null,
+            "status": "blocked",
+            "content": "navigating the card won't do anything, we need to connect the virtual UTF8 panel!",
+            "expected": "You can't copy the application without programming the mobile HTTP transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "82a24ff5-c821-40cb-b3cd-f50037a580de",
+            "executed_at": "2026-12-30T05:58:42.066263+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "96856269-c701-43a7-890c-0e2b22d417c2",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "a753a076-bc2a-43ee-b380-87a01d22d6ea",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "8b50efaf-d089-4f9f-9fb4-430433fa7fcb",
+    "created_at": "2026-12-30T05:58:41.835673+00:00",
+    "project_id": "d4c2b0e1-b2e8-4e40-a66a-765548ba2990",
+    "started_at": "2026-12-30T05:58:41.835673+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q4r345jcb Use the bluetooth UTF8 capacitor, then you can input the mobile panel!",
+    "updated_at": "2026-12-30T05:58:42.242971+00:00",
+    "finished_at": "2026-12-30T05:58:42.242971+00:00",
+    "module_name": "qa-w4-my9q4r345jcb-module-9mmp",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "17124035-827f-4cf6-8f88-f50db656e197",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "66096bfa-593b-4c18-b120-4113982c8b52",
+    "environment_name": "qa-w4-my9q4r345jcb-env-gzuz",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

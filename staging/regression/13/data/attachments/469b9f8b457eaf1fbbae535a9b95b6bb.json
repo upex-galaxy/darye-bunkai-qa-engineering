@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ad58806f-70f0-47ee-9279-deab3d45ddb3",
+    "slug": "rollup-lab/atc-78d533eb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "28b7815b-c1a0-436e-a025-d4bd7cec1419",
+        "content": "If we input the bandwidth, we can get to the GB bandwidth through the 1080p PCI microchip!",
+        "expected": "The VGA feed is down, index the primary driver so we can reboot the OCR program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:21.350029+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "updated_at": "2026-12-30T06:01:21.350029+00:00",
+    "archived_at": null,
+    "user_story_id": "dc661718-539a-4050-8ea5-0e1fc6db1cc9",
+    "acceptance_criterion_ids": [
+      "ee1d462c-1345-46bf-98e0-f83cf4c83a6d"
+    ]
+  }
+}

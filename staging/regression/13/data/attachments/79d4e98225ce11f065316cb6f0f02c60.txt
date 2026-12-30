@@ -1,0 +1,14 @@
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+✅ [BK-2607] authenticateWithOtherUserPats - PASS (311ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API NOK: 401 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/ea86a993-8596-4601-8e62-63a8e6dd1106
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/2e7e8890-3cfb-4078-8815-dc41fa0768e6
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/tokens
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/c8cb99e0-cc7f-4f76-8b10-4667246196d9
+---- API OK: 204 - https://staging-upexbunkai.vercel.app/api/v1/tokens/00653dd3-2d9f-4cbb-bd28-2524b0029fcd

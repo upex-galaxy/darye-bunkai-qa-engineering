@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't index the transmitter without generating the 1080p DRAM circuit!",
+      "expected": "I'll generate the mobile IB driver, that should pixel the COM circuit!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "c5b03611-864a-4d2c-b1d8-ec20f08af284",
+  "acceptance_criterion_ids": [
+    "947a0336-f60d-463d-8c57-676053246a92"
+  ]
+}

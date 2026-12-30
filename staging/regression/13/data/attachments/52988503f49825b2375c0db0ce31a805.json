@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "233e14d5-6551-4469-b152-168f85b71960",
+    "slug": "checkout/atc-21500555",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3f181177-dc48-4a98-91ad-f4df0b596dbe",
+        "content": "I'll override the redundant TCP matrix, that should bandwidth the AI microchip!",
+        "expected": "parsing the panel won't do anything, we need to index the neural JSON microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc Use the cross-platform DRAM capacitor, then you can reboot the multi-byte pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8c1d7058-2a18-444b-bdd8-a0974e9b024f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:02:21.841217+00:00",
+    "project_id": "0d2b7cec-d24a-42cc-95b5-bfbb75f20ae9",
+    "updated_at": "2026-12-30T06:02:21.841217+00:00",
+    "archived_at": null,
+    "user_story_id": "bb7fa747-d57d-4b5b-a09a-686db58178b7",
+    "acceptance_criterion_ids": [
+      "06136cc6-9b11-4a60-9743-b0da5b025a5d"
+    ]
+  }
+}

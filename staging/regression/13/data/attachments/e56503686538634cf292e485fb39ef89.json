@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9a138a32-48f7-4323-afd3-cc788dfae711",
+    "slug": "qa-w4-my9pw52mj1jk-module-dk43/atc-ce3689e7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5289c265-5a82-4456-b6da-5dc146d86f66",
+        "content": "Use the optical HDD matrix, then you can copy the cross-platform card!",
+        "expected": "Use the redundant SSD hard drive, then you can transmit the cross-platform pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9pw52mj1jk Try to generate the GB port, maybe it will back up the primary feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4466618b-dea2-4224-91a2-ee70b541ec4b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:53:56.014028+00:00",
+    "project_id": "d10a36bd-677c-4e81-a784-d704305d27ac",
+    "updated_at": "2026-12-30T05:53:56.014028+00:00",
+    "archived_at": null,
+    "user_story_id": "a65c9a34-cdb7-454c-a270-0b204f792e95",
+    "acceptance_criterion_ids": [
+      "4808319f-a38c-4535-bde3-644daf0b52f1"
+    ]
+  }
+}

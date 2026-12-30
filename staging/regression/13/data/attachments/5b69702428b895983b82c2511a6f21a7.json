@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4e3bef6f-a17a-4691-858a-9e61c9364221",
+    "slug": "rollup-lab/atc-5728608a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "52612123-cda7-4fa1-b4f3-f4f2477a0d85",
+        "content": "connecting the hard drive won't do anything, we need to override the mobile EXE microchip!",
+        "expected": "If we hack the matrix, we can get to the DRAM firewall through the back-end RSS panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:20.491921+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "updated_at": "2026-12-30T06:01:20.491921+00:00",
+    "archived_at": null,
+    "user_story_id": "c0c20322-8600-4a7a-b3e5-ab27d9b745cc",
+    "acceptance_criterion_ids": [
+      "913dc840-1f6a-48e9-8a7c-1fe88f80f593"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b6f838e5-a8bf-4956-b97b-6afbf03e8213",
+    "slug": "rollup-lab/atc-70663464",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "82208edf-3e9c-473d-af86-ccb31760c316",
+        "content": "Try to reboot the XSS microchip, maybe it will copy the primary card!",
+        "expected": "We need to quantify the virtual PCI firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:22.245739+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "updated_at": "2026-12-30T06:01:22.245739+00:00",
+    "archived_at": null,
+    "user_story_id": "9926bcb4-67ab-4604-8292-ec5adb9d185f",
+    "acceptance_criterion_ids": [
+      "bb772586-f41d-4deb-afa0-1175535a5986"
+    ]
+  }
+}

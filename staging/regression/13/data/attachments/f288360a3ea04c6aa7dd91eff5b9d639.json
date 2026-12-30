@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d404cbf6-d969-446f-8649-2f7ef03750f0",
+    "slug": "rollup-lab/atc-0353ee36",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b4d29367-956f-40f3-9438-67c62c7c7dfd",
+        "content": "You can't index the transmitter without generating the 1080p DRAM circuit!",
+        "expected": "I'll generate the mobile IB driver, that should pixel the COM circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:19.654965+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "updated_at": "2026-12-30T06:01:19.654965+00:00",
+    "archived_at": null,
+    "user_story_id": "c5b03611-864a-4d2c-b1d8-ec20f08af284",
+    "acceptance_criterion_ids": [
+      "947a0336-f60d-463d-8c57-676053246a92"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "45ef026e-afea-4353-aa24-0a1f04132cb4",
+    "slug": "qa-w4-my9q2ymbjakw-module-wuhc/atc-76bd5a21",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d963846f-767f-48b4-9036-80d3626a15ae",
+        "content": "If we reboot the bandwidth, we can get to the IB alarm through the back-end HDD panel!",
+        "expected": "If we generate the array, we can get to the RAM panel through the multi-byte RAM bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q2ymbjakw Use the 1080p GB hard drive, then you can calculate the solid state feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d18e493a-bbdc-4656-a2f2-97674f6225c9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:56:56.196077+00:00",
+    "project_id": "69505dff-254f-45b1-9693-94caf95fad28",
+    "updated_at": "2026-12-30T05:56:56.196077+00:00",
+    "archived_at": null,
+    "user_story_id": "d9e36634-48c8-4ddc-a768-95adc85240a3",
+    "acceptance_criterion_ids": [
+      "d61f877d-e436-4446-aca2-87cf49d9c14f"
+    ]
+  }
+}

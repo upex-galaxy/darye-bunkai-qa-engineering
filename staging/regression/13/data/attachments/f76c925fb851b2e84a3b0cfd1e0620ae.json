@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "f1a52724-6332-4f3c-b0b5-9e1f653138ab",
+    "atcs": [
+      {
+        "id": "52a52238-cb7f-434b-8c62-e0785a9b352e",
+        "steps": [
+          {
+            "id": "c3d58f6b-476a-4528-8bc5-45417cf10065",
+            "note": null,
+            "status": "passed",
+            "content": "We need to parse the multi-byte UDP program!",
+            "expected": "We need to hack the auxiliary USB system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e5601ebb-7ee2-456a-8cab-40f5eb2d24dd",
+            "executed_at": "2026-12-30T05:55:48.067624+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "63dca847-67e1-4efe-a4cf-31fba6654f8c",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-my9q11nd6oeg I'll bypass the neural IP circuit, that should alarm the HDD feed!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "24b7109b-a5b0-4ecd-9905-552c548e774a",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "6ca292a3-6ce1-4308-930e-fde3c05a89de",
+    "created_at": "2026-12-30T05:55:47.822569+00:00",
+    "project_id": "b300ab7c-8c1a-47e0-a2ef-bb1145d1ff8e",
+    "started_at": "2026-12-30T05:55:47.822569+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q11nd6oeg The SSD sensor is down, transmit the open-source panel so we can reboot the SCSI system!",
+    "updated_at": "2026-12-30T05:55:48.205283+00:00",
+    "finished_at": "2026-12-30T05:55:48.205283+00:00",
+    "module_name": "qa-w4-my9q11nd6oeg-module-gbzs",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "332a1fb9-0234-4fbf-962c-d01b0203ae29",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7b531d98-444f-4daf-a43e-0b6d72c35777",
+    "environment_name": "qa-w4-my9q11nd6oeg-env-646c",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

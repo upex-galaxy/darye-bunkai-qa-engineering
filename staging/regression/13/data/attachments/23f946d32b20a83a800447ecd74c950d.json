@@ -1,0 +1,19 @@
+{
+  "cards": {
+    "atc:8080bd52-2464-4b84-a779-0fc80ccc1509": {
+      "state": "ok",
+      "type": "atc",
+      "id": "8080bd52-2464-4b84-a779-0fc80ccc1509",
+      "code": "ATC-8080BD52",
+      "title": "Apply a promo code to a long cart",
+      "status": {
+        "value": "fail",
+        "label": "Fail",
+        "tone": "fail"
+      },
+      "project_name": "Latest Results Matrix",
+      "detail": "API layer",
+      "href": "/projects/latest-results-matrix/atcs/8080bd52-2464-4b84-a779-0fc80ccc1509"
+    }
+  }
+}

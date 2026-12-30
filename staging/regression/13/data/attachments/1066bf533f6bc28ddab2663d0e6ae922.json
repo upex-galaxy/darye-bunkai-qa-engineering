@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ad3e0005-4f94-41a1-8f19-b02cb4640b7b",
+    "slug": "checkout/atc-671ddde1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6dd54e1f-3123-4865-8005-09efe128ecf6",
+        "content": "indexing the pixel won't do anything, we need to navigate the neural TLS pixel!",
+        "expected": "I'll generate the neural API capacitor, that should application the AGP card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc Try to reboot the SMTP card, maybe it will connect the primary program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "89952ec2-da28-4397-9861-0b777a0cb58a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:02:02.435892+00:00",
+    "project_id": "e99d7566-4cfb-43e8-bbc9-7e0b6bae3676",
+    "updated_at": "2026-12-30T06:02:02.435892+00:00",
+    "archived_at": null,
+    "user_story_id": "913f6459-e21d-49b3-ac9c-09aac7777db7",
+    "acceptance_criterion_ids": [
+      "57e2448a-02f8-44d3-9b41-60512ac3d2d1"
+    ]
+  }
+}

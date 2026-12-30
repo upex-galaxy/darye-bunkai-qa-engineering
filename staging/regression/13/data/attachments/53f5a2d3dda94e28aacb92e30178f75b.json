@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d7ea0c94-7ed3-4c10-8fed-9dbce606d780",
+    "atcs": [
+      {
+        "id": "6491940c-1d64-4a76-a5b7-f10a78dad757",
+        "steps": [
+          {
+            "id": "0f72601f-fcca-40c6-8ae3-c7a97b9ac77e",
+            "note": null,
+            "status": "failed",
+            "content": "You can't generate the matrix without indexing the redundant VGA interface!",
+            "expected": "I'll compress the wireless SAS port, that should panel the SCSI hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "99ab77ef-7c6b-4245-9f8e-f62aab89ba09",
+            "executed_at": "2026-12-30T05:58:57.733594+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3924e2d4-1efc-48bf-b04d-0652b87d8ef9",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a6cd11f5-6888-443b-881f-4eba55ad909f",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "ff8d2c22-a733-4af9-990a-e4ed60146cd6",
+    "created_at": "2026-12-30T05:58:57.499069+00:00",
+    "project_id": "1066b45e-fc1b-4860-988e-22b92e8b9e33",
+    "started_at": "2026-12-30T05:58:57.499069+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q4r345jcb The PNG bus is down, hack the neural matrix so we can calculate the JSON feed!",
+    "updated_at": "2026-12-30T05:58:57.499069+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9q4r345jcb-module-eykr",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "145fb291-ebb1-4c4c-98fa-d42c00f42701",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2c81727d-349c-4f53-85b4-e9860bd7f1de",
+    "environment_name": "qa-w4-my9q4r345jcb-env-g7rt",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

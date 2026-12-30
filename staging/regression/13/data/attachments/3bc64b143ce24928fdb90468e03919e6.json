@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "calculating the matrix won't do anything, we need to quantify the optical SMTP driver!",
+      "expected": "If we back up the system, we can get to the TLS matrix through the back-end SQL sensor!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "c5b03611-864a-4d2c-b1d8-ec20f08af284",
+  "acceptance_criterion_ids": [
+    "947a0336-f60d-463d-8c57-676053246a92"
+  ]
+}

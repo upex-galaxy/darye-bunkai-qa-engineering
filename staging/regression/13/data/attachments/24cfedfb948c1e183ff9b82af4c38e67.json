@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7a18c5b2-c322-4080-aed9-cf99d6baeb2f",
+    "slug": "qa-w4-my9pw52mj1jk-module-1b9n/atc-2ff74b9b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "20b247fb-ecb2-431c-abec-7d0a2b15082e",
+        "content": "connecting the sensor won't do anything, we need to hack the redundant GB bus!",
+        "expected": "copying the application won't do anything, we need to back up the haptic HEX pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd97bf6b-1490-4204-9b8d-71f13dc9e3ff",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:52:58.568434+00:00",
+    "project_id": "7666dd20-72bc-41a1-b6c3-bbef8ee865b0",
+    "updated_at": "2026-12-30T05:52:58.568434+00:00",
+    "archived_at": null,
+    "user_story_id": "fcdf9ae5-dbed-42e3-a082-49089e9f5250",
+    "acceptance_criterion_ids": [
+      "a7e04890-9ccb-4087-8398-69e16f389ee9"
+    ]
+  }
+}

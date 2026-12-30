@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6d954a6e-7f9a-49a7-b1fa-2090cd0ead7f",
+    "slug": "qa-w4-my9q3lubryqn-module-qalc/atc-a010bafb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c77279e6-3c87-47c8-bde9-6b5eae548d30",
+        "content": "If we input the sensor, we can get to the AGP firewall through the optical USB panel!",
+        "expected": "We need to reboot the bluetooth JBOD microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q3lubryqn quantifying the system won't do anything, we need to transmit the virtual COM alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "70beec79-0b5d-4da0-b02d-4e34c8841928",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:57:25.75367+00:00",
+    "project_id": "1bece6b6-9ef6-4083-9eb0-ed1f199c4930",
+    "updated_at": "2026-12-30T05:57:25.75367+00:00",
+    "archived_at": null,
+    "user_story_id": "df532eb8-294d-44d1-b678-1eaf9061bad2",
+    "acceptance_criterion_ids": [
+      "89d36f8e-48c5-4b85-a4a3-71828584056a"
+    ]
+  }
+}

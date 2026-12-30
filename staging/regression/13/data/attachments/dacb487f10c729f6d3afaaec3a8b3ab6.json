@@ -1,0 +1,16 @@
+{
+  "title": "Reject an expired code in euros",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we program the circuit, we can get to the VGA application through the back-end IB system!",
+      "expected": "If we synthesize the system, we can get to the PNG bandwidth through the auxiliary HDD firewall!"
+    }
+  ],
+  "module_id": "feb37104-5756-4dc2-a510-59f85c049872",
+  "user_story_id": "24c46d58-fbc3-418d-9fc5-db872e0bfac6",
+  "acceptance_criterion_ids": [
+    "0ae312ac-170a-4166-9699-a471efde877a"
+  ]
+}

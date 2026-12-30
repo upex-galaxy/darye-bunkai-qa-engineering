@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "79757754-4a88-45c1-bde1-0667bd9e362e",
+    "slug": "nested-lab-promo-codes/atc-66fa8de6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "984c7b18-6024-40d0-931f-0f736b615a8f",
+        "content": "If we index the bandwidth, we can get to the SMS circuit through the haptic TLS program!",
+        "expected": "You can't program the firewall without indexing the optical CLI panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived probe in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "feb37104-5756-4dc2-a510-59f85c049872",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:35.078223+00:00",
+    "project_id": "e9110a7d-13d1-41d9-88d2-3f57c5d6edee",
+    "updated_at": "2026-12-30T06:01:35.078223+00:00",
+    "archived_at": null,
+    "user_story_id": "24c46d58-fbc3-418d-9fc5-db872e0bfac6",
+    "acceptance_criterion_ids": [
+      "0ae312ac-170a-4166-9699-a471efde877a"
+    ]
+  }
+}

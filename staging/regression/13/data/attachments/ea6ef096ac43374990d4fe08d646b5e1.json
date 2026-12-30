@@ -1,0 +1,35 @@
+{
+  "user": {
+    "id": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "email": "bk-auto-w4-owner-f40db1@olkiveneat.resend.app",
+    "display_name": null
+  },
+  "workspaces": [
+    {
+      "id": "c0bf9cba-04eb-46cc-8cde-43657c677881",
+      "slug": "bk-auto-w4-home-807bfe",
+      "name": "QA W4 home",
+      "plan": "community",
+      "owner_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608",
+      "created_at": "2026-12-16T15:33:19.767997+00:00"
+    },
+    {
+      "id": "84606e77-1651-46e9-8330-8add6d11c991",
+      "slug": "qa-w4-my9q4r345jcb-ws-g1os",
+      "name": "qa-w4-my9q4r345jcb-ws-g1os",
+      "plan": "community",
+      "owner_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608",
+      "created_at": "2026-12-30T05:58:17.388626+00:00"
+    }
+  ],
+  "active_workspace_id": "c0bf9cba-04eb-46cc-8cde-43657c677881",
+  "active_workspace_role": "owner",
+  "auth": {
+    "source": "bearer",
+    "scopes": [
+      "atc:read",
+      "atc:write",
+      "run:execute"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "b7dd7031-8521-406c-b5b4-907394e6ad7c",
+    "atcs": [
+      {
+        "id": "b791c5c1-e706-4dd8-9b80-a84d8f44bf8d",
+        "steps": [
+          {
+            "id": "6d940096-39b9-496a-beac-29f52841413c",
+            "note": null,
+            "status": "pending",
+            "content": "I'll bypass the 1080p API sensor, that should program the ADP protocol!",
+            "expected": "I'll program the virtual JBOD protocol, that should interface the SQL panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "18a3e0d6-d3ed-4f1a-950c-4c01b14faca9",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "643b183a-531b-4e2c-ae08-582cdfe66052",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "339af950-e762-48a0-a96d-2db023af9ad2",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "bf2f2bb9-f914-4c10-85b0-bcf2bd2adcef",
+    "created_at": "2026-12-30T05:59:40.75702+00:00",
+    "project_id": "73deb87a-edbf-4f4f-893f-282552cc86d5",
+    "started_at": "2026-12-30T05:59:40.75702+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q4r345jcb You can't calculate the interface without navigating the haptic COM transmitter!",
+    "updated_at": "2026-12-30T05:59:40.75702+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9q4r345jcb-module-pg9l",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "216ee7d4-c5c5-441f-a923-8bb47914b3b3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "124312c3-e6fe-48fe-b2aa-aba2f6b2f858",
+    "environment_name": "qa-w4-my9q4r345jcb-env-c4uk",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

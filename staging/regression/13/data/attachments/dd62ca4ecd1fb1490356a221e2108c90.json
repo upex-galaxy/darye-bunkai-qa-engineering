@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "67caeb67-cbc1-4875-8dcc-8a60e4e3bb10",
+    "slug": "qa-w4-my9q4r345jcb-module-9mmp/atc-1b3df723",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "29386a39-a933-4b97-a344-1bfc76c44eae",
+        "content": "Try to calculate the UTF8 driver, maybe it will compress the open-source matrix!",
+        "expected": "Use the solid state SDD port, then you can quantify the bluetooth array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8b50efaf-d089-4f9f-9fb4-430433fa7fcb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:58:38.569122+00:00",
+    "project_id": "d4c2b0e1-b2e8-4e40-a66a-765548ba2990",
+    "updated_at": "2026-12-30T05:58:38.569122+00:00",
+    "archived_at": null,
+    "user_story_id": "3253e074-91d9-443d-9362-2fffbf53e19d",
+    "acceptance_criterion_ids": [
+      "9f493b64-6155-43e4-ba40-08d57f203060"
+    ]
+  }
+}

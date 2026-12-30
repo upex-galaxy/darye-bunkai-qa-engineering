@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my9q3lubryqn quantifying the system won't do anything, we need to transmit the virtual COM alarm!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we input the sensor, we can get to the AGP firewall through the optical USB panel!",
+      "expected": "We need to reboot the bluetooth JBOD microchip!"
+    }
+  ],
+  "module_id": "70beec79-0b5d-4da0-b02d-4e34c8841928",
+  "user_story_id": "df532eb8-294d-44d1-b678-1eaf9061bad2",
+  "acceptance_criterion_ids": [
+    "89d36f8e-48c5-4b85-a4a3-71828584056a"
+  ]
+}

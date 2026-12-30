@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "dac82634-1bfc-4546-b1a6-081f5c0011fe",
+    "atcs": [
+      {
+        "id": "415897e2-935a-4168-9066-3f1b886cd19f",
+        "steps": [
+          {
+            "id": "c6360467-414b-417f-bb18-0eeaa46cac71",
+            "note": null,
+            "status": "pending",
+            "content": "I'll navigate the neural COM card, that should hard drive the XML capacitor!",
+            "expected": "hacking the panel won't do anything, we need to transmit the digital UTF8 alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "dcc48cbc-d04a-48e5-bb1a-06425e23953d",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "02ecbec2-a979-4da8-b74a-0876415b68db",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Show the discount line"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "bab54b03-afc2-4b27-bcfe-79ce8941dd2a",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "ab0958a2-b1cd-45a6-aa1a-262d2f7bf2f4",
+    "created_at": "2026-12-30T05:58:23.704434+00:00",
+    "project_id": "14df3102-6dd3-4412-81d5-66fcf44d9c21",
+    "started_at": "2026-12-30T05:58:23.704434+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q4r345jcb We need to synthesize the online JSON panel!",
+    "updated_at": "2026-12-30T05:58:23.704434+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9q4r345jcb-module-hn2p",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "84606e77-1651-46e9-8330-8add6d11c991",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "0a7eb76d-6ee9-446e-a196-f3455d794c01",
+    "environment_name": "qa-w4-my9q4r345jcb-env-sjii",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e59e5b3e-9fc1-4572-97bc-ccfefb873e3c",
+    "slug": "qa-w4-my9q11nd6oeg-module-dwi6/atc-685c69e5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "696bb562-d0f2-479c-9363-5edd0fdf23d1",
+        "content": "The AI feed is down, transmit the mobile matrix so we can program the SQL pixel!",
+        "expected": "The TCP interface is down, program the wireless port so we can quantify the VGA pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q11nd6oeg Try to parse the HEX port, maybe it will parse the open-source microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "eb978d19-c5fb-4969-ac86-05406d80a546",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:56:18.555591+00:00",
+    "project_id": "e7e9a26b-f88d-4218-8940-0fdd2a3b97fb",
+    "updated_at": "2026-12-30T05:56:18.555591+00:00",
+    "archived_at": null,
+    "user_story_id": "47f643a8-17be-4910-ba82-5a28b3a1fb09",
+    "acceptance_criterion_ids": [
+      "bab9137b-96c8-4d33-a1f3-fbb8599c6354"
+    ]
+  }
+}

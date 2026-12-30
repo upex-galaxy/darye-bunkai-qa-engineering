@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code to a long cart",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the virtual UTF8 sensor!",
+      "expected": "We need to navigate the multi-byte IB panel!"
+    }
+  ],
+  "module_id": "78a95fe6-012d-4f57-800d-a501d00af5e8",
+  "user_story_id": "65ac1203-3c38-47c5-80db-52da4293507b",
+  "acceptance_criterion_ids": [
+    "fd9b15ee-2be3-4124-bd2e-3a697f9ea37b"
+  ]
+}

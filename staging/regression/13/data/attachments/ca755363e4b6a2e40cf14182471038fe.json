@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll bypass the solid state VGA alarm, that should microchip the PNG array!",
+      "expected": "The ADP interface is down, program the cross-platform interface so we can generate the PCI monitor!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "9926bcb4-67ab-4604-8292-ec5adb9d185f",
+  "acceptance_criterion_ids": [
+    "bb772586-f41d-4deb-afa0-1175535a5986"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "12258879-cbe2-4a60-93b9-66e5443444ed",
+    "slug": "checkout/atc-f6b57452",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a174781a-e102-4f79-aa05-c65101b08c0a",
+        "content": "If we connect the program, we can get to the AGP protocol through the wireless VGA sensor!",
+        "expected": "transmitting the pixel won't do anything, we need to generate the mobile VGA capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc Try to copy the JSON transmitter, maybe it will generate the virtual protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fae41b5c-54f3-4433-8c54-ebd19bba9247",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:53.286779+00:00",
+    "project_id": "2ef39963-03e2-437b-bc40-c583c233c250",
+    "updated_at": "2026-12-30T06:01:53.286779+00:00",
+    "archived_at": null,
+    "user_story_id": "c6d9d65f-af75-40d2-8ff9-141b92782f67",
+    "acceptance_criterion_ids": [
+      "af530087-ca1d-4255-99e9-a1539def99bf"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "d74d826e-22e7-467b-b7be-6aa47349e702",
+    "atcs": [
+      {
+        "id": "c5a225fc-fd98-4823-88ee-606b03829551",
+        "steps": [
+          {
+            "id": "5088868a-6ef8-49cb-9b62-ea9ef9078e45",
+            "note": null,
+            "status": "failed",
+            "content": "If we compress the card, we can get to the VGA driver through the virtual IP matrix!",
+            "expected": "Try to generate the AI bus, maybe it will synthesize the cross-platform port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "345a9cb5-3f06-478e-9944-d6d444e63254",
+            "executed_at": "2026-12-30T05:59:55.997394+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "6f2bb6c6-426e-49b7-b7e4-d8cbe507ef44",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a link"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "690159b7-42b1-47ae-b206-839bf683c9d4",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "27476d15-2197-4069-9507-718b4a416492",
+    "created_at": "2026-12-30T05:59:55.775255+00:00",
+    "project_id": "b2967784-a09d-417f-bae8-efeedf0b6ee1",
+    "started_at": "2026-12-30T05:59:55.775255+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q4r345jcb Try to bypass the SSL driver, maybe it will override the online monitor!",
+    "updated_at": "2026-12-30T05:59:55.775255+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9q4r345jcb-module-ymqi",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7123652f-0d99-4a06-9c59-04539acbe72c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "f9915de9-9bcf-4cdc-8d95-a1974e3ed04f",
+    "environment_name": "qa-w4-my9q4r345jcb-env-oqul",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

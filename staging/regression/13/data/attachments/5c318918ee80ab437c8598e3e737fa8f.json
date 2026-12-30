@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8080bd52-2464-4b84-a779-0fc80ccc1509",
+    "slug": "qa-w4-my9q4r345jcb-module-wll7/atc-f3aebe6d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ce5d42ab-85e8-43a9-9403-0ce587f0e749",
+        "content": "We need to parse the virtual UTF8 sensor!",
+        "expected": "We need to navigate the multi-byte IB panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "78a95fe6-012d-4f57-800d-a501d00af5e8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:59:32.506377+00:00",
+    "project_id": "9234f3f9-00b7-4fdb-b2e3-7d37cfd5cc53",
+    "updated_at": "2026-12-30T05:59:32.506377+00:00",
+    "archived_at": null,
+    "user_story_id": "65ac1203-3c38-47c5-80db-52da4293507b",
+    "acceptance_criterion_ids": [
+      "fd9b15ee-2be3-4124-bd2e-3a697f9ea37b"
+    ]
+  }
+}

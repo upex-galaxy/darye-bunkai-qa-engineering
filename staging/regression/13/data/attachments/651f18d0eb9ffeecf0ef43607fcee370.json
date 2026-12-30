@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll bypass the 1080p API sensor, that should program the ADP protocol!",
+      "expected": "I'll program the virtual JBOD protocol, that should interface the SQL panel!"
+    }
+  ],
+  "module_id": "bf2f2bb9-f914-4c10-85b0-bcf2bd2adcef",
+  "user_story_id": "dfc4cfd2-7f5d-4ff2-8385-86c7cddbd955",
+  "acceptance_criterion_ids": [
+    "7fab51ba-e284-4569-8c87-ee2a81a0499c"
+  ]
+}

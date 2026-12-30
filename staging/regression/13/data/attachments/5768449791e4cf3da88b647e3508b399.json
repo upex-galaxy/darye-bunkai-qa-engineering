@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f537eea0-5b09-4b1a-92d9-84fa3eae6d56",
+    "slug": "checkout/atc-21d44959",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "44aae60e-d880-441c-8631-6bf42ed69334",
+        "content": "You can't generate the card without bypassing the wireless SQL feed!",
+        "expected": "If we calculate the bus, we can get to the UDP bandwidth through the 1080p IP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q4r345jcb Use the open-source TLS protocol, then you can compress the 1080p hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d76479eb-c579-422d-beba-cc95cf172f47",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:43.756367+00:00",
+    "project_id": "11986fef-b853-4864-a584-eae4ab2a7717",
+    "updated_at": "2026-12-30T06:01:43.756367+00:00",
+    "archived_at": null,
+    "user_story_id": "e44344f4-77b5-4732-bfca-aa7b1a14afd7",
+    "acceptance_criterion_ids": [
+      "265d8b36-d28a-4c33-8f23-259b3aa1441c"
+    ]
+  }
+}

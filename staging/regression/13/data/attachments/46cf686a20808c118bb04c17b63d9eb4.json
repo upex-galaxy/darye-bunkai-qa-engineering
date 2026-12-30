@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "4f5f4c8f-7326-44cd-8146-312adc33165e",
+    "atcs": [
+      {
+        "id": "a9a6f391-1513-4753-8ca2-b5e496cfb950",
+        "steps": [
+          {
+            "id": "aca74970-7425-4e57-aa46-206c72efc142",
+            "note": null,
+            "status": "pending",
+            "content": "generating the interface won't do anything, we need to navigate the multi-byte AI microchip!",
+            "expected": "The CLI application is down, compress the wireless panel so we can program the RSS interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "bc2db1c3-55bb-42fe-8ace-f73a27e9deb7",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "143c1293-043c-4c77-9e65-4fbca6e4ee82",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-my9pw52mj1jk I'll compress the solid state USB panel, that should bandwidth the DNS driver!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "cb0f35e8-b582-417b-8eaa-8113939c4084",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "4466618b-dea2-4224-91a2-ee70b541ec4b",
+    "created_at": "2026-12-30T05:53:55.294946+00:00",
+    "project_id": "d10a36bd-677c-4e81-a784-d704305d27ac",
+    "started_at": "2026-12-30T05:53:55.294946+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9pw52mj1jk We need to reboot the virtual RSS monitor!",
+    "updated_at": "2026-12-30T05:53:55.294946+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9pw52mj1jk-module-dk43",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "41232486-9e18-4eaa-97b5-5f7162d478eb",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "1d8c23a3-31c4-4f08-b755-7183c912d7fd",
+    "environment_name": "qa-w4-my9pw52mj1jk-env-uxor",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

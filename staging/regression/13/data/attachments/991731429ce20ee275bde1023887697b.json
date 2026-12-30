@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll bypass the wireless DNS feed, that should microchip the IB monitor!",
+      "expected": "The OCR pixel is down, transmit the optical bandwidth so we can quantify the UDP driver!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "377a3716-2969-4664-8ddf-d780d2279d9c",
+  "acceptance_criterion_ids": [
+    "3ca02558-0aa0-4b78-93a0-ab2230a0b773"
+  ]
+}

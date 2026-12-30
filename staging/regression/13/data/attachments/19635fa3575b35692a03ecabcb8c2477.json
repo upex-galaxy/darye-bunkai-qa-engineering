@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5351df2c-48d3-4473-8fb6-f3f5a255d555",
+    "slug": "qa-w4-my9q4r345jcb-module-o6se/atc-97c00a37",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6af8357d-a1cd-468f-87f9-15a33d3c8403",
+        "content": "If we connect the interface, we can get to the HEX transmitter through the digital CSS system!",
+        "expected": "You can't calculate the panel without bypassing the 1080p ADP bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d49890c0-6c78-494d-a1b3-f1f1c822bb3f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:59:44.567971+00:00",
+    "project_id": "f04185a1-87f4-40be-9b36-63c0f8e4a6fa",
+    "updated_at": "2026-12-30T05:59:44.567971+00:00",
+    "archived_at": null,
+    "user_story_id": "cb0ef217-ef90-4e37-939f-bd3e3b63f45b",
+    "acceptance_criterion_ids": [
+      "b04a271e-fd94-4719-84ab-28094b67148e"
+    ]
+  }
+}

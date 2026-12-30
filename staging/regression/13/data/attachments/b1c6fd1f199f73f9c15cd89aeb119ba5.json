@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "96856269-c701-43a7-890c-0e2b22d417c2",
+    "slug": "qa-w4-my9q4r345jcb-module-9mmp/atc-33632031",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "82a24ff5-c821-40cb-b3cd-f50037a580de",
+        "content": "navigating the card won't do anything, we need to connect the virtual UTF8 panel!",
+        "expected": "You can't copy the application without programming the mobile HTTP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8b50efaf-d089-4f9f-9fb4-430433fa7fcb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:58:38.763911+00:00",
+    "project_id": "d4c2b0e1-b2e8-4e40-a66a-765548ba2990",
+    "updated_at": "2026-12-30T05:58:38.763911+00:00",
+    "archived_at": null,
+    "user_story_id": "3253e074-91d9-443d-9362-2fffbf53e19d",
+    "acceptance_criterion_ids": [
+      "9f493b64-6155-43e4-ba40-08d57f203060"
+    ]
+  }
+}

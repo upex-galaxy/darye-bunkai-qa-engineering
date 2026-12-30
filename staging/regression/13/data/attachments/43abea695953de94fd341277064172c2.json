@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6f2bb6c6-426e-49b7-b7e4-d8cbe507ef44",
+    "slug": "qa-w4-my9q4r345jcb-module-ymqi/atc-6f0e3462",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "345a9cb5-3f06-478e-9944-d6d444e63254",
+        "content": "If we compress the card, we can get to the VGA driver through the virtual IP matrix!",
+        "expected": "Try to generate the AI bus, maybe it will synthesize the cross-platform port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "27476d15-2197-4069-9507-718b4a416492",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:59:55.249423+00:00",
+    "project_id": "b2967784-a09d-417f-bae8-efeedf0b6ee1",
+    "updated_at": "2026-12-30T05:59:55.249423+00:00",
+    "archived_at": null,
+    "user_story_id": "3d41f6ce-e897-429f-9b52-63583a15a6f1",
+    "acceptance_criterion_ids": [
+      "23ab86d1-9513-4c82-8731-7dbecbfc5715"
+    ]
+  }
+}

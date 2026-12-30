@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "ae3341f4-b6bf-4b09-82f9-df0cf0cef44d",
+    "atcs": [
+      {
+        "id": "624128be-5538-4b21-a13e-b0201e1d4387",
+        "slug": "qa-w4-my9q11nd6oeg-module-rzqt/atc-c0f4416f",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "c698d34b-90df-4257-9c45-cb14b24ccbb4",
+            "content": "Use the neural SMS bandwidth, then you can input the digital monitor!",
+            "expected": "Try to synthesize the COM firewall, maybe it will generate the virtual sensor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my9q11nd6oeg Use the multi-byte TCP capacitor, then you can synthesize the primary system!",
+        "status": "pass",
+        "step_id": "c0cacc5e-2a97-4f85-a298-6995ee1816ad",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-30T05:55:33.72876+00:00",
+    "updated_at": "2026-12-30T05:55:36.614493+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "4b353103-c657-43b7-97b4-d567ad171158"
+  }
+}

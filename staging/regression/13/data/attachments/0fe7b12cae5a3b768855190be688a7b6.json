@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "connecting the sensor won't do anything, we need to hack the redundant GB bus!",
+      "expected": "copying the application won't do anything, we need to back up the haptic HEX pixel!"
+    }
+  ],
+  "module_id": "fd97bf6b-1490-4204-9b8d-71f13dc9e3ff",
+  "user_story_id": "fcdf9ae5-dbed-42e3-a082-49089e9f5250",
+  "acceptance_criterion_ids": [
+    "a7e04890-9ccb-4087-8398-69e16f389ee9"
+  ]
+}

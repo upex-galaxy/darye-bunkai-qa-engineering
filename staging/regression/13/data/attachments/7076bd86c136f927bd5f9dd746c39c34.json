@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "c1e9b4dc-c9d2-438a-9a26-a6e493f572d6",
+    "atcs": [
+      {
+        "id": "dd34c6a6-f70b-4aec-9297-48532b7ad6b0",
+        "steps": [
+          {
+            "id": "8c3c0009-1869-4bca-b3de-3a441d9608e8",
+            "note": null,
+            "status": "failed",
+            "content": "If we reboot the microchip, we can get to the ASCII protocol through the open-source CSS array!",
+            "expected": "parsing the array won't do anything, we need to navigate the 1080p UDP feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "e9c791aa-f368-4fc8-9974-cba15a1e6d98",
+            "executed_at": "2026-12-30T05:53:04.670097+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d2c62df5-575c-4932-a38a-3e156a1fff02",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "740a6a31-3830-4198-be0e-9231ab447bf4",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "13a254c2-c05b-48a7-9ebe-e207b8aef4d0",
+    "created_at": "2026-12-30T05:53:04.459456+00:00",
+    "project_id": "45b4a7db-23d8-4e97-bd68-dcdb51df98bc",
+    "started_at": "2026-12-30T05:53:04.459456+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9pw52mj1jk programming the transmitter won't do anything, we need to quantify the bluetooth ADP pixel!",
+    "updated_at": "2026-12-30T05:53:04.459456+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9pw52mj1jk-module-ch94",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "afcfe559-cfef-4be8-acce-cec5995aaba5",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "842eba61-1f28-41c8-9818-062e01e98723",
+    "environment_name": "qa-w4-my9pw52mj1jk-env-dzmm",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

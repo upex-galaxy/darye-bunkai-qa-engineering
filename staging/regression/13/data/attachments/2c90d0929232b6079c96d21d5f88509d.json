@@ -1,0 +1,42 @@
+{
+  "data": [
+    {
+      "id": "ce924e92-a3b6-44ca-b695-835a3c3cf1a9",
+      "title": "qa-w4-my9pw52mj1jk bug 1",
+      "module": {
+        "id": "82a81046-b5c3-47fd-bed8-4a6b4cc62849",
+        "name": "qa-w4-my9pw52mj1jk-module-vrph",
+        "path": "qa-w4-my9pw52mj1jk-module-vrph"
+      },
+      "run_id": null,
+      "status": "open",
+      "severity": "P3",
+      "created_at": "2026-12-30T05:54:05.054348+00:00",
+      "project_id": "fba9b667-93c9-4cb6-82aa-a0bdb466d259",
+      "archived_at": null,
+      "archived_by": null,
+      "project_name": "qa-w4-my9pw52mj1jk-project-pexe",
+      "project_slug": "qa-w4-my9pw52mj1jk-project-pexe",
+      "workspace_id": "48a6f80c-7826-4e0f-bf6a-8411447da10a",
+      "assignee_user_id": null,
+      "assignee": null,
+      "archiver": null
+    }
+  ],
+  "aggregates": {
+    "by_status": {
+      "open": 51,
+      "closed": 0,
+      "resolved": 0,
+      "in_progress": 0
+    },
+    "by_severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 51,
+      "P4": 0
+    }
+  },
+  "next_cursor": null,
+  "workspace_bug_count": 51
+}

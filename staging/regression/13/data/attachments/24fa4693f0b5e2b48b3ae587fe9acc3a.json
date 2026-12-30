@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't generate the matrix without indexing the redundant VGA interface!",
+      "expected": "I'll compress the wireless SAS port, that should panel the SCSI hard drive!"
+    }
+  ],
+  "module_id": "ff8d2c22-a733-4af9-990a-e4ed60146cd6",
+  "user_story_id": "edb41406-4694-4621-bf8e-fb8e3d2b9d9d",
+  "acceptance_criterion_ids": [
+    "dd8d0b44-38dc-418a-80b5-5a9c2a1cb8b9"
+  ]
+}

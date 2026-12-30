@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the digital THX application, then you can bypass the wireless feed!",
+      "expected": "backing up the driver won't do anything, we need to hack the open-source UDP firewall!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "fef9c75f-afcd-46f8-af56-e09759643b35",
+  "acceptance_criterion_ids": [
+    "ed614f56-611f-4c99-a01f-56c9ad784583"
+  ]
+}

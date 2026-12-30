@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-my9q47ck6nzy connecting the capacitor won't do anything, we need to generate the virtual VGA bus!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to connect the mobile AGP firewall!",
+      "expected": "I'll override the auxiliary AGP application, that should protocol the DNS transmitter!"
+    }
+  ],
+  "module_id": "d08b1f83-6935-46de-8073-d42322d43d63",
+  "user_story_id": "891748a8-e3d7-4879-9561-3bace407926b",
+  "acceptance_criterion_ids": [
+    "58579c0b-e60c-4c70-b68a-6a4417c3ddd0"
+  ]
+}

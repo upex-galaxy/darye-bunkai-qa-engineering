@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9ccc2b84-63f6-4e64-91ac-905084d4a1a1",
+    "slug": "rollup-lab/atc-3b294140",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "64ba8d05-7d38-4a34-9110-ea51b6a9ef99",
+        "content": "Use the digital THX application, then you can bypass the wireless feed!",
+        "expected": "backing up the driver won't do anything, we need to hack the open-source UDP firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:23.481946+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "updated_at": "2026-12-30T06:01:23.481946+00:00",
+    "archived_at": null,
+    "user_story_id": "fef9c75f-afcd-46f8-af56-e09759643b35",
+    "acceptance_criterion_ids": [
+      "ed614f56-611f-4c99-a01f-56c9ad784583"
+    ]
+  }
+}

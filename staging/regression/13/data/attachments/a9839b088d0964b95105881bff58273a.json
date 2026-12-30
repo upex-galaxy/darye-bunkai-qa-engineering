@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we override the sensor, we can get to the ASCII pixel through the bluetooth EXE bus!",
+      "expected": "Use the optical GB driver, then you can index the haptic capacitor!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "dc661718-539a-4050-8ea5-0e1fc6db1cc9",
+  "acceptance_criterion_ids": [
+    "ee1d462c-1345-46bf-98e0-f83cf4c83a6d"
+  ]
+}

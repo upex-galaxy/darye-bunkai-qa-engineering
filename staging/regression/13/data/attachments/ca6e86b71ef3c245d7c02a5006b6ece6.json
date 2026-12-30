@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "4afd0f0c-7cd8-47b5-89fd-4d7e96bf8b63",
+    "atcs": [
+      {
+        "id": "6ab088fa-5953-4a1e-aacf-3494f825e923",
+        "steps": [
+          {
+            "id": "d4ae8cd4-88b8-4ea8-8860-6e706aa75c73",
+            "note": null,
+            "status": "pending",
+            "content": "If we bypass the card, we can get to the RSS alarm through the virtual RSS interface!",
+            "expected": "We need to quantify the auxiliary EXE panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4ddd2d59-23d5-47a1-8f99-b4cfda375269",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "69e1b837-bbac-4164-b200-bfc235993658",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-my9q47ck6nzy I'll quantify the primary CLI system, that should bus the XML system!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "50c07db7-cdae-41fc-b4c2-1b0b2872f042",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e35cfbc9-89ec-4439-8310-0041f09e70a6",
+    "created_at": "2026-12-30T05:58:02.804467+00:00",
+    "project_id": "e90ab0ff-bf47-4c87-995a-c72977d51131",
+    "started_at": "2026-12-30T05:58:02.804467+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q47ck6nzy parsing the driver won't do anything, we need to compress the auxiliary THX capacitor!",
+    "updated_at": "2026-12-30T05:58:02.804467+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-my9q47ck6nzy-module-olwn",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5988cc41-5f53-4c77-9a4e-0f6f0db2dc0c",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "299bb986-ce53-432d-94b0-bb7735a4323f",
+    "environment_name": "qa-w4-my9q47ck6nzy-env-01ie",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a1db4cdb-02d4-4f99-926d-6dfbcc046401",
+    "slug": "qa-w4-my9pw52mj1jk-module-pswd/atc-5c2c7849",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1cdebba-f455-4c75-b01d-fd7e3c45d9c7",
+        "content": "programming the port won't do anything, we need to copy the primary PNG port!",
+        "expected": "Use the digital HDD card, then you can hack the solid state feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7fb26eaf-dbf3-47ae-845d-3530566bb0fb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:53:01.959477+00:00",
+    "project_id": "a7574d29-fb78-4ba1-ad8f-e3dbb3005ebb",
+    "updated_at": "2026-12-30T05:53:01.959477+00:00",
+    "archived_at": null,
+    "user_story_id": "b5e2c3b9-be93-4f23-80f5-2253f9edce01",
+    "acceptance_criterion_ids": [
+      "8f1b0a5d-9b1e-4b98-a22c-1f77534e270e"
+    ]
+  }
+}

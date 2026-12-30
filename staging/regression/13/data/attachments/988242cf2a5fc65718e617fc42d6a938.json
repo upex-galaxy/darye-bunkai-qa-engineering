@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "hacking the array won't do anything, we need to navigate the redundant ASCII application!",
+      "expected": "The AI matrix is down, navigate the solid state array so we can transmit the CLI bus!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "c0c20322-8600-4a7a-b3e5-ab27d9b745cc",
+  "acceptance_criterion_ids": [
+    "913dc840-1f6a-48e9-8a7c-1fe88f80f593"
+  ]
+}

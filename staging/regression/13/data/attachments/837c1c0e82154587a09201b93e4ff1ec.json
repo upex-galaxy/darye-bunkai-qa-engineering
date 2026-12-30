@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "934aad5b-4da4-4cb6-b010-309909be51af",
+    "slug": "nested-lab/atc-e87d98c7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4eeeff88-9c1d-404a-af55-83fae8c76150",
+        "content": "You can't copy the capacitor without bypassing the neural DNS system!",
+        "expected": "If we copy the system, we can get to the AI panel through the online JSON bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a408575e-8b2f-4e96-b6cf-42cdaf03c817",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:34.629831+00:00",
+    "project_id": "e9110a7d-13d1-41d9-88d2-3f57c5d6edee",
+    "updated_at": "2026-12-30T06:01:34.629831+00:00",
+    "archived_at": null,
+    "user_story_id": "3f0443e9-06af-4b37-81f5-7afbe452cb98",
+    "acceptance_criterion_ids": [
+      "298f0345-9cc4-422a-b6db-7cfada6b0fee"
+    ]
+  }
+}

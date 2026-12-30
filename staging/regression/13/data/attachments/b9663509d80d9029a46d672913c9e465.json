@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a0fb2f83-a050-4fc8-ae4a-1c2017ee751e",
+    "slug": "checkout/atc-b6256ad3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "50b9c570-e9ac-4617-b41b-dab17203726f",
+        "content": "Try to override the RSS hard drive, maybe it will input the solid state microchip!",
+        "expected": "You can't hack the port without backing up the wireless SQL driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc We need to copy the wireless HEX card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "89952ec2-da28-4397-9861-0b777a0cb58a",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:02:02.823168+00:00",
+    "project_id": "e99d7566-4cfb-43e8-bbc9-7e0b6bae3676",
+    "updated_at": "2026-12-30T06:02:02.823168+00:00",
+    "archived_at": null,
+    "user_story_id": "913f6459-e21d-49b3-ac9c-09aac7777db7",
+    "acceptance_criterion_ids": [
+      "b0ae6717-f3e0-469a-9562-c8c62d9b95d6"
+    ]
+  }
+}

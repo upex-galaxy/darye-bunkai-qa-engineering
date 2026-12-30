@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "bd550eda-ff1c-4bd8-b13e-7b0ad52f857b",
+    "slug": "qa-w4-my9q4r345jcb-module-briu/atc-54381e78",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "98a532d2-ae4a-4f08-a4f4-0cbee745ae39",
+        "content": "If we bypass the protocol, we can get to the TCP interface through the auxiliary DNS transmitter!",
+        "expected": "hacking the transmitter won't do anything, we need to program the solid state JSON interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5a36d53b-1c47-4707-826d-c8ca0fba1ca5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:09.90548+00:00",
+    "project_id": "c80fdc2e-5116-4dae-bcf3-1f207698c00f",
+    "updated_at": "2026-12-30T06:01:09.90548+00:00",
+    "archived_at": null,
+    "user_story_id": "88c6cbe8-0aff-4615-b7f2-7a65ebb2d47a",
+    "acceptance_criterion_ids": [
+      "f15c1a95-f343-418f-89c8-691b0cda9419"
+    ]
+  }
+}

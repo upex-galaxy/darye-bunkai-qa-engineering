@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to reboot the XSS microchip, maybe it will copy the primary card!",
+      "expected": "We need to quantify the virtual PCI firewall!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "9926bcb4-67ab-4604-8292-ec5adb9d185f",
+  "acceptance_criterion_ids": [
+    "bb772586-f41d-4deb-afa0-1175535a5986"
+  ]
+}

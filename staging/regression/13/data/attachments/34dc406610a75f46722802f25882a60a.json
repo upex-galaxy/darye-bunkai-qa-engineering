@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fe33bc66-4cbf-464f-af99-c943f02cf65c",
+    "slug": "qa-w4-my9pw52mj1jk-module-ch94/atc-e073bafb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "48bf8084-3e74-49b0-a431-e3608a0cc1f4",
+        "content": "backing up the bandwidth won't do anything, we need to parse the redundant SSL protocol!",
+        "expected": "Use the 1080p THX transmitter, then you can index the redundant application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code over the cart limit",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "13a254c2-c05b-48a7-9ebe-e207b8aef4d0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:53:03.538506+00:00",
+    "project_id": "45b4a7db-23d8-4e97-bd68-dcdb51df98bc",
+    "updated_at": "2026-12-30T05:53:03.538506+00:00",
+    "archived_at": null,
+    "user_story_id": "5749879e-6365-4d5a-9cc6-05a54bd990c4",
+    "acceptance_criterion_ids": [
+      "4d10f5f2-23b2-4f0c-87ad-94ae3ed31349"
+    ]
+  }
+}

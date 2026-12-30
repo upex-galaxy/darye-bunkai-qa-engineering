@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "974ba694-99f7-4b82-bcf5-23a502256203",
+    "slug": "qa-w4-my9q3lubryqn-module-boyt/atc-06295799",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "12e2bacc-b676-45b4-ae23-3b345dd82738",
+        "content": "Try to generate the JBOD driver, maybe it will input the neural bandwidth!",
+        "expected": "We need to connect the wireless SAS capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q3lubryqn synthesizing the alarm won't do anything, we need to quantify the digital HDD panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "59d8b0f6-45bd-4315-9adf-95db1dd71a9b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:57:30.309458+00:00",
+    "project_id": "268381a6-c1bc-4d17-9242-e1bdb7b66179",
+    "updated_at": "2026-12-30T05:57:30.309458+00:00",
+    "archived_at": null,
+    "user_story_id": "53bb1293-cd52-44ad-bf97-a8fcd3d65da7",
+    "acceptance_criterion_ids": [
+      "e3e8c5f3-8350-4931-9f30-55f6664a4221"
+    ]
+  }
+}

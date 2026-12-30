@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "83df853e-865b-4617-955b-5bd810126973",
+    "atcs": [
+      {
+        "id": "543762e3-560c-4cca-a302-748ce184e62c",
+        "slug": "qa-w4-my9q11nd6oeg-module-kkam/atc-4307c6da",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "77e9faf4-3691-423f-abab-d193c9682bab",
+            "content": "generating the circuit won't do anything, we need to compress the open-source CSS sensor!",
+            "expected": "The SMTP circuit is down, back up the haptic alarm so we can override the COM program!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my9q11nd6oeg We need to program the online HEX array!",
+        "status": "pass",
+        "step_id": "c57a0a6e-2a9e-4b44-b5de-b90fcda8f68d",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "regression",
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-30T05:55:41.272773+00:00",
+    "updated_at": "2026-12-30T05:55:41.480132+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "22d6a229-be71-427a-8bcf-17b547739fe0"
+  }
+}

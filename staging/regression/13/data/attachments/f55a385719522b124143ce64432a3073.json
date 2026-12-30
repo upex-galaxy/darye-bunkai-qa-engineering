@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1484852b-c408-416b-8ac3-0fcdcf94b738",
+    "slug": "rollup-lab/atc-096eb5d1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "88672376-2eab-4bcc-9f9e-071e47da532c",
+        "content": "The SQL interface is down, calculate the solid state driver so we can parse the API panel!",
+        "expected": "We need to hack the haptic SMTP port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:23.23548+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "updated_at": "2026-12-30T06:01:23.23548+00:00",
+    "archived_at": null,
+    "user_story_id": "fef9c75f-afcd-46f8-af56-e09759643b35",
+    "acceptance_criterion_ids": [
+      "ed614f56-611f-4c99-a01f-56c9ad784583"
+    ]
+  }
+}

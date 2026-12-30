@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "31f9e004-e686-4ad6-b46d-1052b2767663",
+    "slug": "qa-w4-my9q4r345jcb-module-4pwf/atc-c9277e1d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a0a0f558-c15b-4b8e-aaf3-ad6fd2b39820",
+        "content": "If we copy the firewall, we can get to the RSS monitor through the neural HEX driver!",
+        "expected": "Try to program the RSS hard drive, maybe it will back up the cross-platform feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3fa31195-4301-4f2e-8187-4e46bf04a4df",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:58:48.326844+00:00",
+    "project_id": "941f20c9-e5c7-4b9d-a960-f44279ef2a1d",
+    "updated_at": "2026-12-30T05:58:48.326844+00:00",
+    "archived_at": null,
+    "user_story_id": "73b7fbc6-aa76-40d7-b297-72c4c0a4d2d4",
+    "acceptance_criterion_ids": [
+      "9d051656-4935-45eb-89a8-d1dbcf5f725f"
+    ]
+  }
+}

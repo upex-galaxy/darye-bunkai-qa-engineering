@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f7dc6877-5492-4957-917b-719ce004b12a",
+    "slug": "qa-w4-my9q4r345jcb-module-eeez/atc-a6319b16",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9d0a58db-9849-48d6-b4b6-eb9e9ea9a4ef",
+        "content": "If we index the bandwidth, we can get to the PNG microchip through the auxiliary RAM capacitor!",
+        "expected": "If we override the monitor, we can get to the UDP firewall through the open-source SMTP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bf146385-a8e6-47fe-a54f-0e4ece84e44b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:58:28.731864+00:00",
+    "project_id": "f763b87c-06ab-4ad8-8efe-886ac3fc473f",
+    "updated_at": "2026-12-30T05:58:28.731864+00:00",
+    "archived_at": null,
+    "user_story_id": "e4ea4eb2-bb8f-44a9-82f5-75adae5d9d9a",
+    "acceptance_criterion_ids": [
+      "dc97acf8-094a-40a1-ad63-18a65d725125"
+    ]
+  }
+}

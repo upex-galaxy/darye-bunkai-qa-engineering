@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8d42a6f7-59b4-4ef4-be97-06df6e2c25bd",
+    "slug": "qa-w4-my9q2ymbjakw-module-3wjr/atc-e90a5e3f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3710517c-d877-45c1-9efc-8d6b3e728c4c",
+        "content": "We need to calculate the back-end SDD array!",
+        "expected": "The HTTP feed is down, back up the auxiliary alarm so we can program the HEX driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q2ymbjakw Use the mobile RAM capacitor, then you can copy the auxiliary port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c5c359a0-5964-4f9c-8a03-6a242fa8f0a8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:57:17.97605+00:00",
+    "project_id": "3fd0aedc-143a-463b-95aa-6629b0dd200d",
+    "updated_at": "2026-12-30T05:57:17.97605+00:00",
+    "archived_at": null,
+    "user_story_id": "a97c4b5a-5277-4db3-abe1-45aa07199840",
+    "acceptance_criterion_ids": [
+      "b7f20e1c-b5cc-4ea1-b0f5-e99d37f19d52"
+    ]
+  }
+}

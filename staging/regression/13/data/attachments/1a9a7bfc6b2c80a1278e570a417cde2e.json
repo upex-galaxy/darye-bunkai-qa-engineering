@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't parse the bus without hacking the neural CLI system!",
+      "expected": "Try to calculate the HTTP panel, maybe it will program the wireless card!"
+    }
+  ],
+  "module_id": "2e68034f-7187-47eb-bde4-0898b40f61c6",
+  "user_story_id": "7db81b00-fb7c-4a35-82ed-705308cdf11c",
+  "acceptance_criterion_ids": [
+    "bf647983-e0b8-40a6-9972-15c032dd0e38"
+  ]
+}

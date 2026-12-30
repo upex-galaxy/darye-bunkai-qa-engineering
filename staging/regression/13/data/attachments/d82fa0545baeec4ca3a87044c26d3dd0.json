@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "36de409a-5e7e-4e64-9fa6-87bd3618dce1",
+    "atcs": [
+      {
+        "id": "11366fc8-7de6-4117-8e4e-50b841ded08c",
+        "steps": [
+          {
+            "id": "7c9cd721-05fe-4032-95e6-4801f2d21081",
+            "note": null,
+            "status": "failed",
+            "content": "If we bypass the protocol, we can get to the TCP interface through the auxiliary DNS transmitter!",
+            "expected": "hacking the transmitter won't do anything, we need to program the solid state JSON interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "98a532d2-ae4a-4f08-a4f4-0cbee745ae39",
+            "executed_at": "2026-12-30T06:01:10.719081+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "bd550eda-ff1c-4bd8-b13e-7b0ad52f857b",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "92bb1be9-cf8e-401d-8ccf-f7b60e9d39d4",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "5a36d53b-1c47-4707-826d-c8ca0fba1ca5",
+    "created_at": "2026-12-30T06:01:10.470098+00:00",
+    "project_id": "c80fdc2e-5116-4dae-bcf3-1f207698c00f",
+    "started_at": "2026-12-30T06:01:10.470098+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-my9q4r345jcb The IB application is down, bypass the digital card so we can override the JBOD bandwidth!",
+    "updated_at": "2026-12-30T06:01:10.862781+00:00",
+    "finished_at": "2026-12-30T06:01:10.862781+00:00",
+    "module_name": "qa-w4-my9q4r345jcb-module-briu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "9b54d3f2-9cf5-48c2-a8c8-e56a351f0878",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "d2db7cbd-0016-481d-8616-c1f97ac72816",
+    "environment_name": "qa-w4-my9q4r345jcb-env-n2gr",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

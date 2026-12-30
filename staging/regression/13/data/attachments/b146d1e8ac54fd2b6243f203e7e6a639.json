@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b04bbf55-9942-45ba-8601-5923d0e89dbd",
+    "slug": "qa-w4-my9q4r345jcb-module-hn2p/atc-a35a8886",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5c93b366-95bf-4c25-b681-3eb22529abe2",
+        "content": "The CSS driver is down, transmit the virtual transmitter so we can input the COM bandwidth!",
+        "expected": "I'll input the open-source PNG circuit, that should card the API pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ab0958a2-b1cd-45a6-aa1a-262d2f7bf2f4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:58:19.157234+00:00",
+    "project_id": "14df3102-6dd3-4412-81d5-66fcf44d9c21",
+    "updated_at": "2026-12-30T05:58:19.157234+00:00",
+    "archived_at": null,
+    "user_story_id": "33c37ec4-8815-4aa3-83bb-ee532b5ab541",
+    "acceptance_criterion_ids": [
+      "65a15feb-effa-4ca1-b708-3a030cc202ab"
+    ]
+  }
+}

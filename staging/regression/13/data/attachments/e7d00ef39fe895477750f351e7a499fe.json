@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "63dca847-67e1-4efe-a4cf-31fba6654f8c",
+    "slug": "qa-w4-my9q11nd6oeg-module-gbzs/atc-2178bb5a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e5601ebb-7ee2-456a-8cab-40f5eb2d24dd",
+        "content": "We need to parse the multi-byte UDP program!",
+        "expected": "We need to hack the auxiliary USB system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q11nd6oeg I'll bypass the neural IP circuit, that should alarm the HDD feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6ca292a3-6ce1-4308-930e-fde3c05a89de",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:55:47.273143+00:00",
+    "project_id": "b300ab7c-8c1a-47e0-a2ef-bb1145d1ff8e",
+    "updated_at": "2026-12-30T05:55:47.273143+00:00",
+    "archived_at": null,
+    "user_story_id": "2741acc2-5e3a-49d2-a2c1-97f7ab5f12c0",
+    "acceptance_criterion_ids": [
+      "d9baa80b-310a-4c09-8a58-e675291537be"
+    ]
+  }
+}

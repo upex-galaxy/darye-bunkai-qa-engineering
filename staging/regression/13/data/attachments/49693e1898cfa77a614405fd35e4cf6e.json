@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "df643483-d15a-4dec-a6e2-1014a03290b4",
+    "atcs": [
+      {
+        "id": "45ef026e-afea-4353-aa24-0a1f04132cb4",
+        "slug": "qa-w4-my9q2ymbjakw-module-wuhc/atc-76bd5a21",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "d963846f-767f-48b4-9036-80d3626a15ae",
+            "content": "If we reboot the bandwidth, we can get to the IB alarm through the back-end HDD panel!",
+            "expected": "If we generate the array, we can get to the RAM panel through the multi-byte RAM bandwidth!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-my9q2ymbjakw Use the 1080p GB hard drive, then you can calculate the solid state feed!",
+        "status": "pass",
+        "step_id": "5d2f788e-b973-40c2-a0c8-67915d240a1a",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-30T05:56:57.337085+00:00",
+    "updated_at": "2026-12-30T05:56:57.337085+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "94c497c0-bdd4-4df5-afd6-1808a7300200"
+  }
+}

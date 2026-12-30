@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "543762e3-560c-4cca-a302-748ce184e62c",
+    "slug": "qa-w4-my9q11nd6oeg-module-kkam/atc-4307c6da",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "77e9faf4-3691-423f-abab-d193c9682bab",
+        "content": "generating the circuit won't do anything, we need to compress the open-source CSS sensor!",
+        "expected": "The SMTP circuit is down, back up the haptic alarm so we can override the COM program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q11nd6oeg We need to program the online HEX array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "97b1795e-748c-4856-8bbb-05b1358ad48c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:55:40.071081+00:00",
+    "project_id": "410dab31-51db-4ad3-83c4-245ef2b3b0db",
+    "updated_at": "2026-12-30T05:55:40.071081+00:00",
+    "archived_at": null,
+    "user_story_id": "f2304004-5436-452a-ba5c-734371027662",
+    "acceptance_criterion_ids": [
+      "49426a58-bd26-4d36-bee9-00c237c375ce"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "run": {
+    "id": "46917fec-494f-4495-b4da-aec5c73ca456",
+    "atcs": [
+      {
+        "id": "0966841c-37b2-41c1-8ccf-4023442f61fa",
+        "steps": [
+          {
+            "id": "e38ba2ee-7654-4a43-a5b4-156bd29f7e9f",
+            "note": null,
+            "status": "blocked",
+            "content": "If we override the sensor, we can get to the ASCII pixel through the bluetooth EXE bus!",
+            "expected": "Use the optical GB driver, then you can index the haptic capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "887b69ff-73c5-4b2e-98c5-57053a0ca998",
+            "executed_at": "2026-12-30T06:01:26.660642+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "d99140b1-d5ed-40a1-ba76-cb089cafd838",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pair 4 second ATC"
+      },
+      {
+        "id": "2e003d83-d178-4bb9-96da-13398f18f7a5",
+        "steps": [
+          {
+            "id": "323727ac-6ff8-46be-887f-af29944668a4",
+            "note": null,
+            "status": "pending",
+            "content": "Try to reboot the XSS microchip, maybe it will copy the primary card!",
+            "expected": "We need to quantify the virtual PCI firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "82208edf-3e9c-473d-af86-ccb31760c316",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b6f838e5-a8bf-4956-b97b-6afbf03e8213",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 5 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "67998e30-de84-401b-bdd3-2f6a42c5fe1b",
+    "version": 1,
+    "atc_count": 2,
+    "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+    "created_at": "2026-12-30T06:01:26.436832+00:00",
+    "project_id": "54d17d61-0eb8-4f8e-8e30-2b19f48a4235",
+    "started_at": "2026-12-30T06:01:26.436832+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-my9q4r345jcb Try to connect the HDD panel, maybe it will calculate the primary array!",
+    "updated_at": "2026-12-30T06:01:26.436832+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6bfdf82a-004c-411b-9e87-0da64bb9c165",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e127d0e2-57bb-4741-b72f-5b76cbc59e39",
+    "environment_name": "qa-w4-my9q4r345jcb-env-9pgf",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

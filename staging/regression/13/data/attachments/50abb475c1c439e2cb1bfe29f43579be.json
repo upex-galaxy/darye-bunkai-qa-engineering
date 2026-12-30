@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a7ed2c96-9b43-476c-a6eb-ac2e7bc8e3dd",
+    "slug": "qa-w4-my9q4r345jcb-module-o6se/atc-1fcd466e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8dcb49b2-5ad3-474b-b569-093ef072c2c2",
+        "content": "The SCSI feed is down, transmit the optical driver so we can parse the THX alarm!",
+        "expected": "programming the monitor won't do anything, we need to hack the digital SMS firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a gift code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d49890c0-6c78-494d-a1b3-f1f1c822bb3f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T05:59:44.787656+00:00",
+    "project_id": "f04185a1-87f4-40be-9b36-63c0f8e4a6fa",
+    "updated_at": "2026-12-30T05:59:44.787656+00:00",
+    "archived_at": null,
+    "user_story_id": "cb0ef217-ef90-4e37-939f-bd3e3b63f45b",
+    "acceptance_criterion_ids": [
+      "b04a271e-fd94-4719-84ab-28094b67148e"
+    ]
+  }
+}

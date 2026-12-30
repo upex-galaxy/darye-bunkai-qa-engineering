@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "db31429a-37be-425a-8ce1-8633b9719eca",
+    "slug": "search/atc-8b73af45",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2c8acd0f-625c-4b24-8560-bec16d6384f0",
+        "content": "If we hack the alarm, we can get to the PNG circuit through the bluetooth ADP transmitter!",
+        "expected": "Use the online XML matrix, then you can calculate the solid state card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q4r345jcb navigating the application won't do anything, we need to program the cross-platform RSS feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8317b28b-9743-4575-bc49-824eb089a3d3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:01:45.935171+00:00",
+    "project_id": "11986fef-b853-4864-a584-eae4ab2a7717",
+    "updated_at": "2026-12-30T06:01:45.935171+00:00",
+    "archived_at": null,
+    "user_story_id": "c812f3a0-09b2-4daf-a306-1483bcf92c04",
+    "acceptance_criterion_ids": [
+      "b9376bed-8f6e-4956-ae78-848957112323"
+    ]
+  }
+}

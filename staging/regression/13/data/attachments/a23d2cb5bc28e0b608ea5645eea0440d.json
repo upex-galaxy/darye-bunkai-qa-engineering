@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "60b6edb9-1934-4607-bffa-e5e26d8e88cb",
+    "slug": "checkout/atc-784023b7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d5b01f2c-81a0-4b4a-81b9-a21178e60d75",
+        "content": "If we override the pixel, we can get to the JSON interface through the online AI bus!",
+        "expected": "You can't back up the pixel without navigating the redundant SMTP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc hacking the feed won't do anything, we need to parse the back-end FTP port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0e64e217-0dc0-463f-b3cf-76930a0d6ed8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:02:32.990454+00:00",
+    "project_id": "45808bd2-1d76-4f76-9206-666fd06e31ad",
+    "updated_at": "2026-12-30T06:02:32.990454+00:00",
+    "archived_at": null,
+    "user_story_id": "1522034d-94e1-4d9b-b990-6334f6bcc802",
+    "acceptance_criterion_ids": [
+      "9f137198-b127-4940-96c4-c56e35ed350d"
+    ]
+  }
+}

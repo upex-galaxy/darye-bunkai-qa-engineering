@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0b6e89b4-6564-42b0-83a1-5888cfbdebb3",
+    "slug": "checkout/atc-56992c4e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1925b86-fe3d-4d3b-9866-c272e875a69c",
+        "content": "Try to quantify the IP transmitter, maybe it will synthesize the mobile bus!",
+        "expected": "I'll hack the mobile SMS capacitor, that should program the IB panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-my9q9b0ym0pc You can't reboot the bus without navigating the optical UDP alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7d0585d9-e7d8-4cd8-98f5-c836ab698e8d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T06:02:14.708288+00:00",
+    "project_id": "5d764580-1c86-4e93-b941-a662a9487ac6",
+    "updated_at": "2026-12-30T06:02:14.708288+00:00",
+    "archived_at": null,
+    "user_story_id": "e7f8bfd8-ede6-4072-9cee-d478cdc7916d",
+    "acceptance_criterion_ids": [
+      "6f315d19-5608-4e37-8e5a-7187157f9861"
+    ]
+  }
+}

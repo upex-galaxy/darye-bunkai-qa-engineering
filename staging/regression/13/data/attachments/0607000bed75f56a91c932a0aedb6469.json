@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "connecting the hard drive won't do anything, we need to override the mobile EXE microchip!",
+      "expected": "If we hack the matrix, we can get to the DRAM firewall through the back-end RSS panel!"
+    }
+  ],
+  "module_id": "4062cbd4-46ed-4239-b7f4-93ecc018270e",
+  "user_story_id": "c0c20322-8600-4a7a-b3e5-ab27d9b745cc",
+  "acceptance_criterion_ids": [
+    "913dc840-1f6a-48e9-8a7c-1fe88f80f593"
+  ]
+}

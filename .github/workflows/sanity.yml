@@ -95,6 +95,8 @@ env:
   STAGING_SO1_EMAIL: ${{ secrets.STAGING_SO1_EMAIL }}
   STAGING_SO2_EMAIL: ${{ secrets.STAGING_SO2_EMAIL }}
   STAGING_SO3_EMAIL: ${{ secrets.STAGING_SO3_EMAIL }}
+  STAGING_SO4_EMAIL: ${{ secrets.STAGING_SO4_EMAIL }}
+  STAGING_SO5_EMAIL: ${{ secrets.STAGING_SO5_EMAIL }}
   # TMS write-back (optional, opt-in). Mirrors regression.yml so a project that
   # turns AUTO_SYNC on gets the same behaviour from every suite. This workflow
   # has no separate Xray JUnit-import job, so the sync step below covers both

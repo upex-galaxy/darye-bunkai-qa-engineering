@@ -223,6 +223,8 @@ jobs:
           STAGING_SO1_EMAIL: ${{ secrets.STAGING_SO1_EMAIL }}
           STAGING_SO2_EMAIL: ${{ secrets.STAGING_SO2_EMAIL }}
           STAGING_SO3_EMAIL: ${{ secrets.STAGING_SO3_EMAIL }}
+          STAGING_SO4_EMAIL: ${{ secrets.STAGING_SO4_EMAIL }}
+          STAGING_SO5_EMAIL: ${{ secrets.STAGING_SO5_EMAIL }}
           STAGING_BASE_URL: ${{ vars.STAGING_BASE_URL || 'https://staging-upexbunkai.vercel.app' }}
           STAGING_API_URL: ${{ vars.STAGING_API_URL || 'https://staging-upexbunkai.vercel.app/api/v1' }}
         run: |

@@ -150,7 +150,7 @@ function readTestUser(): { email: string, password: string } {
 export const ROLES = ['owner', 'admin', 'member', 'viewer', 'outsider', 'target'] as const;
 export type Role = (typeof ROLES)[number];
 export type WorkerSlot = 'W1' | 'W2' | 'W3' | 'W4';
-export type SignOutSlot = 1 | 2 | 3;
+export type SignOutSlot = 1 | 2 | 3 | 4 | 5;
 
 const WORKER_SLOTS: readonly WorkerSlot[] = ['W1', 'W2', 'W3', 'W4'];
 

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "b09d33c2-4a1f-49ea-8492-603655270267",
+    "atcs": [
+      {
+        "id": "8a4993a2-3b4e-40b5-8285-22370a54169e",
+        "steps": [
+          {
+            "id": "0feb54f7-fd4c-47ad-9e61-72b8f1b888ed",
+            "note": null,
+            "status": "passed",
+            "content": "You can't compress the transmitter without transmitting the primary SMS card!",
+            "expected": "Try to bypass the JBOD firewall, maybe it will navigate the 1080p array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "19416a74-1869-43d3-9dc5-f7bb26201c08",
+            "executed_at": "2026-12-31T06:07:24.228555+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "614af035-3149-40af-9a7e-be7442ca99c3",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "f068960a-8956-4e6c-a714-3e77aaee58c8",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "2b5875ad-9e95-4f15-8aa1-03952cca1415",
+    "created_at": "2026-12-31T06:07:23.902387+00:00",
+    "project_id": "bf12f144-765f-4824-aa2d-1ff01a0c1f83",
+    "started_at": "2026-12-31T06:07:23.902387+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5qygjvyir Use the 1080p SDD array, then you can hack the wireless firewall!",
+    "updated_at": "2026-12-31T06:07:24.498215+00:00",
+    "finished_at": "2026-12-31T06:07:24.498215+00:00",
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f919d72f-206b-4d7a-b255-fd9fa2de936a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "9bfdc216-75e4-49d9-b923-2e5324ce0a8b",
+    "environment_name": "qa-w4-myb5qygjvyir-env-veoh",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

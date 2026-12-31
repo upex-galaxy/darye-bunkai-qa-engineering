@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c78c61eb-d883-4462-a83e-325bf1da75e2",
+    "slug": "qa-w4-myb5onaohjoo-module-wmvo/atc-5fa6a4ce",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b8724995-530f-4ec1-8d09-4eb6df3c4f2f",
+        "content": "Try to index the DNS application, maybe it will hack the auxiliary interface!",
+        "expected": "We need to connect the solid state SMS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5onaohjoo I'll input the online SDD capacitor, that should matrix the UDP alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "456f904e-1b6f-40d7-9ad2-1e2698d9c27d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:02:13.448901+00:00",
+    "project_id": "24480448-79f6-412e-b422-de85fe092a5b",
+    "updated_at": "2026-12-31T06:02:13.448901+00:00",
+    "archived_at": null,
+    "user_story_id": "476c197d-ec73-45cc-ae5b-3f4f3a698a8e",
+    "acceptance_criterion_ids": [
+      "c2b590c7-5fc4-4551-ab98-57e254bbfe8a"
+    ]
+  }
+}

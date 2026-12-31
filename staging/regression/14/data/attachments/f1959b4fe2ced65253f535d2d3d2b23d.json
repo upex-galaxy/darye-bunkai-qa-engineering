@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5d0e837a-710b-47a5-86e4-a031d852b0bb",
+    "slug": "qa-w4-myb5qygjvyir-module-rdxu/atc-329e9df5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0bdc054a-b6f4-4035-b46b-6af60c733c83",
+        "content": "I'll connect the neural CLI array, that should pixel the UDP bandwidth!",
+        "expected": "If we parse the hard drive, we can get to the CLI capacitor through the bluetooth EXE system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5792edc9-46f4-4570-b01c-897c6db918d8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:06:46.571878+00:00",
+    "project_id": "c5439b93-c975-48a8-a581-9e6da8223c06",
+    "updated_at": "2026-12-31T06:06:46.571878+00:00",
+    "archived_at": null,
+    "user_story_id": "bddf11a1-d571-4a58-b201-21204308471d",
+    "acceptance_criterion_ids": [
+      "29ff9391-d813-41c7-ad2f-ca7a14fce0ab"
+    ]
+  }
+}

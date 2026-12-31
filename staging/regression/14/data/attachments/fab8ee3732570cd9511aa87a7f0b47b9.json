@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1ccc14dd-ad04-4cbb-a2e4-98b60984b917",
+    "slug": "qa-w4-myb5qygjvyir-module-651f/atc-06743527",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3290e1a7-7edf-4e92-8cff-6ee0ceb27ccb",
+        "content": "quantifying the port won't do anything, we need to transmit the virtual DNS program!",
+        "expected": "The XSS matrix is down, transmit the cross-platform capacitor so we can calculate the API bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "711a3518-423c-4941-82db-f8ffe83fbfb8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:03:30.982227+00:00",
+    "project_id": "df185980-1125-4438-896f-d21f0f21de15",
+    "updated_at": "2026-12-31T06:03:30.982227+00:00",
+    "archived_at": null,
+    "user_story_id": "4b0238f5-15de-4dab-a49f-7746a04a3f78",
+    "acceptance_criterion_ids": [
+      "15c74bbe-c8e3-41fa-bb9e-91a2dc5ddb4e"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2a5a9790-c3b4-420c-afe5-31c5ba56bddc",
+    "slug": "checkout/atc-e1ab9645",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "07646783-0afe-497b-b274-d056b101c3f4",
+        "content": "Use the cross-platform JSON driver, then you can connect the online capacitor!",
+        "expected": "I'll program the multi-byte IP alarm, that should circuit the SCSI matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir Try to override the SMS microchip, maybe it will quantify the auxiliary application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a07fe6dd-ca01-443b-a5ef-d4870ba18c8d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:29.266437+00:00",
+    "project_id": "f61aa5c3-4e4f-4661-949e-3e595de8a4eb",
+    "updated_at": "2026-12-31T06:08:29.266437+00:00",
+    "archived_at": null,
+    "user_story_id": "2cac8e01-d767-4862-8518-e3809123604b",
+    "acceptance_criterion_ids": [
+      "233a64b8-893a-44f4-b40e-10207dfc7ed3"
+    ]
+  }
+}

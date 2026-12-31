@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "10f71fac-17be-4c13-8d22-6d32c521252c",
+    "slug": "qa-w4-myb5qygjvyir-module-3gtb/atc-dc5703bd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2ef9e45c-5164-47ec-8998-f0267e866390",
+        "content": "Try to synthesize the PCI pixel, maybe it will input the haptic program!",
+        "expected": "We need to bypass the optical THX panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f1d2dbe1-d668-4c96-bc2f-0eee24a63f9f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:05:10.35775+00:00",
+    "project_id": "2344a88b-d119-45c5-9c7a-a5684f04c758",
+    "updated_at": "2026-12-31T06:05:10.35775+00:00",
+    "archived_at": null,
+    "user_story_id": "3a60900c-dede-4e1d-9895-8749ead7840b",
+    "acceptance_criterion_ids": [
+      "085f6846-2371-4f52-977f-4671ad6c3833"
+    ]
+  }
+}

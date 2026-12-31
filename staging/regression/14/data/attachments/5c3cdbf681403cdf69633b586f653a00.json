@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1d7e2288-b7a1-4d48-b068-05d774c47364",
+    "slug": "qa-w4-myb5qygjvyir-module-jwd7/atc-69193c9b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ff449419-ecad-48d8-87b3-4af33683a598",
+        "content": "We need to synthesize the bluetooth HDD bandwidth!",
+        "expected": "You can't parse the pixel without navigating the back-end GB microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "695709a1-467d-4dc4-aa44-0d4aca4f5da9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:05:30.171767+00:00",
+    "project_id": "6c3967cd-0b5b-40d9-a7cc-ec4e04f825b8",
+    "updated_at": "2026-12-31T06:05:30.171767+00:00",
+    "archived_at": null,
+    "user_story_id": "d6dbe8a7-6384-4859-83f3-28bfec8f3a61",
+    "acceptance_criterion_ids": [
+      "a4581c12-0bb4-49cb-8dad-a265e10d844c"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "c6b90b1d-8d05-40d5-b433-3c3302a44c1b",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "a14377bd-91d6-441d-add5-8eba8b002cd0",
+      "atcs": [
+        {
+          "id": "4a1f9bdd-1f53-4bf5-9fbd-84d0a2b2903e",
+          "slug": "checkout/atc-839fe23e",
+          "test": {
+            "id": "91c982aa-2564-4b64-955c-4a493729775e",
+            "title": "qa-w4-myb5el7cqcw9 Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-myb5el7cqcw9 You can't index the pixel without backing up the virtual SDD bandwidth!",
+          "module": {
+            "id": "74f2170b-7cd8-40b8-9dbe-8e6cdb2818dc",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "cd9e245e-8d9b-4b96-9771-852bc078fe6f",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-31T05:55:41.522603+00:00",
+            "finished_at": "2026-12-31T05:55:42.494181+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "db4b4c11-9ff1-4a5d-9fa0-7e0adb3328be",
+      "atcs": [
+        {
+          "id": "7db3f3ed-cb0c-4d21-b9e5-db9ba4e43f42",
+          "slug": "checkout/atc-dbbeb5e6",
+          "test": {
+            "id": "91c982aa-2564-4b64-955c-4a493729775e",
+            "title": "qa-w4-myb5el7cqcw9 Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-myb5el7cqcw9 Try to generate the OCR bandwidth, maybe it will compress the virtual firewall!",
+          "module": {
+            "id": "74f2170b-7cd8-40b8-9dbe-8e6cdb2818dc",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "cd9e245e-8d9b-4b96-9771-852bc078fe6f",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2026-12-31T05:55:41.522603+00:00",
+            "finished_at": "2026-12-31T05:55:42.494181+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

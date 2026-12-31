@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "581fa0db-ff38-4440-a9d1-207d8a0c846e",
+    "slug": "qa-w4-myb5el7cqcw9-module-wfjw/atc-439b7c8b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "dd504f8d-0fbe-4264-a902-662085935b97",
+        "content": "If we bypass the protocol, we can get to the JSON alarm through the solid state SSD firewall!",
+        "expected": "We need to synthesize the back-end OCR capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7f055893-f9bc-482a-b63f-840c178933e6",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T05:55:24.880507+00:00",
+    "project_id": "a41e20fd-1a99-4d47-98b5-58169e143943",
+    "updated_at": "2026-12-31T05:55:24.880507+00:00",
+    "archived_at": null,
+    "user_story_id": "9b08f243-f063-42db-8469-bd9f0b68672a",
+    "acceptance_criterion_ids": [
+      "a2572927-8e75-4271-88cb-d38eca5742ba"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "user": {
+    "id": "be6ade65-6948-43ce-b580-ec718a1857b1",
+    "email": "bk-auto-so4-d43562@olkiveneat.resend.app",
+    "display_name": null
+  },
+  "workspaces": [],
+  "active_workspace_id": null,
+  "active_workspace_role": null,
+  "auth": {
+    "source": "cookie",
+    "scopes": [
+      "atc:read",
+      "atc:write",
+      "run:execute",
+      "workspace:admin"
+    ]
+  }
+}

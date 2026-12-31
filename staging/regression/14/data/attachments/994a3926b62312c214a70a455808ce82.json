@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "48cc55e8-36bd-44ea-b2da-1c83b51e26d3",
+    "slug": "qa-w4-myb5qygjvyir-module-vnll/atc-a8b96faf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ac63a058-88be-4b09-b770-d33cffdd2f1d",
+        "content": "We need to parse the bluetooth RSS protocol!",
+        "expected": "You can't copy the feed without overriding the auxiliary JBOD firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bbcc148c-53ec-4975-8ce1-498a61dc7389",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:04:44.949002+00:00",
+    "project_id": "6d0e3996-aa74-4e73-8f7c-2bee71d0622b",
+    "updated_at": "2026-12-31T06:04:44.949002+00:00",
+    "archived_at": null,
+    "user_story_id": "24e616b7-6c3d-4dda-80cd-92cf11ac7ea4",
+    "acceptance_criterion_ids": [
+      "c4169412-9877-4b48-80f6-b4eeb6c91d2a"
+    ]
+  }
+}

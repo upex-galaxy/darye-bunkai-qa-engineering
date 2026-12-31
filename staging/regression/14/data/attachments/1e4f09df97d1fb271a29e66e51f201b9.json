@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "75a9f788-3f86-4c1b-9453-4ce26dfad7ab",
+    "atcs": [
+      {
+        "id": "e7ea9f19-cec9-4fd5-b23b-d488c5a8504d",
+        "steps": [
+          {
+            "id": "b86d8823-1df6-4b67-828a-a509bc682532",
+            "note": null,
+            "status": "pending",
+            "content": "Try to connect the SSL bandwidth, maybe it will index the haptic feed!",
+            "expected": "Use the digital SMTP panel, then you can copy the optical monitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "6e679d61-0146-4e7d-b9a2-d7a9bf686aca",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f002d417-9c18-4fb6-b843-2061fe8164c7",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-myb5qygjvyir You can't connect the bus without generating the digital AGP feed!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "bcea58a2-4a90-44a2-8b10-589aa909993e",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3d72021f-1f51-4d2c-b50c-1a11bfc930ca",
+    "created_at": "2026-12-31T06:07:40.411235+00:00",
+    "project_id": "cc90fedc-549c-4409-9648-ac720058c80f",
+    "started_at": "2026-12-31T06:07:40.411235+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5qygjvyir Saved cards test",
+    "updated_at": "2026-12-31T06:07:40.411235+00:00",
+    "finished_at": null,
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "e7cf173d-9f23-4ad9-9b86-e4ecced0d51b",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c7f42a5c-a8e1-41f8-8537-1eb5aaaa2fd7",
+    "environment_name": "qa-w4-myb5qygjvyir-env-43ag",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

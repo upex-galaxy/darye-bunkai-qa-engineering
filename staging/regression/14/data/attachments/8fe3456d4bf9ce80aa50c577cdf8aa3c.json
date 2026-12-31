@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the bluetooth RSS protocol!",
+      "expected": "You can't copy the feed without overriding the auxiliary JBOD firewall!"
+    }
+  ],
+  "module_id": "bbcc148c-53ec-4975-8ce1-498a61dc7389",
+  "user_story_id": "24e616b7-6c3d-4dda-80cd-92cf11ac7ea4",
+  "acceptance_criterion_ids": [
+    "c4169412-9877-4b48-80f6-b4eeb6c91d2a"
+  ]
+}

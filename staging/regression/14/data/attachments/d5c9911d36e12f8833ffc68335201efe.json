@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The IP driver is down, synthesize the solid state port so we can transmit the SSD port!",
+      "expected": "We need to back up the haptic RSS transmitter!"
+    }
+  ],
+  "module_id": "62d39f73-649e-4153-b2ec-a8ff72a7d6a1",
+  "user_story_id": "c75f4b6f-755c-4e4a-8e54-e9c2976cbad2",
+  "acceptance_criterion_ids": [
+    "759ab470-a731-4cf4-8cfd-9a1e7587803e"
+  ]
+}

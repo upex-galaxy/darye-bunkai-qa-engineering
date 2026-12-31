@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d614c691-098c-4f6e-a07e-4286c4f2548a",
+    "slug": "rollup-lab/atc-0766af36",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "17aa7899-790b-48b7-8800-abb134776d4a",
+        "content": "Try to transmit the PNG interface, maybe it will program the back-end bandwidth!",
+        "expected": "Try to calculate the HTTP panel, maybe it will input the 1080p circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:06:59.738847+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:06:59.738847+00:00",
+    "archived_at": null,
+    "user_story_id": "a1afa017-79f2-4c5e-8a24-055d445d2b90",
+    "acceptance_criterion_ids": [
+      "5827c435-e051-4028-9f39-49822cfa689e"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "test_id": "a48be323-9c19-4474-9b01-7ab0cea1eefc",
+  "environment": "qa-w4-myb5qygjvyir-env-mspu",
+  "verdict": "passed",
+  "duration_seconds": 7200,
+  "steps": [
+    {
+      "position": 1,
+      "result": "pass"
+    }
+  ],
+  "idempotency_key": "sub-1798697208660-m15Kzz"
+}

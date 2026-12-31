@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7d48bef3-bf67-4edf-8f36-07109da70b88",
+    "slug": "nested-lab-promo-codes/atc-52095965",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1265bc46-7a0c-4cb3-843a-5c74d267e2f9",
+        "content": "Use the redundant XML feed, then you can back up the online system!",
+        "expected": "You can't index the firewall without programming the solid state IB alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject an expired code in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "96741e1a-0566-429b-a7cf-58a165db835b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:22.317181+00:00",
+    "project_id": "bf12f144-765f-4824-aa2d-1ff01a0c1f83",
+    "updated_at": "2026-12-31T06:07:22.317181+00:00",
+    "archived_at": null,
+    "user_story_id": "b75aabcf-b83c-47ee-b23b-0f05c44a9b2b",
+    "acceptance_criterion_ids": [
+      "2c6e95d8-0349-4652-a0bb-636e3d64ea03"
+    ]
+  }
+}

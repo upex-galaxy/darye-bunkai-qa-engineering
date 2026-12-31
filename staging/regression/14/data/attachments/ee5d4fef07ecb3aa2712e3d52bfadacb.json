@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0349109a-ecf2-4939-8251-31a222b73b0c",
+    "slug": "rollup-lab/atc-c2440301",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5f66ecbe-9876-43e7-ae0a-d26b8cf8ab7f",
+        "content": "I'll copy the primary USB bandwidth, that should pixel the PCI array!",
+        "expected": "I'll hack the digital PNG program, that should application the IP program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:02.398823+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:07:02.398823+00:00",
+    "archived_at": null,
+    "user_story_id": "b64a7d15-c384-4de5-821d-2820d7b7679c",
+    "acceptance_criterion_ids": [
+      "93cd6ead-3eff-4ee9-b651-2fdcc8125eff"
+    ]
+  }
+}

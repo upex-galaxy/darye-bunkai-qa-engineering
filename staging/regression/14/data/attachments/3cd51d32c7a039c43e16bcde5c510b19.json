@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to program the neural GB feed!",
+      "expected": "I'll reboot the optical CSS firewall, that should firewall the SQL microchip!"
+    }
+  ],
+  "module_id": "711a3518-423c-4941-82db-f8ffe83fbfb8",
+  "user_story_id": "4b0238f5-15de-4dab-a49f-7746a04a3f78",
+  "acceptance_criterion_ids": [
+    "15c74bbe-c8e3-41fa-bb9e-91a2dc5ddb4e"
+  ]
+}

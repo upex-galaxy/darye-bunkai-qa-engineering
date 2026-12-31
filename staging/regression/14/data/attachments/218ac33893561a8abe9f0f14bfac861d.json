@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "71f910d4-bbac-4539-b85e-a899f8438851",
+    "slug": "qa-w4-myb5qcd6n1n0-module-xi43/atc-7a3dca90",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "db84e30b-675d-4ac1-bdb2-98ec3039b16e",
+        "content": "We need to quantify the solid state HTTP port!",
+        "expected": "I'll override the optical CLI pixel, that should panel the SAS driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qcd6n1n0 Try to copy the SMS feed, maybe it will quantify the cross-platform driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "acbb5adf-5c79-425e-a2d9-5fae00204da5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:02:58.371094+00:00",
+    "project_id": "66255200-5670-4cd2-b0e3-177b09579201",
+    "updated_at": "2026-12-31T06:02:58.371094+00:00",
+    "archived_at": null,
+    "user_story_id": "be1c0dc0-2da2-4abf-8e7d-850c31ea2a12",
+    "acceptance_criterion_ids": [
+      "9dbe5291-7151-4db3-9474-aef955f95712"
+    ]
+  }
+}

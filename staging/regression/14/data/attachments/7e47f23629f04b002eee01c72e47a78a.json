@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to bypass the online SSD bus!",
+      "expected": "We need to generate the multi-byte AGP capacitor!"
+    }
+  ],
+  "module_id": "e6f10138-701e-4a6d-a663-b242a6456871",
+  "user_story_id": "5910dbd7-1b8d-4665-84f2-de4d5f2b21e9",
+  "acceptance_criterion_ids": [
+    "e01f9adf-f7e2-4958-b2b8-e6922cd515bc"
+  ]
+}

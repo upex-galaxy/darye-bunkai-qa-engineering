@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "71cded28-1218-4935-bbb6-011b79d48fe4",
+    "atcs": [
+      {
+        "id": "f70deb45-ce4d-4ddd-ba74-343ee53f71d7",
+        "steps": [
+          {
+            "id": "7e018429-6cb9-4bdd-bb79-0464c3088a84",
+            "note": null,
+            "status": "pending",
+            "content": "I'll bypass the 1080p AGP program, that should hard drive the IB system!",
+            "expected": "We need to generate the digital VGA card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "45db1649-46be-4ba2-930b-ccb753e8d209",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "67b68cab-2afc-4a27-9c19-d8b804f4b38d",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "d2a221f2-b122-4548-aa29-ed453645e495",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e6f10138-701e-4a6d-a663-b242a6456871",
+    "created_at": "2026-12-31T06:03:45.818081+00:00",
+    "project_id": "9473338c-d432-4a6e-9b3f-e489c008dce4",
+    "started_at": "2026-12-31T06:03:45.818081+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5qygjvyir If we transmit the card, we can get to the GB system through the open-source XSS port!",
+    "updated_at": "2026-12-31T06:03:45.818081+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myb5qygjvyir-module-xcd0",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6be151d9-96d6-478a-a403-5c372ac89a0a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "ac4bacbb-9005-459c-b990-1d0fa6ecc929",
+    "environment_name": "qa-w4-myb5qygjvyir-env-62d4",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

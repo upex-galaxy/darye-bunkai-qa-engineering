@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code over the cart limit",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll override the optical XSS bandwidth, that should card the DNS feed!",
+      "expected": "I'll calculate the mobile HDD circuit, that should microchip the TCP bus!"
+    }
+  ],
+  "module_id": "7f055893-f9bc-482a-b63f-840c178933e6",
+  "user_story_id": "9b08f243-f063-42db-8469-bd9f0b68672a",
+  "acceptance_criterion_ids": [
+    "a2572927-8e75-4271-88cb-d38eca5742ba"
+  ]
+}

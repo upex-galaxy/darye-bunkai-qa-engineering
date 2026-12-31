@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "5029b669-109c-4076-909d-1dfe7698f865",
+    "atcs": [
+      {
+        "id": "1bc009d6-60a4-4d74-bafb-9570dc9ebec2",
+        "steps": [
+          {
+            "id": "f25282e8-af4f-4591-8926-3c0bd4f30b40",
+            "note": null,
+            "status": "failed",
+            "content": "Try to hack the SSD circuit, maybe it will bypass the solid state pixel!",
+            "expected": "Try to generate the XML array, maybe it will override the bluetooth driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c1c6cfd9-0004-4dc9-8390-d99ca74c295b",
+            "executed_at": "2026-12-31T06:04:10.162039+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ae3b9f69-d109-4d8a-9652-8221a3ba0451",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a66c234d-059d-4bdd-87c6-287eadf5b21e",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "92bc655b-16b1-455d-a2c3-8c5d63a762f4",
+    "created_at": "2026-12-31T06:04:09.800463+00:00",
+    "project_id": "9c410967-ec02-4d8a-9fba-5553f0999712",
+    "started_at": "2026-12-31T06:04:09.800463+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5qygjvyir bypassing the array won't do anything, we need to copy the primary UDP bus!",
+    "updated_at": "2026-12-31T06:04:09.800463+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myb5qygjvyir-module-41fi",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "48561584-b64c-4d36-8eb0-71382a5c8ce3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "57effb13-1be9-44c3-b4d0-4bf51b74630c",
+    "environment_name": "qa-w4-myb5qygjvyir-env-cyv5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

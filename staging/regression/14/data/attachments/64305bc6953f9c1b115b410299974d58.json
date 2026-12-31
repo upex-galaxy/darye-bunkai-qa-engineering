@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "1cf90063-788a-4c47-a610-c0466349d80d",
+    "atcs": [
+      {
+        "id": "0168274f-79b0-4683-a570-a7772823456a",
+        "steps": [
+          {
+            "id": "7e350b1e-454c-4cb5-a858-6d5b108f6386",
+            "note": null,
+            "status": "failed",
+            "content": "Use the redundant XML feed, then you can back up the online system!",
+            "expected": "You can't index the firewall without programming the solid state IB alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1265bc46-7a0c-4cb3-843a-5c74d267e2f9",
+            "executed_at": "2026-12-31T06:07:25.587073+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "7d48bef3-bf67-4edf-8f36-07109da70b88",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      },
+      {
+        "id": "070dd4f1-50bc-409c-bb09-0169ae08e5c0",
+        "steps": [
+          {
+            "id": "efa3a9fa-8672-403c-9864-98c5018786c7",
+            "note": null,
+            "status": "failed",
+            "content": "I'll override the primary ASCII protocol, that should pixel the CSS protocol!",
+            "expected": "The HDD firewall is down, back up the cross-platform bus so we can transmit the PCI panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "6ac1db67-5cde-42d2-a187-415aa74dfc18",
+            "executed_at": "2026-12-31T06:07:25.947871+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2fba97a2-e91d-49f8-80a4-a2cc37887bc3",
+        "status": "failed",
+        "position": 2,
+        "atc_title": "Archived probe in euros"
+      },
+      {
+        "id": "13eec6fe-afcc-49ba-9fbc-fb41f4889b56",
+        "steps": [
+          {
+            "id": "ff2469d0-7a96-49e6-a058-d04d9c397c59",
+            "note": null,
+            "status": "failed",
+            "content": "You can't copy the application without overriding the cross-platform SCSI program!",
+            "expected": "We need to copy the bluetooth DRAM capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "85a351b7-6ee7-4e99-a36c-6d6369fe82c1",
+            "executed_at": "2026-12-31T06:07:26.265715+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "330cdc01-28b5-4e26-8e1a-e0424f3c3dfb",
+        "status": "failed",
+        "position": 3,
+        "atc_title": "Archived-only probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "63905cc1-9a3e-46d9-b932-9636b84564fa",
+    "version": 1,
+    "atc_count": 3,
+    "module_id": "96741e1a-0566-429b-a7cf-58a165db835b",
+    "created_at": "2026-12-31T06:07:25.251946+00:00",
+    "project_id": "bf12f144-765f-4824-aa2d-1ff01a0c1f83",
+    "started_at": "2026-12-31T06:07:25.251946+00:00",
+    "step_count": 3,
+    "test_title": "qa-w4-myb5qygjvyir hacking the capacitor won't do anything, we need to program the auxiliary XML bus!",
+    "updated_at": "2026-12-31T06:07:25.251946+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "f919d72f-206b-4d7a-b255-fd9fa2de936a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "9bfdc216-75e4-49d9-b923-2e5324ce0a8b",
+    "environment_name": "qa-w4-myb5qygjvyir-env-veoh",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

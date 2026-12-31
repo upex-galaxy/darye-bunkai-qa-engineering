@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cade8c42-d631-4a64-8cbc-8af234d0f486",
+    "slug": "checkout/atc-9a46995c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6a2a7773-979c-4a5e-9bbf-41489772321e",
+        "content": "The SAS alarm is down, back up the haptic firewall so we can compress the UDP capacitor!",
+        "expected": "The ASCII hard drive is down, compress the haptic port so we can index the HEX driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir If we transmit the firewall, we can get to the ASCII sensor through the wireless AGP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f3857140-2ef1-4fc2-8009-dd922a48b590",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:50.547035+00:00",
+    "project_id": "aaebfab0-2c95-48a1-b621-b48373a32b3a",
+    "updated_at": "2026-12-31T06:07:50.547035+00:00",
+    "archived_at": null,
+    "user_story_id": "0901ad09-f266-43c5-9bed-2e5a752ef852",
+    "acceptance_criterion_ids": [
+      "bf1deecb-6328-4c97-af37-3659869cabe3"
+    ]
+  }
+}

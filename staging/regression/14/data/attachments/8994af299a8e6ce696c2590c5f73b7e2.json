@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to synthesize the PCI pixel, maybe it will input the haptic program!",
+      "expected": "We need to bypass the optical THX panel!"
+    }
+  ],
+  "module_id": "f1d2dbe1-d668-4c96-bc2f-0eee24a63f9f",
+  "user_story_id": "3a60900c-dede-4e1d-9895-8749ead7840b",
+  "acceptance_criterion_ids": [
+    "085f6846-2371-4f52-977f-4671ad6c3833"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't calculate the matrix without indexing the primary XSS card!",
+      "expected": "If we transmit the card, we can get to the API panel through the multi-byte SAS circuit!"
+    }
+  ],
+  "module_id": "5b5ba290-616e-4883-8f3a-91e953f62f7d",
+  "user_story_id": "b8762db4-5a84-43d0-8ff7-661788f9addc",
+  "acceptance_criterion_ids": [
+    "17c8c8a9-d395-45c0-b486-bdb308aee009"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1dfacf81-b305-4945-a425-a6e515287ccf",
+    "slug": "rollup-lab/atc-6c75ff40",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d20f7e5e-70fc-415f-8338-1f96ad7a6f32",
+        "content": "If we generate the hard drive, we can get to the AI application through the mobile SQL bandwidth!",
+        "expected": "The HTTP system is down, override the haptic feed so we can synthesize the TLS program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:04.117154+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:07:04.117154+00:00",
+    "archived_at": null,
+    "user_story_id": "751f8d59-feb3-4de9-8bc8-225129ccb644",
+    "acceptance_criterion_ids": [
+      "b574758a-e6fd-4355-b492-9b9be9fc1ea1"
+    ]
+  }
+}

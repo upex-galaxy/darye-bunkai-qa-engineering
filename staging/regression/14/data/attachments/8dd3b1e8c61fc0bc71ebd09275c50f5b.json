@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2fba97a2-e91d-49f8-80a4-a2cc37887bc3",
+    "slug": "nested-lab-promo-codes/atc-3416c64c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6ac1db67-5cde-42d2-a187-415aa74dfc18",
+        "content": "I'll override the primary ASCII protocol, that should pixel the CSS protocol!",
+        "expected": "The HDD firewall is down, back up the cross-platform bus so we can transmit the PCI panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Archived probe in euros",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "96741e1a-0566-429b-a7cf-58a165db835b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:22.736197+00:00",
+    "project_id": "bf12f144-765f-4824-aa2d-1ff01a0c1f83",
+    "updated_at": "2026-12-31T06:07:22.736197+00:00",
+    "archived_at": null,
+    "user_story_id": "b75aabcf-b83c-47ee-b23b-0f05c44a9b2b",
+    "acceptance_criterion_ids": [
+      "2c6e95d8-0349-4652-a0bb-636e3d64ea03"
+    ]
+  }
+}

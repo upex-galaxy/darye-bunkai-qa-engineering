@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "83bfe720-1d90-4681-ab7d-a157bdc81e0b",
+    "slug": "qa-w4-myb5m646m2ac-module-d9ea/atc-87edee34",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0d7ca43a-9089-4298-b2eb-6124461ae749",
+        "content": "Use the online PCI driver, then you can hack the cross-platform pixel!",
+        "expected": "Try to parse the USB program, maybe it will calculate the auxiliary capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5m646m2ac You can't navigate the array without programming the back-end AGP alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3d03b830-7e31-43a3-aa44-7d0632d6b2df",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T05:59:41.859837+00:00",
+    "project_id": "6a087a36-4c9f-45ca-85ba-8a8b6a0af7b8",
+    "updated_at": "2026-12-31T05:59:41.859837+00:00",
+    "archived_at": null,
+    "user_story_id": "45c62b4e-af44-4204-8906-e5c53c4967ad",
+    "acceptance_criterion_ids": [
+      "ffdba051-0160-4eb3-b5e0-b573ac8bb750"
+    ]
+  }
+}

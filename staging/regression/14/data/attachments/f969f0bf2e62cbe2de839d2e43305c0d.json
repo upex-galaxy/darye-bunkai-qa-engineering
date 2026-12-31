@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ead235ef-255d-4ce4-82e2-66530e7f9995",
+    "slug": "qa-w4-myb5qygjvyir-module-xcd0/atc-556da882",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e0d104a5-9828-46e8-8e67-18320c4ff9a8",
+        "content": "We need to bypass the online SSD bus!",
+        "expected": "We need to generate the multi-byte AGP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e6f10138-701e-4a6d-a663-b242a6456871",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:03:44.726283+00:00",
+    "project_id": "9473338c-d432-4a6e-9b3f-e489c008dce4",
+    "updated_at": "2026-12-31T06:03:44.726283+00:00",
+    "archived_at": null,
+    "user_story_id": "5910dbd7-1b8d-4665-84f2-de4d5f2b21e9",
+    "acceptance_criterion_ids": [
+      "e01f9adf-f7e2-4958-b2b8-e6922cd515bc"
+    ]
+  }
+}

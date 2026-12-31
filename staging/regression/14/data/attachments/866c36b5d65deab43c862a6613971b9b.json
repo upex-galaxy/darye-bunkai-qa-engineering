@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "149324e7-dc3f-4292-82bb-b0b3374e2f59",
+    "atcs": [
+      {
+        "id": "83bfe720-1d90-4681-ab7d-a157bdc81e0b",
+        "slug": "qa-w4-myb5m646m2ac-module-d9ea/atc-87edee34",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "0d7ca43a-9089-4298-b2eb-6124461ae749",
+            "content": "Use the online PCI driver, then you can hack the cross-platform pixel!",
+            "expected": "Try to parse the USB program, maybe it will calculate the auxiliary capacitor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-myb5m646m2ac You can't navigate the array without programming the back-end AGP alarm!",
+        "status": "pass",
+        "step_id": "f24aa443-38f8-4238-bdd1-84adb59fbce1",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-31T05:59:43.638079+00:00",
+    "updated_at": "2026-12-31T05:59:47.23935+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "0880d1ae-1cd3-4fa4-be82-ad9cf75e99ac"
+  }
+}

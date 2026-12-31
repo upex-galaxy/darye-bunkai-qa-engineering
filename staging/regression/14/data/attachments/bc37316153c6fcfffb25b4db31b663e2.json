@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e5bf9511-7d2e-4822-b5de-f2dbff87dc71",
+    "atcs": [
+      {
+        "id": "2606a313-39b7-4320-988e-eaef7b8048cd",
+        "steps": [
+          {
+            "id": "94fcc9ee-6e83-4fff-b711-f0af770039bc",
+            "note": null,
+            "status": "failed",
+            "content": "I'll connect the neural CLI array, that should pixel the UDP bandwidth!",
+            "expected": "If we parse the hard drive, we can get to the CLI capacitor through the bluetooth EXE system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0bdc054a-b6f4-4035-b46b-6af60c733c83",
+            "executed_at": "2026-12-31T06:06:47.817808+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5d0e837a-710b-47a5-86e4-a031d852b0bb",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a48be323-9c19-4474-9b01-7ab0cea1eefc",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "5792edc9-46f4-4570-b01c-897c6db918d8",
+    "created_at": "2026-12-31T06:06:47.441993+00:00",
+    "project_id": "c5439b93-c975-48a8-a581-9e6da8223c06",
+    "started_at": "2026-12-31T06:06:47.441993+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5qygjvyir synthesizing the hard drive won't do anything, we need to program the neural RAM feed!",
+    "updated_at": "2026-12-31T06:06:47.441993+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myb5qygjvyir-module-rdxu",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0d879756-5490-4eb9-9e3c-b37200e74d3b",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "02924a5e-2f8d-4367-aa53-92c9eca1ed41",
+    "environment_name": "qa-w4-myb5qygjvyir-env-mspu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

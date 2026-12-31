@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "b5fa990a-b922-4747-8159-4989b119e545",
+    "atcs": [
+      {
+        "id": "98377a63-6dce-426e-bba8-65897603259f",
+        "slug": "qa-w4-myb5m646m2ac-module-pfz9/atc-859bd178",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "27f71881-dc0e-444b-a220-b675f423ba6d",
+            "content": "You can't compress the card without transmitting the mobile FTP monitor!",
+            "expected": "Try to transmit the HEX microchip, maybe it will copy the primary microchip!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-myb5m646m2ac We need to program the mobile SQL feed!",
+        "status": "pass",
+        "step_id": "ad3e41fd-3fef-4277-9364-7166494a81a1",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "regression",
+      "api"
+    ],
+    "plans": [],
+    "title": "Password reset by email",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-31T05:59:53.897852+00:00",
+    "updated_at": "2026-12-31T05:59:54.194054+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "76fcd290-1cd7-40c5-bd42-f653cae0681e"
+  }
+}

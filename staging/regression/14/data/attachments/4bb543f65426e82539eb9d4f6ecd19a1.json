@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll transmit the auxiliary RAM system, that should monitor the SMS program!",
+      "expected": "If we quantify the pixel, we can get to the UDP sensor through the bluetooth FTP driver!"
+    }
+  ],
+  "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+  "user_story_id": "b64a7d15-c384-4de5-821d-2820d7b7679c",
+  "acceptance_criterion_ids": [
+    "93cd6ead-3eff-4ee9-b651-2fdcc8125eff"
+  ]
+}

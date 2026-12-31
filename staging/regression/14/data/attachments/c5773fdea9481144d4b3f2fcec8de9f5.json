@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d11cbcdb-c8c2-4fbc-9925-3b9964d4abac",
+    "slug": "rollup-lab/atc-85af61f2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8299c47d-57f7-484f-a188-5b0b2d9e3f9b",
+        "content": "I'll override the mobile CLI application, that should microchip the JSON protocol!",
+        "expected": "The DNS protocol is down, compress the wireless program so we can transmit the IB firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:03.770202+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:07:03.770202+00:00",
+    "archived_at": null,
+    "user_story_id": "751f8d59-feb3-4de9-8bc8-225129ccb644",
+    "acceptance_criterion_ids": [
+      "b574758a-e6fd-4355-b492-9b9be9fc1ea1"
+    ]
+  }
+}

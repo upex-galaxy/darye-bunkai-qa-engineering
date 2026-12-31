@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aa720a4b-2b94-4de0-ace2-7bc9dc9fd94f",
+    "slug": "checkout/atc-8a3ccaa3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "558e6762-c377-488f-b0f4-3c1b7b0a92d2",
+        "content": "We need to bypass the primary XSS hard drive!",
+        "expected": "The GB alarm is down, bypass the virtual array so we can transmit the AGP bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir If we synthesize the bandwidth, we can get to the AGP matrix through the virtual PNG transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a07fe6dd-ca01-443b-a5ef-d4870ba18c8d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:29.876835+00:00",
+    "project_id": "f61aa5c3-4e4f-4661-949e-3e595de8a4eb",
+    "updated_at": "2026-12-31T06:08:29.876835+00:00",
+    "archived_at": null,
+    "user_story_id": "2cac8e01-d767-4862-8518-e3809123604b",
+    "acceptance_criterion_ids": [
+      "241df78f-b939-4f42-bd5a-26b179f3365b"
+    ]
+  }
+}

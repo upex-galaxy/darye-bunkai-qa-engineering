@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "07780a61-ce78-4581-9704-e7cb541ed7c0",
+    "atcs": [
+      {
+        "id": "78a4540d-3099-464e-8cf3-6b20fb7d3dd8",
+        "steps": [
+          {
+            "id": "8eaccbcc-ff5f-41bd-8798-fb5afb82db22",
+            "note": null,
+            "status": "failed",
+            "content": "Try to synthesize the PCI pixel, maybe it will input the haptic program!",
+            "expected": "We need to bypass the optical THX panel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2ef9e45c-5164-47ec-8998-f0267e866390",
+            "executed_at": "2026-12-31T06:05:11.430141+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "10f71fac-17be-4c13-8d22-6d32c521252c",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "8a15e441-7699-4153-9760-eaf0253a19a5",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f1d2dbe1-d668-4c96-bc2f-0eee24a63f9f",
+    "created_at": "2026-12-31T06:05:11.07715+00:00",
+    "project_id": "2344a88b-d119-45c5-9c7a-a5684f04c758",
+    "started_at": "2026-12-31T06:05:11.07715+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5qygjvyir If we back up the panel, we can get to the SMS bus through the online DNS system!",
+    "updated_at": "2026-12-31T06:05:11.708766+00:00",
+    "finished_at": "2026-12-31T06:05:11.708766+00:00",
+    "module_name": "qa-w4-myb5qygjvyir-module-3gtb",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a40e9020-044f-4b98-add9-dc3a0419a8e3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "621d02c1-7db0-4984-b557-c501c26d968e",
+    "environment_name": "qa-w4-myb5qygjvyir-env-amx0",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

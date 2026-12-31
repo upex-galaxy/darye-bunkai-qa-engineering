@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ad19ceb1-d9ae-4cf4-8d3a-8dc1ed58966a",
+    "slug": "qa-w4-myb5qygjvyir-module-wro8/atc-24c2d1aa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "daba5d89-a046-4251-917b-1f5abd0eaf74",
+        "content": "Use the auxiliary PCI hard drive, then you can synthesize the 1080p alarm!",
+        "expected": "Try to transmit the VGA bandwidth, maybe it will transmit the optical firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "938929b2-fb5a-429b-bb58-94dbf5d14cac",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:04:59.695028+00:00",
+    "project_id": "dab1b260-05ae-4225-858d-f9aecde16623",
+    "updated_at": "2026-12-31T06:04:59.695028+00:00",
+    "archived_at": null,
+    "user_story_id": "d2bf106d-7953-4025-91ed-5f6a6bf1c07e",
+    "acceptance_criterion_ids": [
+      "6a12e6cc-3a8f-4ea4-ad91-b43afa1d8fa0"
+    ]
+  }
+}

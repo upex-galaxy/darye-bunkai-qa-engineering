@@ -1,0 +1,19 @@
+{
+  "atc": {
+    "id": "92c17a12-f147-4c84-9d87-ec6e776da876",
+    "slug": "qa-w4-myb5el7cqcw9-module-ddho/atc-7c5e73c6",
+    "tags": [],
+    "layer": "API",
+    "title": "Apply a stackable promo code",
+    "status": "fail",
+    "version": 1,
+    "priority": null,
+    "module_id": "5b5ba290-616e-4883-8f3a-91e953f62f7d",
+    "technique": null,
+    "created_at": "2026-12-31T05:55:17.61975+00:00",
+    "project_id": "e8c0e579-0db7-4877-a3b9-9342c077dfad",
+    "updated_at": "2026-12-31T05:55:17.61975+00:00",
+    "archived_at": null,
+    "user_story_id": "b8762db4-5a84-43d0-8ff7-661788f9addc"
+  }
+}

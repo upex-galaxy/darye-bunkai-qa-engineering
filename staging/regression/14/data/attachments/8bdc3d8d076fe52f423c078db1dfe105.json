@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dae96721-14b7-43dd-bfea-f5530b6f15ad",
+    "slug": "checkout/atc-66814b9f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3394b228-1de5-42e0-a61c-654ea2b4b6e9",
+        "content": "The AI card is down, parse the mobile transmitter so we can back up the SSD transmitter!",
+        "expected": "I'll compress the digital RSS application, that should card the SMS hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir backing up the interface won't do anything, we need to quantify the redundant TCP card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f0dc700f-8d68-486d-93f2-65c060b6c525",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:19.67341+00:00",
+    "project_id": "8c6396a0-e76b-4bbb-bdb7-a88b07e37b99",
+    "updated_at": "2026-12-31T06:08:19.67341+00:00",
+    "archived_at": null,
+    "user_story_id": "4d98e6aa-c219-489f-8113-5ad328e8192c",
+    "acceptance_criterion_ids": [
+      "e87ebd12-2655-4d05-b336-12f3d7e45f26"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to compress the 1080p SDD protocol!",
+      "expected": "We need to quantify the primary ADP transmitter!"
+    }
+  ],
+  "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+  "user_story_id": "8b35df6f-31a4-4413-977d-c4dcbd537375",
+  "acceptance_criterion_ids": [
+    "67f0fb02-0be8-48fd-bf82-30801379b207"
+  ]
+}

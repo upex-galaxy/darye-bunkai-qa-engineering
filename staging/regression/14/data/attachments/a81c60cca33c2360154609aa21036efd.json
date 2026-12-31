@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to copy the UDP driver, maybe it will compress the digital bus!",
+      "expected": "If we quantify the circuit, we can get to the THX panel through the redundant JBOD system!"
+    }
+  ],
+  "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+  "user_story_id": "a1afa017-79f2-4c5e-8a24-055d445d2b90",
+  "acceptance_criterion_ids": [
+    "5827c435-e051-4028-9f39-49822cfa689e"
+  ]
+}

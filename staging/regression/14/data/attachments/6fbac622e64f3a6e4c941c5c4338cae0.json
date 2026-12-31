@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "adcca192-f5d7-4f8e-9c8c-a90fad08cbeb",
+    "atcs": [
+      {
+        "id": "9483bd3d-95de-4c0b-92fc-a8b95e725070",
+        "steps": [
+          {
+            "id": "92296e35-6e9b-4d81-ba2c-b07621b6abaf",
+            "note": null,
+            "status": "failed",
+            "content": "You can't calculate the matrix without indexing the primary XSS card!",
+            "expected": "If we transmit the card, we can get to the API panel through the multi-byte SAS circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "9117c583-72d5-40dc-b401-5a1c50f19e06",
+            "executed_at": "2026-12-31T05:55:18.816705+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "92c17a12-f147-4c84-9d87-ec6e776da876",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "c79be4ff-289e-48bb-adf0-2f85ec66e79c",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "5b5ba290-616e-4883-8f3a-91e953f62f7d",
+    "created_at": "2026-12-31T05:55:18.448168+00:00",
+    "project_id": "e8c0e579-0db7-4877-a3b9-9342c077dfad",
+    "started_at": "2026-12-31T05:55:18.448168+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myb5el7cqcw9 We need to hack the primary PCI capacitor!",
+    "updated_at": "2026-12-31T05:55:19.139403+00:00",
+    "finished_at": "2026-12-31T05:55:19.139403+00:00",
+    "module_name": "qa-w4-myb5el7cqcw9-module-ddho",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5a973894-c002-419c-9075-a16f6f47c1a3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2d9d6eb8-7c6b-4a28-a96b-53c33dc95717",
+    "environment_name": "qa-w4-myb5el7cqcw9-env-dpon",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

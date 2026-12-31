@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "08a90e74-2a6d-46c7-a4c0-e0f676c99a3e",
+    "slug": "qa-w4-myb5onaohjoo-module-nfpp/atc-66841e94",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "26f6e37d-be13-4a04-876d-086d3a0d1a75",
+        "content": "If we compress the system, we can get to the TCP system through the virtual PCI bandwidth!",
+        "expected": "We need to copy the digital IP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5onaohjoo synthesizing the panel won't do anything, we need to compress the optical CLI microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "a98fa272-a442-4b13-a5d4-e0160579ef97",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:02:29.769687+00:00",
+    "project_id": "c08e6db0-2867-4685-8577-c552b618b094",
+    "updated_at": "2026-12-31T06:02:29.769687+00:00",
+    "archived_at": null,
+    "user_story_id": "e82e340b-8422-4404-80e5-eed24b44a07a",
+    "acceptance_criterion_ids": [
+      "d55b6e9e-8d80-463d-8115-20aa7a1f4140"
+    ]
+  }
+}

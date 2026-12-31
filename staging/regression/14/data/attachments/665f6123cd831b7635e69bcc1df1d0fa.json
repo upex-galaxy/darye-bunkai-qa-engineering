@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "80299dbd-8256-4be7-8d67-a96aa63e8aa8",
+    "slug": "qa-w4-myb5onaohjoo-module-0qiy/atc-8625871e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0224f040-df8c-4d9d-9c3b-c0374aa9a84e",
+        "content": "Try to reboot the PCI hard drive, maybe it will transmit the back-end protocol!",
+        "expected": "Try to input the JSON capacitor, maybe it will program the back-end matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5onaohjoo The UTF8 application is down, synthesize the optical firewall so we can copy the SMS microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "01965a7a-3468-4adc-8ad7-374f41d4da8f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:02:02.232453+00:00",
+    "project_id": "b0b5934e-9bf0-4d3f-8f85-f4fb9fdcc492",
+    "updated_at": "2026-12-31T06:02:02.232453+00:00",
+    "archived_at": null,
+    "user_story_id": "a063b105-49f9-471c-ae59-29e7f9bb4666",
+    "acceptance_criterion_ids": [
+      "e62084f7-f45a-4728-86fd-2871026950a4"
+    ]
+  }
+}

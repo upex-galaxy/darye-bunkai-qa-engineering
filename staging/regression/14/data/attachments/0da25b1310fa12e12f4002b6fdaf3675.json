@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3c5c2307-e0dd-4690-81c2-b0a60622c620",
+    "slug": "qa-w4-myb5qygjvyir-module-8bwi/atc-e1d0a9a4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ae71ae19-1593-403e-9a0a-976b63b5e35e",
+        "content": "You can't override the firewall without hacking the multi-byte HDD bandwidth!",
+        "expected": "Use the bluetooth XML circuit, then you can bypass the wireless circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pay with a saved card",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2fd4fce8-9fff-488e-a2d5-6d81c15d77b7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:03:16.243496+00:00",
+    "project_id": "7d3b1554-c651-4484-88d2-79e809432d06",
+    "updated_at": "2026-12-31T06:03:16.243496+00:00",
+    "archived_at": null,
+    "user_story_id": "3d9520fa-019e-4b81-98e8-72d8b57f7b02",
+    "acceptance_criterion_ids": [
+      "08ef3a4d-3133-40da-91bf-3e20fa4b0e3c"
+    ]
+  }
+}

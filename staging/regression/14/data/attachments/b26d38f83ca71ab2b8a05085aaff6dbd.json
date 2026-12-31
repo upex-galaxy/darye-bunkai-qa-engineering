@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "344fe169-73dc-4693-8025-290685a2ddda",
+    "slug": "checkout/atc-a00843be",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5020f3ca-0449-4abf-aa71-473ac69f3091",
+        "content": "I'll program the online RAM program, that should microchip the DNS matrix!",
+        "expected": "You can't hack the firewall without programming the optical VGA system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir Use the solid state VGA card, then you can connect the open-source circuit!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "663d4074-02f9-4f34-af0a-85028ba3d9ad",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:45.187502+00:00",
+    "project_id": "323ce182-0833-4326-abb5-b171c055a147",
+    "updated_at": "2026-12-31T06:08:45.187502+00:00",
+    "archived_at": null,
+    "user_story_id": "00a05630-7943-44b3-89e0-237615aca6e7",
+    "acceptance_criterion_ids": [
+      "d08c89ed-4df4-40ae-85be-06908ab482d7"
+    ]
+  }
+}

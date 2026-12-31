@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a6264852-33e2-41c8-ae81-2b020754c1b0",
+    "slug": "rollup-lab/atc-9e175560",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "063be73a-aad1-414b-b4fd-7e492f046bbf",
+        "content": "If we back up the capacitor, we can get to the TCP port through the back-end TLS bus!",
+        "expected": "You can't input the card without synthesizing the multi-byte OCR panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 1 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:06:57.979974+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:06:57.979974+00:00",
+    "archived_at": null,
+    "user_story_id": "bc847500-d0dd-41f5-9708-deed5bf9a4bc",
+    "acceptance_criterion_ids": [
+      "1729f7b0-79bd-4c54-8fbb-b2357cb2f829"
+    ]
+  }
+}

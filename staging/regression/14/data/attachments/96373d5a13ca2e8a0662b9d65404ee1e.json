@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c99ffc1c-41c0-4055-87b2-4fa73a0b5c31",
+    "slug": "checkout/atc-598ff9de",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9510052c-7940-42d9-be2e-fe3b2e8b7b0c",
+        "content": "backing up the pixel won't do anything, we need to index the primary PNG program!",
+        "expected": "We need to hack the redundant EXE program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir I'll compress the back-end SDD bus, that should card the DRAM monitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2f804894-76ff-428e-a86f-8fcc772d2dfd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:36.035259+00:00",
+    "project_id": "cc90fedc-549c-4409-9648-ac720058c80f",
+    "updated_at": "2026-12-31T06:07:36.035259+00:00",
+    "archived_at": null,
+    "user_story_id": "a9c1b9e7-fc18-4ee6-bd06-cd53dd7fe91e",
+    "acceptance_criterion_ids": [
+      "d57e0a05-d862-484a-973d-e2acbe0fd1b0"
+    ]
+  }
+}

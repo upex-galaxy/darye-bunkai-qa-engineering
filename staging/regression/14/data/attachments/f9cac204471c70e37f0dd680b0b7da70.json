@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3f4f4cf1-5bdb-4b61-8335-9c1da0e1a6ab",
+    "slug": "qa-w4-myb5mrufemrx-module-3mjc/atc-6bc9640d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ffdb1355-482a-4062-ace0-701dda21918d",
+        "content": "Use the back-end RSS interface, then you can reboot the solid state transmitter!",
+        "expected": "If we parse the firewall, we can get to the IP driver through the solid state SSL pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5mrufemrx We need to compress the online JSON bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "feffa56a-aa60-4673-adf7-0a11814f8a7c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:00:43.116811+00:00",
+    "project_id": "3103f4e6-0fb8-475c-984a-93085524418a",
+    "updated_at": "2026-12-31T06:00:43.116811+00:00",
+    "archived_at": null,
+    "user_story_id": "c43bcf8d-bb8c-46b6-987c-f9a608ab7572",
+    "acceptance_criterion_ids": [
+      "1b07257a-1199-4ea0-97b1-1c04d2d09ea3"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "801d4ce9-5b1e-4bb3-9f12-a25d4cfcbfa7",
+    "slug": "rollup-lab/atc-cbcc0259",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6b5c1941-a881-4063-b7ee-68d4a6e69a4c",
+        "content": "We need to compress the 1080p SDD protocol!",
+        "expected": "We need to quantify the primary ADP transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:05.494119+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:07:05.494119+00:00",
+    "archived_at": null,
+    "user_story_id": "8b35df6f-31a4-4413-977d-c4dcbd537375",
+    "acceptance_criterion_ids": [
+      "67f0fb02-0be8-48fd-bf82-30801379b207"
+    ]
+  }
+}

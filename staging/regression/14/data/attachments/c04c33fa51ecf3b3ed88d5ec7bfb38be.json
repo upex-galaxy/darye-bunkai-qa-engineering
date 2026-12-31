@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "854b9c32-d7c4-4d34-851d-ef6b839cbc06",
+    "slug": "checkout/atc-04ea62c1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f16e19c1-e5ff-422e-98fb-8771f487ff36",
+        "content": "Try to program the RAM port, maybe it will navigate the mobile application!",
+        "expected": "Use the online SSD port, then you can index the redundant system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir If we program the bus, we can get to the AGP microchip through the redundant CSS sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bce3a482-1771-4d2b-ae11-d145e8ba9790",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:56.963483+00:00",
+    "project_id": "d14777fd-d072-4f50-bcab-fda8b4cb4daa",
+    "updated_at": "2026-12-31T06:08:56.963483+00:00",
+    "archived_at": null,
+    "user_story_id": "e30584ea-8f3e-445f-a09b-c878485c6571",
+    "acceptance_criterion_ids": [
+      "00ea6122-7f32-4da7-9813-830ad3cd74f3"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "815521bd-68c3-4cf6-a688-a91174390599",
+    "atcs": [
+      {
+        "id": "3f4f4cf1-5bdb-4b61-8335-9c1da0e1a6ab",
+        "slug": "qa-w4-myb5mrufemrx-module-3mjc/atc-6bc9640d",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "ffdb1355-482a-4062-ace0-701dda21918d",
+            "content": "Use the back-end RSS interface, then you can reboot the solid state transmitter!",
+            "expected": "If we parse the firewall, we can get to the IP driver through the solid state SSL pixel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-myb5mrufemrx We need to compress the online JSON bus!",
+        "status": "pass",
+        "step_id": "de8d25f8-f146-4d52-b57d-d65a78c55ca3",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-31T06:00:45.095899+00:00",
+    "updated_at": "2026-12-31T06:00:45.095899+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "1d790bba-68af-4f38-8a29-83fd59252251"
+  }
+}

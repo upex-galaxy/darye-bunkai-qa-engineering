@@ -1,0 +1,16 @@
+{
+  "title": "Apply a loyalty code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "indexing the alarm won't do anything, we need to program the auxiliary TLS program!",
+      "expected": "We need to override the auxiliary TLS feed!"
+    }
+  ],
+  "module_id": "ad68baea-262f-4ff0-bc21-ec6876365ed9",
+  "user_story_id": "b4f3da8c-061f-4b2c-a4c2-bd69d47a9f6b",
+  "acceptance_criterion_ids": [
+    "4a23a32f-7e48-4312-8e13-ed3ac08be318"
+  ]
+}

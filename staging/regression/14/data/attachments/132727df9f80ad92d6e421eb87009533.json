@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6e66b938-7d49-40ee-a894-e4d67fc24d35",
+    "slug": "qa-w4-myb5qygjvyir-module-651f/atc-4f0f5e83",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "742c69d5-32ca-41dd-9b65-2591905e22a6",
+        "content": "You can't bypass the microchip without navigating the auxiliary UTF8 feed!",
+        "expected": "Try to connect the IB system, maybe it will generate the virtual program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "711a3518-423c-4941-82db-f8ffe83fbfb8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:03:30.288834+00:00",
+    "project_id": "df185980-1125-4438-896f-d21f0f21de15",
+    "updated_at": "2026-12-31T06:03:30.288834+00:00",
+    "archived_at": null,
+    "user_story_id": "4b0238f5-15de-4dab-a49f-7746a04a3f78",
+    "acceptance_criterion_ids": [
+      "15c74bbe-c8e3-41fa-bb9e-91a2dc5ddb4e"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to hack the SSD circuit, maybe it will bypass the solid state pixel!",
+      "expected": "Try to generate the XML array, maybe it will override the bluetooth driver!"
+    }
+  ],
+  "module_id": "92bc655b-16b1-455d-a2c3-8c5d63a762f4",
+  "user_story_id": "5cc14391-e978-4ddc-af59-f2e63f8765ee",
+  "acceptance_criterion_ids": [
+    "98979dab-5f74-4e89-ac31-0e473ee49899"
+  ]
+}

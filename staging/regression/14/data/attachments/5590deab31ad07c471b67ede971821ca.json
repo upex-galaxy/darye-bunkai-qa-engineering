@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't compress the transmitter without transmitting the primary SMS card!",
+      "expected": "Try to bypass the JBOD firewall, maybe it will navigate the 1080p array!"
+    }
+  ],
+  "module_id": "2b5875ad-9e95-4f15-8aa1-03952cca1415",
+  "user_story_id": "30132ee8-4477-4dd8-b20d-4497d2a1e49d",
+  "acceptance_criterion_ids": [
+    "466e66bf-ae3e-42a4-b6b9-3a37379e26ce"
+  ]
+}

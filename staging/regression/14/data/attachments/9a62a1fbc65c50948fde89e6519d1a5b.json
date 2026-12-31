@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b120b0d2-dc5c-4ff6-81dd-86070b8f6daa",
+    "slug": "qa-w4-myb5onaohjoo-module-saqy/atc-74f6f5bd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ec004c79-5b70-46f3-a94d-9f4b26805784",
+        "content": "hacking the matrix won't do anything, we need to back up the bluetooth SAS panel!",
+        "expected": "I'll hack the auxiliary HTTP firewall, that should system the SSL circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5onaohjoo We need to navigate the haptic ADP hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3a1deecc-b7d4-4bbe-9dfa-f96d84feb6f7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:01:43.96452+00:00",
+    "project_id": "4ab98eb3-f0f5-4c12-86d6-5aaf8cb06aca",
+    "updated_at": "2026-12-31T06:01:43.96452+00:00",
+    "archived_at": null,
+    "user_story_id": "6eb048c1-318a-4b5f-bfb2-71ba567b731a",
+    "acceptance_criterion_ids": [
+      "c022f8d3-4216-4503-b472-ceaac030e7e8"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f002d417-9c18-4fb6-b843-2061fe8164c7",
+    "slug": "search/atc-b0cc9e63",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6e679d61-0146-4e7d-b9a2-d7a9bf686aca",
+        "content": "Try to connect the SSL bandwidth, maybe it will index the haptic feed!",
+        "expected": "Use the digital SMTP panel, then you can copy the optical monitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir You can't connect the bus without generating the digital AGP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3d72021f-1f51-4d2c-b50c-1a11bfc930ca",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:39.669635+00:00",
+    "project_id": "cc90fedc-549c-4409-9648-ac720058c80f",
+    "updated_at": "2026-12-31T06:07:39.669635+00:00",
+    "archived_at": null,
+    "user_story_id": "9e5f3496-5c44-420d-a126-8619dffb2f03",
+    "acceptance_criterion_ids": [
+      "9d8686cb-9fe0-4a1f-8a03-596a95168d84"
+    ]
+  }
+}

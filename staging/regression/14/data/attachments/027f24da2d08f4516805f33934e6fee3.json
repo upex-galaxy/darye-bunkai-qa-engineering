@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e195ca82-f7de-4551-b92f-e7d3890e495d",
+    "slug": "qa-w4-myb5qygjvyir-module-yx0d/atc-bf652cfd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "75e83209-ab0f-430c-a65f-0e2af4cd0529",
+        "content": "Use the open-source HEX application, then you can generate the wireless array!",
+        "expected": "Use the mobile JBOD circuit, then you can program the digital array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9d28b459-1bfe-4b03-8377-aae169427988",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:04:32.642039+00:00",
+    "project_id": "ce8a635b-7ed0-4888-b8a9-a9bcb7dcc6d5",
+    "updated_at": "2026-12-31T06:04:32.642039+00:00",
+    "archived_at": null,
+    "user_story_id": "aa5ec873-d63a-480a-a293-76a00814cde2",
+    "acceptance_criterion_ids": [
+      "5e9f1559-711c-46be-98d4-2e918db222c2"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "61a6395e-2c71-43be-a23b-247a8b25b3f1",
+    "slug": "rollup-lab/atc-b2bf1d9d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "336ac585-5f9b-494f-9c1e-1350c887e408",
+        "content": "I'll transmit the auxiliary RAM system, that should monitor the SMS program!",
+        "expected": "If we quantify the pixel, we can get to the UDP sensor through the bluetooth FTP driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:07:02.714966+00:00",
+    "project_id": "718c3d98-6925-40e9-a05e-6a3eba663f22",
+    "updated_at": "2026-12-31T06:07:02.714966+00:00",
+    "archived_at": null,
+    "user_story_id": "b64a7d15-c384-4de5-821d-2820d7b7679c",
+    "acceptance_criterion_ids": [
+      "93cd6ead-3eff-4ee9-b651-2fdcc8125eff"
+    ]
+  }
+}

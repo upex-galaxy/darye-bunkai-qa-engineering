@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3aabcd89-6043-4e16-88f9-b1c984416772",
+    "slug": "checkout/atc-8d8a65f0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "07cfc995-1698-4568-ad89-f2121f9b4dfe",
+        "content": "backing up the port won't do anything, we need to override the digital AI pixel!",
+        "expected": "You can't connect the driver without calculating the back-end EXE interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir I'll back up the haptic SAS program, that should bandwidth the OCR matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f0dc700f-8d68-486d-93f2-65c060b6c525",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:20.326689+00:00",
+    "project_id": "8c6396a0-e76b-4bbb-bdb7-a88b07e37b99",
+    "updated_at": "2026-12-31T06:08:20.326689+00:00",
+    "archived_at": null,
+    "user_story_id": "4d98e6aa-c219-489f-8113-5ad328e8192c",
+    "acceptance_criterion_ids": [
+      "1c3cf500-9fce-47fe-82ca-27d767c5cbdc"
+    ]
+  }
+}

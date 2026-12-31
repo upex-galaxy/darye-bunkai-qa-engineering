@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9029e44c-a752-4371-bf5f-bc2bddd6ba81",
+    "slug": "checkout/atc-41c9f836",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e6956a76-b004-46ae-bc59-6959863e27b5",
+        "content": "Use the 1080p ASCII application, then you can navigate the open-source alarm!",
+        "expected": "If we calculate the program, we can get to the PCI protocol through the auxiliary API alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir The CLI matrix is down, calculate the auxiliary interface so we can reboot the GB port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd986852-a301-4013-98da-5d9046ec0203",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:02.610581+00:00",
+    "project_id": "e41a7703-d05f-4d85-869c-9449d917d539",
+    "updated_at": "2026-12-31T06:08:02.610581+00:00",
+    "archived_at": null,
+    "user_story_id": "e741cd44-2607-42ff-8374-3524acd46d6e",
+    "acceptance_criterion_ids": [
+      "d2931cca-22dc-4512-b9d9-44fe25ad1a47"
+    ]
+  }
+}

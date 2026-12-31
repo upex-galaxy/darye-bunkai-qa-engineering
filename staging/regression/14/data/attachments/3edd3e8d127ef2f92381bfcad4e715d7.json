@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a833fe1d-8c36-4ba5-b106-f6a02684ca70",
+    "slug": "qa-w4-myb5o4issptv-module-xpaw/atc-99d45c0b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e3cf569c-2e12-428e-b75c-5a3d1f391fc4",
+        "content": "The FTP program is down, connect the open-source hard drive so we can parse the SSD transmitter!",
+        "expected": "The SDD panel is down, compress the digital hard drive so we can reboot the JSON hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5o4issptv I'll hack the back-end CSS program, that should panel the ASCII feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7f30982b-a21c-47cc-9f64-4ca40491edcb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:01:04.172243+00:00",
+    "project_id": "e30706bb-1d22-4949-b9b8-c9c7929d5047",
+    "updated_at": "2026-12-31T06:01:04.172243+00:00",
+    "archived_at": null,
+    "user_story_id": "d979000c-5c1c-435e-ad0e-1a1f8853fe6e",
+    "acceptance_criterion_ids": [
+      "cff0aa52-36a7-4f2e-82d0-1aac735d38bf"
+    ]
+  }
+}

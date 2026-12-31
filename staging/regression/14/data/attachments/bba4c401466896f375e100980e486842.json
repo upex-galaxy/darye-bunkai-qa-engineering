@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "16587d77-1eb4-41b2-aadf-7b5177013c93",
+    "slug": "qa-w4-myb5qygjvyir-module-yy9x/atc-33756485",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b481a736-971b-4492-a1df-2918c3dc49d1",
+        "content": "If we bypass the capacitor, we can get to the JSON application through the primary SSL transmitter!",
+        "expected": "Try to copy the EXE system, maybe it will reboot the redundant port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ca723a60-59dd-4433-9ebe-733e4ee1a944",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:04:20.473216+00:00",
+    "project_id": "1f9eb8c6-ba1b-4884-b074-c563c8034e71",
+    "updated_at": "2026-12-31T06:04:20.473216+00:00",
+    "archived_at": null,
+    "user_story_id": "8434a937-34ae-4655-a26d-d0c344573daa",
+    "acceptance_criterion_ids": [
+      "3d9bc3e8-be1f-46f8-8d53-c600f3e64256"
+    ]
+  }
+}

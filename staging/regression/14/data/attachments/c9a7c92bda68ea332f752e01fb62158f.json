@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "6457399d-ad0e-4877-9b07-d66f28e95fce",
+    "atcs": [
+      {
+        "id": "2b7316a2-aa5d-466e-a0ad-0507a8bf01ec",
+        "slug": "qa-w4-myb5onaohjoo-module-nukt/atc-00ee8662",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "9f2f1ae0-6373-4d61-ae7d-f225f538aeba",
+            "content": "I'll hack the mobile SSL matrix, that should application the SMTP alarm!",
+            "expected": "Try to input the PCI microchip, maybe it will connect the solid state port!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-myb5onaohjoo You can't back up the circuit without calculating the solid state API hard drive!",
+        "status": "pass",
+        "step_id": "ed699a4a-c0f5-4dc0-9408-d16653aba1d6",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2026-12-31T06:01:31.212951+00:00",
+    "updated_at": "2026-12-31T06:01:31.212951+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "942a66ff-f688-4dc4-a401-8a767b7ab1e0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "acceptance_criterion": {
+    "id": "5a9c6f93-1a31-4f1a-8078-478d1f594c3c",
+    "title": "qa-w4-myb5onaohjoo If we parse the circuit, we can get to the JBOD circuit through the optical PCI firewall!",
+    "position": 1,
+    "created_at": "2026-12-31T06:01:51.832585+00:00",
+    "archived_at": null,
+    "description": null,
+    "user_story_id": "7bdb27f7-8054-4e4c-8931-4ad896e1c60e",
+    "archive_batch_id": null
+  }
+}

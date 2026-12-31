@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we input the system, we can get to the RAM circuit through the online USB microchip!",
+      "expected": "You can't index the array without compressing the bluetooth RAM capacitor!"
+    }
+  ],
+  "module_id": "f12abb22-18b9-4d69-8ea7-119f8426d7ce",
+  "user_story_id": "bc847500-d0dd-41f5-9708-deed5bf9a4bc",
+  "acceptance_criterion_ids": [
+    "1729f7b0-79bd-4c54-8fbb-b2357cb2f829"
+  ]
+}

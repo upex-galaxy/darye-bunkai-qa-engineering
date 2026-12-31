@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "502f9918-640c-4528-bc97-3cdfba672e4b",
+    "slug": "checkout/atc-abf761fa",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "28f8e8f6-832d-44dc-8b40-4a8ec24c7af3",
+        "content": "You can't override the protocol without copying the back-end UDP microchip!",
+        "expected": "We need to program the solid state TCP port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5qygjvyir We need to connect the open-source CSS interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "fd986852-a301-4013-98da-5d9046ec0203",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T06:08:03.185555+00:00",
+    "project_id": "e41a7703-d05f-4d85-869c-9449d917d539",
+    "updated_at": "2026-12-31T06:08:03.185555+00:00",
+    "archived_at": null,
+    "user_story_id": "e741cd44-2607-42ff-8374-3524acd46d6e",
+    "acceptance_criterion_ids": [
+      "33de1b3a-ded6-4e5f-950e-8133c3f15423"
+    ]
+  }
+}

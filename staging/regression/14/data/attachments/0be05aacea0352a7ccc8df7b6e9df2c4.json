@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8c8151e0-2075-42f0-8c6b-b949fbebfb6d",
+    "slug": "qa-w4-myb5el7cqcw9-module-q4y4/atc-8c7ba7b8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "021ecda8-28a3-4b38-852c-e198e0c6ad49",
+        "content": "The CSS capacitor is down, parse the auxiliary array so we can copy the HDD protocol!",
+        "expected": "If we reboot the alarm, we can get to the CSS driver through the redundant RSS protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myb5el7cqcw9 We need to compress the 1080p SCSI port!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3b497bb3-5b3d-4958-8c24-ab3eb682161f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-31T05:56:56.349814+00:00",
+    "project_id": "8ed13907-f5f3-45df-aa11-7d5e05696b90",
+    "updated_at": "2026-12-31T05:56:56.349814+00:00",
+    "archived_at": null,
+    "user_story_id": "af33162e-008e-407f-addb-2fc6277cb823",
+    "acceptance_criterion_ids": [
+      "091f7743-2df9-45c9-baed-18872eae94c8"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't copy the application without overriding the cross-platform SCSI program!",
+      "expected": "We need to copy the bluetooth DRAM capacitor!"
+    }
+  ],
+  "module_id": "f689ca1e-733f-4b68-be19-4396e9e5ef84",
+  "user_story_id": "904f70f8-3bd3-4e54-b80d-69c93d325166",
+  "acceptance_criterion_ids": [
+    "6901d7ca-d487-40e1-9a89-441767d3353f"
+  ]
+}

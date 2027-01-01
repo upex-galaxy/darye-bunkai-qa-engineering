@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ce72d927-075e-4a53-90f2-2056eda2f969",
+    "slug": "qa-w4-myclqhzuavjk-module-fbmx/atc-558a1f32",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e098226c-c7c0-4c46-aee7-be04704b2632",
+        "content": "The TLS matrix is down, input the primary interface so we can generate the COM system!",
+        "expected": "quantifying the system won't do anything, we need to copy the 1080p API bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8768bc2e-b77e-43ba-93e8-6b0049a44cfd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:20:02.420063+00:00",
+    "project_id": "9d6b646e-fd1a-460e-92ab-f86dff620687",
+    "updated_at": "2027-01-01T06:20:02.420063+00:00",
+    "archived_at": null,
+    "user_story_id": "0b5170eb-5f98-41b5-b121-165a45e28dd2",
+    "acceptance_criterion_ids": [
+      "fa42bebb-b86e-4cc7-ab3a-d0f96c9f3989"
+    ]
+  }
+}

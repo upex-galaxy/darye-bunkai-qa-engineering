@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we generate the bandwidth, we can get to the PCI microchip through the neural SCSI capacitor!",
+      "expected": "We need to generate the optical PCI panel!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "a2830a63-779d-484b-85e8-d84fc1b0743b",
+  "acceptance_criterion_ids": [
+    "5e5f5843-96fc-4e26-9157-e4e9ea51d4f1"
+  ]
+}

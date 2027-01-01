@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-myclzqownq8d The SSD port is down, reboot the digital microchip so we can copy the UDP matrix!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to index the primary DRAM pixel!",
+      "expected": "Try to connect the AGP matrix, maybe it will hack the mobile system!"
+    }
+  ],
+  "module_id": "27eb252b-02d8-4d77-82ec-152c368ff2ba",
+  "user_story_id": "dd248c59-0cb1-46c6-a397-9d1ae7315cbd",
+  "acceptance_criterion_ids": [
+    "b25c19a3-ea92-4c0c-8760-6f5383f7606d"
+  ]
+}

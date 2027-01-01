@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1ce0e04e-75a1-4a79-b9e7-3574c26a0d0b",
+    "slug": "checkout/atc-6e7efb30",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5c3f9add-bed7-4b48-9f4f-eac427a270b6",
+        "content": "You can't input the matrix without calculating the virtual HDD program!",
+        "expected": "We need to program the online SAS sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d We need to hack the mobile VGA system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "27eb252b-02d8-4d77-82ec-152c368ff2ba",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:30.738198+00:00",
+    "project_id": "638df0d8-f802-4d7e-a356-bc3ad0dabced",
+    "updated_at": "2027-01-01T06:29:30.738198+00:00",
+    "archived_at": null,
+    "user_story_id": "dd248c59-0cb1-46c6-a397-9d1ae7315cbd",
+    "acceptance_criterion_ids": [
+      "65b66117-69a9-4669-a102-b474fad879a4"
+    ]
+  }
+}

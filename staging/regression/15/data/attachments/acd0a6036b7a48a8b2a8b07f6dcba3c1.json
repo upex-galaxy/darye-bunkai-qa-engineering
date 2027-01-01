@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "141d42ec-884a-4e11-b092-b4e58fb8f179",
+    "atcs": [
+      {
+        "id": "14891ae0-ff9e-4662-a608-e374195e38f6",
+        "steps": [
+          {
+            "id": "ec97dbdf-9f5b-492b-913e-543e9cfdee2e",
+            "note": null,
+            "status": "failed",
+            "content": "We need to connect the 1080p CLI sensor!",
+            "expected": "Use the open-source THX panel, then you can copy the wireless port!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7db67ce4-2c30-4c31-915a-a2e8a477c770",
+            "executed_at": "2027-01-01T06:19:59.179224+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2bf2c5d4-075d-4a5c-8c3e-400906142fa1",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "ae8803eb-cb50-44c2-abb9-321f1c436cca",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "98def8a3-baba-48e7-9ffc-c3b14224e3b9",
+    "created_at": "2027-01-01T06:19:58.855653+00:00",
+    "project_id": "26e363db-553a-464b-b631-f4b79533ba45",
+    "started_at": "2027-01-01T06:19:58.855653+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclqhzuavjk Try to calculate the SSD protocol, maybe it will hack the solid state alarm!",
+    "updated_at": "2027-01-01T06:19:58.855653+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myclqhzuavjk-module-cqt3",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "d5360f76-cf05-470a-9976-278f7b98c755",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "6f89a5a4-6422-4ccb-976b-7daf4f0c03f8",
+    "environment_name": "qa-w4-myclqhzuavjk-env-zohu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

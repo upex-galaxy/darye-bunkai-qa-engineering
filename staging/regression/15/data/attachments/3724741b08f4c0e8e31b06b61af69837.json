@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "cd48b502-fbcd-4a0d-a965-9322b89885e0",
+    "atcs": [
+      {
+        "id": "5a065177-7a6e-4eda-83f0-d7b64d383375",
+        "steps": [
+          {
+            "id": "06c0f8e6-1afb-4af5-bb95-de7402f76268",
+            "note": null,
+            "status": "passed",
+            "content": "The JSON card is down, back up the haptic monitor so we can program the SMTP alarm!",
+            "expected": "You can't navigate the monitor without indexing the digital RSS transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2041448a-7919-4817-ae0f-9aceedd6c174",
+            "executed_at": "2027-01-01T06:25:29.373111+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "23d80809-d491-48f4-b4c2-e346e351e035",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-myclz6u6rx36 Use the bluetooth SMTP alarm, then you can index the optical array!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "a68d56b2-b8a0-480b-9300-4a504c9096b4",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "6392ffd7-bdf9-43f3-b45e-36cf23d2bda7",
+    "created_at": "2027-01-01T06:25:29.051004+00:00",
+    "project_id": "ad9d1341-5f29-4381-95f9-d1575f5bb748",
+    "started_at": "2027-01-01T06:25:29.051004+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclz6u6rx36 If we connect the driver, we can get to the API driver through the auxiliary CLI alarm!",
+    "updated_at": "2027-01-01T06:25:29.559168+00:00",
+    "finished_at": "2027-01-01T06:25:29.559168+00:00",
+    "module_name": "qa-w4-myclz6u6rx36-module-bxxn",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "8600b2ab-1c62-4177-b9cd-bcafefdec597",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "467b279e-4130-458b-b878-71329dd30588",
+    "environment_name": "qa-w4-myclz6u6rx36-env-1xkf",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

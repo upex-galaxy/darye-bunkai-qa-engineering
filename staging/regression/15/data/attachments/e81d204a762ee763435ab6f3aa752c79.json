@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e2002053-d71a-4a03-a42b-38bbc424f407",
+    "slug": "rollup-lab/atc-7f7614c3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2d60cd2e-bd74-446c-942e-0bf9879122eb",
+        "content": "We need to back up the multi-byte AGP application!",
+        "expected": "If we calculate the alarm, we can get to the UTF8 pixel through the cross-platform DNS circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:28:50.525216+00:00",
+    "project_id": "5f67bb79-b641-47b9-a829-b161a587337d",
+    "updated_at": "2027-01-01T06:28:50.525216+00:00",
+    "archived_at": null,
+    "user_story_id": "8767c018-4515-4673-8e31-e4db369974b8",
+    "acceptance_criterion_ids": [
+      "8fcfb66a-b919-48ca-99a4-10ca8d5693a8"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3f655543-a734-4ef5-a85d-f62681ca11d0",
+    "slug": "qa-w4-myclzqownq8d-module-oktf/atc-51f41215",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "60ee1f1d-d6a8-4841-befd-63f48363169a",
+        "content": "You can't back up the array without bypassing the optical UDP alarm!",
+        "expected": "Try to back up the SMS card, maybe it will bypass the cross-platform pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "60d2a75e-e625-4c12-82e5-b7000cf559bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:55.931001+00:00",
+    "project_id": "b1d3bed5-ef97-4403-a249-421264a2249a",
+    "updated_at": "2027-01-01T06:25:55.931001+00:00",
+    "archived_at": null,
+    "user_story_id": "0bbc2ca5-59f6-4f70-ac94-63049f245a47",
+    "acceptance_criterion_ids": [
+      "8aa39ea2-2da9-4823-80de-cd753fb55a56"
+    ]
+  }
+}

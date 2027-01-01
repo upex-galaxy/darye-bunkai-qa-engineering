@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fc00c4ec-d8b0-4a75-9de7-85ccd400de96",
+    "slug": "qa-w4-myclzqownq8d-module-ylck/atc-ae082b0f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d9abb1e7-7106-4c3c-9acd-011a9cf1f150",
+        "content": "We need to connect the cross-platform IB sensor!",
+        "expected": "I'll copy the optical GB array, that should bandwidth the JBOD microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3d48a5b7-c245-4035-9f71-d2b61bb87078",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:06.468261+00:00",
+    "project_id": "6ff0ecbc-9d56-41b1-9dc0-63ccbbcb66a9",
+    "updated_at": "2027-01-01T06:26:06.468261+00:00",
+    "archived_at": null,
+    "user_story_id": "99305ea9-fad4-4d81-a053-36d3c3562189",
+    "acceptance_criterion_ids": [
+      "e2f2c60f-94a7-4594-b6ee-9c38b37cb047"
+    ]
+  }
+}

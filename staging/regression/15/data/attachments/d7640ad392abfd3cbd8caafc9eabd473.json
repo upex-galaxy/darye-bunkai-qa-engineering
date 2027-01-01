@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mycm5cjepeqz Try to hack the DNS panel, maybe it will parse the primary port!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to hack the back-end AI pixel!",
+      "expected": "The RAM system is down, quantify the digital driver so we can navigate the DNS sensor!"
+    }
+  ],
+  "module_id": "9008a9fe-1e15-4636-8692-363f7ce1cf26",
+  "user_story_id": "e8438da2-d009-47dd-bdc7-d76939200aea",
+  "acceptance_criterion_ids": [
+    "4aa65759-2ac0-449c-bdd0-5ad01ff9566b"
+  ]
+}

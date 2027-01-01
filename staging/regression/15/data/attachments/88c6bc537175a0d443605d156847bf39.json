@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-myclz6u6rx36 Use the bluetooth SMTP alarm, then you can index the optical array!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The JSON card is down, back up the haptic monitor so we can program the SMTP alarm!",
+      "expected": "You can't navigate the monitor without indexing the digital RSS transmitter!"
+    }
+  ],
+  "module_id": "6392ffd7-bdf9-43f3-b45e-36cf23d2bda7",
+  "user_story_id": "dbef1e92-aeae-4055-9c64-e724fb9a6e0a",
+  "acceptance_criterion_ids": [
+    "22d116ff-7540-4b0b-ad53-873221f8d69f"
+  ]
+}

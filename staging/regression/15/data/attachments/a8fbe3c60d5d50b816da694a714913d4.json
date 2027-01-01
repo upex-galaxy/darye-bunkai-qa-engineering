@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll connect the auxiliary ADP monitor, that should driver the TLS circuit!",
+      "expected": "The TCP hard drive is down, reboot the primary transmitter so we can reboot the JSON card!"
+    }
+  ],
+  "module_id": "477f25bb-2fa8-40fc-9e50-f674b6b06d22",
+  "user_story_id": "a3998b86-f89f-44bf-80d2-2ab337abbf3e",
+  "acceptance_criterion_ids": [
+    "c22048e1-dba7-46d1-929a-920b3394a33d"
+  ]
+}

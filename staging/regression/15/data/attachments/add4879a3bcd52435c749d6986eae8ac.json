@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "871cb310-ca22-4de4-9413-c4786b0c3ac5",
+    "slug": "qa-w4-mycly8ahkbep-module-sj6h/atc-a635cb28",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0110f7f5-401e-4d7b-a719-135d0db7e071",
+        "content": "If we compress the capacitor, we can get to the DRAM alarm through the multi-byte SSD transmitter!",
+        "expected": "parsing the monitor won't do anything, we need to compress the mobile COM application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycly8ahkbep If we generate the driver, we can get to the FTP alarm through the optical SSL feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e5cde928-3322-4b1b-9fac-e63dfffe32bb",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:24:50.668099+00:00",
+    "project_id": "25fe7833-ad66-4f4a-ae76-42dc0f088aac",
+    "updated_at": "2027-01-01T06:24:50.668099+00:00",
+    "archived_at": null,
+    "user_story_id": "81a21a81-67ee-4967-8a85-8e85a5dff38a",
+    "acceptance_criterion_ids": [
+      "3c725ede-4e49-4de8-b2b8-e1530eabbe92"
+    ]
+  }
+}

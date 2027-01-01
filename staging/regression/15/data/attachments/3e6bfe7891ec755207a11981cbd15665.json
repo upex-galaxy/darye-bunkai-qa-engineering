@@ -1,0 +1,24 @@
+{
+  "user": {
+    "id": "e56b21e4-ff3c-424a-9f9b-951958d137b0",
+    "email": "bk-auto-so1-6f6086@olkiveneat.resend.app"
+  },
+  "session": {
+    "access_token": "***",
+    "refresh_token": "***",
+    "expires_at": 1798787955,
+    "token_type": "***"
+  },
+  "pat": {
+    "token": "***",
+    "id": "93576717-a4db-497c-896b-4f2aeed10304",
+    "name": "qa-w4-myclqhzuavjk-bk2447-so1-tc16-1",
+    "scopes": [
+      "atc:read",
+      "atc:write",
+      "run:execute"
+    ],
+    "expires_at": "2027-01-02T06:19:15.775+00:00"
+  },
+  "warning": "Store the PAT token now — it cannot be retrieved later."
+}

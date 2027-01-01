@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "compressing the alarm won't do anything, we need to reboot the neural TLS system!",
+      "expected": "overriding the card won't do anything, we need to parse the redundant UDP matrix!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "5736c2fc-2bb4-4d70-ad6b-7e73a79a4215",
+  "acceptance_criterion_ids": [
+    "3ff9da6a-d50a-4d45-a673-f7ff40344a95"
+  ]
+}

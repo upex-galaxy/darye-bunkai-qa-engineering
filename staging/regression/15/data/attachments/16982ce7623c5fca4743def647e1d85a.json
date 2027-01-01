@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "becd56a7-b529-4526-80b5-95336ae932ea",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "121233e0-12c2-4fe1-bc6f-cd6e1d3e9cce",
+      "atcs": [
+        {
+          "id": "8a64dd4a-535f-442e-9be8-a112d492a6f6",
+          "slug": "checkout/atc-c7b05b1f",
+          "test": {
+            "id": "84efebc0-7a87-4903-9ad2-7f7b474ad612",
+            "title": "qa-w4-myclqhzuavjk Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-myclqhzuavjk Try to quantify the PCI sensor, maybe it will reboot the redundant program!",
+          "module": {
+            "id": "18b30ea4-c9b2-40a1-97f5-e7dd871af38b",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "73a5b736-ae86-456a-b619-328c8d78a494",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2027-01-01T06:20:16.667422+00:00",
+            "finished_at": "2027-01-01T06:20:17.349097+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "5bd3929d-6f69-4b67-ab65-8adc98c3113d",
+      "atcs": [
+        {
+          "id": "2fb1e15f-35f2-4c97-b81c-5c8d0da61a76",
+          "slug": "checkout/atc-84b67ec8",
+          "test": {
+            "id": "84efebc0-7a87-4903-9ad2-7f7b474ad612",
+            "title": "qa-w4-myclqhzuavjk Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-myclqhzuavjk The RSS bus is down, input the optical microchip so we can reboot the UTF8 panel!",
+          "module": {
+            "id": "18b30ea4-c9b2-40a1-97f5-e7dd871af38b",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "73a5b736-ae86-456a-b619-328c8d78a494",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2027-01-01T06:20:16.667422+00:00",
+            "finished_at": "2027-01-01T06:20:17.349097+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

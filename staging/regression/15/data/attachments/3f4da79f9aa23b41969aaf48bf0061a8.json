@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to generate the cross-platform EXE program!",
+      "expected": "If we generate the interface, we can get to the SMS application through the neural SSD bandwidth!"
+    }
+  ],
+  "module_id": "477f25bb-2fa8-40fc-9e50-f674b6b06d22",
+  "user_story_id": "a3998b86-f89f-44bf-80d2-2ab337abbf3e",
+  "acceptance_criterion_ids": [
+    "c22048e1-dba7-46d1-929a-920b3394a33d"
+  ]
+}

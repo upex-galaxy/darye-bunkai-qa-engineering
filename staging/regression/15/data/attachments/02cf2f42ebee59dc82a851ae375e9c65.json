@@ -1,0 +1,16 @@
+{
+  "title": "Pair 2 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "calculating the card won't do anything, we need to index the online RSS bus!",
+      "expected": "Use the neural THX alarm, then you can synthesize the optical hard drive!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "721f4131-d743-47d2-beee-cecd368afe4a",
+  "acceptance_criterion_ids": [
+    "a1f53ff5-c743-4c79-81ca-6575f6f2997c"
+  ]
+}

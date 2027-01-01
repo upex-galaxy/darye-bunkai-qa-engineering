@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-myclvvymxvpb We need to override the optical IP sensor!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "navigating the feed won't do anything, we need to program the primary RAM system!",
+      "expected": "generating the system won't do anything, we need to program the back-end USB driver!"
+    }
+  ],
+  "module_id": "fee516ec-a694-4ed7-b2ea-8ff21f217f50",
+  "user_story_id": "5e236baf-7eaf-4cb2-8c6c-73e3312b923d",
+  "acceptance_criterion_ids": [
+    "1c7d3bd6-a88b-47a5-81f4-d8ab117f52d7"
+  ]
+}

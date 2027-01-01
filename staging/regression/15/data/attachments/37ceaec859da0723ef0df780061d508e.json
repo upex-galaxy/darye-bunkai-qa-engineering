@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "af022da5-1443-49d4-bd31-48fe5d35fbf4",
+    "slug": "nested-lab/atc-6dc9216a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0ba582ae-9070-4634-8c8e-4ecf08df17f5",
+        "content": "You can't parse the card without calculating the auxiliary SDD panel!",
+        "expected": "Use the wireless ASCII port, then you can back up the bluetooth bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Nested parent probe",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "68fb440c-af5b-4f8b-9158-eddf9ddce48e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:02.571778+00:00",
+    "project_id": "356a8523-49c4-44f2-8150-599b9a4512c1",
+    "updated_at": "2027-01-01T06:29:02.571778+00:00",
+    "archived_at": null,
+    "user_story_id": "ef3271f9-8132-4adf-8c5f-b0e2e241a735",
+    "acceptance_criterion_ids": [
+      "926ab9be-d659-42c5-8b04-1619e55a5751"
+    ]
+  }
+}

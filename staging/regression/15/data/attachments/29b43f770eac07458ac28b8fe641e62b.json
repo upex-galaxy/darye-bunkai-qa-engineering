@@ -1,0 +1,16 @@
+{
+  "title": "Pair 6 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we transmit the pixel, we can get to the SDD card through the 1080p COM bus!",
+      "expected": "The SDD feed is down, override the auxiliary circuit so we can hack the DRAM interface!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "a2830a63-779d-484b-85e8-d84fc1b0743b",
+  "acceptance_criterion_ids": [
+    "5e5f5843-96fc-4e26-9157-e4e9ea51d4f1"
+  ]
+}

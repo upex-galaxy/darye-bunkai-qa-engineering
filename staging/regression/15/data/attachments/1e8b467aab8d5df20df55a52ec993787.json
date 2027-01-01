@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't parse the panel without parsing the neural PNG hard drive!",
+      "expected": "We need to connect the haptic SMTP alarm!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "8767c018-4515-4673-8e31-e4db369974b8",
+  "acceptance_criterion_ids": [
+    "8fcfb66a-b919-48ca-99a4-10ca8d5693a8"
+  ]
+}

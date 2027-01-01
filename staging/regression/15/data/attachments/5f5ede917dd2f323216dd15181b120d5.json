@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "e60b5111-0779-4bf3-92a3-f83061fce4f3",
+    "atcs": [
+      {
+        "id": "6543dda3-f50c-49df-a4fe-c69941dd8d30",
+        "steps": [
+          {
+            "id": "37efb3c1-a89e-4c9f-9aa7-9ed98dbdd109",
+            "note": null,
+            "status": "skipped",
+            "content": "Use the online FTP port, then you can quantify the back-end feed!",
+            "expected": "Try to back up the SQL bandwidth, maybe it will program the optical firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "84ac4ea6-56fe-4f1d-8051-b3b8965775d3",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "2658b05b-8651-4c90-ad4a-0c0546cc20a8",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "01e280e5-3d42-41e7-a67f-90fe858de602",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "60d2a75e-e625-4c12-82e5-b7000cf559bd",
+    "created_at": "2027-01-01T06:25:59.580213+00:00",
+    "project_id": "b1d3bed5-ef97-4403-a249-421264a2249a",
+    "started_at": "2027-01-01T06:25:59.580213+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d We need to index the back-end SCSI protocol!",
+    "updated_at": "2027-01-01T06:25:59.741756+00:00",
+    "finished_at": "2027-01-01T06:25:59.741756+00:00",
+    "module_name": "qa-w4-myclzqownq8d-module-oktf",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "64a9ee30-e621-4af7-80d6-305a0083cea3",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c177cfa4-76fb-480e-81b1-1587f5080360",
+    "environment_name": "qa-w4-myclzqownq8d-env-6n1c",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

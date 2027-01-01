@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "678ba532-ccd6-44e3-b0b1-bac12fc87283",
+    "slug": "qa-w4-myclxurzmw8k-module-jbx7/atc-7cedf735",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1f60a3b6-db99-4917-9d8d-af43bdef6fa9",
+        "content": "I'll calculate the auxiliary GB firewall, that should program the FTP driver!",
+        "expected": "If we back up the bandwidth, we can get to the GB program through the back-end TCP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclxurzmw8k If we transmit the program, we can get to the SSD bandwidth through the 1080p THX bandwidth!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "7dac08e9-c9dc-4829-a3f1-503e9bc2555d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:24:18.338041+00:00",
+    "project_id": "7987a8c9-ea56-4d39-bd82-695d09813c78",
+    "updated_at": "2027-01-01T06:24:18.338041+00:00",
+    "archived_at": null,
+    "user_story_id": "1a03a3a9-b22f-4abc-8b74-6679afa12dff",
+    "acceptance_criterion_ids": [
+      "c677f2f3-1c1e-4eb8-99bf-64157dd4038a"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b7254df7-11e0-4a8a-ad47-4bfe274d658c",
+    "slug": "qa-w4-myclzqownq8d-module-lo1f/atc-f76873c4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0f330913-e43b-4a43-b02e-157a5fe9eb47",
+        "content": "I'll connect the auxiliary ADP monitor, that should driver the TLS circuit!",
+        "expected": "The TCP hard drive is down, reboot the primary transmitter so we can reboot the JSON card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "477f25bb-2fa8-40fc-9e50-f674b6b06d22",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:45.188257+00:00",
+    "project_id": "6b201c10-7709-4b73-8538-4e10de121eb9",
+    "updated_at": "2027-01-01T06:25:45.188257+00:00",
+    "archived_at": null,
+    "user_story_id": "a3998b86-f89f-44bf-80d2-2ab337abbf3e",
+    "acceptance_criterion_ids": [
+      "c22048e1-dba7-46d1-929a-920b3394a33d"
+    ]
+  }
+}

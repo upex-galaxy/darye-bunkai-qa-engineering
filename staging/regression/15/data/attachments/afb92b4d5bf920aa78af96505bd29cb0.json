@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "59184734-bdc0-4de7-9edf-bf9f677f1b2f",
+    "slug": "qa-w4-myclzqownq8d-module-lo1f/atc-769b17a9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "50838a1a-8382-4cdf-a504-93443d50315d",
+        "content": "Use the solid state HTTP matrix, then you can bypass the haptic monitor!",
+        "expected": "Use the back-end SQL microchip, then you can navigate the solid state protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "477f25bb-2fa8-40fc-9e50-f674b6b06d22",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:46.455345+00:00",
+    "project_id": "6b201c10-7709-4b73-8538-4e10de121eb9",
+    "updated_at": "2027-01-01T06:25:46.455345+00:00",
+    "archived_at": null,
+    "user_story_id": "a3998b86-f89f-44bf-80d2-2ab337abbf3e",
+    "acceptance_criterion_ids": [
+      "c22048e1-dba7-46d1-929a-920b3394a33d"
+    ]
+  }
+}

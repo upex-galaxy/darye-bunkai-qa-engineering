@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "90b2f5d2-e670-4e16-bf04-26ddb0934504",
+    "slug": "checkout/atc-08eaebc4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f768429b-9296-4061-b096-7c9df1a250c2",
+        "content": "We need to index the primary DRAM pixel!",
+        "expected": "Try to connect the AGP matrix, maybe it will hack the mobile system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d The SSD port is down, reboot the digital microchip so we can copy the UDP matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "27eb252b-02d8-4d77-82ec-152c368ff2ba",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:30.379798+00:00",
+    "project_id": "638df0d8-f802-4d7e-a356-bc3ad0dabced",
+    "updated_at": "2027-01-01T06:29:30.379798+00:00",
+    "archived_at": null,
+    "user_story_id": "dd248c59-0cb1-46c6-a397-9d1ae7315cbd",
+    "acceptance_criterion_ids": [
+      "b25c19a3-ea92-4c0c-8760-6f5383f7606d"
+    ]
+  }
+}

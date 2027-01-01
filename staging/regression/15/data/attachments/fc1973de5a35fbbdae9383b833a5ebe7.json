@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5708b5e6-cde6-4061-9817-d0aace343283",
+    "slug": "checkout/atc-ebbe4c6a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f1df8732-54ad-4539-a79b-9ca36e300d03",
+        "content": "I'll index the wireless HEX matrix, that should matrix the HEX bus!",
+        "expected": "The JSON sensor is down, copy the mobile array so we can bypass the IP sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycm4yrvneyn The SQL circuit is down, bypass the cross-platform circuit so we can override the OCR card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "db3703a2-64a3-4f7c-a9b2-bbf5a09e0bd8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:59.541948+00:00",
+    "project_id": "0dc64dbd-6554-47e0-ac51-4bf973e20b28",
+    "updated_at": "2027-01-01T06:29:59.541948+00:00",
+    "archived_at": null,
+    "user_story_id": "8ddc67a4-0ba9-48a5-90a5-f2ed008521ea",
+    "acceptance_criterion_ids": [
+      "ba2d65da-4946-45e9-966b-c4bba2f5527e"
+    ]
+  }
+}

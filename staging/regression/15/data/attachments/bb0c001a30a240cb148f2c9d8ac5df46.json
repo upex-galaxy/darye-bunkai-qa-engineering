@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to navigate the optical COM system!",
+      "expected": "Use the virtual RAM sensor, then you can parse the bluetooth bandwidth!"
+    }
+  ],
+  "module_id": "3d48a5b7-c245-4035-9f71-d2b61bb87078",
+  "user_story_id": "99305ea9-fad4-4d81-a053-36d3c3562189",
+  "acceptance_criterion_ids": [
+    "e2f2c60f-94a7-4594-b6ee-9c38b37cb047"
+  ]
+}

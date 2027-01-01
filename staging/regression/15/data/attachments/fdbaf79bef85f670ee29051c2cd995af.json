@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "5ccd0478-493a-4f7a-9474-05cc6bdc49c3",
+    "atcs": [
+      {
+        "id": "ce37fe08-6674-41c3-aed5-bdfbfc46a1e9",
+        "steps": [
+          {
+            "id": "53480712-a9d6-4731-be57-ef9589a7ae6b",
+            "note": null,
+            "status": "pending",
+            "content": "We need to copy the mobile SSD matrix!",
+            "expected": "I'll connect the redundant RAM interface, that should interface the DNS circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "4501ecea-7cfa-44cb-9998-d81f1eb33ecd",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "25a37d73-72a1-4443-a766-5317d99ab08c",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-myclxebmwe5c I'll generate the cross-platform THX monitor, that should program the SSD application!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "d7feb821-7ab7-4f14-a49a-42d46e425630",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "ba19fb6f-5cf5-4a2c-a74a-80b3eacf40d9",
+    "created_at": "2027-01-01T06:23:57.04154+00:00",
+    "project_id": "bb3aff8f-abde-4da1-872e-8c6b72c597fd",
+    "started_at": "2027-01-01T06:23:57.04154+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclxebmwe5c parsing the sensor won't do anything, we need to parse the cross-platform HDD sensor!",
+    "updated_at": "2027-01-01T06:23:57.04154+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myclxebmwe5c-module-glc6",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0ce88e50-0d07-4391-b712-7fcac3e0dc7d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "cc79bce3-b4f4-4f76-9060-61ce000249c5",
+    "environment_name": "qa-w4-myclxebmwe5c-env-gzlu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

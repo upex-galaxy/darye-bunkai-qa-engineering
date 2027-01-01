@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a QR code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "backing up the transmitter won't do anything, we need to quantify the optical USB array!",
+      "expected": "Use the auxiliary HTTP panel, then you can parse the wireless interface!"
+    }
+  ],
+  "module_id": "db9fa5c3-9658-479d-a8d6-cedce131d35e",
+  "user_story_id": "89b79de8-2834-483d-8240-cfdfe9f5c2f5",
+  "acceptance_criterion_ids": [
+    "b3f55743-5957-494c-8e86-d22ba03f4bcb"
+  ]
+}

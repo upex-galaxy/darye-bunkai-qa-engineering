@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "43199d6f-24c7-4406-b975-6f51f3da7cfc",
+    "atcs": [
+      {
+        "id": "7c86068f-eb71-4f9d-af10-951974d3e17b",
+        "steps": [
+          {
+            "id": "abf5c8f1-dab9-4aa4-8a9c-d6ccfce0f590",
+            "note": null,
+            "status": "passed",
+            "content": "You can't parse the card without calculating the auxiliary SDD panel!",
+            "expected": "Use the wireless ASCII port, then you can back up the bluetooth bus!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0ba582ae-9070-4634-8c8e-4ecf08df17f5",
+            "executed_at": "2027-01-01T06:29:03.905093+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "af022da5-1443-49d4-bd31-48fe5d35fbf4",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "092d0549-d28b-4016-98b3-d7d9078a110a",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "68fb440c-af5b-4f8b-9158-eddf9ddce48e",
+    "created_at": "2027-01-01T06:29:03.697974+00:00",
+    "project_id": "356a8523-49c4-44f2-8150-599b9a4512c1",
+    "started_at": "2027-01-01T06:29:03.697974+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d Use the mobile SSD pixel, then you can parse the online circuit!",
+    "updated_at": "2027-01-01T06:29:03.697974+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "1544aa30-b53b-4f59-9db2-b7fe461cbc63",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5950b09d-d230-4d1a-b889-a0b270363467",
+    "environment_name": "qa-w4-myclzqownq8d-env-z5tp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "580545d3-4641-4beb-b323-145b9ff8f7c8",
+    "slug": "qa-w4-myclzqownq8d-module-p7qq/atc-d5c5d57e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4c72b44d-ebac-4dea-88d1-4154c943010b",
+        "content": "I'll compress the haptic IB array, that should bus the DRAM array!",
+        "expected": "You can't index the array without generating the virtual API matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5f676622-9243-4a14-89f6-86528c1ac4ce",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:41.743624+00:00",
+    "project_id": "38c73671-fc07-4e40-9c20-ec4f74ccbeaf",
+    "updated_at": "2027-01-01T06:26:41.743624+00:00",
+    "archived_at": null,
+    "user_story_id": "2cf74bf6-f59a-4d86-af6d-ae7c30dc904b",
+    "acceptance_criterion_ids": [
+      "90ba652b-fec3-4d05-a405-2ae94af4d75d"
+    ]
+  }
+}

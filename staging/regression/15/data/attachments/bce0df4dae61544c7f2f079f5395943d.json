@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2630f623-ae26-49d7-a905-090f2dbb564a",
+    "slug": "checkout/atc-04a84510",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5666d460-5993-486b-90a1-305b0e6d1911",
+        "content": "overriding the pixel won't do anything, we need to copy the neural UDP system!",
+        "expected": "You can't index the application without bypassing the redundant AI pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d I'll synthesize the virtual DNS monitor, that should hard drive the HTTP capacitor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "713d552b-d5e8-440e-9b84-e98408de8a86",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:42.399246+00:00",
+    "project_id": "7c7adff3-b5b6-4bc3-a5df-63a4d6ad52b6",
+    "updated_at": "2027-01-01T06:29:42.399246+00:00",
+    "archived_at": null,
+    "user_story_id": "58bdd0c8-688b-4787-89f7-4105fd8a96b8",
+    "acceptance_criterion_ids": [
+      "7de0e5ee-82cd-4882-a3b3-2a64f130375d"
+    ]
+  }
+}

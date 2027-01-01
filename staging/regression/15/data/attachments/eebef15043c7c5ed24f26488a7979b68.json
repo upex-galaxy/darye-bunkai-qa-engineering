@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e6e9f82e-11f6-47bb-8a06-3e8f7155d44d",
+    "slug": "qa-w4-myclzqownq8d-module-w51f/atc-02b1ca4a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0e7c8c63-ea82-4093-8d73-a5554f5756fa",
+        "content": "backing up the transmitter won't do anything, we need to quantify the optical USB array!",
+        "expected": "Use the auxiliary HTTP panel, then you can parse the wireless interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "db9fa5c3-9658-479d-a8d6-cedce131d35e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:28:39.440265+00:00",
+    "project_id": "f817860b-2879-4f99-a45b-0a19ca01bf95",
+    "updated_at": "2027-01-01T06:28:39.440265+00:00",
+    "archived_at": null,
+    "user_story_id": "89b79de8-2834-483d-8240-cfdfe9f5c2f5",
+    "acceptance_criterion_ids": [
+      "b3f55743-5957-494c-8e86-d22ba03f4bcb"
+    ]
+  }
+}

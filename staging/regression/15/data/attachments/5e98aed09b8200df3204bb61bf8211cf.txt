@@ -1,0 +1,17 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/f7abc7ac-cd46-495a-b78e-ffe2e47e610f/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/62eb5e0f-16b3-452c-9ea6-8c032c8a30d4/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/62eb5e0f-16b3-452c-9ea6-8c032c8a30d4/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/62eb5e0f-16b3-452c-9ea6-8c032c8a30d4/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/c745c1ca-26b4-4b09-ba29-e3131116ffb4/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/c745c1ca-26b4-4b09-ba29-e3131116ffb4/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/b74d5c85-6204-451e-831e-3255115839c0/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/c745c1ca-26b4-4b09-ba29-e3131116ffb4/user-stories
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/e6a6b65b-91e5-4304-8024-da00036817d0
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/b74d5c85-6204-451e-831e-3255115839c0/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/f7abc7ac-cd46-495a-b78e-ffe2e47e610f/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/43087786-505b-4409-8304-336653b6a6c1/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/48b79e78-69cf-43ba-a415-7c52a25112f2/user-stories
+✅ [BK-2761] showsNotFoundForStoryOfAnotherProject - PASS (1200ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/f7abc7ac-cd46-495a-b78e-ffe2e47e610f

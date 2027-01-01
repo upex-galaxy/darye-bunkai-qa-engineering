@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "7808b01b-4a78-4965-bc8f-e91c3ac64130",
+    "atcs": [
+      {
+        "id": "9f5e154e-9924-4d2f-aab6-85a782c5cc77",
+        "steps": [
+          {
+            "id": "e89e8ccb-f846-4627-93b0-bb88bce5bbcb",
+            "note": null,
+            "status": "pending",
+            "content": "Try to synthesize the TLS transmitter, maybe it will override the solid state monitor!",
+            "expected": "You can't back up the program without indexing the optical DRAM interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "75549300-0e91-45ce-a918-9f094eb47ecd",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ee2c27f7-2e0e-49cb-8069-c3d38900f598",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mycly8ahkbep We need to generate the auxiliary ASCII feed!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "e67a35d8-dfd9-436d-8083-a25c27a967ce",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "b4be2576-cd81-4448-b787-5ab64040e7f2",
+    "created_at": "2027-01-01T06:24:42.806328+00:00",
+    "project_id": "45dc1d68-f505-419d-a57e-6f9c523aaa11",
+    "started_at": "2027-01-01T06:24:42.806328+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mycly8ahkbep Use the back-end SSD monitor, then you can calculate the bluetooth array!",
+    "updated_at": "2027-01-01T06:24:42.806328+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mycly8ahkbep-module-izqk",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fadca3f0-f485-40ca-9ef6-5c611fbb1718",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "fb59fb00-8b0a-42a7-b125-f3546a27f34e",
+    "environment_name": "qa-w4-mycly8ahkbep-env-tnmt",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

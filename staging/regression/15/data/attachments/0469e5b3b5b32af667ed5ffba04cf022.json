@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dfb830c1-7fb4-402c-9754-1db52a41197d",
+    "slug": "qa-w4-myclz6u6rx36-module-fqyd/atc-e079486a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9695d612-fe35-412a-946c-72178b517840",
+        "content": "The SAS card is down, bypass the bluetooth bandwidth so we can copy the ADP firewall!",
+        "expected": "You can't connect the matrix without programming the 1080p SMTP system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclz6u6rx36 Use the solid state XML firewall, then you can bypass the auxiliary application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "dab3991f-9628-49db-a2c0-63bf45f56ec3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:19.392001+00:00",
+    "project_id": "075031ea-6ca5-4c71-b0bd-04350283692c",
+    "updated_at": "2027-01-01T06:25:19.392001+00:00",
+    "archived_at": null,
+    "user_story_id": "0386f9a4-41d8-46e7-bc6c-9d5c0434258f",
+    "acceptance_criterion_ids": [
+      "66b86cce-8150-429f-85e4-18f8e736eee8"
+    ]
+  }
+}

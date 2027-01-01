@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mycm4yrvneyn Try to override the IB sensor, maybe it will copy the redundant transmitter!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The IP panel is down, hack the 1080p bandwidth so we can copy the AGP system!",
+      "expected": "You can't hack the sensor without backing up the auxiliary JBOD array!"
+    }
+  ],
+  "module_id": "d41ec989-bf53-4021-afb5-a7caf5b557c2",
+  "user_story_id": "4c1a9d76-7712-417c-8b15-252d3013327d",
+  "acceptance_criterion_ids": [
+    "a2cd9f9a-aa6e-4556-abf7-28cd5c4eebb7"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "51224aaf-cca9-42ef-9e85-27f390d35575",
+    "atcs": [
+      {
+        "id": "9dafae87-e2a0-4ab8-b557-20282896465d",
+        "steps": [
+          {
+            "id": "bd695e6c-79fd-44b0-974d-62e816422681",
+            "note": null,
+            "status": "failed",
+            "content": "You can't generate the circuit without transmitting the open-source THX system!",
+            "expected": "I'll reboot the 1080p HTTP pixel, that should bus the PCI card!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "c1fd8e86-5d87-4f44-a84b-2084178fa282",
+            "executed_at": "2027-01-01T06:20:05.739239+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "89ff3e59-7182-4b33-a8d3-99916bc0973e",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "47b22eb4-61d7-4b68-842b-35b5e2706a44",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "9547b843-baa5-4529-86d4-a72ee3607ead",
+    "created_at": "2027-01-01T06:20:05.500808+00:00",
+    "project_id": "0ca104e1-7b42-4659-afa6-d25356588488",
+    "started_at": "2027-01-01T06:20:05.500808+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclqhzuavjk Use the neural DNS interface, then you can navigate the wireless program!",
+    "updated_at": "2027-01-01T06:20:05.938339+00:00",
+    "finished_at": "2027-01-01T06:20:05.938339+00:00",
+    "module_name": "qa-w4-myclqhzuavjk-module-htyr",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "193ef918-a250-4860-a19c-17c7ccefb747",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "989939c9-8ddf-4517-a9a0-088f6a9bb1a3",
+    "environment_name": "qa-w4-myclqhzuavjk-env-xdq8",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

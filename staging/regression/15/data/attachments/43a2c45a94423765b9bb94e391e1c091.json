@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "50e2827c-1056-47f5-b9ac-4ee875c0ed2f",
+    "slug": "rollup-lab/atc-ab0554a8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0b238acc-4aa5-4d0f-9bd2-cb26c2730a98",
+        "content": "compressing the alarm won't do anything, we need to reboot the neural TLS system!",
+        "expected": "overriding the card won't do anything, we need to parse the redundant UDP matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 3 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:28:49.705071+00:00",
+    "project_id": "5f67bb79-b641-47b9-a829-b161a587337d",
+    "updated_at": "2027-01-01T06:28:49.705071+00:00",
+    "archived_at": null,
+    "user_story_id": "5736c2fc-2bb4-4d70-ad6b-7e73a79a4215",
+    "acceptance_criterion_ids": [
+      "3ff9da6a-d50a-4d45-a673-f7ff40344a95"
+    ]
+  }
+}

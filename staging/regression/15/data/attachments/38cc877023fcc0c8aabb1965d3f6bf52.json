@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we index the bandwidth, we can get to the JSON array through the redundant SSD sensor!",
+      "expected": "If we navigate the application, we can get to the THX firewall through the mobile TCP port!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "ac8e9995-7a4a-4a17-99c6-46bafd3cf4a4",
+  "acceptance_criterion_ids": [
+    "acce4278-e9ed-4e0f-92ff-561784078f67"
+  ]
+}

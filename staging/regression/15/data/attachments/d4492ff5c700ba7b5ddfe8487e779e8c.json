@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3e35ef2e-d200-41ff-8720-e669ea960a05",
+    "slug": "search/atc-e9c1083f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "eb583267-4d23-4c97-bb18-5504b85c3330",
+        "content": "Try to navigate the ASCII driver, maybe it will override the primary driver!",
+        "expected": "We need to copy the back-end RAM protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d If we quantify the panel, we can get to the AI port through the optical ADP driver!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2f80c773-3295-4ce3-b42e-3a5a8b9d1a72",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:24.232408+00:00",
+    "project_id": "5df0d839-0f97-4cf7-ae47-cefec027baf6",
+    "updated_at": "2027-01-01T06:29:24.232408+00:00",
+    "archived_at": null,
+    "user_story_id": "6bde04aa-875c-4a58-b9f0-722fae80ce12",
+    "acceptance_criterion_ids": [
+      "211bf7ac-c8c1-4200-b4ba-638c216377dd"
+    ]
+  }
+}

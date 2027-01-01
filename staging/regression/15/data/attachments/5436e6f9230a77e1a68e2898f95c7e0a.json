@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b17be40d-c7c7-4421-85fb-3b1b7dd89794",
+    "slug": "qa-w4-myclvvymxvpb-module-bkoa/atc-b3f4bb1c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4982a0f2-d3ba-40c8-83cb-d091a4d81cce",
+        "content": "The SSD panel is down, transmit the redundant panel so we can copy the COM circuit!",
+        "expected": "generating the matrix won't do anything, we need to synthesize the neural HEX application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclvvymxvpb transmitting the sensor won't do anything, we need to synthesize the optical SAS microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f59d82ef-5de9-4a99-be72-d109a157171e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:23:37.938573+00:00",
+    "project_id": "5127b63a-4596-4240-a39b-f08bf49803c7",
+    "updated_at": "2027-01-01T06:23:37.938573+00:00",
+    "archived_at": null,
+    "user_story_id": "8e744a8a-ee78-47a2-81e1-09b05b06d6f3",
+    "acceptance_criterion_ids": [
+      "c7c60b99-aa2b-4e7a-b0b2-282630ecbae0"
+    ]
+  }
+}

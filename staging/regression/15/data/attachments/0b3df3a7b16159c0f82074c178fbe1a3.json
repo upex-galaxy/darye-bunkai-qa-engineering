@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2658b05b-8651-4c90-ad4a-0c0546cc20a8",
+    "slug": "qa-w4-myclzqownq8d-module-oktf/atc-339115a6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "84ac4ea6-56fe-4f1d-8051-b3b8965775d3",
+        "content": "Use the online FTP port, then you can quantify the back-end feed!",
+        "expected": "Try to back up the SQL bandwidth, maybe it will program the optical firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "60d2a75e-e625-4c12-82e5-b7000cf559bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:56.373532+00:00",
+    "project_id": "b1d3bed5-ef97-4403-a249-421264a2249a",
+    "updated_at": "2027-01-01T06:25:56.373532+00:00",
+    "archived_at": null,
+    "user_story_id": "0bbc2ca5-59f6-4f70-ac94-63049f245a47",
+    "acceptance_criterion_ids": [
+      "8aa39ea2-2da9-4823-80de-cd753fb55a56"
+    ]
+  }
+}

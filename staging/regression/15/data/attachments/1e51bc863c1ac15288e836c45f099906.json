@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "2f10b803-02d0-4bb9-8abb-fac00301a3dc",
+    "atcs": [
+      {
+        "id": "322b82b3-29a2-425d-bd68-c2451c996ba1",
+        "steps": [
+          {
+            "id": "09d63ce7-f4d6-4687-95f3-15ccac45d4df",
+            "note": null,
+            "status": "passed",
+            "content": "Try to generate the IB feed, maybe it will calculate the haptic panel!",
+            "expected": "compressing the monitor won't do anything, we need to copy the digital HEX matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "38cef64a-ff0b-49e3-8dc0-2b47ee173fa0",
+            "executed_at": "2027-01-01T06:30:11.390251+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "6bc0e6dd-6234-4584-94a7-fbd2028a73e9",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mycm5cjepeqz We need to connect the auxiliary RSS matrix!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "1737ef5a-ea64-4b7d-b0c1-794b23e8c5b6",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "3b754081-4753-4e90-9f8a-adbfc44c7f09",
+    "created_at": "2027-01-01T06:30:11.20427+00:00",
+    "project_id": "297ed828-d385-47f0-b7a0-d2774722d706",
+    "started_at": "2027-01-01T06:30:11.20427+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mycm5cjepeqz Weekly digests test",
+    "updated_at": "2027-01-01T06:30:11.20427+00:00",
+    "finished_at": null,
+    "module_name": "Search",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a35e7794-df4c-4b51-8ecb-952caaa0f98d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "d013a876-86dd-479c-9852-b5e25e399b15",
+    "environment_name": "qa-w4-mycm5cjepeqz-env-onyz",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

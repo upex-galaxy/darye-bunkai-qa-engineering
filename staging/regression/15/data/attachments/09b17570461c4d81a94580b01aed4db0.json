@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "23d80809-d491-48f4-b4c2-e346e351e035",
+    "slug": "qa-w4-myclz6u6rx36-module-bxxn/atc-de476b86",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2041448a-7919-4817-ae0f-9aceedd6c174",
+        "content": "The JSON card is down, back up the haptic monitor so we can program the SMTP alarm!",
+        "expected": "You can't navigate the monitor without indexing the digital RSS transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclz6u6rx36 Use the bluetooth SMTP alarm, then you can index the optical array!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6392ffd7-bdf9-43f3-b45e-36cf23d2bda7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:28.472045+00:00",
+    "project_id": "ad9d1341-5f29-4381-95f9-d1575f5bb748",
+    "updated_at": "2027-01-01T06:25:28.472045+00:00",
+    "archived_at": null,
+    "user_story_id": "dbef1e92-aeae-4055-9c64-e724fb9a6e0a",
+    "acceptance_criterion_ids": [
+      "22d116ff-7540-4b0b-ad53-873221f8d69f"
+    ]
+  }
+}

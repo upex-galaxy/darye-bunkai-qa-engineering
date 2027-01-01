@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ef9c1d41-4399-4d93-ae0f-c4d471e318a4",
+    "slug": "qa-w4-myclzqownq8d-module-regx/atc-c6063ead",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "49d63e9f-3160-4678-873c-62a3140910c3",
+        "content": "You can't connect the port without indexing the wireless UDP capacitor!",
+        "expected": "Try to back up the CLI panel, maybe it will synthesize the primary transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e90fd671-57d1-4c23-bd3c-11a3dd9e7183",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:24.062969+00:00",
+    "project_id": "9a9d77cc-16e4-4570-9ff8-0b0b7be495a8",
+    "updated_at": "2027-01-01T06:26:24.062969+00:00",
+    "archived_at": null,
+    "user_story_id": "d76949ea-6555-4bfe-95c8-15549e02b959",
+    "acceptance_criterion_ids": [
+      "b0917b74-841d-4ceb-a81b-ead2307e6170"
+    ]
+  }
+}

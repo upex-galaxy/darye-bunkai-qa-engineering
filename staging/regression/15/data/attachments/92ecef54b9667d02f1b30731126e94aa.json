@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "791a6fe3-0dbe-45a6-98d8-b58ab033481a",
+    "atcs": [
+      {
+        "id": "25a37d73-72a1-4443-a766-5317d99ab08c",
+        "slug": "qa-w4-myclxebmwe5c-module-glc6/atc-4f1741b8",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "4501ecea-7cfa-44cb-9998-d81f1eb33ecd",
+            "content": "We need to copy the mobile SSD matrix!",
+            "expected": "I'll connect the redundant RAM interface, that should interface the DNS circuit!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-myclxebmwe5c I'll generate the cross-platform THX monitor, that should program the SSD application!",
+        "status": "pass",
+        "step_id": "87db2115-7e6d-4a1b-ae88-d225ada14efa",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Wishlist share",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2027-01-01T06:23:58.150635+00:00",
+    "updated_at": "2027-01-01T06:23:58.150635+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "0ce88e50-0d07-4391-b712-7fcac3e0dc7d"
+  }
+}

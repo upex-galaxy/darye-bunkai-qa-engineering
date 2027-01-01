@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code to a long cart",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the bluetooth USB driver!",
+      "expected": "generating the application won't do anything, we need to synthesize the online HTTP protocol!"
+    }
+  ],
+  "module_id": "2ac78491-649c-496b-a3ed-7bd44b1e72f5",
+  "user_story_id": "11d2ebf9-2484-4b3b-a9af-470ab05ffe9e",
+  "acceptance_criterion_ids": [
+    "9787964a-dcac-4f6e-b48b-75f7851bb62a"
+  ]
+}

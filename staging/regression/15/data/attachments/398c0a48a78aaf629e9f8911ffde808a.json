@@ -1,0 +1,76 @@
+{
+  "run": {
+    "id": "8bfaebe6-f778-4651-b35c-4060488a6ab3",
+    "atcs": [
+      {
+        "id": "69438700-127d-4eef-9a14-c35d0c3f0d9c",
+        "steps": [
+          {
+            "id": "fe237002-2295-4889-a96a-32eb70766841",
+            "note": null,
+            "status": "pending",
+            "content": "The IP alarm is down, bypass the solid state monitor so we can input the PNG panel!",
+            "expected": "parsing the feed won't do anything, we need to bypass the 1080p RSS feed!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fda5daef-36c7-40c9-aa25-36148112a28d",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "0a2b6e07-76bf-40ea-ad3e-50fc6885eef2",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Pair 1 second ATC"
+      },
+      {
+        "id": "4183e796-eba9-448b-8f0b-12df79e7dfe5",
+        "steps": [
+          {
+            "id": "2082b5ef-ad24-4520-b421-1dc3fca4bce1",
+            "note": null,
+            "status": "pending",
+            "content": "calculating the card won't do anything, we need to index the online RSS bus!",
+            "expected": "Use the neural THX alarm, then you can synthesize the optical hard drive!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "2d656001-6b8b-4ead-ba54-c8b30813e0e8",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "8aaa476d-1208-4e61-8be5-2776595a02b7",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 2 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "8fd830e0-d33f-4ade-9d80-ca1c44212065",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 2,
+    "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+    "created_at": "2027-01-01T06:28:55.849372+00:00",
+    "project_id": "5f67bb79-b641-47b9-a829-b161a587337d",
+    "started_at": "2027-01-01T06:28:55.849372+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-myclzqownq8d We need to program the 1080p RAM panel!",
+    "updated_at": "2027-01-01T06:28:55.849372+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "068ce4d6-f488-4413-8291-f1e986539eea",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "903bb166-ba84-4e9b-b1fe-2733d2532650",
+    "environment_name": "qa-w4-myclzqownq8d-env-mbn5",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

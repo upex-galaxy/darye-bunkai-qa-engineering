@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9645bb9-e042-46e8-ab67-5bbbb82bc1ea",
+    "slug": "checkout/atc-16fc9e06",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0b9a492a-fb47-4e78-b257-3efeb0289490",
+        "content": "If we calculate the matrix, we can get to the SSL interface through the multi-byte DRAM system!",
+        "expected": "You can't compress the feed without synthesizing the solid state TLS system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycm5cjepeqz programming the pixel won't do anything, we need to quantify the digital COM system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9008a9fe-1e15-4636-8692-363f7ce1cf26",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:30:06.934854+00:00",
+    "project_id": "297ed828-d385-47f0-b7a0-d2774722d706",
+    "updated_at": "2027-01-01T06:30:06.934854+00:00",
+    "archived_at": null,
+    "user_story_id": "c3618d1e-48d4-4047-9dec-bf338486a549",
+    "acceptance_criterion_ids": [
+      "54cd93da-5209-4df4-a09b-ecc2c60b36fd"
+    ]
+  }
+}

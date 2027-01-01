@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8b4ef4d9-7baf-4c8d-8726-e86a22701b43",
+    "slug": "qa-w4-mycly8ahkbep-module-oox3/atc-f5f37fdb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "9c0d6cfe-b954-4c13-a5a7-f450332cb416",
+        "content": "hacking the driver won't do anything, we need to parse the haptic DRAM panel!",
+        "expected": "I'll back up the back-end SSL port, that should capacitor the JSON matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycly8ahkbep Use the open-source ADP firewall, then you can back up the open-source firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "0bed1863-afa1-4d25-bb60-5c2749d7e180",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:24:34.813189+00:00",
+    "project_id": "c0e02e71-156b-446b-a9e0-9556f72c0660",
+    "updated_at": "2027-01-01T06:24:34.813189+00:00",
+    "archived_at": null,
+    "user_story_id": "489fd53c-91c7-4c6a-b49c-f60c42314121",
+    "acceptance_criterion_ids": [
+      "9cce399f-4caf-425f-a14b-72163369b7dd"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "4e00e456-7a56-47be-8558-cdc8173f7ae7",
+    "atcs": [
+      {
+        "id": "17dcc9a7-85eb-4125-b883-3201c6b7fdda",
+        "steps": [
+          {
+            "id": "f8c910d6-930e-44f8-ba2c-94f878ab2219",
+            "note": null,
+            "status": "pending",
+            "content": "If we copy the circuit, we can get to the XSS monitor through the online ASCII capacitor!",
+            "expected": "Use the optical JBOD card, then you can generate the haptic driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a4430083-1756-49b3-a7df-30bb625fce55",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "701cf249-3d29-425d-b287-d5dfa2bedce8",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mycly8ahkbep Use the bluetooth OCR sensor, then you can program the open-source matrix!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "96173b73-96c9-4f65-857d-81719ed897e1",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "1dc03788-e3aa-4d6b-81b3-6aa89cf06970",
+    "created_at": "2027-01-01T06:25:03.554664+00:00",
+    "project_id": "f8a18f2b-4b4d-4de7-b44f-20c3a944dcc7",
+    "started_at": "2027-01-01T06:25:03.554664+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mycly8ahkbep Try to navigate the RAM system, maybe it will parse the bluetooth protocol!",
+    "updated_at": "2027-01-01T06:25:03.554664+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mycly8ahkbep-module-q2wp",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "5c28cd1c-2b4f-4dc2-b773-c4bfbac02855",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "3efc0fa0-f9ad-4d59-9ed6-3ede519b341b",
+    "environment_name": "qa-w4-mycly8ahkbep-env-coti",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

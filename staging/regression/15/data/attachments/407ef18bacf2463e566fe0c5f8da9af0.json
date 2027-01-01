@@ -1,0 +1,19 @@
+{
+  "mode": "add",
+  "changed": 1,
+  "dry_run": false,
+  "refused": 0,
+  "outcomes": [
+    {
+      "tags": [
+        "vol"
+      ],
+      "reason": null,
+      "outcome": "changed",
+      "test_id": "c1f9a7b0-1846-4adc-b77e-34a5b3ae115d",
+      "version": 2
+    }
+  ],
+  "requested": 1,
+  "unchanged": 0
+}

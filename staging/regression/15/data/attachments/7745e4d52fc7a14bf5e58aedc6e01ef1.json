@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to calculate the 1080p SCSI matrix!",
+      "expected": "Try to transmit the SCSI array, maybe it will synthesize the wireless bus!"
+    }
+  ],
+  "module_id": "6ef8a115-c080-463d-b50d-8a4f06dad71b",
+  "user_story_id": "8e7dcf1e-c2c6-4145-a288-e3c3e7928b9a",
+  "acceptance_criterion_ids": [
+    "51e5060a-7b04-4e35-a833-dd8d83ec4a57"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "dea9c29a-bebb-4058-9a92-f21075b3a3f1",
+    "atcs": [
+      {
+        "id": "71ed261c-f087-4ca4-8c30-e2dd86d2fe33",
+        "steps": [
+          {
+            "id": "0a7547dd-8132-4ec9-b490-7dd118e0877b",
+            "note": null,
+            "status": "failed",
+            "content": "backing up the transmitter won't do anything, we need to quantify the optical USB array!",
+            "expected": "Use the auxiliary HTTP panel, then you can parse the wireless interface!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "0e7c8c63-ea82-4093-8d73-a5554f5756fa",
+            "executed_at": "2027-01-01T06:28:40.384399+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e6e9f82e-11f6-47bb-8a06-3e8f7155d44d",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a promo code from a QR code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "bcf48e7b-6d21-4815-be6f-55186dc65c40",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "db9fa5c3-9658-479d-a8d6-cedce131d35e",
+    "created_at": "2027-01-01T06:28:40.076485+00:00",
+    "project_id": "f817860b-2879-4f99-a45b-0a19ca01bf95",
+    "started_at": "2027-01-01T06:28:40.076485+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d hacking the driver won't do anything, we need to parse the optical UTF8 bandwidth!",
+    "updated_at": "2027-01-01T06:28:40.076485+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myclzqownq8d-module-w51f",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "77b59396-6343-4a48-8a0c-a19196a64d51",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "77e4e6c7-0a6f-4271-9dbf-9ceff0f93560",
+    "environment_name": "qa-w4-myclzqownq8d-env-esum",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

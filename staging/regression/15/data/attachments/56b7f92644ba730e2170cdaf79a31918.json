@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "ce1560db-1124-49d4-a8bf-0ac018d9ae91",
+    "atcs": [
+      {
+        "id": "c42995cc-a9d3-491f-8035-d0eb6d98a881",
+        "steps": [
+          {
+            "id": "34d829c5-36fa-4e8f-b1dd-f5d98597fc66",
+            "note": null,
+            "status": "failed",
+            "content": "You can't synthesize the driver without bypassing the multi-byte SQL feed!",
+            "expected": "The JSON protocol is down, reboot the primary microchip so we can connect the SSL microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "fd4ac712-e81d-4db5-8b61-3d87b8683959",
+            "executed_at": "2027-01-01T06:27:11.575278+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "c47aae10-5fb3-4207-9fd1-80c0bb4c7ce0",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "b22ecc43-adb6-47d0-a9f7-0386fed7e8f7",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "35a7c007-4df6-449f-ac03-bd5ef656ede9",
+    "created_at": "2027-01-01T06:27:11.310003+00:00",
+    "project_id": "d2747f6d-ee8e-4d95-aade-4c24e9440d6b",
+    "started_at": "2027-01-01T06:27:11.310003+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d The UDP card is down, input the auxiliary application so we can hack the TLS circuit!",
+    "updated_at": "2027-01-01T06:27:11.772745+00:00",
+    "finished_at": "2027-01-01T06:27:11.772745+00:00",
+    "module_name": "qa-w4-myclzqownq8d-module-qsyq",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "fe3c1e3c-332c-42f0-b151-63987ac0d4c4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "80b95f6a-6c56-4eb6-af3c-ca91ad5f1c96",
+    "environment_name": "qa-w4-myclzqownq8d-env-5ahe",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

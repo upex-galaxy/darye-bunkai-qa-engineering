@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c162ccc2-71d8-4635-8f35-d58bc3fbdbc3",
+    "slug": "qa-w4-myclzqownq8d-module-fot7/atc-6e1848cf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8f0abe3c-6139-4108-8b4d-782e5147664d",
+        "content": "Use the virtual DRAM transmitter, then you can compress the virtual port!",
+        "expected": "Try to navigate the EXE feed, maybe it will input the neural panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f82156f2-43ba-4902-b5ef-57adfd5bbd36",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:15.045462+00:00",
+    "project_id": "bc72a5e4-e3e5-4f5a-94ca-2f43502f23bf",
+    "updated_at": "2027-01-01T06:26:15.045462+00:00",
+    "archived_at": null,
+    "user_story_id": "8d47da2a-45ce-4449-993d-7ca061572d71",
+    "acceptance_criterion_ids": [
+      "98fe2357-b8cd-4cdc-9019-ed095690cd3d"
+    ]
+  }
+}

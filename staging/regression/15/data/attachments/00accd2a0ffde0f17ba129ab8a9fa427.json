@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code over the cart limit",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SDD microchip is down, calculate the bluetooth monitor so we can generate the GB alarm!",
+      "expected": "You can't override the transmitter without bypassing the optical SSD system!"
+    }
+  ],
+  "module_id": "9547b843-baa5-4529-86d4-a72ee3607ead",
+  "user_story_id": "ce8c7ef5-7256-4494-9d89-3266cdc704c5",
+  "acceptance_criterion_ids": [
+    "8b23370a-b5d1-468e-a616-63e073f369ce"
+  ]
+}

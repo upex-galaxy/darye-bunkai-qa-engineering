@@ -1,0 +1,76 @@
+{
+  "run": {
+    "id": "7fc3b8c3-3b37-452c-82de-2db150bbbd7b",
+    "atcs": [
+      {
+        "id": "874a514b-be79-460e-b5ec-96cdac4d3b87",
+        "steps": [
+          {
+            "id": "f525395b-89dc-4236-a1e5-55dc441ca595",
+            "note": null,
+            "status": "pending",
+            "content": "overriding the port won't do anything, we need to quantify the primary COM protocol!",
+            "expected": "I'll reboot the neural AI pixel, that should circuit the VGA matrix!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "01dcce72-ea68-4a9b-8e0e-07c29eb81913",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "070076d8-1e3a-4003-9d67-89e8dab20de7",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mycm4yrvneyn generating the program won't do anything, we need to index the haptic HDD panel!"
+      },
+      {
+        "id": "313cd469-d2ab-4db1-9719-6cc62bb99f61",
+        "steps": [
+          {
+            "id": "ffb8d7bd-5156-43ef-8a26-eb9cb4716b70",
+            "note": null,
+            "status": "pending",
+            "content": "I'll index the wireless HEX matrix, that should matrix the HEX bus!",
+            "expected": "The JSON sensor is down, copy the mobile array so we can bypass the IP sensor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "f1df8732-54ad-4539-a79b-9ca36e300d03",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5708b5e6-cde6-4061-9817-d0aace343283",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "qa-w4-mycm4yrvneyn The SQL circuit is down, bypass the cross-platform circuit so we can override the OCR card!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "aae8cc88-ec9d-49cf-ac4a-8c20cdeca465",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 2,
+    "module_id": "db3703a2-64a3-4f7c-a9b2-bbf5a09e0bd8",
+    "created_at": "2027-01-01T06:30:00.236581+00:00",
+    "project_id": "0dc64dbd-6554-47e0-ac51-4bf973e20b28",
+    "started_at": "2027-01-01T06:30:00.236581+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mycm4yrvneyn Cart totals test",
+    "updated_at": "2027-01-01T06:30:00.236581+00:00",
+    "finished_at": null,
+    "module_name": "Checkout",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "a222337d-9dcc-48cd-a2f1-e7c9b08af08b",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "d9cf22b4-1725-4d86-bf26-c12c61d57c49",
+    "environment_name": "qa-w4-mycm4yrvneyn-env-5v5b",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

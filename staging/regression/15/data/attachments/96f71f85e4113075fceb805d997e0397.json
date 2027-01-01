@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to back up the multi-byte AGP application!",
+      "expected": "If we calculate the alarm, we can get to the UTF8 pixel through the cross-platform DNS circuit!"
+    }
+  ],
+  "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+  "user_story_id": "8767c018-4515-4673-8e31-e4db369974b8",
+  "acceptance_criterion_ids": [
+    "8fcfb66a-b919-48ca-99a4-10ca8d5693a8"
+  ]
+}

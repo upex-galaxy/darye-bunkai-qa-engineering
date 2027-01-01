@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f915cad2-3eee-4f49-a88a-3210a2ca1d14",
+    "slug": "qa-w4-myclzqownq8d-module-oktf/atc-e563b3ef",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8db31492-6267-4e26-ab49-968077651fa7",
+        "content": "You can't bypass the circuit without overriding the online SSD monitor!",
+        "expected": "Use the haptic SSD circuit, then you can compress the mobile system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "60d2a75e-e625-4c12-82e5-b7000cf559bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:55.531659+00:00",
+    "project_id": "b1d3bed5-ef97-4403-a249-421264a2249a",
+    "updated_at": "2027-01-01T06:25:55.531659+00:00",
+    "archived_at": null,
+    "user_story_id": "0bbc2ca5-59f6-4f70-ac94-63049f245a47",
+    "acceptance_criterion_ids": [
+      "8aa39ea2-2da9-4823-80de-cd753fb55a56"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9872a560-a34a-4892-b7cf-a0eb68225f33",
+    "slug": "qa-w4-myclzqownq8d-module-lo1f/atc-633a9c8d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1e7bb81e-bde7-48f2-82c5-509b8bf103b6",
+        "content": "If we copy the card, we can get to the HEX feed through the neural AGP pixel!",
+        "expected": "You can't hack the microchip without transmitting the redundant SDD capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "477f25bb-2fa8-40fc-9e50-f674b6b06d22",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:45.755685+00:00",
+    "project_id": "6b201c10-7709-4b73-8538-4e10de121eb9",
+    "updated_at": "2027-01-01T06:25:45.755685+00:00",
+    "archived_at": null,
+    "user_story_id": "a3998b86-f89f-44bf-80d2-2ab337abbf3e",
+    "acceptance_criterion_ids": [
+      "c22048e1-dba7-46d1-929a-920b3394a33d"
+    ]
+  }
+}

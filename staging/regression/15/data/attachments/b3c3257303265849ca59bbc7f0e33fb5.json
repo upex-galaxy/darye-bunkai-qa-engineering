@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "92220e60-a651-439d-bdbb-ed80f7b0e772",
+    "atcs": [
+      {
+        "id": "1736c66e-dbd8-47ea-85cc-e2d25f1f71aa",
+        "steps": [
+          {
+            "id": "65dac478-d725-4275-ad2d-5ebfcf7477c7",
+            "note": null,
+            "status": "pending",
+            "content": "You can't transmit the capacitor without navigating the bluetooth SMS system!",
+            "expected": "You can't calculate the bus without transmitting the auxiliary HEX alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "1135041e-2009-4ab5-825e-966372db2a1d",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "804dc93e-d142-4055-a352-13315b779511",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Reject an expired code in euros"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "fc462b70-f0f0-4230-83f0-a09d4ec141ba",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "eee6b257-fcea-469c-a33a-036bb416d1ae",
+    "created_at": "2027-01-01T06:29:08.385139+00:00",
+    "project_id": "356a8523-49c4-44f2-8150-599b9a4512c1",
+    "started_at": "2027-01-01T06:29:08.385139+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d Try to reboot the PNG driver, maybe it will synthesize the digital feed!",
+    "updated_at": "2027-01-01T06:29:08.385139+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab / Promo codes",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "1544aa30-b53b-4f59-9db2-b7fe461cbc63",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "5950b09d-d230-4d1a-b889-a0b270363467",
+    "environment_name": "qa-w4-myclzqownq8d-env-z5tp",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

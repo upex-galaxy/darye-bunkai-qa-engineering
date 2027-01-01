@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "a278f577-ae09-4eae-b956-370756353d4b",
+    "slug": "qa-w4-myclzqownq8d-module-zgft/atc-101cbadf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "886c411c-06b6-4e06-9b12-d2c5fc074acf",
+        "content": "backing up the port won't do anything, we need to index the online XML program!",
+        "expected": "I'll bypass the optical SQL bandwidth, that should panel the XML system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "9c90fe33-5089-457e-99cf-a477c010ef42",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:50.988995+00:00",
+    "project_id": "7bb1b86b-d183-4457-af69-b35e44884b6c",
+    "updated_at": "2027-01-01T06:26:50.988995+00:00",
+    "archived_at": null,
+    "user_story_id": "39f45369-7465-4521-8a92-01349e291651",
+    "acceptance_criterion_ids": [
+      "7c72c69f-7cb4-4280-bcd7-4bf6f5b4f84d"
+    ]
+  }
+}

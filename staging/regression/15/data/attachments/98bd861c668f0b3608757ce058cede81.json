@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "I'll compress the haptic IB array, that should bus the DRAM array!",
+      "expected": "You can't index the array without generating the virtual API matrix!"
+    }
+  ],
+  "module_id": "5f676622-9243-4a14-89f6-86528c1ac4ce",
+  "user_story_id": "2cf74bf6-f59a-4d86-af6d-ae7c30dc904b",
+  "acceptance_criterion_ids": [
+    "90ba652b-fec3-4d05-a405-2ae94af4d75d"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "701cf249-3d29-425d-b287-d5dfa2bedce8",
+    "slug": "qa-w4-mycly8ahkbep-module-q2wp/atc-c25d1d56",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a4430083-1756-49b3-a7df-30bb625fce55",
+        "content": "If we copy the circuit, we can get to the XSS monitor through the online ASCII capacitor!",
+        "expected": "Use the optical JBOD card, then you can generate the haptic driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycly8ahkbep Use the bluetooth OCR sensor, then you can program the open-source matrix!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1dc03788-e3aa-4d6b-81b3-6aa89cf06970",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:02.967994+00:00",
+    "project_id": "f8a18f2b-4b4d-4de7-b44f-20c3a944dcc7",
+    "updated_at": "2027-01-01T06:25:02.967994+00:00",
+    "archived_at": null,
+    "user_story_id": "5abcfa34-e484-4341-8684-cb8fd52b0936",
+    "acceptance_criterion_ids": [
+      "57a4a1aa-bd78-45b8-b24a-c1d4aaee694a"
+    ]
+  }
+}

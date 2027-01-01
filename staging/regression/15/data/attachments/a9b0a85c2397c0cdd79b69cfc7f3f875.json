@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "66d7344d-374a-42fc-967e-40d9f58915e6",
+    "atcs": [
+      {
+        "id": "46222892-ebc6-46a7-9b27-ca974d97f4a5",
+        "steps": [
+          {
+            "id": "4286e060-a6c3-4b6a-8546-1a6d043d294d",
+            "note": null,
+            "status": "blocked",
+            "content": "The SDD microchip is down, calculate the bluetooth monitor so we can generate the GB alarm!",
+            "expected": "You can't override the transmitter without bypassing the optical SSD system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "804faa96-b2bd-466a-8d27-d96cfa332e99",
+            "executed_at": "2027-01-01T06:20:06.577613+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "34aca66d-ff55-4788-a22a-5c5f1eaf6d5d",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Apply a promo code over the cart limit"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "e5e1c83b-592d-4ac1-b89a-993d3eaa913b",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "9547b843-baa5-4529-86d4-a72ee3607ead",
+    "created_at": "2027-01-01T06:20:06.279998+00:00",
+    "project_id": "0ca104e1-7b42-4659-afa6-d25356588488",
+    "started_at": "2027-01-01T06:20:06.279998+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclqhzuavjk copying the pixel won't do anything, we need to navigate the primary DNS card!",
+    "updated_at": "2027-01-01T06:20:06.761961+00:00",
+    "finished_at": "2027-01-01T06:20:06.761961+00:00",
+    "module_name": "qa-w4-myclqhzuavjk-module-htyr",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "193ef918-a250-4860-a19c-17c7ccefb747",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "989939c9-8ddf-4517-a9a0-088f6a9bb1a3",
+    "environment_name": "qa-w4-myclqhzuavjk-env-xdq8",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

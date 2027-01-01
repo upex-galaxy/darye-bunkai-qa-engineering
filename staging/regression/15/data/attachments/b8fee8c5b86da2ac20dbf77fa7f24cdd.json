@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "7c536d50-50d0-45ca-82f8-90b0d360a082",
+    "slug": "qa-w4-myclzqownq8d-module-l6dy/atc-73a97ded",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0de8f120-6b78-400f-9920-9e0e4e33b4c7",
+        "content": "We need to parse the bluetooth USB driver!",
+        "expected": "generating the application won't do anything, we need to synthesize the online HTTP protocol!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2ac78491-649c-496b-a3ed-7bd44b1e72f5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:27:01.762427+00:00",
+    "project_id": "918fd286-a310-4361-a6f3-2d1f2dae49f8",
+    "updated_at": "2027-01-01T06:27:01.762427+00:00",
+    "archived_at": null,
+    "user_story_id": "11d2ebf9-2484-4b3b-a9af-470ab05ffe9e",
+    "acceptance_criterion_ids": [
+      "9787964a-dcac-4f6e-b48b-75f7851bb62a"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ee2c27f7-2e0e-49cb-8069-c3d38900f598",
+    "slug": "qa-w4-mycly8ahkbep-module-izqk/atc-0755baa6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "75549300-0e91-45ce-a918-9f094eb47ecd",
+        "content": "Try to synthesize the TLS transmitter, maybe it will override the solid state monitor!",
+        "expected": "You can't back up the program without indexing the optical DRAM interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycly8ahkbep We need to generate the auxiliary ASCII feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "b4be2576-cd81-4448-b787-5ab64040e7f2",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:24:42.255144+00:00",
+    "project_id": "45dc1d68-f505-419d-a57e-6f9c523aaa11",
+    "updated_at": "2027-01-01T06:24:42.255144+00:00",
+    "archived_at": null,
+    "user_story_id": "e88c8cbb-2665-4552-8234-e3e93ae0a228",
+    "acceptance_criterion_ids": [
+      "b72618bb-d6b3-4a53-b244-d6dfa81a4447"
+    ]
+  }
+}

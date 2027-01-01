@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4d5ae38b-f5eb-4f16-94a4-fb46b08c22c6",
+    "slug": "qa-w4-myclzqownq8d-module-8wut/atc-bcccd96f",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "06095a54-7a29-443f-b224-407caf0735de",
+        "content": "I'll index the virtual SMS transmitter, that should program the CSS port!",
+        "expected": "Try to quantify the HTTP transmitter, maybe it will generate the mobile alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "91c56b32-3b44-4200-ad36-b4239bcdfc02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:33.093944+00:00",
+    "project_id": "f81a3e70-5d8c-488b-9f14-2573ffc3b6b9",
+    "updated_at": "2027-01-01T06:26:33.093944+00:00",
+    "archived_at": null,
+    "user_story_id": "71703f23-1941-4336-b09f-8c44a7bef5b5",
+    "acceptance_criterion_ids": [
+      "c3c5c6c3-1171-41f6-a21e-e9206e875071"
+    ]
+  }
+}

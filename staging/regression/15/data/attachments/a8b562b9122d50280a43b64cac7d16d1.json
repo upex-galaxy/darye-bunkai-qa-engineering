@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-myclqhzuavjk We need to compress the multi-byte PCI hard drive!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The HEX feed is down, connect the bluetooth monitor so we can input the DRAM protocol!",
+      "expected": "Try to back up the UDP port, maybe it will compress the wireless interface!"
+    }
+  ],
+  "module_id": "6312ca2d-e39d-4530-9853-33dae249c428",
+  "user_story_id": "072a2eee-9689-4c6f-8a6b-85115b86f329",
+  "acceptance_criterion_ids": [
+    "bf4a004f-83c4-46f1-a0e7-75adb49f7081"
+  ]
+}

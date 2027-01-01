@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "97ea2aa1-4b6d-47f6-8816-727e77b9cca7",
+    "slug": "rollup-lab/atc-734380a2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "54f76004-76ad-4af1-af66-31400e02ad84",
+        "content": "If we index the bandwidth, we can get to the JSON array through the redundant SSD sensor!",
+        "expected": "If we navigate the application, we can get to the THX firewall through the mobile TCP port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:28:51.181863+00:00",
+    "project_id": "5f67bb79-b641-47b9-a829-b161a587337d",
+    "updated_at": "2027-01-01T06:28:51.181863+00:00",
+    "archived_at": null,
+    "user_story_id": "ac8e9995-7a4a-4a17-99c6-46bafd3cf4a4",
+    "acceptance_criterion_ids": [
+      "acce4278-e9ed-4e0f-92ff-561784078f67"
+    ]
+  }
+}

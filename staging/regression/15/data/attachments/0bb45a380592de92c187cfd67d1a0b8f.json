@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e6cf72e4-c8ab-4fdd-83b6-8de7c1de26e5",
+    "slug": "qa-w4-myclzqownq8d-module-ylck/atc-e734b2a3",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ec79b650-f4d4-4df0-9eb3-c008d2f2e0dd",
+        "content": "hacking the interface won't do anything, we need to calculate the virtual SMS monitor!",
+        "expected": "Use the auxiliary HEX transmitter, then you can back up the redundant bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3d48a5b7-c245-4035-9f71-d2b61bb87078",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:26:06.226497+00:00",
+    "project_id": "6ff0ecbc-9d56-41b1-9dc0-63ccbbcb66a9",
+    "updated_at": "2027-01-01T06:26:06.226497+00:00",
+    "archived_at": null,
+    "user_story_id": "99305ea9-fad4-4d81-a053-36d3c3562189",
+    "acceptance_criterion_ids": [
+      "e2f2c60f-94a7-4594-b6ee-9c38b37cb047"
+    ]
+  }
+}

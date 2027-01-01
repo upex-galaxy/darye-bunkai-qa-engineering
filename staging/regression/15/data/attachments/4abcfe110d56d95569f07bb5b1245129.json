@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to connect the 1080p CLI sensor!",
+      "expected": "Use the open-source THX panel, then you can copy the wireless port!"
+    }
+  ],
+  "module_id": "98def8a3-baba-48e7-9ffc-c3b14224e3b9",
+  "user_story_id": "f603bc70-8c76-4d66-ae4d-d0802a3d8085",
+  "acceptance_criterion_ids": [
+    "9b5c3b76-a0ac-445a-99e7-7958f39ca78a"
+  ]
+}

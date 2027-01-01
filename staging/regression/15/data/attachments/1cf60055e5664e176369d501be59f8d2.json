@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9863bd50-a8bc-480c-b99c-9b0b156754db",
+    "slug": "checkout/atc-ec8424a5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "812f581d-90fd-44e2-a979-e34db2bb8437",
+        "content": "Try to back up the SSD microchip, maybe it will calculate the digital circuit!",
+        "expected": "We need to parse the virtual JSON interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d We need to navigate the bluetooth OCR card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3dc03596-9376-4650-a473-9b98137a5830",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:11.480139+00:00",
+    "project_id": "0065d277-44b1-4b84-8e2d-3b0630469204",
+    "updated_at": "2027-01-01T06:29:11.480139+00:00",
+    "archived_at": null,
+    "user_story_id": "3adf4e9d-d5e6-4544-905e-3786db97d511",
+    "acceptance_criterion_ids": [
+      "42050114-ee9a-453c-934a-810d1c1bc74e"
+    ]
+  }
+}

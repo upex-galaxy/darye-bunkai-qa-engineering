@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9c54874-7009-44c2-977c-29bdd330e0ca",
+    "slug": "qa-w4-myclqhzuavjk-module-dpit/atc-8529bf73",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c7b74534-bc56-46ab-8da9-6e212c46833f",
+        "content": "The HEX feed is down, connect the bluetooth monitor so we can input the DRAM protocol!",
+        "expected": "Try to back up the UDP port, maybe it will compress the wireless interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclqhzuavjk We need to compress the multi-byte PCI hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6312ca2d-e39d-4530-9853-33dae249c428",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:21:11.741478+00:00",
+    "project_id": "02a45061-53bf-4e22-ae92-4c2b44c0e0c8",
+    "updated_at": "2027-01-01T06:21:11.741478+00:00",
+    "archived_at": null,
+    "user_story_id": "072a2eee-9689-4c6f-8a6b-85115b86f329",
+    "acceptance_criterion_ids": [
+      "bf4a004f-83c4-46f1-a0e7-75adb49f7081"
+    ]
+  }
+}

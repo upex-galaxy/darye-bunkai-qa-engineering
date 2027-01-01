@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c0022377-7478-405c-a0b3-92869a874435",
+    "slug": "qa-w4-myclzqownq8d-module-gnvn/atc-ccf39479",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "dadf6267-26e9-44c0-b35a-f9752601fa90",
+        "content": "If we quantify the port, we can get to the FTP alarm through the back-end DNS port!",
+        "expected": "You can't navigate the transmitter without transmitting the cross-platform IB circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8c7d096b-e22a-4770-b714-67a70b4e44f3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:27:14.94412+00:00",
+    "project_id": "bc3534b3-a006-4858-a4bf-8df639f668e2",
+    "updated_at": "2027-01-01T06:27:14.94412+00:00",
+    "archived_at": null,
+    "user_story_id": "d84fa623-0b1d-4244-8525-996fff8261f6",
+    "acceptance_criterion_ids": [
+      "f1a9fad7-9d50-4089-8bc4-0db949a4b706"
+    ]
+  }
+}

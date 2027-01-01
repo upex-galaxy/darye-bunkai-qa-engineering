@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6b420027-03bc-4d70-9736-1df368364d2f",
+    "slug": "qa-w4-myclzqownq8d-module-wybt/atc-14038924",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e3176e89-4045-4f11-b436-e8e1015aca6f",
+        "content": "We need to calculate the 1080p SCSI matrix!",
+        "expected": "Try to transmit the SCSI array, maybe it will synthesize the wireless bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6ef8a115-c080-463d-b50d-8a4f06dad71b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:27:25.446835+00:00",
+    "project_id": "dcd4a1cf-2279-417d-947b-d37656f7350b",
+    "updated_at": "2027-01-01T06:27:25.446835+00:00",
+    "archived_at": null,
+    "user_story_id": "8e7dcf1e-c2c6-4145-a288-e3c3e7928b9a",
+    "acceptance_criterion_ids": [
+      "51e5060a-7b04-4e35-a833-dd8d83ec4a57"
+    ]
+  }
+}

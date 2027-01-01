@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e1e64b74-d495-4ecf-823d-8659563a3915",
+    "slug": "qa-w4-myclxurzmw8k-module-tj5g/atc-adc4da82",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "aa6e4fa0-8fac-4236-9b11-0b2f74d46769",
+        "content": "Try to back up the RSS card, maybe it will transmit the online port!",
+        "expected": "You can't reboot the array without connecting the online VGA array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclxurzmw8k If we calculate the array, we can get to the HDD alarm through the mobile IB bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "009e4142-0f0c-4384-9992-d6d97ccf8d9c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:24:28.772477+00:00",
+    "project_id": "bfb6ecfc-75c7-434a-bfc8-89c03600dfdf",
+    "updated_at": "2027-01-01T06:24:28.772477+00:00",
+    "archived_at": null,
+    "user_story_id": "fba2fdbf-da6a-4260-b1ed-43a6662d0ee2",
+    "acceptance_criterion_ids": [
+      "a26dc279-ede3-4997-8aa9-97232fb86c06"
+    ]
+  }
+}

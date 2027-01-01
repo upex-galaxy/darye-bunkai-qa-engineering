@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "bd9a37e5-3b12-4490-96d6-a520334b429d",
+    "atcs": [
+      {
+        "id": "cf6f69ee-322b-4f2e-8068-b49f4712d254",
+        "steps": [
+          {
+            "id": "3563221f-a089-4804-b6f0-b7cb2ddfeae7",
+            "note": null,
+            "status": "failed",
+            "content": "You can't connect the port without indexing the wireless UDP capacitor!",
+            "expected": "Try to back up the CLI panel, maybe it will synthesize the primary transmitter!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "49d63e9f-3160-4678-873c-62a3140910c3",
+            "executed_at": "2027-01-01T06:26:25.061009+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "ef9c1d41-4399-4d93-ae0f-c4d471e318a4",
+        "status": "failed",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "df668998-98b4-4e09-9422-15e48f5c4490",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "e90fd671-57d1-4c23-bd3c-11a3dd9e7183",
+    "created_at": "2027-01-01T06:26:24.854612+00:00",
+    "project_id": "9a9d77cc-16e4-4570-9ff8-0b0b7be495a8",
+    "started_at": "2027-01-01T06:26:24.854612+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d Use the solid state DRAM driver, then you can input the open-source microchip!",
+    "updated_at": "2027-01-01T06:26:25.256459+00:00",
+    "finished_at": "2027-01-01T06:26:25.256459+00:00",
+    "module_name": "qa-w4-myclzqownq8d-module-regx",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "0c32bff6-4b89-4cf4-b2fc-b9a5fbd41b27",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "19824d28-cc47-4412-ba9f-1da4d0b0806d",
+    "environment_name": "qa-w4-myclzqownq8d-env-yjvk",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

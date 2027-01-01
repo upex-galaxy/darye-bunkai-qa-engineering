@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "ab8b6e8a-9b12-4b73-abf1-d5cf74a68021",
+    "slug": "qa-w4-mycly8ahkbep-module-9uqv/atc-e6500e0a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "2c41fffb-5e0e-43ae-a72c-6fc87dec3d3e",
+        "content": "Use the primary API feed, then you can hack the haptic hard drive!",
+        "expected": "The JBOD matrix is down, input the solid state driver so we can generate the IP sensor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mycly8ahkbep The SAS panel is down, hack the primary capacitor so we can copy the UTF8 alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "6c8409e7-047a-4d03-9b44-23b0379db132",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:24:55.193657+00:00",
+    "project_id": "b0760525-a3e1-4d74-b74b-0a06018fa373",
+    "updated_at": "2027-01-01T06:24:55.193657+00:00",
+    "archived_at": null,
+    "user_story_id": "20729d49-581c-4739-9cdf-bec2824fe7b7",
+    "acceptance_criterion_ids": [
+      "743ed096-d3c6-410f-81f4-3a81ada8467b"
+    ]
+  }
+}

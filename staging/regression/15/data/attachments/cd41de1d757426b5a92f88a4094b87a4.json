@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "89179e08-24aa-4a80-bdab-6099dd420d1e",
+    "atcs": [
+      {
+        "id": "bc555e45-fad0-40f5-bf63-fe30d0adb1b5",
+        "steps": [
+          {
+            "id": "8a3f16b7-2871-4312-b135-fe4e926ef850",
+            "note": null,
+            "status": "pending",
+            "content": "We need to connect the cross-platform IB sensor!",
+            "expected": "I'll copy the optical GB array, that should bandwidth the JBOD microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "d9abb1e7-7106-4c3c-9acd-011a9cf1f150",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "fc00c4ec-d8b0-4a75-9de7-85ccd400de96",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Apply a stackable promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "eed58826-66f1-4a94-8131-60745c96854e",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "3d48a5b7-c245-4035-9f71-d2b61bb87078",
+    "created_at": "2027-01-01T06:26:06.99577+00:00",
+    "project_id": "6ff0ecbc-9d56-41b1-9dc0-63ccbbcb66a9",
+    "started_at": "2027-01-01T06:26:06.99577+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d The FTP bandwidth is down, hack the bluetooth feed so we can back up the TCP system!",
+    "updated_at": "2027-01-01T06:26:06.99577+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myclzqownq8d-module-ylck",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "30a50623-1fa5-4910-aaa5-f1bdb59e832d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e549adc1-aef7-49e5-9576-f0d9ffd876c1",
+    "environment_name": "qa-w4-myclzqownq8d-env-sd4r",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

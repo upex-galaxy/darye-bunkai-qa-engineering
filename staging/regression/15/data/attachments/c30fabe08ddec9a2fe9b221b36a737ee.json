@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "c9d9249f-962f-4d40-bd89-7637c3679627",
+    "atcs": [
+      {
+        "id": "5b3a5aaf-27c0-419d-a278-51163e3839ae",
+        "steps": [
+          {
+            "id": "c4fa26a8-38d9-464f-a38d-122384fc3db8",
+            "note": null,
+            "status": "passed",
+            "content": "Try to back up the RSS card, maybe it will transmit the online port!",
+            "expected": "You can't reboot the array without connecting the online VGA array!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "aa6e4fa0-8fac-4236-9b11-0b2f74d46769",
+            "executed_at": "2027-01-01T06:24:29.647375+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e1e64b74-d495-4ecf-823d-8659563a3915",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-myclxurzmw8k If we calculate the array, we can get to the HDD alarm through the mobile IB bus!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "36b735b9-d3f3-4cf7-8988-d98e04867e2d",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "009e4142-0f0c-4384-9992-d6d97ccf8d9c",
+    "created_at": "2027-01-01T06:24:29.404781+00:00",
+    "project_id": "bfb6ecfc-75c7-434a-bfc8-89c03600dfdf",
+    "started_at": "2027-01-01T06:24:29.404781+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclxurzmw8k generating the protocol won't do anything, we need to copy the neural RSS protocol!",
+    "updated_at": "2027-01-01T06:24:29.404781+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-myclxurzmw8k-module-tj5g",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3e23b3e5-62f2-4a38-8f77-ded52d9c25b1",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "27555dca-7fa0-4458-9b96-596e9e4be09b",
+    "environment_name": "qa-w4-myclxurzmw8k-env-qmdi",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

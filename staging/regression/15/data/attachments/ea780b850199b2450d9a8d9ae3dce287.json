@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "238709f8-1026-4fd0-883a-3682ec38d32e",
+    "slug": "checkout/atc-36a8ba84",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "3a624669-a51f-495e-9aa3-93ce5fe1dc2b",
+        "content": "We need to override the haptic IB card!",
+        "expected": "connecting the alarm won't do anything, we need to reboot the optical AI circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d If we quantify the bandwidth, we can get to the DRAM system through the online DRAM feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "09fae769-908f-44c1-9a25-8c38045d1a85",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:29:22.223458+00:00",
+    "project_id": "5df0d839-0f97-4cf7-ae47-cefec027baf6",
+    "updated_at": "2027-01-01T06:29:22.223458+00:00",
+    "archived_at": null,
+    "user_story_id": "33cb1253-cc75-4548-967a-9a0f20413c0e",
+    "acceptance_criterion_ids": [
+      "c09e4d4b-0097-443b-8a6c-b5f4077de85b"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "d7feb821-7ab7-4f14-a49a-42d46e425630",
+    "steps": [
+      {
+        "atc_id": "25a37d73-72a1-4443-a766-5317d99ab08c",
+        "position": 1
+      }
+    ],
+    "title": "qa-w4-myclxebmwe5c parsing the sensor won't do anything, we need to parse the cross-platform HDD sensor!",
+    "created_at": "2027-01-01T06:23:56.548682+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "0ce88e50-0d07-4391-b712-7fcac3e0dc7d"
+  }
+}

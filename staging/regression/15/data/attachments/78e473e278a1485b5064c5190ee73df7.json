@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we copy the card, we can get to the HEX feed through the neural AGP pixel!",
+      "expected": "You can't hack the microchip without transmitting the redundant SDD capacitor!"
+    }
+  ],
+  "module_id": "477f25bb-2fa8-40fc-9e50-f674b6b06d22",
+  "user_story_id": "a3998b86-f89f-44bf-80d2-2ab337abbf3e",
+  "acceptance_criterion_ids": [
+    "c22048e1-dba7-46d1-929a-920b3394a33d"
+  ]
+}

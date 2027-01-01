@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "fa1ed993-3561-4bea-b34e-e57d2e5ab653",
+    "slug": "rollup-lab/atc-28c51548",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c8522ee3-f28c-4da5-8b00-b77f8ecbfa01",
+        "content": "I'll parse the bluetooth UDP protocol, that should application the DNS bus!",
+        "expected": "We need to copy the wireless COM system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "65fa7532-82fb-46d4-9366-3a8d0bdbf682",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:28:48.889172+00:00",
+    "project_id": "5f67bb79-b641-47b9-a829-b161a587337d",
+    "updated_at": "2027-01-01T06:28:48.889172+00:00",
+    "archived_at": null,
+    "user_story_id": "721f4131-d743-47d2-beee-cecd368afe4a",
+    "acceptance_criterion_ids": [
+      "a1f53ff5-c743-4c79-81ca-6575f6f2997c"
+    ]
+  }
+}

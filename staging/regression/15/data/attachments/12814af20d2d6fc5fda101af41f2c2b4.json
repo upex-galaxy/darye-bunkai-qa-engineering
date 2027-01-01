@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "2595aeb4-0497-40c0-a903-3200279460bc",
+    "steps": [
+      {
+        "atc_id": "c3c8802e-679e-4827-9675-4343c0f0dab9",
+        "position": 1
+      },
+      {
+        "atc_id": "eaec71c8-aab3-46c9-a92b-598a07e4840a",
+        "position": 2
+      }
+    ],
+    "title": "qa-w4-myclzqownq8d If we synthesize the alarm, we can get to the PNG monitor through the digital CLI pixel!",
+    "created_at": "2027-01-01T06:28:52.346857+00:00",
+    "created_by": "c7b8e189-486f-408c-a871-f7ff7e928608",
+    "workspace_id": "068ce4d6-f488-4413-8291-f1e986539eea"
+  }
+}

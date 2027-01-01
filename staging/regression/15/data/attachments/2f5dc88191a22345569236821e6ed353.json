@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2fb1e15f-35f2-4c97-b81c-5c8d0da61a76",
+    "slug": "checkout/atc-84b67ec8",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8c48533e-f2eb-43fe-8aa4-b46bef24cc17",
+        "content": "If we parse the card, we can get to the FTP microchip through the 1080p EXE circuit!",
+        "expected": "bypassing the microchip won't do anything, we need to transmit the haptic CSS circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-myclqhzuavjk The RSS bus is down, input the optical microchip so we can reboot the UTF8 panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "18b30ea4-c9b2-40a1-97f5-e7dd871af38b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:20:16.077518+00:00",
+    "project_id": "8c18359e-cb2e-4b00-9901-18fc7227e22a",
+    "updated_at": "2027-01-01T06:20:16.077518+00:00",
+    "archived_at": null,
+    "user_story_id": "becd56a7-b529-4526-80b5-95336ae932ea",
+    "acceptance_criterion_ids": [
+      "5bd3929d-6f69-4b67-ab65-8adc98c3113d"
+    ]
+  }
+}

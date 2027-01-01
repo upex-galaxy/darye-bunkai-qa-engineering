@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-myclxurzmw8k If we calculate the array, we can get to the HDD alarm through the mobile IB bus!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to back up the RSS card, maybe it will transmit the online port!",
+      "expected": "You can't reboot the array without connecting the online VGA array!"
+    }
+  ],
+  "module_id": "009e4142-0f0c-4384-9992-d6d97ccf8d9c",
+  "user_story_id": "fba2fdbf-da6a-4260-b1ed-43a6662d0ee2",
+  "acceptance_criterion_ids": [
+    "a26dc279-ede3-4997-8aa9-97232fb86c06"
+  ]
+}

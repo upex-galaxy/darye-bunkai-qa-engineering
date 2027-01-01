@@ -1,0 +1,16 @@
+{
+  "title": "qa-w4-mycly8ahkbep The SAS panel is down, hack the primary capacitor so we can copy the UTF8 alarm!",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the primary API feed, then you can hack the haptic hard drive!",
+      "expected": "The JBOD matrix is down, input the solid state driver so we can generate the IP sensor!"
+    }
+  ],
+  "module_id": "6c8409e7-047a-4d03-9b44-23b0379db132",
+  "user_story_id": "20729d49-581c-4739-9cdf-bec2824fe7b7",
+  "acceptance_criterion_ids": [
+    "743ed096-d3c6-410f-81f4-3a81ada8467b"
+  ]
+}

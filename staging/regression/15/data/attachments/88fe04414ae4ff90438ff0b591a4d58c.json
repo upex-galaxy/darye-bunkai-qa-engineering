@@ -1,0 +1,40 @@
+{
+  "test": {
+    "id": "e0b4c2f2-fe2e-448f-8f4d-c28461381606",
+    "atcs": [
+      {
+        "id": "8854eee4-a7ed-4c22-9ad2-3734e451b9de",
+        "slug": "qa-w4-myclvvymxvpb-module-0dy0/atc-9c908ee8",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "3b615e44-6cd5-467d-814b-7540da3e9171",
+            "content": "The PCI application is down, compress the online program so we can override the HEX feed!",
+            "expected": "We need to program the online UDP monitor!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-myclvvymxvpb The OCR feed is down, program the open-source panel so we can index the TCP sensor!",
+        "status": "pass",
+        "step_id": "8a1eec7c-8815-47b5-845c-45be7ed3fdbd",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 2,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2027-01-01T06:22:52.919845+00:00",
+    "updated_at": "2027-01-01T06:22:53.126098+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "33dcc853-6637-4a2f-a464-f973b8b7ccc3"
+  }
+}

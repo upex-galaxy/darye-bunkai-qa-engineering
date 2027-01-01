@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6a16b407-6c9d-43c5-ada2-5566956362d3",
+    "slug": "qa-w4-myclzqownq8d-module-oktf/atc-eb222c40",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4d3107bc-f6c6-4f34-b85c-85e2d5b03f83",
+        "content": "You can't bypass the program without hacking the solid state JBOD circuit!",
+        "expected": "If we connect the monitor, we can get to the SAS transmitter through the redundant RAM hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "60d2a75e-e625-4c12-82e5-b7000cf559bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-01T06:25:56.148608+00:00",
+    "project_id": "b1d3bed5-ef97-4403-a249-421264a2249a",
+    "updated_at": "2027-01-01T06:25:56.148608+00:00",
+    "archived_at": null,
+    "user_story_id": "0bbc2ca5-59f6-4f70-ac94-63049f245a47",
+    "acceptance_criterion_ids": [
+      "8aa39ea2-2da9-4823-80de-cd753fb55a56"
+    ]
+  }
+}

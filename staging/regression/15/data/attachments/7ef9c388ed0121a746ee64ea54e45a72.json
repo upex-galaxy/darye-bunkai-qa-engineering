@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "1e44c9ac-41c2-413f-9e1b-37e86601897a",
+    "atcs": [
+      {
+        "id": "d3d43eac-02ca-4754-b12d-870924f04c38",
+        "steps": [
+          {
+            "id": "e32b0737-03d9-49e2-93ee-a5d50169293b",
+            "note": null,
+            "status": "skipped",
+            "content": "hacking the interface won't do anything, we need to calculate the virtual SMS monitor!",
+            "expected": "Use the auxiliary HEX transmitter, then you can back up the redundant bandwidth!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "ec79b650-f4d4-4df0-9eb3-c008d2f2e0dd",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "e6cf72e4-c8ab-4fdd-83b6-8de7c1de26e5",
+        "status": "skipped",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "36817ab3-b9cd-4f41-b2d5-31f3ce52f018",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3d48a5b7-c245-4035-9f71-d2b61bb87078",
+    "created_at": "2027-01-01T06:26:09.666912+00:00",
+    "project_id": "6ff0ecbc-9d56-41b1-9dc0-63ccbbcb66a9",
+    "started_at": "2027-01-01T06:26:09.666912+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-myclzqownq8d We need to generate the mobile DRAM capacitor!",
+    "updated_at": "2027-01-01T06:26:09.829766+00:00",
+    "finished_at": "2027-01-01T06:26:09.829766+00:00",
+    "module_name": "qa-w4-myclzqownq8d-module-ylck",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "30a50623-1fa5-4910-aaa5-f1bdb59e832d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "e549adc1-aef7-49e5-9576-f0d9ffd876c1",
+    "environment_name": "qa-w4-myclzqownq8d-env-sd4r",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

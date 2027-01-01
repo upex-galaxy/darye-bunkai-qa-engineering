@@ -1,0 +1,16 @@
+{
+  "title": "Nested parent probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't parse the card without calculating the auxiliary SDD panel!",
+      "expected": "Use the wireless ASCII port, then you can back up the bluetooth bus!"
+    }
+  ],
+  "module_id": "68fb440c-af5b-4f8b-9158-eddf9ddce48e",
+  "user_story_id": "ef3271f9-8132-4adf-8c5f-b0e2e241a735",
+  "acceptance_criterion_ids": [
+    "926ab9be-d659-42c5-8b04-1619e55a5751"
+  ]
+}

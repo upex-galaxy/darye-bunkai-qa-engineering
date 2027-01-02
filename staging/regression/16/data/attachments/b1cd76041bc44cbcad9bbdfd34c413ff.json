@@ -1,0 +1,41 @@
+{
+  "test": {
+    "id": "7457fe1b-d0f2-4623-b110-0f963f36bf0d",
+    "atcs": [
+      {
+        "id": "3a185f45-5947-40bc-811e-398c56fcdbb8",
+        "slug": "qa-w4-mye0440l5bkq-module-pp8s/atc-70fc864a",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "26350252-1b45-4266-94ab-4705463cbee0",
+            "content": "I'll bypass the bluetooth SSL card, that should interface the API bandwidth!",
+            "expected": "The ASCII application is down, override the open-source panel so we can reboot the JBOD alarm!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mye0440l5bkq I'll program the optical XSS system, that should microchip the SAS application!",
+        "status": "pass",
+        "step_id": "705effa8-cdf7-42cd-b566-22945a200a80",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [
+      "smoke",
+      "Login"
+    ],
+    "plans": [],
+    "title": "Cart totals with coupon",
+    "version": 3,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2027-01-02T05:48:56.71051+00:00",
+    "updated_at": "2027-01-02T05:48:59.520302+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "65489a77-8c10-4812-b77d-c0590153989a"
+  }
+}

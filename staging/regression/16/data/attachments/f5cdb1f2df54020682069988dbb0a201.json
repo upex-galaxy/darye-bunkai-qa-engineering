@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "26fd4988-3c38-49f4-b0ad-69e960d0f625",
+    "slug": "qa-w4-mydzxjsekfqr-module-lu61/atc-1770e444",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5b5586be-e666-42c7-a9dc-ed1d412a231e",
+        "content": "Use the wireless RAM hard drive, then you can copy the primary pixel!",
+        "expected": "You can't navigate the microchip without backing up the bluetooth SSD pixel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mydzxjsekfqr Try to connect the IP port, maybe it will quantify the multi-byte feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "92416ab9-5c1d-43bb-acd9-848bf9a334ec",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:46:57.219686+00:00",
+    "project_id": "a20f1d3b-368d-4bb4-8495-631adc08f768",
+    "updated_at": "2027-01-02T05:46:57.219686+00:00",
+    "archived_at": null,
+    "user_story_id": "5b0c4a01-7fd1-4839-a1e8-4686d6d54e7d",
+    "acceptance_criterion_ids": [
+      "ca167fad-350c-401a-bf14-4cc51272e50b"
+    ]
+  }
+}

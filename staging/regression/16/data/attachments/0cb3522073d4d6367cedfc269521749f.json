@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "8b878a1e-189a-4588-a7da-f129a7165c2c",
+    "slug": "qa-w4-mye06teshgyh-module-hvml/atc-98372fa6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0341887f-ba46-4f8f-ba65-736d01880981",
+        "content": "compressing the application won't do anything, we need to synthesize the primary EXE sensor!",
+        "expected": "Try to navigate the CSS program, maybe it will index the online array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye06teshgyh Try to program the XML protocol, maybe it will quantify the mobile transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "78a2a0e0-9013-45f0-ad21-de4a8f8df45d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:50:55.857413+00:00",
+    "project_id": "32feecc8-cfb4-49cc-ade6-63ef69e77e0f",
+    "updated_at": "2027-01-02T05:50:55.857413+00:00",
+    "archived_at": null,
+    "user_story_id": "e09f8113-75ea-4a80-a981-d26d3534528a",
+    "acceptance_criterion_ids": [
+      "30621ad1-1643-4818-9e4d-b80354fbd52c"
+    ]
+  }
+}

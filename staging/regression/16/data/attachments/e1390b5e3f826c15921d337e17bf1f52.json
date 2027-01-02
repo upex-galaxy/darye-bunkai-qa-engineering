@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "d9bf82cd-4844-475c-b183-9a1700d398fe",
+    "slug": "qa-w4-mye07o9dmfe3-module-v8a0/atc-e24f21e7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d5f7ebab-4ca7-4ec1-98f0-9a8734ac6d92",
+        "content": "Try to hack the SQL matrix, maybe it will program the online protocol!",
+        "expected": "We need to parse the wireless AGP matrix!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a link",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "2b1cbc0d-79b7-4d54-bd29-9ca4406d75ed",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:53:08.708087+00:00",
+    "project_id": "40f0b24e-2a26-40f5-a7fb-8f2c1dd96e57",
+    "updated_at": "2027-01-02T05:53:08.708087+00:00",
+    "archived_at": null,
+    "user_story_id": "3e3e3b7b-4532-4303-aa6c-cc8d77e15091",
+    "acceptance_criterion_ids": [
+      "bb57be02-641d-49bf-8cb7-0042679c2fc2"
+    ]
+  }
+}

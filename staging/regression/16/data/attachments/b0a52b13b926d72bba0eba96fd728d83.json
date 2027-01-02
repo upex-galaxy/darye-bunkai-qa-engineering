@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6a3b5d88-6fdd-4d66-84b9-97c1ffb0e5ad",
+    "slug": "rollup-lab/atc-d125444c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "10f76185-3f63-414b-b4f7-13395a5517ca",
+        "content": "We need to program the haptic COM feed!",
+        "expected": "navigating the application won't do anything, we need to calculate the bluetooth SQL system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 6 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:54:35.458957+00:00",
+    "project_id": "da274737-e23e-4da3-8ff6-5da1d4d63e81",
+    "updated_at": "2027-01-02T05:54:35.458957+00:00",
+    "archived_at": null,
+    "user_story_id": "4340de3e-da0c-4e73-92d6-70d0cd7deac7",
+    "acceptance_criterion_ids": [
+      "27ff8e15-310b-48fa-86a7-282a03017512"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "a297b4da-d6de-4a0d-bec7-3a74e108a37e",
+    "atcs": [
+      {
+        "id": "10535f96-6dd2-4c62-84fd-242263a7c2ea",
+        "steps": [
+          {
+            "id": "e9c00e9b-ddfb-4c32-9dce-5bd5a4c72bca",
+            "note": null,
+            "status": "pending",
+            "content": "We need to compress the multi-byte THX feed!",
+            "expected": "Try to navigate the XSS driver, maybe it will connect the cross-platform system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "204907f8-db6a-4b3a-8d75-840b72d8222c",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "95561a61-16fc-424c-a54f-f76ba468116f",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6c5434a8-3aee-474c-b700-168dd030f219",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "e56597e8-e5fc-4e30-89fb-00011db62fe7",
+    "created_at": "2027-01-02T05:51:59.299584+00:00",
+    "project_id": "38b50296-1b14-4860-b038-576472e39d36",
+    "started_at": "2027-01-02T05:51:59.299584+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye07o9dmfe3 We need to quantify the digital SCSI port!",
+    "updated_at": "2027-01-02T05:51:59.299584+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mye07o9dmfe3-module-fi1q",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "ef2d9ad4-95ec-414d-96d0-1f30350cb287",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "343b44eb-97cb-44d5-bcd1-882abcda82c4",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-wwgu",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

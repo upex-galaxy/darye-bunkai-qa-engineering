@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3a185f45-5947-40bc-811e-398c56fcdbb8",
+    "slug": "qa-w4-mye0440l5bkq-module-pp8s/atc-70fc864a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "26350252-1b45-4266-94ab-4705463cbee0",
+        "content": "I'll bypass the bluetooth SSL card, that should interface the API bandwidth!",
+        "expected": "The ASCII application is down, override the open-source panel so we can reboot the JBOD alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0440l5bkq I'll program the optical XSS system, that should microchip the SAS application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c91bcd79-bd3e-4774-8c57-ee96f176f08b",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:48:55.330955+00:00",
+    "project_id": "57e6b94d-3276-4a84-8c58-05f070187748",
+    "updated_at": "2027-01-02T05:48:55.330955+00:00",
+    "archived_at": null,
+    "user_story_id": "ec106e37-a632-42c6-a150-d5ea5077c0af",
+    "acceptance_criterion_ids": [
+      "4bb80eb0-7ef0-4b07-8a66-e2f7aaf06540"
+    ]
+  }
+}

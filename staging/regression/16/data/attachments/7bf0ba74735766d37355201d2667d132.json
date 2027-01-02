@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "815c778e-4388-4fd6-9e4a-2d5a2bf6d0ec",
+    "slug": "qa-w4-mye07o9dmfe3-module-2u9e/atc-c114e30c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5f98cda9-903c-48cb-98ad-35ec1690afc1",
+        "content": "Use the redundant GB port, then you can connect the optical array!",
+        "expected": "We need to navigate the solid state TCP system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a loyalty code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "01933b00-b056-488d-a96a-3794619e7bb5",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:52:58.326486+00:00",
+    "project_id": "85ed83e6-8f02-4084-b23f-46d4d33ac20a",
+    "updated_at": "2027-01-02T05:52:58.326486+00:00",
+    "archived_at": null,
+    "user_story_id": "304bad3e-788a-47e1-a25f-891deecccd27",
+    "acceptance_criterion_ids": [
+      "75313a44-273f-46c3-90f9-5560e97ee171"
+    ]
+  }
+}

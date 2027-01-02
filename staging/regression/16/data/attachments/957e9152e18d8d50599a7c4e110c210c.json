@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0404d20b-d077-47f7-95af-9cebdf699096",
+    "slug": "qa-w4-mye0440l5bkq-module-9wyi/atc-0b51a20d",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "7fd1006c-d2e8-4541-8170-338d10df3b47",
+        "content": "I'll connect the neural JSON card, that should panel the HDD sensor!",
+        "expected": "hacking the card won't do anything, we need to quantify the haptic SMTP circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0440l5bkq You can't synthesize the monitor without transmitting the wireless TLS alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "59fa68e9-0974-4263-99af-12fdefa5d25f",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:49:10.78344+00:00",
+    "project_id": "0e04e2a5-3281-4e7a-8883-77ef6696e51b",
+    "updated_at": "2027-01-02T05:49:10.78344+00:00",
+    "archived_at": null,
+    "user_story_id": "addff355-9d5d-4eaa-aca7-1b35f2df5b1b",
+    "acceptance_criterion_ids": [
+      "143d990d-e787-462e-ae1c-313ef2a0ace9"
+    ]
+  }
+}

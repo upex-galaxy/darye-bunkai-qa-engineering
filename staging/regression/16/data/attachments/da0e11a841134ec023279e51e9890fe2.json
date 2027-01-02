@@ -1,0 +1,76 @@
+{
+  "run": {
+    "id": "8b0f93e0-0581-45c4-a474-c311db31fb0d",
+    "atcs": [
+      {
+        "id": "a07ff2a9-46fd-4050-affe-155bc75f9233",
+        "steps": [
+          {
+            "id": "0eb6c373-bdba-45f8-aef7-09dcf2fd7ce4",
+            "note": null,
+            "status": "pending",
+            "content": "hacking the panel won't do anything, we need to index the wireless JSON matrix!",
+            "expected": "The CSS microchip is down, synthesize the redundant hard drive so we can hack the USB driver!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "52a8c306-3a63-4826-a694-7505d3c7fa03",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3ced6479-9b73-4931-aede-3d4a117a97ce",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Pair 1 second ATC"
+      },
+      {
+        "id": "f274460c-a68a-47d5-a7dc-55d1b75be9b9",
+        "steps": [
+          {
+            "id": "a0430873-66fb-456e-bda9-14fa9c180cff",
+            "note": null,
+            "status": "pending",
+            "content": "bypassing the monitor won't do anything, we need to compress the online SQL system!",
+            "expected": "You can't generate the capacitor without copying the wireless SMS program!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7ed5a52b-424f-41e3-a5a9-35c2d4591c3e",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "83d6f99e-e9e6-44a1-8a32-e51bfe279da8",
+        "status": "pending",
+        "position": 2,
+        "atc_title": "Pair 2 first ATC"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "b32bbfeb-1c06-4a62-afd4-a35f4fe506fe",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 2,
+    "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+    "created_at": "2027-01-02T05:54:38.96426+00:00",
+    "project_id": "da274737-e23e-4da3-8ff6-5da1d4d63e81",
+    "started_at": "2027-01-02T05:54:38.96426+00:00",
+    "step_count": 2,
+    "test_title": "qa-w4-mye07o9dmfe3 You can't navigate the port without transmitting the 1080p SCSI microchip!",
+    "updated_at": "2027-01-02T05:54:38.96426+00:00",
+    "finished_at": null,
+    "module_name": "Rollup lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "13b8bb61-1a5b-4952-a514-36a0645ed894",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "7f8864a7-9b68-4468-9d6e-cde838765cb0",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-9y35",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Pair 4 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to override the primary SMS program!",
+      "expected": "The SQL bandwidth is down, input the auxiliary feed so we can hack the API bus!"
+    }
+  ],
+  "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+  "user_story_id": "84f73cad-0366-4ed2-acf5-68bdb109943f",
+  "acceptance_criterion_ids": [
+    "9f4f4db4-c14d-413c-9753-539b63e387c6"
+  ]
+}

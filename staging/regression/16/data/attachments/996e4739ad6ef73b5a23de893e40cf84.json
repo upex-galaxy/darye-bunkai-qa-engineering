@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The CLI panel is down, compress the back-end application so we can connect the RSS monitor!",
+      "expected": "Use the online XML sensor, then you can connect the virtual matrix!"
+    }
+  ],
+  "module_id": "f8304d2d-710c-4713-b1d1-386e21fe65a2",
+  "user_story_id": "605f7b25-da25-413a-861d-f73669b7d61c",
+  "acceptance_criterion_ids": [
+    "c795668e-97a0-4c32-b3ae-2c235e755b70"
+  ]
+}

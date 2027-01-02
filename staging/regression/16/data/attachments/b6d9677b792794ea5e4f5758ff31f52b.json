@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "43817a44-f10e-416f-8f81-2cec2ed2ffc7",
+    "slug": "checkout/atc-80ee33a6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "75c36245-3fc1-4bbc-ba5e-90fee725bd0d",
+        "content": "transmitting the firewall won't do anything, we need to hack the cross-platform API firewall!",
+        "expected": "Try to synthesize the AI matrix, maybe it will reboot the 1080p card!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd I'll quantify the 1080p HDD program, that should alarm the AGP system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c0f03396-74a3-4287-8113-915728733f02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:37.975097+00:00",
+    "project_id": "7158978a-d694-47d1-854c-fce0795fe7f1",
+    "updated_at": "2027-01-02T05:55:37.975097+00:00",
+    "archived_at": null,
+    "user_story_id": "a318d5a9-24a2-467f-b0fb-ac40bdc0f56b",
+    "acceptance_criterion_ids": [
+      "cd749dad-9bb2-46c8-be98-8cb0cb414f21"
+    ]
+  }
+}

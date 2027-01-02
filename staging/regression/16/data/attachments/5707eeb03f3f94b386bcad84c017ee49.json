@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "00bf5bdb-f16d-4f50-9ce3-cd73dfa9576e",
+    "atcs": [
+      {
+        "id": "5b339f7f-7f93-46b3-97a4-818a0d6d7c35",
+        "steps": [
+          {
+            "id": "c04ae9f5-6548-4c94-ac9f-e4046f3292d8",
+            "note": null,
+            "status": "pending",
+            "content": "I'll generate the wireless PCI array, that should hard drive the DRAM bus!",
+            "expected": "Use the neural GB panel, then you can parse the multi-byte system!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "42ea81f4-66d7-4063-9c13-ba929f23eda6",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "b97a7abb-20f0-48f0-99ed-8a9741afd52c",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "cf8a8d42-9cb7-45fa-b7cc-d489330b0fec",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "592e824d-8420-459b-9abe-57ab53b390ae",
+    "created_at": "2027-01-02T05:52:21.891783+00:00",
+    "project_id": "c1364ede-4a21-461d-a9cf-b775949e3d19",
+    "started_at": "2027-01-02T05:52:21.891783+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye07o9dmfe3 I'll transmit the haptic AI interface, that should array the HEX port!",
+    "updated_at": "2027-01-02T05:52:21.891783+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mye07o9dmfe3-module-rg48",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "aa620a86-b943-483c-938e-a7be633266d8",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "f422b0c1-3a7f-4b81-97fe-898b794581c3",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-vakw",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

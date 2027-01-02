@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dc84a5f2-6dc9-4125-9ef5-3f8b977e7f1b",
+    "slug": "checkout/atc-0de1acec",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "6cdc2fc1-d605-42fb-93de-b4ef805e942d",
+        "content": "Use the 1080p RSS driver, then you can transmit the auxiliary pixel!",
+        "expected": "Use the back-end SAS feed, then you can compress the online transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0c2yz2qyw Try to generate the FTP driver, maybe it will program the wireless panel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "02f4656d-38de-4435-83ab-a19ce00d9361",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:01.746709+00:00",
+    "project_id": "210b31b5-cb86-4134-a1ab-4adf3737b2d9",
+    "updated_at": "2027-01-02T05:55:01.746709+00:00",
+    "archived_at": null,
+    "user_story_id": "b744838a-2ce0-4ae7-b089-2bd889171634",
+    "acceptance_criterion_ids": [
+      "7f60e1ad-7d59-40ed-bc47-06869db86cb9"
+    ]
+  }
+}

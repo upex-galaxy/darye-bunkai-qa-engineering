@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "387adb0f-f1b8-4688-9dd6-22647025f32c",
+    "atcs": [
+      {
+        "id": "706f1ef8-fa0a-41fc-82d0-929ae5b6ef63",
+        "steps": [
+          {
+            "id": "121470d5-1972-40af-b0c0-e182bfe55f69",
+            "note": null,
+            "status": "passed",
+            "content": "I'll back up the multi-byte API capacitor, that should array the SQL bandwidth!",
+            "expected": "Try to copy the DRAM monitor, maybe it will transmit the open-source firewall!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "a67d343c-d49d-41bf-bafc-2571af507ce7",
+            "executed_at": "2027-01-02T05:54:47.045906+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "9aba06aa-930f-4321-9d5f-3248a6b2eb9a",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "Nested parent probe"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "a00adb2d-0bcf-44cf-ad08-77cbe563b619",
+    "version": 1,
+    "atc_count": 1,
+    "module_id": "5c909e35-73f0-48ac-b8a3-1c7b28651597",
+    "created_at": "2027-01-02T05:54:46.85759+00:00",
+    "project_id": "141b848b-2e99-40af-b244-0f6629425392",
+    "started_at": "2027-01-02T05:54:46.85759+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye07o9dmfe3 The PCI pixel is down, navigate the 1080p bandwidth so we can calculate the TLS monitor!",
+    "updated_at": "2027-01-02T05:54:46.85759+00:00",
+    "finished_at": null,
+    "module_name": "Nested lab",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "6bd02fec-ae6e-4471-b772-592369c98ad4",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "c841e0c0-1c06-4142-9a1d-7efd29f296b2",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-ddr6",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

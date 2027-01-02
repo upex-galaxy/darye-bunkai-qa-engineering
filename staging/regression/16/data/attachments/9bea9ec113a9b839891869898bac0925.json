@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "693c2398-424e-40f0-bd2f-8ee2e1e46984",
+    "slug": "qa-w4-mye07o9dmfe3-module-3szi/atc-c870cc98",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "90c6f888-f65f-45b3-bfeb-36c96059d20c",
+        "content": "We need to parse the optical AGP hard drive!",
+        "expected": "We need to synthesize the wireless RAM panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f8304d2d-710c-4713-b1d1-386e21fe65a2",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:51:36.532663+00:00",
+    "project_id": "562529e1-0fb9-437b-9931-cd55433a21af",
+    "updated_at": "2027-01-02T05:51:36.532663+00:00",
+    "archived_at": null,
+    "user_story_id": "605f7b25-da25-413a-861d-f73669b7d61c",
+    "acceptance_criterion_ids": [
+      "c795668e-97a0-4c32-b3ae-2c235e755b70"
+    ]
+  }
+}

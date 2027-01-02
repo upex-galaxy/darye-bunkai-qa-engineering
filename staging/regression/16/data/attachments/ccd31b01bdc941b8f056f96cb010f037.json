@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "fbc320b9-c2af-4a20-b439-db20952e2e1e",
+    "atcs": [
+      {
+        "id": "38c04a71-cb68-46b6-93e3-6401fedf55f0",
+        "steps": [
+          {
+            "id": "f0b83d07-85b2-4769-b5c5-342ba41c72e3",
+            "note": null,
+            "status": "pending",
+            "content": "I'll bypass the bluetooth SSL card, that should interface the API bandwidth!",
+            "expected": "The ASCII application is down, override the open-source panel so we can reboot the JBOD alarm!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "26350252-1b45-4266-94ab-4705463cbee0",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "3a185f45-5947-40bc-811e-398c56fcdbb8",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mye0440l5bkq I'll program the optical XSS system, that should microchip the SAS application!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "24cc24cc-57ac-4849-ac48-fceac46f31dd",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "c91bcd79-bd3e-4774-8c57-ee96f176f08b",
+    "created_at": "2027-01-02T05:48:55.928458+00:00",
+    "project_id": "57e6b94d-3276-4a84-8c58-05f070187748",
+    "started_at": "2027-01-02T05:48:55.928458+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye0440l5bkq I'll bypass the wireless HTTP interface, that should driver the SDD monitor!",
+    "updated_at": "2027-01-02T05:48:55.928458+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mye0440l5bkq-module-pp8s",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "65489a77-8c10-4812-b77d-c0590153989a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "66faaf43-5348-40a1-bef8-318a8e5e586a",
+    "environment_name": "qa-w4-mye0440l5bkq-env-aej3",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

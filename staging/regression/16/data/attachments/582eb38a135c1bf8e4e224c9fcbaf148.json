@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "5bfdb0e0-e386-49b0-bd2d-7dc082e54349",
+    "slug": "rollup-lab/atc-650e14a2",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "10d4416d-00e2-408f-842a-30330b29ea17",
+        "content": "navigating the array won't do anything, we need to program the mobile XSS bandwidth!",
+        "expected": "I'll program the wireless EXE program, that should protocol the AI bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:54:34.578647+00:00",
+    "project_id": "da274737-e23e-4da3-8ff6-5da1d4d63e81",
+    "updated_at": "2027-01-02T05:54:34.578647+00:00",
+    "archived_at": null,
+    "user_story_id": "ed5aa607-c1e0-4025-9553-d68662f1cd18",
+    "acceptance_criterion_ids": [
+      "6bed29b8-7da8-4f7e-8c9c-95fd7b527d05"
+    ]
+  }
+}

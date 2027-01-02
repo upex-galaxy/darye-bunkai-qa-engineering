@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "6b7176fa-0d2d-483a-8f0e-ff527f128342",
+    "slug": "qa-w4-mye05yljteg5-module-bjks/atc-10d7c9f4",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "38a64a20-0805-4a9f-a528-8a8b148eef59",
+        "content": "We need to compress the neural FTP circuit!",
+        "expected": "I'll parse the back-end HEX microchip, that should panel the SCSI capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye05yljteg5 Try to navigate the AGP protocol, maybe it will navigate the haptic microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "263e4e3d-dd3f-4fc4-971d-79e37fc213bd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:50:38.542677+00:00",
+    "project_id": "7390cf73-7b07-4895-912b-0a8687cad9f2",
+    "updated_at": "2027-01-02T05:50:38.542677+00:00",
+    "archived_at": null,
+    "user_story_id": "7784b45d-a485-431e-968a-374d1d8bddf3",
+    "acceptance_criterion_ids": [
+      "78ae4d13-42de-406a-8a63-5c6371d2532e"
+    ]
+  }
+}

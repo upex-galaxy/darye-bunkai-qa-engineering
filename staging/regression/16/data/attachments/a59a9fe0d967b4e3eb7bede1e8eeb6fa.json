@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to program the 1080p RAM application!",
+      "expected": "Try to generate the XSS interface, maybe it will override the solid state feed!"
+    }
+  ],
+  "module_id": "054a2380-b6ad-4dd8-9141-2a58ae730140",
+  "user_story_id": "e84dc2ab-e2d0-4711-b729-ae817c6feb4a",
+  "acceptance_criterion_ids": [
+    "4fa33bb8-c53a-4398-b04d-b252cf76cca2"
+  ]
+}

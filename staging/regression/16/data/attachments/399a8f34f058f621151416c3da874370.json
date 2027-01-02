@@ -1,0 +1,16 @@
+{
+  "title": "Reject a malformed promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to back up the FTP circuit, maybe it will program the virtual matrix!",
+      "expected": "The EXE panel is down, navigate the bluetooth microchip so we can index the JBOD interface!"
+    }
+  ],
+  "module_id": "bfd5e02b-ddae-4a4f-bab3-db714f2a003d",
+  "user_story_id": "ac75b481-af49-4026-ad0a-be1ddbc3893a",
+  "acceptance_criterion_ids": [
+    "382fa780-13e6-468b-9bbe-d7a8e52b0bc7"
+  ]
+}

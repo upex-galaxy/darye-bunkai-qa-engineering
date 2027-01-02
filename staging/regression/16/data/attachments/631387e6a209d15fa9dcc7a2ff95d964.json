@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "06ddc85f-14b3-4243-8efa-d1dd33b055d5",
+    "slug": "qa-w4-mye05yljteg5-module-u68r/atc-fe3034ff",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ab47304b-b4ed-4f02-a326-2d5cf7125f67",
+        "content": "If we quantify the alarm, we can get to the DRAM panel through the solid state SSD circuit!",
+        "expected": "generating the feed won't do anything, we need to quantify the neural GB program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye05yljteg5 Use the open-source ASCII microchip, then you can copy the primary hard drive!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1aed0fec-dd42-4119-b2fb-424768c4894d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:50:27.18518+00:00",
+    "project_id": "3825a05e-a135-4a3c-8cd9-3a6117b35b76",
+    "updated_at": "2027-01-02T05:50:27.18518+00:00",
+    "archived_at": null,
+    "user_story_id": "fbff8ea1-f220-41ca-b0b1-ffeda70c7449",
+    "acceptance_criterion_ids": [
+      "8be1780d-d2ec-4eaf-bfac-33d5fbe89796"
+    ]
+  }
+}

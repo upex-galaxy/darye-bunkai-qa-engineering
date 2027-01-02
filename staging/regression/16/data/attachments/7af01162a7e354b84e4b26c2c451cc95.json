@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "81911db1-38ba-4b0c-bb02-c4b8a08bd566",
+    "slug": "checkout/atc-6da12ebb",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ca652fd2-82d6-4061-9a28-e1c0d2f5c5bf",
+        "content": "The HDD hard drive is down, copy the virtual protocol so we can input the SAS microchip!",
+        "expected": "We need to copy the virtual DNS program!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd I'll compress the back-end SSL circuit, that should panel the SQL alarm!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c0f03396-74a3-4287-8113-915728733f02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:39.369358+00:00",
+    "project_id": "7158978a-d694-47d1-854c-fce0795fe7f1",
+    "updated_at": "2027-01-02T05:55:39.369358+00:00",
+    "archived_at": null,
+    "user_story_id": "4690ee78-2967-41fc-a04c-635339d77cff",
+    "acceptance_criterion_ids": [
+      "3b787098-6c8b-4044-837d-2b7af4e09768"
+    ]
+  }
+}

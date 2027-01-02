@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "9ff9d42a-aa29-4d66-a51c-7f9e7c02926a",
+    "slug": "checkout/atc-9dc22b5e",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "21ff3b27-4444-4865-8b38-68fdba28fc13",
+        "content": "I'll index the optical API monitor, that should interface the ADP monitor!",
+        "expected": "I'll transmit the cross-platform XSS card, that should system the UDP interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mydzxjsekfqr I'll reboot the online ASCII program, that should port the SMTP interface!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "726d46c0-e002-4ece-9638-e42de9f4cc6c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:45:44.928903+00:00",
+    "project_id": "abc7baa6-ba39-4a88-a9e9-05568ef5c5af",
+    "updated_at": "2027-01-02T05:45:44.928903+00:00",
+    "archived_at": null,
+    "user_story_id": "8a9d2445-7926-4742-9b86-32953e3ada42",
+    "acceptance_criterion_ids": [
+      "d133db7c-0e01-4c92-a5c4-2b45b01c99a9"
+    ]
+  }
+}

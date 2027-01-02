@@ -1,0 +1,16 @@
+{
+  "title": "Pair 3 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the digital AI array!",
+      "expected": "calculating the microchip won't do anything, we need to transmit the solid state DNS driver!"
+    }
+  ],
+  "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+  "user_story_id": "504922ab-62bf-4f17-905b-5abee76e09b8",
+  "acceptance_criterion_ids": [
+    "56d26861-6187-4877-b7bf-573ba6533dad"
+  ]
+}

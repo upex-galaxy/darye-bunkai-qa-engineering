@@ -1,0 +1,16 @@
+[
+  {
+    "id": "e3cf7ff1-1521-4841-9caa-3e5975f8b228",
+    "user_id": "3841eac2-8c9e-4e1e-a2c6-e951db61d572",
+    "workspace_id": null,
+    "name": "qa-w4-mydzxjsekfqr-bk2447-tamper-a",
+    "token_prefix": "***",
+    "scopes": [
+      "atc:read"
+    ],
+    "expires_at": "2027-02-01T05:45:14.698+00:00",
+    "revoked_at": "2027-01-02T05:45:18.278356+00:00",
+    "last_used_at": null,
+    "created_at": "2027-01-02T05:45:14.70299+00:00"
+  }
+]

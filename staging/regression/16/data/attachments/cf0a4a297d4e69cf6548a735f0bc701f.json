@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we input the interface, we can get to the API feed through the optical DNS protocol!",
+      "expected": "The RAM panel is down, synthesize the mobile bandwidth so we can transmit the TCP sensor!"
+    }
+  ],
+  "module_id": "5277f282-ff82-479a-9c30-6208ca2fdd16",
+  "user_story_id": "50b99e51-3364-45a9-b9ab-bf8a9d554421",
+  "acceptance_criterion_ids": [
+    "81c83cf1-a371-46a9-8197-021bbce5f47e"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "48823e33-cb60-4ed3-aaec-a7c033218d50",
+    "slug": "rollup-lab/atc-60a6b94a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d2574d89-c912-4b9b-96cc-8e1f57fb06b0",
+        "content": "We need to override the primary SMS program!",
+        "expected": "The SQL bandwidth is down, input the auxiliary feed so we can hack the API bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 4 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:54:33.65507+00:00",
+    "project_id": "da274737-e23e-4da3-8ff6-5da1d4d63e81",
+    "updated_at": "2027-01-02T05:54:33.65507+00:00",
+    "archived_at": null,
+    "user_story_id": "84f73cad-0366-4ed2-acf5-68bdb109943f",
+    "acceptance_criterion_ids": [
+      "9f4f4db4-c14d-413c-9753-539b63e387c6"
+    ]
+  }
+}

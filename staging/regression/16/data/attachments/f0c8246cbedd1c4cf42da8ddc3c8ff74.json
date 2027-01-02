@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "f6f09ccd-02bb-4b1b-9443-066eb90d75dc",
+    "slug": "search/atc-d18cf0cf",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "277bf144-142d-4bd9-9d96-aaed3fec75a4",
+        "content": "If we transmit the card, we can get to the FTP bus through the back-end HDD matrix!",
+        "expected": "You can't reboot the circuit without navigating the cross-platform AGP bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0c2yz2qyw We need to synthesize the cross-platform IB transmitter!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "51608436-a37f-4f56-977e-fceaf556f46e",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:05.029528+00:00",
+    "project_id": "210b31b5-cb86-4134-a1ab-4adf3737b2d9",
+    "updated_at": "2027-01-02T05:55:05.029528+00:00",
+    "archived_at": null,
+    "user_story_id": "65b20fb0-f666-4746-8eeb-3a7e0ee6100a",
+    "acceptance_criterion_ids": [
+      "bb635a88-ee41-4a5a-b09e-9d4d8ca810f6"
+    ]
+  }
+}

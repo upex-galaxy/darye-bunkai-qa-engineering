@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "00c71796-d1cc-4251-9ec8-09be86b13da5",
+    "slug": "qa-w4-mye07o9dmfe3-module-a3hf/atc-ccea4525",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "459e3c34-1fdf-46ee-9220-e64426f716e1",
+        "content": "If we compress the hard drive, we can get to the API bandwidth through the cross-platform THX bus!",
+        "expected": "The AGP card is down, parse the multi-byte card so we can generate the JBOD transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e6ff118a-c3d6-4e53-b65e-2f526b3d43a3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:52:13.107737+00:00",
+    "project_id": "0cf20b97-b3ea-4db1-afd6-da7e77798de6",
+    "updated_at": "2027-01-02T05:52:13.107737+00:00",
+    "archived_at": null,
+    "user_story_id": "aab3039e-fd3b-4442-92b2-7bef2611e2f4",
+    "acceptance_criterion_ids": [
+      "f189f28b-73b3-4be4-b79e-58a801d322a6"
+    ]
+  }
+}

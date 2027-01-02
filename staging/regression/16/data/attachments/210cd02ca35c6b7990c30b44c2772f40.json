@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b891ee37-3eab-4d46-81a4-1f45ba2c4b7b",
+    "slug": "qa-w4-mye07o9dmfe3-module-pgwa/atc-5ea025f9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8f636725-c9ed-44b0-b980-4e20dedeac0e",
+        "content": "navigating the bandwidth won't do anything, we need to parse the 1080p PNG hard drive!",
+        "expected": "You can't hack the firewall without indexing the mobile DNS interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "5aae6522-1ac2-402a-b16c-7ff34538cf35",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:52:04.600859+00:00",
+    "project_id": "ab2f7179-6939-4ef6-966e-8b20c259f459",
+    "updated_at": "2027-01-02T05:52:04.600859+00:00",
+    "archived_at": null,
+    "user_story_id": "db4a9582-d7e7-4070-94bb-11d74d445599",
+    "acceptance_criterion_ids": [
+      "6fa1202f-d62a-45e9-a29e-2af7181cb97b"
+    ]
+  }
+}

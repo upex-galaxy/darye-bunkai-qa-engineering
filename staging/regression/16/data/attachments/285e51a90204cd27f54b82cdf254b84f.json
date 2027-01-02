@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "024425c1-fe23-4199-ac45-e3ca2735a846",
+    "slug": "checkout/atc-ccb34abc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "158ecfbb-6639-415b-850a-f7610f21e777",
+        "content": "We need to bypass the mobile SDD bandwidth!",
+        "expected": "I'll index the back-end VGA panel, that should monitor the XSS feed!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd Try to compress the SMTP application, maybe it will copy the solid state card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "467ae12a-6858-40ef-9cd7-52575c2ab6e0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:28.613139+00:00",
+    "project_id": "a340ef8a-90b5-4266-988b-020d02027281",
+    "updated_at": "2027-01-02T05:55:28.613139+00:00",
+    "archived_at": null,
+    "user_story_id": "85ee49c8-5744-414a-8918-2110d0abea7a",
+    "acceptance_criterion_ids": [
+      "8548ab19-a4c7-47e4-bdc7-655c6a61a7e3"
+    ]
+  }
+}

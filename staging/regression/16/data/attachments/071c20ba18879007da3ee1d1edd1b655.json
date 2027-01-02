@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "bd92d8f0-7e16-4fa5-bb84-59b79ab84acd",
+    "atcs": [
+      {
+        "id": "aca7e96e-7559-46f0-9b58-9bf99f68311b",
+        "steps": [
+          {
+            "id": "e2696b1e-6b45-4ad6-a54b-c4c5ea8fad55",
+            "note": null,
+            "status": "pending",
+            "content": "I'll bypass the mobile HTTP panel, that should array the SSL pixel!",
+            "expected": "Try to connect the CLI program, maybe it will transmit the bluetooth pixel!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "cf4d5bae-46cb-4996-ba32-0272e341a920",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "5f56192c-2a64-4e55-b018-b7593893ac8e",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "Remove a promo code"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "6cb57f7d-31c0-47ef-a8fc-1d17f4eeeffd",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "f8304d2d-710c-4713-b1d1-386e21fe65a2",
+    "created_at": "2027-01-02T05:51:40.082475+00:00",
+    "project_id": "562529e1-0fb9-437b-9931-cd55433a21af",
+    "started_at": "2027-01-02T05:51:40.082475+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye07o9dmfe3 If we calculate the interface, we can get to the TCP sensor through the cross-platform OCR pixel!",
+    "updated_at": "2027-01-02T05:51:40.082475+00:00",
+    "finished_at": null,
+    "module_name": "qa-w4-mye07o9dmfe3-module-3szi",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7d8c9c0d-80dd-4b8e-840d-e565ac4f8b69",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "9b93e090-07df-47e2-8837-965518a1741d",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-qmvq",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

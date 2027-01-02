@@ -1,0 +1,16 @@
+{
+  "title": "Apply a loyalty code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the redundant GB port, then you can connect the optical array!",
+      "expected": "We need to navigate the solid state TCP system!"
+    }
+  ],
+  "module_id": "01933b00-b056-488d-a96a-3794619e7bb5",
+  "user_story_id": "304bad3e-788a-47e1-a25f-891deecccd27",
+  "acceptance_criterion_ids": [
+    "75313a44-273f-46c3-90f9-5560e97ee171"
+  ]
+}

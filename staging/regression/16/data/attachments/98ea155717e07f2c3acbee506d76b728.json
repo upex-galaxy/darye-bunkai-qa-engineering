@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b9a63c22-00a8-4a20-92a3-105a259c5c8e",
+    "slug": "qa-w4-mye07o9dmfe3-module-ophb/atc-2b177164",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "a6622b04-447b-409b-aa25-31184642ea32",
+        "content": "The SSD pixel is down, navigate the redundant circuit so we can bypass the SMTP feed!",
+        "expected": "parsing the pixel won't do anything, we need to bypass the virtual ADP hard drive!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code to a long cart",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "88bf808f-64db-4a73-b36b-6842db64fe97",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:52:46.772694+00:00",
+    "project_id": "fb75e079-e502-41ef-9808-dfcf89d55ccb",
+    "updated_at": "2027-01-02T05:52:46.772694+00:00",
+    "archived_at": null,
+    "user_story_id": "89719049-ee7c-45a0-9828-ae641f5a298e",
+    "acceptance_criterion_ids": [
+      "95846d3a-5633-48ff-b530-5029b780b3da"
+    ]
+  }
+}

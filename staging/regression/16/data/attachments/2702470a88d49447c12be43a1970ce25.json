@@ -1,0 +1,16 @@
+{
+  "title": "Apply a stackable promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The FTP system is down, compress the online port so we can reboot the VGA bandwidth!",
+      "expected": "The FTP array is down, calculate the back-end monitor so we can override the RSS bandwidth!"
+    }
+  ],
+  "module_id": "d1d1b804-1d41-44aa-a28e-bcf8b31fabc9",
+  "user_story_id": "1e022ac1-c81a-4146-beed-19c3322556c0",
+  "acceptance_criterion_ids": [
+    "1ff9f3e4-ef4f-4ab8-8783-44f1f0fa309f"
+  ]
+}

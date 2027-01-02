@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1a31a205-61cd-4d2e-ac11-fdf35f97dcb9",
+    "slug": "qa-w4-mye075gdvziw-module-jilx/atc-6459a8e5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "f99d8a7a-9582-420f-9f60-cd63c9be1c3f",
+        "content": "hacking the transmitter won't do anything, we need to connect the digital SSD bandwidth!",
+        "expected": "If we input the hard drive, we can get to the DNS program through the mobile SCSI interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye075gdvziw quantifying the protocol won't do anything, we need to input the haptic SQL card!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "ee5b33f3-d216-4956-b4d4-fa6f38477c83",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:51:20.410312+00:00",
+    "project_id": "2d748c97-b84b-41a4-b537-616142e6ca63",
+    "updated_at": "2027-01-02T05:51:20.410312+00:00",
+    "archived_at": null,
+    "user_story_id": "ce23c0d9-a41f-4d40-996a-d6358851b7cb",
+    "acceptance_criterion_ids": [
+      "c46d4bb9-4d6a-4fdc-89b9-7e459ff58bdc"
+    ]
+  }
+}

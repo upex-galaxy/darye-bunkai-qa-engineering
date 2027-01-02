@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "dfea63ac-f1ff-41cb-910e-d72d94da9288",
+    "slug": "checkout/atc-72fd08a1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5e998208-7738-4814-84e7-a287138daccc",
+        "content": "The PCI card is down, compress the digital card so we can synthesize the DRAM firewall!",
+        "expected": "I'll copy the mobile OCR program, that should sensor the UTF8 circuit!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0c2yz2qyw Try to input the XSS driver, maybe it will quantify the 1080p pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1fba3660-0048-4685-8d8b-e43588863594",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:10.929508+00:00",
+    "project_id": "969a7789-72eb-4d04-af77-d2ea32b58e78",
+    "updated_at": "2027-01-02T05:55:10.929508+00:00",
+    "archived_at": null,
+    "user_story_id": "98d6b6be-a4fa-4b7a-b7a6-8438cc76e584",
+    "acceptance_criterion_ids": [
+      "5205cb56-a120-4788-a152-45ee8645d254"
+    ]
+  }
+}

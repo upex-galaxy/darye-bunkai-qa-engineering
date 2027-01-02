@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "34aff0a0-4426-46ba-a69c-8f40342bec0b",
+    "slug": "qa-w4-mye07o9dmfe3-module-43zx/atc-efb684ba",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8e116a2a-cec5-4669-9fef-6fc1f79a668f",
+        "content": "Try to back up the RSS circuit, maybe it will calculate the online protocol!",
+        "expected": "If we reboot the circuit, we can get to the RAM application through the redundant SMTP panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply an expired promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "054a2380-b6ad-4dd8-9141-2a58ae730140",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:51:45.453983+00:00",
+    "project_id": "c80da6f1-939c-489d-a8cb-4699905c6e19",
+    "updated_at": "2027-01-02T05:51:45.453983+00:00",
+    "archived_at": null,
+    "user_story_id": "e84dc2ab-e2d0-4711-b729-ae817c6feb4a",
+    "acceptance_criterion_ids": [
+      "4fa33bb8-c53a-4398-b04d-b252cf76cca2"
+    ]
+  }
+}

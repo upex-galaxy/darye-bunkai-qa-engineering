@@ -1,0 +1,38 @@
+{
+  "test": {
+    "id": "4d658a2d-995d-484b-9fcf-156979e73de4",
+    "atcs": [
+      {
+        "id": "843442e0-9211-4638-aef3-a44ad25e0a12",
+        "slug": "qa-w4-mye05yljteg5-module-4la8/atc-92f987f9",
+        "layer": "API",
+        "steps": [
+          {
+            "id": "a2d257ed-5ff1-4f85-9a6c-ba0db92137ff",
+            "content": "The COM application is down, hack the haptic protocol so we can override the XML interface!",
+            "expected": "Try to generate the SCSI microchip, maybe it will back up the multi-byte pixel!",
+            "position": 1,
+            "input_data": null
+          }
+        ],
+        "title": "qa-w4-mye05yljteg5 indexing the firewall won't do anything, we need to hack the digital XSS transmitter!",
+        "status": "pass",
+        "step_id": "bd298e2f-a015-4ff9-a716-ad1ba564ffc3",
+        "position": 1,
+        "assertions": [],
+        "archived_at": null
+      }
+    ],
+    "tags": [],
+    "plans": [],
+    "title": "Login happy path",
+    "version": 1,
+    "atc_count": 1,
+    "run_count": 0,
+    "created_at": "2027-01-02T05:50:18.453457+00:00",
+    "updated_at": "2027-01-02T05:50:18.453457+00:00",
+    "archived_at": null,
+    "archived_by": null,
+    "workspace_id": "5928c351-7587-4fdd-a5e1-e7012d5bec9c"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "28fe2e12-326d-4318-aed9-f37172a65f49",
+    "slug": "checkout/atc-a14d48a0",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "267f273c-3025-45cc-ad91-6be2ecc1b687",
+        "content": "Use the 1080p CSS capacitor, then you can override the 1080p alarm!",
+        "expected": "Try to navigate the RSS hard drive, maybe it will transmit the mobile transmitter!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd synthesizing the interface won't do anything, we need to transmit the back-end USB pixel!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f93824d0-ce29-4564-99bd-6a4af1cb3ba3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:47.227806+00:00",
+    "project_id": "e8ba6060-9ff0-4939-a418-e27e9a173ba5",
+    "updated_at": "2027-01-02T05:55:47.227806+00:00",
+    "archived_at": null,
+    "user_story_id": "0becfc25-17e5-41df-aa6b-0045d9ad75b8",
+    "acceptance_criterion_ids": [
+      "2ac7ef81-ba81-414b-a9f1-73544df007e2"
+    ]
+  }
+}

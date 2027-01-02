@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 second ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "hacking the panel won't do anything, we need to index the wireless JSON matrix!",
+      "expected": "The CSS microchip is down, synthesize the redundant hard drive so we can hack the USB driver!"
+    }
+  ],
+  "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+  "user_story_id": "d0cda08b-9c5b-427b-8e50-fcb5fccdbf5b",
+  "acceptance_criterion_ids": [
+    "7a50195e-5906-4199-b754-2d255c9bcd70"
+  ]
+}

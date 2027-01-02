@@ -1,0 +1,16 @@
+{
+  "title": "Archived-only probe",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we back up the driver, we can get to the UDP panel through the mobile HEX panel!",
+      "expected": "I'll parse the digital PNG transmitter, that should system the API circuit!"
+    }
+  ],
+  "module_id": "7ceca287-9b7e-4fda-8aa3-16f157b4c959",
+  "user_story_id": "b104c440-f96f-4908-a95c-ecf91d66573f",
+  "acceptance_criterion_ids": [
+    "79139a28-5f33-476e-93f2-151d93a2e090"
+  ]
+}

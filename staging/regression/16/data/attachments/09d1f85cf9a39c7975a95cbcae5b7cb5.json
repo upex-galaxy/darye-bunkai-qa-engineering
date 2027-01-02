@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "13be3475-960a-4a6d-b35c-b947b6062938",
+    "slug": "qa-w4-mye07o9dmfe3-module-fi1q/atc-0b283cd6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "5c4f027f-434b-4430-8729-d065309c637c",
+        "content": "The SSL protocol is down, bypass the 1080p pixel so we can connect the OCR feed!",
+        "expected": "Try to compress the JBOD bandwidth, maybe it will back up the neural firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Show the discount line",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e56597e8-e5fc-4e30-89fb-00011db62fe7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:51:56.074144+00:00",
+    "project_id": "38b50296-1b14-4860-b038-576472e39d36",
+    "updated_at": "2027-01-02T05:51:56.074144+00:00",
+    "archived_at": null,
+    "user_story_id": "d79e0123-f1e8-4c45-a7ab-73f553b3ecb7",
+    "acceptance_criterion_ids": [
+      "2663e906-c44b-4750-aeb9-e4204facf487"
+    ]
+  }
+}

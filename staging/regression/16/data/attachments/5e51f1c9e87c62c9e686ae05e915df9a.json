@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "2462b828-32c8-4c52-be4b-31e08f798c5f",
+    "slug": "checkout/atc-bc850dfd",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "d8c66211-6690-431a-9333-a883b5394339",
+        "content": "If we index the program, we can get to the RAM bus through the primary EXE panel!",
+        "expected": "You can't override the capacitor without compressing the online FTP alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd I'll connect the redundant HEX alarm, that should application the AGP feed!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f93824d0-ce29-4564-99bd-6a4af1cb3ba3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:45.797096+00:00",
+    "project_id": "e8ba6060-9ff0-4939-a418-e27e9a173ba5",
+    "updated_at": "2027-01-02T05:55:45.797096+00:00",
+    "archived_at": null,
+    "user_story_id": "4657f072-172c-47c6-9aef-2497808ba3d8",
+    "acceptance_criterion_ids": [
+      "8b597a40-663a-4214-887e-f7d864f5769f"
+    ]
+  }
+}

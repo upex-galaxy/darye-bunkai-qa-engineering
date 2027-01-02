@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the virtual AGP driver, then you can index the mobile port!",
+      "expected": "The GB interface is down, quantify the mobile system so we can transmit the SMTP matrix!"
+    }
+  ],
+  "module_id": "054a2380-b6ad-4dd8-9141-2a58ae730140",
+  "user_story_id": "e84dc2ab-e2d0-4711-b729-ae817c6feb4a",
+  "acceptance_criterion_ids": [
+    "4fa33bb8-c53a-4398-b04d-b252cf76cca2"
+  ]
+}

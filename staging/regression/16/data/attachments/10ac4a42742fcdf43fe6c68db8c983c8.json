@@ -1,0 +1,16 @@
+{
+  "title": "Pair 5 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we quantify the bus, we can get to the OCR monitor through the bluetooth USB monitor!",
+      "expected": "Try to quantify the SQL feed, maybe it will back up the optical panel!"
+    }
+  ],
+  "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+  "user_story_id": "ed5aa607-c1e0-4025-9553-d68662f1cd18",
+  "acceptance_criterion_ids": [
+    "6bed29b8-7da8-4f7e-8c9c-95fd7b527d05"
+  ]
+}

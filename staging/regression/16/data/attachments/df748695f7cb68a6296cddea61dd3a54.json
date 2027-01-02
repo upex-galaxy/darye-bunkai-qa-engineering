@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "73b4296a-8362-45c6-9b41-fff805885cc0",
+    "slug": "search/atc-23dcb665",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "e6729011-ca57-4a52-b9ef-371ef71390dd",
+        "content": "If we program the port, we can get to the ADP panel through the online SSD transmitter!",
+        "expected": "You can't navigate the card without backing up the solid state DNS alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd Try to override the HEX firewall, maybe it will bypass the redundant bus!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "499bc23a-91fa-44a4-ae73-36f94e3d2597",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:49.137638+00:00",
+    "project_id": "e8ba6060-9ff0-4939-a418-e27e9a173ba5",
+    "updated_at": "2027-01-02T05:55:49.137638+00:00",
+    "archived_at": null,
+    "user_story_id": "a7f1a5a4-cc46-482c-a3eb-90251ba0ac93",
+    "acceptance_criterion_ids": [
+      "e7b7a6b8-cee2-4a84-95e0-15973d235b9d"
+    ]
+  }
+}

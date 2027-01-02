@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "b7095b87-8dbd-4b77-9e16-8924d563c614",
+    "atcs": [
+      {
+        "id": "aedde78e-c8ea-49da-9578-047f3d6376f9",
+        "steps": [
+          {
+            "id": "b685a4a5-5dcd-4cba-9397-277bb727128a",
+            "note": null,
+            "status": "passed",
+            "content": "bypassing the system won't do anything, we need to generate the back-end SSD bandwidth!",
+            "expected": "You can't navigate the protocol without navigating the wireless DNS microchip!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "bcc1915f-7a82-43fa-a0fd-61a2595265ed",
+            "executed_at": "2027-01-02T05:50:46.895487+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "cf15ab32-2997-4304-a7d8-6922d3cda53e",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mye06l87vjec Try to hack the AI application, maybe it will parse the bluetooth firewall!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "1344d566-de34-4f13-b459-b5b1f438424b",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "3042e7cd-cd32-4852-a897-7d5d3ae3aaf1",
+    "created_at": "2027-01-02T05:50:46.683554+00:00",
+    "project_id": "06082b1d-c0dc-404d-bc2d-26aa5711ecc7",
+    "started_at": "2027-01-02T05:50:46.683554+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye06l87vjec I'll reboot the mobile SCSI array, that should system the SCSI matrix!",
+    "updated_at": "2027-01-02T05:50:47.033461+00:00",
+    "finished_at": "2027-01-02T05:50:47.033461+00:00",
+    "module_name": "qa-w4-mye06l87vjec-module-xwid",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "c3eb9b81-f277-4f01-bee7-b20175c86e9a",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "eedfabb1-3904-4cb8-acdf-124a35f16321",
+    "environment_name": "qa-w4-mye06l87vjec-env-x731",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

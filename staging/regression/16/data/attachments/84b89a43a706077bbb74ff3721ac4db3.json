@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "95561a61-16fc-424c-a54f-f76ba468116f",
+    "slug": "qa-w4-mye07o9dmfe3-module-fi1q/atc-33ca9c05",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "204907f8-db6a-4b3a-8d75-840b72d8222c",
+        "content": "We need to compress the multi-byte THX feed!",
+        "expected": "Try to navigate the XSS driver, maybe it will connect the cross-platform system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "e56597e8-e5fc-4e30-89fb-00011db62fe7",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:51:56.262276+00:00",
+    "project_id": "38b50296-1b14-4860-b038-576472e39d36",
+    "updated_at": "2027-01-02T05:51:56.262276+00:00",
+    "archived_at": null,
+    "user_story_id": "d79e0123-f1e8-4c45-a7ab-73f553b3ecb7",
+    "acceptance_criterion_ids": [
+      "2663e906-c44b-4750-aeb9-e4204facf487"
+    ]
+  }
+}

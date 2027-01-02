@@ -1,0 +1,16 @@
+{
+  "title": "Apply a gift code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SMS application is down, reboot the neural panel so we can transmit the API driver!",
+      "expected": "I'll program the digital AGP interface, that should program the OCR hard drive!"
+    }
+  ],
+  "module_id": "01933b00-b056-488d-a96a-3794619e7bb5",
+  "user_story_id": "304bad3e-788a-47e1-a25f-891deecccd27",
+  "acceptance_criterion_ids": [
+    "75313a44-273f-46c3-90f9-5560e97ee171"
+  ]
+}

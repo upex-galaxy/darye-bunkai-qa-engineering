@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "Missing or invalid Authorization header.",
+    "request_id": "03212bf1-746d-4efa-ad30-d8bf78f76cdf"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Apply an expired promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Use the back-end IP interface, then you can override the multi-byte bandwidth!",
+      "expected": "We need to generate the mobile RSS program!"
+    }
+  ],
+  "module_id": "f8304d2d-710c-4713-b1d1-386e21fe65a2",
+  "user_story_id": "605f7b25-da25-413a-861d-f73669b7d61c",
+  "acceptance_criterion_ids": [
+    "c795668e-97a0-4c32-b3ae-2c235e755b70"
+  ]
+}

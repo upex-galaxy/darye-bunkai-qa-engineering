@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "c17cb963-444c-49d7-9587-7ee3ed160e09",
+    "slug": "qa-w4-mye07o9dmfe3-module-whyl/atc-5484964b",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "b599b725-aaf7-45e0-9830-226a606d56f2",
+        "content": "Try to back up the FTP circuit, maybe it will program the virtual matrix!",
+        "expected": "The EXE panel is down, navigate the bluetooth microchip so we can index the JBOD interface!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "bfd5e02b-ddae-4a4f-bab3-db714f2a003d",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:52:28.848005+00:00",
+    "project_id": "d8397ff1-3f17-485a-9beb-5dd7f04dd8cb",
+    "updated_at": "2027-01-02T05:52:28.848005+00:00",
+    "archived_at": null,
+    "user_story_id": "ac75b481-af49-4026-ad0a-be1ddbc3893a",
+    "acceptance_criterion_ids": [
+      "382fa780-13e6-468b-9bbe-d7a8e52b0bc7"
+    ]
+  }
+}

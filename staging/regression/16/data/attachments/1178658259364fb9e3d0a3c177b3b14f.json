@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "28de1f35-483a-46d9-914a-9e78e83fac0f",
+    "slug": "checkout/atc-baffd1f7",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "1856f4db-4f2b-4e64-982b-46a08160dd96",
+        "content": "Try to transmit the SQL circuit, maybe it will back up the multi-byte bandwidth!",
+        "expected": "You can't copy the interface without indexing the redundant TCP bus!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd The HEX card is down, quantify the mobile hard drive so we can parse the RAM protocol!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "f93824d0-ce29-4564-99bd-6a4af1cb3ba3",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:47.566561+00:00",
+    "project_id": "e8ba6060-9ff0-4939-a418-e27e9a173ba5",
+    "updated_at": "2027-01-02T05:55:47.566561+00:00",
+    "archived_at": null,
+    "user_story_id": "0becfc25-17e5-41df-aa6b-0045d9ad75b8",
+    "acceptance_criterion_ids": [
+      "d04d54e1-c906-4af6-a928-83c94b585593"
+    ]
+  }
+}

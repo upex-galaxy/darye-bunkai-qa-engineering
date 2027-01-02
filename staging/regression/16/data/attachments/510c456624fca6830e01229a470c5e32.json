@@ -1,0 +1,16 @@
+{
+  "title": "Show the discount line",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to parse the optical AGP hard drive!",
+      "expected": "We need to synthesize the wireless RAM panel!"
+    }
+  ],
+  "module_id": "f8304d2d-710c-4713-b1d1-386e21fe65a2",
+  "user_story_id": "605f7b25-da25-413a-861d-f73669b7d61c",
+  "acceptance_criterion_ids": [
+    "c795668e-97a0-4c32-b3ae-2c235e755b70"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "user": {
+    "id": "86655059-07ab-4392-b906-6c449e39dbf1",
+    "email": "bk-auto-w4-outsider-d245f8@olkiveneat.resend.app"
+  },
+  "session": {
+    "access_token": "***",
+    "refresh_token": "***",
+    "expires_at": 1798872222,
+    "token_type": "***"
+  },
+  "pat": {
+    "token": "***",
+    "id": "aa32552f-3add-440c-b0c0-2cb902da1fcb",
+    "name": "cli-signin",
+    "scopes": [
+      "atc:read",
+      "atc:write",
+      "run:execute"
+    ],
+    "expires_at": "2027-01-09T05:43:42.148+00:00"
+  },
+  "warning": "Store the PAT token now — it cannot be retrieved later."
+}

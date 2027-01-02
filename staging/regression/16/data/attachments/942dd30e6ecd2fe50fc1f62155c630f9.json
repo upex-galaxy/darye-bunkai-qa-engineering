@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "45503c43-d1c9-4432-a019-3744712ed8e6",
+    "atcs": [
+      {
+        "id": "6242e872-90a8-4a3c-bff9-d0d702e74c6f",
+        "steps": [
+          {
+            "id": "a2140aa3-84c3-469e-93d8-1b717400b49f",
+            "note": null,
+            "status": "passed",
+            "content": "We need to compress the neural FTP circuit!",
+            "expected": "I'll parse the back-end HEX microchip, that should panel the SCSI capacitor!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "38a64a20-0805-4a9f-a528-8a8b148eef59",
+            "executed_at": "2027-01-02T05:50:39.255787+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "6b7176fa-0d2d-483a-8f0e-ff527f128342",
+        "status": "passed",
+        "position": 1,
+        "atc_title": "qa-w4-mye05yljteg5 Try to navigate the AGP protocol, maybe it will navigate the haptic microchip!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "passed",
+    "test_id": "443f656e-316d-4c54-962a-0fbbbfafd9d2",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "263e4e3d-dd3f-4fc4-971d-79e37fc213bd",
+    "created_at": "2027-01-02T05:50:39.025525+00:00",
+    "project_id": "7390cf73-7b07-4895-912b-0a8687cad9f2",
+    "started_at": "2027-01-02T05:50:39.025525+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye05yljteg5 Use the online DNS monitor, then you can generate the neural system!",
+    "updated_at": "2027-01-02T05:50:39.407538+00:00",
+    "finished_at": "2027-01-02T05:50:39.407538+00:00",
+    "module_name": "qa-w4-mye05yljteg5-module-bjks",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "4e18ada4-3e08-488e-b1c5-15b4117b2e56",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "b5e95b9c-87e9-4d13-97d2-0ae3937a62da",
+    "environment_name": "qa-w4-mye05yljteg5-env-rkap",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

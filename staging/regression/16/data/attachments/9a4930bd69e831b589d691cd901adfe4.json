@@ -1,0 +1,16 @@
+{
+  "title": "Pay with a saved card",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "You can't transmit the hard drive without overriding the haptic SMS alarm!",
+      "expected": "We need to index the bluetooth IB panel!"
+    }
+  ],
+  "module_id": "e56597e8-e5fc-4e30-89fb-00011db62fe7",
+  "user_story_id": "d79e0123-f1e8-4c45-a7ab-73f553b3ecb7",
+  "acceptance_criterion_ids": [
+    "2663e906-c44b-4750-aeb9-e4204facf487"
+  ]
+}

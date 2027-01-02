@@ -1,0 +1,72 @@
+{
+  "story": {
+    "id": "8a9d2445-7926-4742-9b86-32953e3ada42",
+    "title": "Cart totals",
+    "status": "draft",
+    "archived_at": null
+  },
+  "criteria": [
+    {
+      "id": "36e03adf-f178-45c7-9378-f1dd3a1e1eac",
+      "atcs": [
+        {
+          "id": "b7241c91-3564-47ac-9721-1ed383460ee2",
+          "slug": "checkout/atc-0a19b4f4",
+          "test": {
+            "id": "69e70dc5-34be-41e9-879b-57d34e94e599",
+            "title": "qa-w4-mydzxjsekfqr Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mydzxjsekfqr parsing the driver won't do anything, we need to bypass the cross-platform GB alarm!",
+          "module": {
+            "id": "726d46c0-e002-4ece-9638-e42de9f4cc6c",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "c2838f98-da56-42a9-9126-f1d20e0ec05e",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2027-01-02T05:45:45.694519+00:00",
+            "finished_at": "2027-01-02T05:45:46.665298+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total sums every line item"
+    },
+    {
+      "id": "d133db7c-0e01-4c92-a5c4-2b45b01c99a9",
+      "atcs": [
+        {
+          "id": "9ff9d42a-aa29-4d66-a51c-7f9e7c02926a",
+          "slug": "checkout/atc-9dc22b5e",
+          "test": {
+            "id": "69e70dc5-34be-41e9-879b-57d34e94e599",
+            "title": "qa-w4-mydzxjsekfqr Cart totals test",
+            "archived_at": null
+          },
+          "layer": "API",
+          "title": "qa-w4-mydzxjsekfqr I'll reboot the online ASCII program, that should port the SMTP interface!",
+          "module": {
+            "id": "726d46c0-e002-4ece-9638-e42de9f4cc6c",
+            "name": "Checkout"
+          },
+          "defects": [],
+          "latest_run": {
+            "state": "passed",
+            "run_id": "c2838f98-da56-42a9-9126-f1d20e0ec05e",
+            "atc_status": "passed",
+            "run_status": "passed",
+            "started_at": "2027-01-02T05:45:45.694519+00:00",
+            "finished_at": "2027-01-02T05:45:46.665298+00:00"
+          },
+          "archived_at": null
+        }
+      ],
+      "title": "Cart total applies the coupon discount"
+    }
+  ]
+}

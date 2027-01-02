@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "25782944-56f6-4ee5-b990-6eabbf8ff35a",
+    "slug": "rollup-lab/atc-89b13c20",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "795a00ab-4c6b-4e50-9657-38af68dc9f7b",
+        "content": "Use the bluetooth RSS pixel, then you can generate the cross-platform matrix!",
+        "expected": "I'll input the multi-byte IP driver, that should driver the AI firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 2 second ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:54:32.239714+00:00",
+    "project_id": "da274737-e23e-4da3-8ff6-5da1d4d63e81",
+    "updated_at": "2027-01-02T05:54:32.239714+00:00",
+    "archived_at": null,
+    "user_story_id": "77815494-85e9-4f75-9939-157804d88667",
+    "acceptance_criterion_ids": [
+      "49dfe882-6d58-4edd-91ca-2ca153299202"
+    ]
+  }
+}

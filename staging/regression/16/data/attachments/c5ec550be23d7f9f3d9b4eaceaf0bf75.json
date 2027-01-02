@@ -1,0 +1,16 @@
+{
+  "title": "Pair 1 first ATC",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "The SMS alarm is down, parse the haptic protocol so we can connect the HDD microchip!",
+      "expected": "If we copy the microchip, we can get to the UDP port through the haptic SSD matrix!"
+    }
+  ],
+  "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+  "user_story_id": "d0cda08b-9c5b-427b-8e50-fcb5fccdbf5b",
+  "acceptance_criterion_ids": [
+    "7a50195e-5906-4199-b754-2d255c9bcd70"
+  ]
+}

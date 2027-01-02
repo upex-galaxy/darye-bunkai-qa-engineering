@@ -1,0 +1,34 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/me
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/8e70a6b0-3931-4277-9fbc-a17f920c530a/projects
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/fdc15a92-bdbb-462d-bd45-562272ae0a1c/environments
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/fdc15a92-bdbb-462d-bd45-562272ae0a1c/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/projects/fdc15a92-bdbb-462d-bd45-562272ae0a1c/modules
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/8626e073-3b8c-4cec-971c-d2b6d0b15646/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/8626e073-3b8c-4cec-971c-d2b6d0b15646/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/6dd3ec17-9a94-42ab-acba-f50e016a0289/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/6dd3ec17-9a94-42ab-acba-f50e016a0289/acceptance-criteria
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/tests
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/runs
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/2cabee27-0f1f-4348-bbe3-1c796caa0544/steps/f5712c1f-2a5d-4fed-b2d8-d0a61b0af5a6/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/2cabee27-0f1f-4348-bbe3-1c796caa0544/steps/c003336d-8439-467d-addb-1cd5d2b97e85/mark
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/runs/2cabee27-0f1f-4348-bbe3-1c796caa0544/finish
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/a3bba6de-b8a6-458e-970c-bc99c5210422/user-stories
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/8626e073-3b8c-4cec-971c-d2b6d0b15646/user-stories
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/user-stories/65bc260e-fa5a-41a1-96aa-ac479844917d
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/modules/a3bba6de-b8a6-458e-970c-bc99c5210422/user-stories
+❌ [BK-2727] picksStoryAndShowsItsChain - FAIL: expect(locator).toBeVisible() failed
+
+Locator: getByTestId('traceability-no-story-selected')
+Expected: visible
+Error: strict mode violation: getByTestId('traceability-no-story-selected') resolved to 2 elements:
+    1) <div data-testid="traceability-no-story-selected" class="flex flex-1 flex-col items-center gap-2 p-8 text-center">…</div> aka getByRole('main').getByTestId('traceability-no-story-selected')
+    2) <div data-testid="traceability-no-story-selected" class="flex flex-1 flex-col items-center gap-2 p-8 text-center">…</div> aka getByTestId('traceability-no-story-selected').nth(1)
+
+Call log:
+  - Expect "toBeVisible" getByTestId('traceability-no-story-selected') with timeout 10000ms
+  - waiting for getByTestId('traceability-no-story-selected')
+
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/8e70a6b0-3931-4277-9fbc-a17f920c530a

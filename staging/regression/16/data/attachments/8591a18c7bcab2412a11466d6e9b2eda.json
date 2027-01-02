@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "91ce5247-99bd-4dc3-b915-fbdcc6fd065e",
+    "slug": "checkout/atc-fb965a79",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ccfda654-7ecc-4596-8237-15e186ac2917",
+        "content": "You can't connect the panel without hacking the optical EXE pixel!",
+        "expected": "You can't parse the application without bypassing the multi-byte DRAM alarm!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0c2yz2qyw The SSD circuit is down, input the 1080p system so we can compress the CSS system!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "8626e073-3b8c-4cec-971c-d2b6d0b15646",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:22.352916+00:00",
+    "project_id": "fdc15a92-bdbb-462d-bd45-562272ae0a1c",
+    "updated_at": "2027-01-02T05:55:22.352916+00:00",
+    "archived_at": null,
+    "user_story_id": "6dd3ec17-9a94-42ab-acba-f50e016a0289",
+    "acceptance_criterion_ids": [
+      "8199e946-a552-4602-9339-d0d3360b3a48"
+    ]
+  }
+}

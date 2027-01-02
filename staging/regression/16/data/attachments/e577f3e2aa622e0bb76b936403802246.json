@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "04a3a382-ceb3-45ce-a43b-20dd4b8d1746",
+    "slug": "qa-w4-mye07o9dmfe3-module-pf7k/atc-b31253f6",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "00d83004-f967-4013-92f6-5defcf033ff4",
+        "content": "The THX protocol is down, compress the 1080p application so we can back up the SMS microchip!",
+        "expected": "If we navigate the hard drive, we can get to the SSL alarm through the bluetooth VGA array!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a promo code from a QR code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "045e3c59-0e26-4c4d-8745-6fc609dffbab",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:54:22.771712+00:00",
+    "project_id": "9e24c7e3-d00c-47be-a224-8c1e9c8050f9",
+    "updated_at": "2027-01-02T05:54:22.771712+00:00",
+    "archived_at": null,
+    "user_story_id": "08695980-a076-42bb-8ee1-37c1bc8e935f",
+    "acceptance_criterion_ids": [
+      "827969be-eb61-4dec-84e2-f50b6fa410fa"
+    ]
+  }
+}

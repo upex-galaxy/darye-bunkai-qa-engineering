@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "88de5671-eab8-4e29-89a4-b70c4d42e543",
+    "slug": "checkout/atc-39b2c2b9",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "14e1575b-3f0f-4f72-97e3-25df7f5f7880",
+        "content": "I'll reboot the multi-byte ASCII panel, that should hard drive the IP transmitter!",
+        "expected": "We need to reboot the neural GB firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd I'll program the neural CSS bandwidth, that should microchip the XML program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "c0f03396-74a3-4287-8113-915728733f02",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:39.688691+00:00",
+    "project_id": "7158978a-d694-47d1-854c-fce0795fe7f1",
+    "updated_at": "2027-01-02T05:55:39.688691+00:00",
+    "archived_at": null,
+    "user_story_id": "4690ee78-2967-41fc-a04c-635339d77cff",
+    "acceptance_criterion_ids": [
+      "05fc8a6b-8f66-4024-8fbe-de4fefb66fe4"
+    ]
+  }
+}

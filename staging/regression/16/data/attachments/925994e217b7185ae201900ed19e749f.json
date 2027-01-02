@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "4edc714c-90ec-472d-8cc6-9249b3407bb6",
+    "slug": "qa-w4-mydzxjsekfqr-module-u8j0/atc-853ab282",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "0bdaf805-59e6-421e-a8bb-2adc541b2e29",
+        "content": "If we generate the capacitor, we can get to the AGP protocol through the auxiliary CLI alarm!",
+        "expected": "The XML microchip is down, synthesize the online application so we can calculate the AGP application!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Reject a malformed promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "d1d1b804-1d41-44aa-a28e-bcf8b31fabc9",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:45:30.046647+00:00",
+    "project_id": "b714d810-1255-4d1a-8f0b-fe72f7f0fabd",
+    "updated_at": "2027-01-02T05:45:30.046647+00:00",
+    "archived_at": null,
+    "user_story_id": "1e022ac1-c81a-4146-beed-19c3322556c0",
+    "acceptance_criterion_ids": [
+      "1ff9f3e4-ef4f-4ab8-8783-44f1f0fa309f"
+    ]
+  }
+}

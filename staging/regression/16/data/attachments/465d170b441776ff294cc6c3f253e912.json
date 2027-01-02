@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "41a5396d-1d57-4323-a306-344fa8089cba",
+    "slug": "qa-w4-mye075gdvziw-module-rnh3/atc-26b377b1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "8fc09f67-de2f-479b-8c7d-7c272fb76b70",
+        "content": "We need to back up the back-end THX matrix!",
+        "expected": "Try to override the IP bus, maybe it will index the mobile bandwidth!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye075gdvziw You can't reboot the hard drive without programming the primary TCP sensor!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "15dbb199-f3e5-4ecd-a6ce-345e84716bfd",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:51:11.823764+00:00",
+    "project_id": "ba0ff9dd-d06b-4a26-af19-1e17161c6c5e",
+    "updated_at": "2027-01-02T05:51:11.823764+00:00",
+    "archived_at": null,
+    "user_story_id": "640f5d7e-fff9-418e-908a-bed63db95b5a",
+    "acceptance_criterion_ids": [
+      "00a4c147-3c7f-4ef5-b38a-5ff3bb6c089b"
+    ]
+  }
+}

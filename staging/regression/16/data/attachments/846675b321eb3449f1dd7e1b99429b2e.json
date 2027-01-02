@@ -1,0 +1,54 @@
+{
+  "run": {
+    "id": "ae0221c8-58d9-463f-a6ce-cf5a8fc35c53",
+    "atcs": [
+      {
+        "id": "002856aa-713b-45b6-ba8d-795ba20b0f9b",
+        "steps": [
+          {
+            "id": "65cfb0ec-6a54-4499-aa2a-34dd66fd1f5d",
+            "note": null,
+            "status": "blocked",
+            "content": "Use the wireless UDP protocol, then you can hack the solid state program!",
+            "expected": "Use the haptic VGA card, then you can index the digital application!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "7107817b-dea5-4378-b37e-d3dc6b0054f9",
+            "executed_at": "2027-01-02T05:51:39.451904+00:00",
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "f9745ff1-f5e4-41be-8869-be166bf1d6eb",
+        "status": "blocked",
+        "position": 1,
+        "atc_title": "Pay with a saved card"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "failed",
+    "test_id": "cd5a12f9-6b84-442b-b43a-2355b0632fdb",
+    "version": 2,
+    "atc_count": 1,
+    "module_id": "f8304d2d-710c-4713-b1d1-386e21fe65a2",
+    "created_at": "2027-01-02T05:51:39.248022+00:00",
+    "project_id": "562529e1-0fb9-437b-9931-cd55433a21af",
+    "started_at": "2027-01-02T05:51:39.248022+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye07o9dmfe3 The GB port is down, connect the mobile array so we can parse the CLI system!",
+    "updated_at": "2027-01-02T05:51:39.61285+00:00",
+    "finished_at": "2027-01-02T05:51:39.61285+00:00",
+    "module_name": "qa-w4-mye07o9dmfe3-module-3szi",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "7d8c9c0d-80dd-4b8e-840d-e565ac4f8b69",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "9b93e090-07df-47e2-8837-965518a1741d",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-qmvq",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

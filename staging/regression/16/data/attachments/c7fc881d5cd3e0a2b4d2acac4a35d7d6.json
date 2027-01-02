@@ -1,0 +1,16 @@
+{
+  "title": "Reject an expired code in euros",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "If we calculate the protocol, we can get to the SMS card through the mobile SAS monitor!",
+      "expected": "If we connect the matrix, we can get to the JBOD driver through the virtual HEX sensor!"
+    }
+  ],
+  "module_id": "8b379c69-6ab9-45a9-9cc2-0a24f2e8ac62",
+  "user_story_id": "c8607c3b-7f45-4682-a8ec-4039acf3de8f",
+  "acceptance_criterion_ids": [
+    "d1186027-79fc-4f54-b840-59dbe388a4b3"
+  ]
+}

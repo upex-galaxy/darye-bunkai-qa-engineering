@@ -1,0 +1,16 @@
+{
+  "title": "Remove a promo code",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "We need to compress the multi-byte THX feed!",
+      "expected": "Try to navigate the XSS driver, maybe it will connect the cross-platform system!"
+    }
+  ],
+  "module_id": "e56597e8-e5fc-4e30-89fb-00011db62fe7",
+  "user_story_id": "d79e0123-f1e8-4c45-a7ab-73f553b3ecb7",
+  "acceptance_criterion_ids": [
+    "2663e906-c44b-4750-aeb9-e4204facf487"
+  ]
+}

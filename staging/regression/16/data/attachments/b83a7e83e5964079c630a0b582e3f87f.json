@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "1fb22a9a-2f46-4a81-b543-6569d5c5cdc3",
+    "slug": "checkout/atc-84cdfdde",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "c44346e5-c274-4785-84d2-52e06f1848bb",
+        "content": "The ADP protocol is down, parse the auxiliary transmitter so we can quantify the JBOD protocol!",
+        "expected": "The CSS circuit is down, compress the online alarm so we can calculate the ASCII port!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0cnoutlfd generating the panel won't do anything, we need to hack the auxiliary OCR microchip!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "467ae12a-6858-40ef-9cd7-52575c2ab6e0",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:28.923961+00:00",
+    "project_id": "a340ef8a-90b5-4266-988b-020d02027281",
+    "updated_at": "2027-01-02T05:55:28.923961+00:00",
+    "archived_at": null,
+    "user_story_id": "85ee49c8-5744-414a-8918-2110d0abea7a",
+    "acceptance_criterion_ids": [
+      "09c3f5de-9a84-4449-89c4-05cb55f9c566"
+    ]
+  }
+}

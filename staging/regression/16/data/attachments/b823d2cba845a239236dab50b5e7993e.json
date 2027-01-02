@@ -1,0 +1,55 @@
+{
+  "run": {
+    "id": "e95e7bde-7f5e-4b9f-9644-c9e59f57ad09",
+    "atcs": [
+      {
+        "id": "9774d0ec-94b1-4ad2-b415-7187d6b38788",
+        "steps": [
+          {
+            "id": "3f17ad52-3412-4463-b0c3-5148fd1a0fec",
+            "note": null,
+            "status": "pending",
+            "content": "The EXE bus is down, parse the neural monitor so we can program the DNS monitor!",
+            "expected": "programming the panel won't do anything, we need to back up the primary CLI circuit!",
+            "position": 1,
+            "input_data": null,
+            "atc_step_id": "3fffda98-1f87-4634-be26-6da4d7db8e9b",
+            "executed_at": null,
+            "evidence_url": null
+          }
+        ],
+        "atc_id": "70a9c920-3eed-4bd5-a636-a3c2fa95e134",
+        "status": "pending",
+        "position": 1,
+        "atc_title": "qa-w4-mye07o9dmfe3 Try to navigate the AGP bandwidth, maybe it will program the mobile monitor!"
+      }
+    ],
+    "branch": null,
+    "commit": null,
+    "report": null,
+    "status": "running",
+    "test_id": "3faa7e2a-b119-4179-8c0d-355ebe0265bd",
+    "version": 1,
+    "replayed": false,
+    "atc_count": 1,
+    "module_id": "75d805a6-2792-4006-b19a-a2424b391635",
+    "created_at": "2027-01-02T05:54:54.804939+00:00",
+    "project_id": "f70ba292-5f44-4215-9ed9-26af68e0f7c9",
+    "started_at": "2027-01-02T05:54:54.804939+00:00",
+    "step_count": 1,
+    "test_title": "qa-w4-mye07o9dmfe3 Password reset test",
+    "updated_at": "2027-01-02T05:54:54.804939+00:00",
+    "finished_at": null,
+    "module_name": "Checkout",
+    "abort_reason": null,
+    "pipeline_url": null,
+    "workspace_id": "3c24959b-472b-46c9-bd88-5d9e64e7d36d",
+    "evidence_urls": [],
+    "executor_mode": "agent",
+    "executor_name": "qa-w4-owner",
+    "pipeline_name": null,
+    "environment_id": "2719bbd3-003c-4330-815b-32d1617c79d5",
+    "environment_name": "qa-w4-mye07o9dmfe3-env-4xeg",
+    "executor_user_id": "c7b8e189-486f-408c-a871-f7ff7e928608"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "b97a7abb-20f0-48f0-99ed-8a9741afd52c",
+    "slug": "qa-w4-mye07o9dmfe3-module-rg48/atc-533c3c7c",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "42ea81f4-66d7-4063-9c13-ba929f23eda6",
+        "content": "I'll generate the wireless PCI array, that should hard drive the DRAM bus!",
+        "expected": "Use the neural GB panel, then you can parse the multi-byte system!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Remove a promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "592e824d-8420-459b-9abe-57ab53b390ae",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:52:20.850052+00:00",
+    "project_id": "c1364ede-4a21-461d-a9cf-b775949e3d19",
+    "updated_at": "2027-01-02T05:52:20.850052+00:00",
+    "archived_at": null,
+    "user_story_id": "8be8b0b3-4d4e-4224-8d95-b84107fe1c69",
+    "acceptance_criterion_ids": [
+      "79ffad2c-6ef7-4b6a-b43b-e1a93b6f5e9c"
+    ]
+  }
+}

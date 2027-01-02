@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "e8659e59-28cf-4bcb-abfa-840d3e4bb45f",
+    "slug": "qa-w4-mydzxjsekfqr-module-y818/atc-471de64a",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4d7fbe9c-72b8-4b3b-b8b9-ab7184a12dd4",
+        "content": "The SQL capacitor is down, hack the back-end alarm so we can input the SDD program!",
+        "expected": "You can't synthesize the interface without copying the solid state OCR firewall!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Apply a stackable promo code",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1de14d32-b7a7-41bf-a958-252ad8726b57",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:45:27.578123+00:00",
+    "project_id": "3972dd0c-ccea-4f6b-b9fd-de9589028025",
+    "updated_at": "2027-01-02T05:45:27.578123+00:00",
+    "archived_at": null,
+    "user_story_id": "69d25c20-158e-49ff-9898-92b16e4e46ea",
+    "acceptance_criterion_ids": [
+      "ae8c29fa-b2c3-4573-bae5-15fdde0b65d5"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "aadf0490-5e55-4fcc-bc65-1560335d668d",
+    "slug": "qa-w4-mye06l87vjec-module-a7vi/atc-6ea92785",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "4dc80238-4d49-4dfb-abc4-ffb8b1dfe1b1",
+        "content": "If we reboot the hard drive, we can get to the EXE feed through the cross-platform UTF8 protocol!",
+        "expected": "I'll calculate the multi-byte SAS array, that should protocol the EXE driver!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye06l87vjec You can't program the interface without programming the solid state DRAM application!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3eb224ba-bdd5-4cc1-908a-38e81877590c",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:50:50.593147+00:00",
+    "project_id": "adaf861b-f804-42c1-b159-2b18006b9124",
+    "updated_at": "2027-01-02T05:50:50.593147+00:00",
+    "archived_at": null,
+    "user_story_id": "a5e34238-02f3-4667-bc71-1b79f314fc6c",
+    "acceptance_criterion_ids": [
+      "eec6e853-4412-4d90-b3fd-fd1f5cb5cd46"
+    ]
+  }
+}

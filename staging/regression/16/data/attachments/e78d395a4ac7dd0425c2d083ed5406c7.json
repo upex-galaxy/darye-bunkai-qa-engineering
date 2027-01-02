@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "0236cb05-379c-4dc8-85d6-a0a657a503cd",
+    "slug": "rollup-lab/atc-54289142",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "ec81680c-a340-4b45-b343-7e4f71510709",
+        "content": "If we quantify the bus, we can get to the OCR monitor through the bluetooth USB monitor!",
+        "expected": "Try to quantify the SQL feed, maybe it will back up the optical panel!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "Pair 5 first ATC",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3798ac70-73a2-4ced-8e5b-839ee3935bd8",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:54:34.379983+00:00",
+    "project_id": "da274737-e23e-4da3-8ff6-5da1d4d63e81",
+    "updated_at": "2027-01-02T05:54:34.379983+00:00",
+    "archived_at": null,
+    "user_story_id": "ed5aa607-c1e0-4025-9553-d68662f1cd18",
+    "acceptance_criterion_ids": [
+      "6bed29b8-7da8-4f7e-8c9c-95fd7b527d05"
+    ]
+  }
+}

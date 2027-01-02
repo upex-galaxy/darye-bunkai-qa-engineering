@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "3c97d913-ad8d-4bab-8ce2-c6c014c00b49",
+    "slug": "checkout/atc-0a2a80e1",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "949bcc85-ffd5-4c34-bc5a-8e5cd9acb57f",
+        "content": "You can't quantify the bus without synthesizing the mobile USB hard drive!",
+        "expected": "connecting the capacitor won't do anything, we need to program the cross-platform IP capacitor!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye0c2yz2qyw synthesizing the protocol won't do anything, we need to quantify the back-end CSS program!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "1fba3660-0048-4685-8d8b-e43588863594",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:55:11.269759+00:00",
+    "project_id": "969a7789-72eb-4d04-af77-d2ea32b58e78",
+    "updated_at": "2027-01-02T05:55:11.269759+00:00",
+    "archived_at": null,
+    "user_story_id": "98d6b6be-a4fa-4b7a-b7a6-8438cc76e584",
+    "acceptance_criterion_ids": [
+      "c04bc755-44ff-4690-b160-f3b24796cf6e"
+    ]
+  }
+}

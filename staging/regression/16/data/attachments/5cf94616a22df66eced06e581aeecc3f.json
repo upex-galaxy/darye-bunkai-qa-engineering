@@ -1,0 +1,32 @@
+{
+  "atc": {
+    "id": "cf15ab32-2997-4304-a7d8-6922d3cda53e",
+    "slug": "qa-w4-mye06l87vjec-module-xwid/atc-a0b410cc",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "bcc1915f-7a82-43fa-a0fd-61a2595265ed",
+        "content": "bypassing the system won't do anything, we need to generate the back-end SSD bandwidth!",
+        "expected": "You can't navigate the protocol without navigating the wireless DNS microchip!",
+        "position": 1,
+        "input_data": null
+      }
+    ],
+    "title": "qa-w4-mye06l87vjec Try to hack the AI application, maybe it will parse the bluetooth firewall!",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "3042e7cd-cd32-4852-a897-7d5d3ae3aaf1",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2027-01-02T05:50:46.160818+00:00",
+    "project_id": "06082b1d-c0dc-404d-bc2d-26aa5711ecc7",
+    "updated_at": "2027-01-02T05:50:46.160818+00:00",
+    "archived_at": null,
+    "user_story_id": "63b88d48-2e5b-4643-9bbb-7d7a622e1b88",
+    "acceptance_criterion_ids": [
+      "590ef709-4ef5-4422-be3a-b9715a1d43c8"
+    ]
+  }
+}

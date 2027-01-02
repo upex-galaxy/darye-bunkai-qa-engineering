@@ -1,0 +1,16 @@
+{
+  "title": "Apply a promo code from a link",
+  "layer": "API",
+  "steps": [
+    {
+      "position": 1,
+      "content": "Try to hack the SQL matrix, maybe it will program the online protocol!",
+      "expected": "We need to parse the wireless AGP matrix!"
+    }
+  ],
+  "module_id": "2b1cbc0d-79b7-4d54-bd29-9ca4406d75ed",
+  "user_story_id": "3e3e3b7b-4532-4303-aa6c-cc8d77e15091",
+  "acceptance_criterion_ids": [
+    "bb57be02-641d-49bf-8cb7-0042679c2fc2"
+  ]
+}
